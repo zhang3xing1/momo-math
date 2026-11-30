@@ -82,12 +82,12 @@ test('repeat rules use same profile/year across old and mixed papers plus import
  const fresh=buildPaper(input,state);assert.ok(fresh.items.every(q=>!first.items.some(p=>p.sourceKey===q.sourceKey)));
  for(const term of ['6a','6b'])assert.equal(questionHistory(state,term,'2026').size,term==='6a'?7:3);
  const only={...input,quotaRows:[{...input.quotaRows[0],chapterIds:[1],methodIds:['1-01'],count:2}]};
- const old=buildPaper({term:'6a',year:'2026',purpose:'check',maxLevel:4,count:6,methodIds:['1-01']},state);state.papers.push(old);
+ const old=buildPaper({...only,repeatPolicy:'allow'},state);state.papers.push(old);
  assert.throws(()=>buildPaper(only,state),/缺/);
  for(const repeatPolicy of ['prefer-new','allow'])assert.equal(buildPaper({...only,repeatPolicy},state).items.length,2);
  assert.equal(buildPaper(only,profile()).items.length,2);
  state.taught['2027:6a']=[...state.taught['2026:6a']];
- assert.equal(buildPaper({...only,year:'2027',quotaRows:only.quotaRows.map(r=>({...r,taughtOnly:false}))},state).items.length,2);
+ assert.throws(()=>buildPaper({...only,year:'2027',quotaRows:only.quotaRows.map(r=>({...r,taughtOnly:false}))},state),/缺/);
  const imported=profile();imported.imports=[{term:'6a',year:'2026',sourceKeys:old.items.map(q=>q.sourceKey)}];assert.throws(()=>buildPaper(only,imported),/缺/);
 });
 const tiny=(questions)=>({'6a':{chapters:[{id:1,title:'one'}],methods:['A','B'].map((id,i)=>({id,title:id,chapter:1,routePosition:i,prerequisites:[]})),questions:questions.map(([id,methodId])=>({id,methodId,sourceKey:id,methodIds:[methodId],verified:true,level:1,role:'practice',source:{term:'6a',book:'enhanced',kind:'original'}}))}});

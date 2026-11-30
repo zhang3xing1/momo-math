@@ -9,3 +9,12 @@ tmp/
 !.env.example
 *.pem
 *.key
+/raw/
+/output/
+/.playwright-cli/
+/test-results/
+/playwright-report/
+/*.tgz
+__pycache__/
+*.py[cod]
+*.tmp

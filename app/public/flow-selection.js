@@ -1,17 +1,78 @@
 // Shared by the browser preview and server selection; no profile writes here.
 const error=message=>Object.assign(Error(message),{status:400});
+export const termLabel=term=>({'6a':'六年级上','6b':'六年级下','7a':'七年级上','7b':'七年级下',mixed:'跨册混合',all:'全部册别'}[term]||term);
+// Resolve real method references across books. Descriptive readiness conditions remain
+// visible in the guide; they are never converted into fabricated teaching records.
+export function missingPrerequisites(catalogs,term,method,profile,year){
+ const missing=new Map(),visited=new Set([`${term}:${method.id}`]);
+ function visit(t,m){
+  const refs=m.prerequisiteRefs|| (m.prerequisites||[]).filter(id=>catalogs[t]?.methods.some(x=>x.id===id)).map(id=>({term:t,id}));
+  for(const ref of refs){
+   const key=`${ref.term}:${ref.id}`;if(visited.has(key))continue;visited.add(key);
+   const target=catalogs[ref.term]?.methods.find(x=>x.id===ref.id);
+   if(!target){missing.set(key,{...ref,title:ref.id,unresolved:true});continue;}
+   if(!(profile.taught?.[`${year}:${ref.term}`]||[]).includes(ref.id))missing.set(key,{...ref,title:target.title});
+   visit(ref.term,target);
+  }
+ }
+ visit(term,method);return [...missing.values()];
+}
+export function exposureHistory(profile,questions=[]){
+ const records=new Map();
+ const saved=(profile.papers||[]).flatMap(p=>p.items||[]);
+ for(const paper of profile.papers||[])for(const q of paper.items||[])if(q.sourceKey){records.set(q.sourceKey,{kind:'paper',year:paper.options.year});for(const key of q.sourceAliases||[])records.set(key,{kind:'paper'});if(q.exposureGroup)records.set('group:'+q.exposureGroup,{kind:'paper'});}
+ for(const row of profile.imports||[])for(const key of row.sourceKeys||[])records.set(key,{kind:'import',year:row.year});
+ for(const row of profile.exposures||[])records.set(row.sourceKey,row);
+ // Expand only known source/parent relationships, including bridges retained in
+ // saved snapshots. A source-page exposure remains explicit, never inferred.
+ const linked=[...saved,...questions].filter(q=>q.sourceKey),identities=independentQuestionKeys(linked);
+ const seen=new Set(linked.filter(q=>questionSeen(records,q)).map(q=>identities.get(q.id)));
+ for(const q of linked)if(seen.has(identities.get(q.id))){
+  records.set(q.sourceKey,{kind:'related-source'});
+  for(const key of q.sourceAliases||[])records.set(key,{kind:'related-source'});
+  if(q.exposureGroup)records.set('group:'+q.exposureGroup,{kind:'related-source'});
+ }
+ return records;
+}
+export function questionSeen(history,q){
+ const pages=q.sourcePages||[q.source?.pdf];
+ return history.has(q.sourceKey)||(q.sourceAliases||[]).some(key=>history.has(key))||Boolean(q.exposureGroup&&history.has('group:'+q.exposureGroup))||(q.exposurePageKeys||[]).some(key=>history.has(key))||pages.some(page=>q.source&&history.has(`page:${q.source.term}-${q.source.book}:${page}`));
+}
+// A full source question and its subquestions are one independent exposure unit.
+// Union also links duplicate editions so neither shared source nor shared parent
+// can be counted twice in the same newly generated paper.
+export function independentQuestionKeys(questions){
+ const parents=new Map();
+ const root=key=>{if(!parents.has(key))parents.set(key,key);const p=parents.get(key);if(p!==key)parents.set(key,root(p));return parents.get(key);};
+ for(const q of questions){
+  const keys=['source:'+q.sourceKey,...(q.id?['id:'+q.id]:[]),...(q.sourceAliases||[]).map(k=>'source:'+k),...(q.exposureGroup?['group:'+q.exposureGroup]:[])];
+  for(const key of keys)parents.set(root(key),root(keys[0]));
+ }
+ return new Map(questions.map(q=>[q.id,root('source:'+q.sourceKey)]));
+}
+function questionReady(q,catalogs,term,profile,year){
+ if(q.teacherOnly===true||q.notForUniqueChoiceScoring===true)return false;
+ const refs=[...(q.methodIds||[q.methodId]).map(id=>({term,id})),...(q.additionalPrerequisites||[]).map(r=>typeof r==='string'?{term,id:r}:r)];
+ return refs.every(({term:owner,id})=>{
+  const m=catalogs[owner]?.methods.find(m=>m.id===id);
+  return m&&m.enabled!==false&&(profile.taught?.[`${year}:${owner}`]||[]).includes(id)&&!missingPrerequisites(catalogs,owner,m,profile,year).length;
+ });
+}
+function stageMatches(q,options){
+ if(options.purpose==='review'||options.checkStage==='any')return true;
+ return options.checkStage==='delayed'?q.checkStage==='delayed':q.checkStage!=='delayed';
+}
 export function resolveScope(catalog,options,taught){
  const mode=options.selectionMode||'methods',chapters=options.chapterIds||[],explicit=options.methodIds||[];
  if(!['taught','chapter','chapters','methods'].includes(mode))throw error('出卷范围无效。');
  if(!Array.isArray(chapters)||chapters.some(c=>!catalog.chapters.some(x=>x.id===c)))throw error('章节范围无效。');
  if(mode==='chapter'&&chapters.length!==1)throw error('本章练习请选择一个章节。');
  if(mode==='chapters'&&!chapters.length)throw error('合卷请至少选择一个章节。');
- let targets=catalog.methods;
+ let targets=catalog.methods.filter(m=>m.enabled!==false&&(explicit.length||!m.routeExtension));
  if(mode==='chapter'||mode==='chapters'){
   targets=targets.filter(m=>chapters.includes(m.chapter));
   if(explicit.some(id=>!targets.some(m=>m.id===id)))throw error('勾选方法超出所选章节，请重新选择。');
   if(explicit.length)targets=targets.filter(m=>explicit.includes(m.id));
-  if(options.taughtOnly!==false)targets=targets.filter(m=>taught.includes(m.id));
  }else if(mode==='taught'){
   if(explicit.length)throw error('已讲内容范围不接受隐藏的方法勾选。');
   targets=targets.filter(m=>taught.includes(m.id));
@@ -35,29 +96,31 @@ export function questionHistory(profile,term,year){
  }
  return records;
 }
-export function selectionPreview(catalog,options,profile){
+export function selectionPreview(catalog,options,profile,catalogs={[options.term]:catalog}){
  const taught=profile.taught?.[`${options.year}:${options.term}`]||[],scope=resolveScope(catalog,options,taught);
- const history=questionHistory(profile,options.term,options.year),rows=[];
+ const history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),rows=[],identities=independentQuestionKeys(catalog.questions);
  const blockers=[];
  if(!scope.ids.length)blockers.push('当前范围没有可选方法。请标记已讲完的方法，或调整章节和范围。');
  for(const m of scope.targets){
-  const missing=m.requiresTaughtPrerequisites?m.prerequisites.filter(id=>catalog.methods.some(x=>x.id===id)&&!taught.includes(id)):[];
-  if(missing.length)blockers.push(`${m.title}需先讲完以下先修方法：${missing.map(id=>catalog.methods.find(x=>x.id===id).title).join('、')}。`);
-  const pool=catalog.questions.filter(q=>q.verified&&q.methodId===m.id&&q.level<=options.maxLevel);
-  const fresh=pool.filter(q=>q.role!=='diagnostic'&&!history.has(q.sourceKey));
-  rows.push({id:m.id,title:m.title,chapter:m.chapter,available:new Set((options.purpose==='review'?pool:fresh).map(q=>q.sourceKey)).size,newCount:new Set(fresh.map(q=>q.sourceKey)).size,used:new Set(pool.filter(q=>history.has(q.sourceKey)).map(q=>q.sourceKey)).size});
+  if(!taught.includes(m.id))blockers.push(`${m.title}尚未标记已讲，请先教学并确认。`);
+  const missing=missingPrerequisites(catalogs,options.term,m,profile,options.year);
+  if(missing.length)blockers.push(`${m.title}需先讲完以下先修方法：${missing.map(x=>termLabel(x.term)+' '+x.title).join('、')}。`);
+  const pool=catalog.questions.filter(q=>q.verified&&q.methodId===m.id&&q.level<=options.maxLevel&&stageMatches(q,options)&&questionReady(q,catalogs,options.term,profile,options.year));
+  const fresh=pool.filter(q=>q.role!=='diagnostic'&&!questionSeen(history,q));
+  rows.push({id:m.id,title:m.title,chapter:m.chapter,available:new Set((options.purpose==='review'?pool:fresh).map(q=>identities.get(q.id))).size,newCount:new Set(fresh.map(q=>identities.get(q.id))).size,used:new Set(pool.filter(q=>questionSeen(history,q)).map(q=>identities.get(q.id))).size});
  }
- const eligible=catalog.questions.filter(q=>q.verified&&scope.ids.includes(q.methodId)&&q.level<=options.maxLevel&&(options.purpose==='review'||q.role!=='diagnostic'&&!history.has(q.sourceKey)));
- const available=new Set(eligible.map(q=>q.sourceKey)).size;
- return {...scope,rows,eligible,available,expected:Math.min(options.count,available),blockers};
+ const eligible=catalog.questions.filter(q=>q.verified&&scope.ids.includes(q.methodId)&&q.level<=options.maxLevel&&stageMatches(q,options)&&questionReady(q,catalogs,options.term,profile,options.year)&&(options.purpose==='review'||q.role!=='diagnostic'&&!questionSeen(history,q)));
+ const available=new Set(eligible.map(q=>identities.get(q.id))).size;
+ if(available<options.count)blockers.push(`库存不足：计划${options.count}题，可用${available}题，缺${options.count-available}题。没有足够新题或已核验题；不会生成短卷或跨方法补题。`);
+ return {...scope,rows,eligible,available,expected:Math.min(options.count,available),blockers,canGenerate:!blockers.length};
 }
 export function methodQuality(method,questions){
  const teach=questions.filter(q=>q.verified&&q.role==='teach'),practice=questions.filter(q=>q.verified&&q.role==='practice');
  const checks=[['适用条件',Boolean(method.guide?.when)],['原理与步骤',Boolean(method.concept&&method.guide?.steps?.length>=2)],['易错与边界',Boolean(method.guide?.pitfalls?.length&&method.guide?.boundary)],['讲题与独立练习',Boolean(teach.length&&practice.length)],['解答与检查目的',Boolean(teach.length&&practice.length&&[...teach,...practice].every(q=>q.answer&&q.steps?.length&&q.purpose))]];
- return {checks,ready:checks.every(([,ok])=>ok),scopeReviewed:method.fullBookReviewed===true};
+ return {checks,ready:method.enabled!==false&&checks.every(([,ok])=>ok),scopeReviewed:method.fullBookReviewed===true};
 }
 
-// Quota requests have a separate contract; legacy single-term requests retain their semantics.
+// Both quota and legacy requests enforce teaching, prerequisites and exact stock.
 export function normalizeQuotaOptions(catalogs,input){
  if(!input||typeof input!=='object')throw error('出卷条件无效。');
  if(typeof input.year!=='string'||!/^20\d{2}$/.test(input.year))throw error('学年请填四位年份，如2026。');
@@ -65,7 +128,7 @@ export function normalizeQuotaOptions(catalogs,input){
  if(![1,2,3,4].includes(input.maxLevel))throw error('难度范围无效。');
  if(!Array.isArray(input.quotaRows)||!input.quotaRows.length||input.quotaRows.length>20)throw error('请配置1至20行配额。');
  const quotaRows=input.quotaRows.map((r,index)=>{
-  if(!r||typeof r!=='object'||Array.isArray(r)||typeof r.term!=='string'||!['6a','6b'].includes(r.term)||!Object.hasOwn(catalogs,r.term))throw error(`第${index+1}行请选择六上或六下。`);
+  if(!r||typeof r!=='object'||Array.isArray(r)||typeof r.term!=='string'||!Object.hasOwn(catalogs,r.term))throw error(`第${index+1}行请选择有效册别。`);
   const t=catalogs[r.term];
   if(!Array.isArray(r.chapterIds)||!r.chapterIds.length||r.chapterIds.some(id=>!t.chapters.some(c=>c.id===id)))throw error(`第${index+1}行请至少选择一个有效章节。`);
   if(!['enhanced','normal','mixed'].includes(r.version)||r.term==='6a'&&r.version!=='enhanced')throw error(`第${index+1}行版本无效；六上仅提供增强版。`);
@@ -81,7 +144,9 @@ export function normalizeQuotaOptions(catalogs,input){
  if(!['new-only','prefer-new','allow'].includes(repeatPolicy))throw error('重复规则无效。');
  if(!['easy','shuffle'].includes(order))throw error('题目顺序无效。');
  if(typeof includeAdapted!=='boolean')throw error('配套改编题选项无效。');
- return {term:quotaRows.every(r=>r.term===quotaRows[0].term)?quotaRows[0].term:'mixed',year:input.year,purpose:input.purpose,count,maxLevel:input.maxLevel,quotaRows,repeatPolicy,order,includeAdapted};
+ const checkStage=input.checkStage??'immediate';
+ if(!['immediate','delayed','any'].includes(checkStage))throw error('检查阶段无效。');
+ return {term:quotaRows.every(r=>r.term===quotaRows[0].term)?quotaRows[0].term:'mixed',year:input.year,purpose:input.purpose,count,maxLevel:input.maxLevel,quotaRows,repeatPolicy,order,includeAdapted,checkStage};
 }
 
 // Integral min-cost flow: shared source nodes guarantee same-paper deduplication,
@@ -89,7 +154,7 @@ export function normalizeQuotaOptions(catalogs,input){
 function allocateQuotas(rows,options,history){
  const graph=[],node=()=>{graph.push([]);return graph.length-1;},start=node(),end=node();
  const edge=(a,b,capacity,cost)=>{const f={to:b,rev:graph[b].length,capacity,cost},r={to:a,rev:graph[a].length,capacity:0,cost:-cost};graph[a].push(f);graph[b].push(r);return f;};
- const keys=new Map(),choices=[];
+ const keys=new Map(),choices=[],identities=independentQuestionKeys(rows.flatMap(r=>r.eligible));
  for(const row of rows){
   const rn=node();edge(start,rn,row.count,0);
   for(const method of row.methods){
@@ -97,9 +162,10 @@ function allocateQuotas(rows,options,history){
    // Convex cost encourages different methods after maximizing fresh-question count.
    for(let k=0;k<Math.min(row.count,pool.length);k++)edge(rn,mn,1,k*10000);
    for(const q of pool){
-    if(!keys.has(q.sourceKey)){const kn=node();keys.set(q.sourceKey,kn);edge(kn,end,1,0);}
-    const cost=(options.repeatPolicy==='prefer-new'&&history.has(q.sourceKey)?1e9:0)+(options.purpose==='review'?0:Number(q.role!=='practice')*1000)+q.level*100;
-    const e=edge(mn,keys.get(q.sourceKey),1,cost);choices.push({edge:e,q,index:row.index});
+    const identity=identities.get(q.id);
+    if(!keys.has(identity)){const kn=node();keys.set(identity,kn);edge(kn,end,1,0);}
+    const cost=(options.repeatPolicy==='prefer-new'&&questionSeen(history,q)?1e9:0)+(options.purpose==='review'?0:Number(q.role!=='practice')*1000)+q.level*100;
+    const e=edge(mn,keys.get(identity),1,cost);choices.push({edge:e,q,index:row.index});
    }
   }
  }
@@ -116,7 +182,8 @@ function allocateQuotas(rows,options,history){
  return choices.filter(c=>!c.edge.capacity).map(c=>({...c.q,quotaRowIndex:c.index}));
 }
 export function quotaPreview(catalogs,input,profile){
- const options=normalizeQuotaOptions(catalogs,input),history=questionHistory(profile,'all',options.year),blockers=[];
+ const options=normalizeQuotaOptions(catalogs,input),history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),blockers=[];
+ const identities=independentQuestionKeys(Object.values(catalogs).flatMap(t=>t.questions));
  const rows=options.quotaRows.map((row,index)=>{
   const t=catalogs[row.term],taught=profile.taught?.[`${options.year}:${row.term}`]||[];
   const scope=resolveScope(t,{...row,taughtOnly:false,selectionMode:'chapters'},taught);
@@ -124,25 +191,25 @@ export function quotaPreview(catalogs,input,profile){
   const teachingGaps=t.chapters.map(c=>({chapterId:c.id,title:c.title,methods:scope.targets.filter(m=>m.chapter===c.id&&!taught.includes(m.id)).map(m=>({id:m.id,title:m.title}))})).filter(c=>c.methods.length);
   for(const c of teachingGaps)rowBlockers.push(`第${c.chapterId}章「${c.title}」有${c.methods.length}个方法尚未标记已讲，请先教学并确认。`);
   for(const m of scope.targets){
-   const missing=m.requiresTaughtPrerequisites?(m.prerequisites||[]).filter(id=>t.methods.some(x=>x.id===id)&&!taught.includes(id)):[];
+   const missing=missingPrerequisites(catalogs,row.term,m,profile,options.year);
    if(missing.length){
     excludedMethods.push(m.id);
-    prerequisiteGaps.push({methodId:m.id,title:m.title,explicit:row.methodIds.includes(m.id),missing:missing.map(id=>({id,title:t.methods.find(x=>x.id===id).title}))});
-    const reason=`${m.title}需先讲完：${missing.map(id=>t.methods.find(x=>x.id===id).title).join('、')}。`;
+    prerequisiteGaps.push({methodId:m.id,title:m.title,explicit:row.methodIds.includes(m.id),missing});
+    const reason=`${m.title}需先讲完：${missing.map(x=>termLabel(x.term)+' '+x.title).join('、')}。`;
     rowBlockers.push(reason);
    }
   }
   const methods=scope.targets.filter(m=>taught.includes(m.id)&&!excludedMethods.includes(m.id)).map(m=>({id:m.id,title:m.title,chapter:m.chapter})),methodIds=methods.map(m=>m.id);
   if(!methods.length)rowBlockers.push('没有可选方法，请检查已讲内容、先修要求或调整范围。');
-  const pool=t.questions.filter(q=>q.verified&&methodIds.includes(q.methodId)&&q.level<=options.maxLevel&&(options.purpose==='review'||q.role!=='diagnostic')&&(row.version==='mixed'||q.source.book===row.version)&&(options.includeAdapted||q.source.kind!=='adapted'));
-  const eligible=pool.filter(q=>options.repeatPolicy!=='new-only'||!history.has(q.sourceKey)).sort((a,b)=>a.id.localeCompare(b.id));
+  const pool=t.questions.filter(q=>q.verified&&methodIds.includes(q.methodId)&&q.level<=options.maxLevel&&stageMatches(q,options)&&questionReady(q,catalogs,row.term,profile,options.year)&&(options.purpose==='review'||q.role!=='diagnostic')&&(row.version==='mixed'||q.source.book===row.version)&&(options.includeAdapted||q.source.kind!=='adapted'));
+  const eligible=pool.filter(q=>options.repeatPolicy!=='new-only'||!questionSeen(history,q)).sort((a,b)=>a.id.localeCompare(b.id));
   rowBlockers.forEach(s=>blockers.push(`第${index+1}行：${s}`));
-  return {...row,index,methods,methodIds,warnings,excludedMethods,prerequisiteGaps,teachingGaps,title:`${row.term==='6a'?'六上':'六下'} · ${row.chapterIds.map(id=>'第'+id+'章').join('、')}`,available:new Set(eligible.map(q=>q.sourceKey)).size,newCount:new Set(pool.filter(q=>!history.has(q.sourceKey)).map(q=>q.sourceKey)).size,eligible,blockers:rowBlockers};
+  return {...row,index,methods,methodIds,warnings,excludedMethods,prerequisiteGaps,teachingGaps,title:`${termLabel(row.term)} · ${row.chapterIds.map(id=>'第'+id+'章').join('、')}`,available:new Set(eligible.map(q=>identities.get(q.id))).size,newCount:new Set(pool.filter(q=>!questionSeen(history,q)).map(q=>identities.get(q.id))).size,eligible,blockers:rowBlockers};
  });
  const selected=allocateQuotas(rows,options,history);
  for(const row of rows){
   row.allocated=selected.filter(q=>q.quotaRowIndex===row.index).length;row.shortfall=row.count-row.allocated;
   if(row.shortfall){const message=`第${row.index+1}行：计划${row.count}题，可用${row.available}题，同卷去重后可分配${row.allocated}题，缺${row.shortfall}题。请调整条件；不会从其他行或版本补题。`;blockers.push(message);row.blockers.push(message);}
  }
- return {options,rows,selected,blockers,available:new Set(rows.flatMap(r=>r.eligible.map(q=>q.sourceKey))).size,total:options.count,count:options.count,allocated:selected.length,canGenerate:!blockers.length&&selected.length===options.count,title:rows.map(r=>`${r.title} ${r.count}题`).join(' + ')};
+ return {options,rows,selected,blockers,available:new Set(rows.flatMap(r=>r.eligible.map(q=>identities.get(q.id)))).size,total:options.count,count:options.count,allocated:selected.length,canGenerate:!blockers.length&&selected.length===options.count,title:rows.map(r=>`${r.title} ${r.count}题`).join(' + ')};
 }

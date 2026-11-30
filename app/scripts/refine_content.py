@@ -117,7 +117,13 @@ def refine(d):
         m['gap']=None;m['coverageStatus']='方法补充与讲练已核对；全书变式归类待复核'
     method('6b','solid-rotation')['prerequisites']=['cylinder-volume','cone-volume']
     from method_guides import apply_guides
-    return apply_guides(d)
+    d = apply_guides(d)
+    # Grade-seven sources have their own reviewed ledger. Preserve/refresh them
+    # when the legacy builder is rerun, without touching learner persistence.
+    from grade7_content import PACKAGE, apply_grade7
+    if (PACKAGE / 'books/7a-normal/verified-items.json').exists():
+        d = apply_grade7(d)
+    return d
 
 if __name__=='__main__':
     path=APP/'flow-content.json';d=refine(json.loads(path.read_text()));path.write_text(json.dumps(d,ensure_ascii=False,indent=2))

@@ -152,7 +152,7 @@ test('mixed repeat rules include legacy imports across terms and isolate year an
  const fresh=buildPaper(base,p);assert.ok(fresh.items.every(q=>!used.has(q.sourceKey)));
  for(const term of ['6a','6b'])p.taught['2027:'+term]=[...p.taught['2026:'+term]];
  const future=buildPaper({...base,year:'2027',quotaRows:base.quotaRows.map(r=>({...r,taughtOnly:false}))},p);
- assert.deepEqual(future.items.map(q=>q.sourceKey),seed.items.map(q=>q.sourceKey));
+ assert.ok(future.items.every(q=>!used.has(q.sourceKey)));
  assert.deepEqual(buildPaper(base,empty()).items.map(q=>q.sourceKey),seed.items.map(q=>q.sourceKey));
  const limited={...base,quotaRows:[{...base.quotaRows[0],chapterIds:[1],methodIds:['1-01'],count:2}]};
  const original=buildPaper(limited,empty()),old=empty();old.papers=[original];
