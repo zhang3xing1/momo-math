@@ -90,7 +90,7 @@ test('repeat rules use same profile/year across old and mixed papers plus import
  assert.throws(()=>buildPaper({...only,year:'2027',quotaRows:only.quotaRows.map(r=>({...r,taughtOnly:false}))},state),/缺/);
  const imported=profile();imported.imports=[{term:'6a',year:'2026',sourceKeys:old.items.map(q=>q.sourceKey)}];assert.throws(()=>buildPaper(only,imported),/缺/);
 });
-const tiny=(questions)=>({'6a':{chapters:[{id:1,title:'one'}],methods:['A','B'].map((id,i)=>({id,title:id,chapter:1,routePosition:i,prerequisites:[]})),questions:questions.map(([id,methodId])=>({id,methodId,sourceKey:id,methodIds:[methodId],verified:true,level:1,role:'practice',source:{term:'6a',book:'enhanced',kind:'original'}}))}});
+const tiny=(questions)=>({'6a':{chapters:[{id:1,title:'one'}],methods:['A','B'].map((id,i)=>({id,title:id,chapter:1,routePosition:i,prerequisites:[]})),questions:questions.map(([id,methodId])=>({id,methodId,prompt:'Synthetic test question',answer:'Synthetic test answer',sourceKey:id,methodIds:[methodId],verified:true,verification:{mathIndependent:true,sourceVisual:true,publisherAnswerChecked:true,formulaTranscriptionChecked:true,status:'verified'},level:1,role:'practice',source:{term:'6a',book:'enhanced',kind:'original'}}))}});
 const tinyState=()=>({...profile(),taught:{'2026:6a':['A','B']}});
 const tinyOpts=(rows)=>({...input,quotaRows:rows.map(r=>({term:'6a',chapterIds:[1],version:'enhanced',count:1,taughtOnly:false,...r}))});
 test('residual matching reallocates broad rows to satisfy narrower rows',()=>{

@@ -17,6 +17,8 @@ const fail = (status, message) => Object.assign(new Error(message), { status });
 const sameToken = (a, b) => typeof a === 'string' && typeof b === 'string' && Buffer.byteLength(a) === Buffer.byteLength(b) && crypto.timingSafeEqual(Buffer.from(a), Buffer.from(b));
 
 export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'data'), version = process.env.APP_VERSION || 'local' } = {}) {
+  const manifestFile=path.join(root,'release-manifest.json');
+  const manifest=fs.existsSync(manifestFile)?JSON.parse(fs.readFileSync(manifestFile,'utf8')):null;
   fs.mkdirSync(dataDir, { recursive: true });
   const filename = code => path.join(dataDir, `${code}.json`);
   function read(code) {
@@ -78,7 +80,7 @@ export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'd
       const url = new URL(req.url, 'http://localhost');
       const pathname = decodeURIComponent(url.pathname);
       if (await flow(req,res,url)) return;
-      if (pathname === '/api/health' && req.method === 'GET') return json(res, 200, { ok: true, app: 'momo-math', version, questions: questions.length, flow: { version: flowContent.version, terms: Object.fromEntries(Object.entries(flowContent.terms).map(([id,t])=>[id,{methods:t.methods.length,questions:t.questions.length}])) } });
+      if (pathname === '/api/health' && req.method === 'GET') return json(res, 200, { ok: true, app: 'momo-math', version, ...(manifest?{manifestVersion:manifest.version,sourceSha256:manifest.sourceSha256}:{}), questions: questions.length, flow: { version: flowContent.version, terms: Object.fromEntries(Object.entries(flowContent.terms).map(([id,t])=>[id,{methods:t.methods.length,questions:t.questions.length}])) } });
       if (pathname === '/api/catalog' && req.method === 'GET') return json(res, 200, catalogView(url.searchParams.get('curriculum') || '6b'));
       if (pathname === '/api/assessment-catalog' && req.method === 'GET') return json(res, 200, assessmentCatalog());
       if (pathname === '/api/rooms' && req.method === 'POST') {
@@ -242,7 +244,7 @@ export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'd
       const file = path.join(root, 'public', relative);
       let stat; try { stat = fs.statSync(file); } catch { throw fail(404, '文件不存在。'); }
       if (!stat.isFile()) throw fail(404, '文件不存在。');
-      const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon' };
+      const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.jpeg': 'image/jpeg', '.jpg': 'image/jpeg', '.gif': 'image/gif' };
       res.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream', 'Content-Length': stat.size, 'Cache-Control': relative.startsWith('sources/') ? 'public, max-age=86400' : 'no-cache' });
       if (req.method === 'HEAD') res.end(); else fs.createReadStream(file).pipe(res);
     } catch (error) {

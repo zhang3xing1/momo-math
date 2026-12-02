@@ -1,18 +1,42 @@
+import {loadFlowContent} from './flow-content.mjs';
+import {inventoryPageView} from './public/flow-inventory-status.js';
+import {freezeQuestion} from './flow-snapshot.mjs';
+import {visibleTerm,CURRENT_ROUTE,isBaselineQuestion} from './public/flow-contract.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import {gzip} from 'node:zlib';
+import {promisify} from 'node:util';
+const compressCatalog=promisify(gzip);
+const compressedCatalogs=new Map();
 import {resolveScope,selectionPreview,normalizeQuotaOptions,quotaPreview,independentQuestionKeys} from './public/flow-selection.js';
-export const content=JSON.parse(fs.readFileSync(new URL('./flow-content.json',import.meta.url),'utf8'));
+// Catalog navigation may use the same content-addressed student image that is
+// embedded in the canonical record. Saved papers keep their original snapshot.
+function catalogPayload(term,bank,linked){
+ const payload={version:content.version,...bank};
+ if(!linked)return payload;
+ const mimeExt={'image/jpeg':'.jpg','image/png':'.png','image/svg+xml':'.svg','image/webp':'.webp','image/gif':'.gif'};
+ payload.questions=bank.questions.map(question=>{
+  if(question.baselineSourceRecord||['6a','6b'].includes(term)||typeof question.diagram!=='string'||!question.diagram.startsWith('data:')||isBaselineQuestion(question,term))return question;
+  const [header,body]=question.diagram.split(',',2),ext=mimeExt[header.slice(5,-7)];
+  if(!ext||!body)return question;
+  const name=crypto.createHash('sha256').update(Buffer.from(body,'base64')).digest('hex')+ext;
+  return fs.existsSync(new URL('./public/assets/'+name,import.meta.url))?{...question,diagram:'/assets/'+name}:question;
+ });
+ return payload;
+}
+export const content=loadFlowContent();
 const inventory=JSON.parse(fs.readFileSync(new URL('./flow-inventory.json',import.meta.url),'utf8'));
 const fail=(message,status=400)=>Object.assign(Error(message),{status});
 const copy=v=>structuredClone(v);
 const scope=(term,year)=>`${year}:${term}`;
 const labels={check:'学完检查',retest:'补测',review:'复习'};
 function termFor(term){if(typeof term!=='string'||!Object.hasOwn(content.terms,term))throw fail('请选择有效册别。');return content.terms[term];}
+function openTerm(term){const t=termFor(term);if(!visibleTerm(term,t))throw fail('该册教学与出题暂不开放。',409);return t;}
 function yearFor(year){if(typeof year!=='string'||!/^20\d{2}$/.test(year))throw fail('学年请填四位年份，如2026。');return year;}
 export function normalizeOptions(input){
  if(input&&Object.hasOwn(input,'quotaRows'))return normalizeQuotaOptions(content.terms,input);
- const t=termFor(input.term);yearFor(input.year);
+ const t=openTerm(input.term);yearFor(input.year);
  if(!Object.hasOwn(labels,input.purpose))throw fail('请选择学完检查、补测或复习。');
  if(![6,8,10,12].includes(input.count))throw fail('题量请选择6、8、10或12。');
  if(![1,2,3,4].includes(input.maxLevel))throw fail('难度范围无效。');
@@ -27,7 +51,7 @@ export function normalizeOptions(input){
 function buildQuotaPaper(input,profile){
  const preview=quotaPreview(content.terms,input,profile),options=preview.options;
  if(!preview.canGenerate)throw fail(preview.blockers.join(' '),409);
- const selected=copy(preview.selected);
+ const selected=preview.selected.map(q=>freezeQuestion(q,content.terms));
  if(options.order==='shuffle')for(let i=selected.length-1;i>0;i--){const j=crypto.randomInt(i+1);[selected[i],selected[j]]=[selected[j],selected[i]];}
  else selected.sort((a,b)=>a.level-b.level||a.quotaRowIndex-b.quotaRowIndex||a.id.localeCompare(b.id));
  const coverage=preview.rows.flatMap(row=>row.methods.map(m=>({...m,term:row.term,quotaRowIndex:row.index,count:selected.filter(q=>q.quotaRowIndex===row.index&&q.methodId===m.id).length,available:row.eligible.filter(q=>q.methodId===m.id).length})));
@@ -35,7 +59,7 @@ function buildQuotaPaper(input,profile){
  if(coverage.some(m=>!m.count))warnings.push(`有${coverage.filter(m=>!m.count).length}个所选方法本卷未抽到题；组内已尽量覆盖不同方法。`);
  if(preview.rows.some(r=>r.methodIds.some(id=>!(profile.taught?.[scope(r.term,options.year)]||[]).includes(id))))warnings.push('本次包含尚未标记已讲完的方法；必要的先修校验仍已执行。');
  if(selected.some(q=>q.source.kind==='adapted'))warnings.push('含明确标注来源的配套改编练习。');
- return {id:'F-'+crypto.randomBytes(8).toString('hex'),createdAt:new Date().toISOString(),contentVersion:content.version,rulesVersion:'mixed-quota-3',options,scopeTitle:preview.title,purposeTitle:labels[options.purpose],items:selected,coverage,warnings,quotaSummary:preview.rows.map(({index,term,chapterIds,version,count,allocated,methodIds})=>({index,term,chapterIds,version,count,allocated,methodIds}))};
+ return {id:'F-'+crypto.randomBytes(8).toString('hex'),createdAt:new Date().toISOString(),contentVersion:content.version,snapshotVersion:2,studentPresentationVersion:2,rulesVersion:'mixed-quota-5',options,scopeTitle:preview.title,purposeTitle:labels[options.purpose],items:selected,coverage,warnings,quotaSummary:preview.rows.map(({index,term,chapterIds,version,count,allocated,methodIds})=>({index,term,chapterIds,version,count,allocated,methodIds}))};
 }
 export function buildPaper(input,profile){
  if(input&&Object.hasOwn(input,'quotaRows'))return buildQuotaPaper(input,profile);
@@ -46,13 +70,13 @@ export function buildPaper(input,profile){
  if(!eligible.length)throw fail(options.purpose==='review'?'所选方法或难度下没有已核验题目。':'所选方法或难度下没有新题（或尚无核验题）。可改选复习、提高难度范围或换一组方法。',409);
  const buckets=new Map(targets.map(m=>[m.id,eligible.filter(q=>q.methodId===m.id).sort((a,b)=>
    (options.purpose==='review'?0:Number(a.role!=='practice')-Number(b.role!=='practice'))||a.level-b.level||a.id.localeCompare(b.id))]));
- const selected=[],counts=new Map(),keys=new Set(),identities=independentQuestionKeys(t.questions);
+ const selected=[],counts=new Map(),keys=new Set(),identities=independentQuestionKeys(Object.values(content.terms).flatMap(t=>t.questions));
  while(selected.length<options.count){
   const candidates=targets.map(m=>({m,q:buckets.get(m.id).find(q=>!keys.has(identities.get(q.id)))})).filter(x=>x.q);
   if(!candidates.length)break;
   candidates.sort((a,b)=>(counts.get(a.m.id)||0)-(counts.get(b.m.id)||0)||
    (options.purpose==='review'?0:Number(a.q.role!=='practice')-Number(b.q.role!=='practice'))||a.q.level-b.q.level||a.m.routePosition-b.m.routePosition);
-  const {q,m}=candidates[0];selected.push(copy(q));keys.add(identities.get(q.id));counts.set(m.id,(counts.get(m.id)||0)+1);
+  const {q,m}=candidates[0];selected.push(freezeQuestion(q,content.terms));keys.add(identities.get(q.id));counts.set(m.id,(counts.get(m.id)||0)+1);
  }
  selected.sort((a,b)=>a.level-b.level||targets.findIndex(m=>m.id===a.methodId)-targets.findIndex(m=>m.id===b.methodId));
  const warnings=[];
@@ -61,16 +85,21 @@ export function buildPaper(input,profile){
  if(coverage.some(m=>!m.count))warnings.push(`有${coverage.filter(m=>!m.count).length}个所选方法未抽到题，请查看方法覆盖。`);
  if(ids.some(id=>!taught.includes(id)))warnings.push('当前范围包含尚未标记已讲完的方法，已按本次选择的范围出题。');
  if(selected.some(q=>q.source.kind==='adapted'))warnings.push('含按原题方法改编的配套练习，来源已单独标注。');
- return {id:'F-'+crypto.randomBytes(8).toString('hex'),createdAt:new Date().toISOString(),contentVersion:content.version,rulesVersion:'method-scope-2',options:{...options,resolvedMethodIds:ids},scopeTitle:preview.title,purposeTitle:labels[options.purpose],items:selected,coverage,warnings};
+ return {id:'F-'+crypto.randomBytes(8).toString('hex'),createdAt:new Date().toISOString(),contentVersion:content.version,snapshotVersion:2,studentPresentationVersion:2,rulesVersion:'method-scope-4',options:{...options,resolvedMethodIds:ids},scopeTitle:preview.title,purposeTitle:labels[options.purpose],items:selected,coverage,warnings};
 }
 export function studentView(p){
  const source=q=>{
-  const safe=Object.fromEntries(['book','term','page','pdf','number','kind','referenceOnly','subquestion'].filter(k=>['string','number','boolean'].includes(typeof q.source?.[k])).map(k=>[k,q.source[k]]));
+  const safe=Object.fromEntries(['book','term','page','pdf','number','kind','referenceOnly','subquestion','part'].filter(k=>['string','number','boolean'].includes(typeof q.source?.[k])).map(k=>[k,q.source[k]]));
   if(q.source?.kind==='original'&&Array.isArray(q.sourcePages)&&q.sourcePages.length>1)safe.pdfPages=q.sourcePages.filter(Number.isInteger);
   return safe;
  };
  const diagrams=new Set(['spinner','semicut','ringcut','ringarea','squaresectors']);
- return {id:p.id,createdAt:p.createdAt,count:p.items.length,term:p.options.term,scopeTitle:'数学学习检查',items:p.items.map(q=>({id:q.id,prompt:q.prompt,source:source(q),diagram:typeof q.diagram==='string'&&/^(?:data:image\/(?:png|webp|svg\+xml);base64,|\/sources\/)/.test(q.diagram)?q.diagram:null,figure:diagrams.has(q.figure)?q.figure:null,table:q.table?{headers:q.table.headers.map(String),rows:q.table.rows.map(r=>r.map(String))}:null}))};
+ const safeMaterial=q=>p.studentPresentationVersion===2?({
+  ...(Array.isArray(q.options)&&q.options.length&&q.options.every(option=>typeof option==='string'&&option.trim())?{options:[...q.options]}:{}),
+  ...(typeof q.studentContext==='string'&&q.studentContext.trim()?{studentContext:q.studentContext}:{}),
+  ...(['drawing','proof'].includes(q.studentWorkspace)?{studentWorkspace:q.studentWorkspace}:{})
+ }):{};
+ return {id:p.id,createdAt:p.createdAt,count:p.items.length,term:p.options.term,scopeTitle:'数学学习检查',items:p.items.map(q=>({id:q.id,prompt:q.prompt,source:source(q),...safeMaterial(q),diagram:typeof q.diagram==='string'&&/^(?:data:image\/(?:png|webp|svg\+xml|jpeg|gif);base64,|\/sources\/)/.test(q.diagram)?q.diagram:null,figure:diagrams.has(q.figure)?q.figure:null,table:q.table?{headers:q.table.headers.map(String),rows:q.table.rows.map(r=>r.map(String))}:null}))};
 }
 export function strategy(profile,term,year){
  yearFor(year);
@@ -81,7 +110,8 @@ export function strategy(profile,term,year){
  const identities=independentQuestionKeys([...Object.values(content.terms).flatMap(t=>t.questions),...records.map(r=>r.q)]);
  const independent=r=>identities.get(r.q.id)||r.q.sourceKey;
  const totals=rows=>{const marked=rows.filter(r=>r.result?.status);return {total:rows.length,recorded:marked.length,unrecorded:rows.length-marked.length,correct:marked.filter(r=>r.result.status==='correct').length,partial:marked.filter(r=>r.result.status==='partial').length,wrong:marked.filter(r=>r.result.status==='wrong').length,distinctQuestions:new Set(marked.map(independent)).size};};
- const methods=terms.flatMap(term=>content.terms[term].methods.filter(m=>records.some(r=>r.term===term&&(r.q.methodIds||[r.q.methodId]).includes(m.id))).map(m=>{
+ const savedMethods=term=>[...new Map([...content.terms[term].methods,...records.filter(r=>r.term===term).map(r=>r.q.methodSnapshot||{id:r.q.methodId,title:r.q.methodTitle||r.q.methodId,chapter:r.q.chapter})].map(m=>[m.id,m])).values()];
+ const methods=terms.flatMap(term=>savedMethods(term).filter(m=>records.some(r=>r.term===term&&(r.q.methodIds||[r.q.methodId]).includes(m.id))).map(m=>{
   const rows=records.filter(r=>r.term===term&&(r.q.methodIds||[r.q.methodId]).includes(m.id)),marked=rows.filter(r=>r.result?.status),unique=new Map();
   for(const r of marked)unique.set(independent(r),r);
   const concerns=[...unique.values()].filter(r=>r.result.status!=='correct'&&r.q.methodId===m.id),evidence=concerns.filter(r=>r.result.evidence?.trim());
@@ -90,7 +120,7 @@ export function strategy(profile,term,year){
    evidence:evidence.map(r=>({paperId:r.paper,questionId:r.q.id,text:r.result.evidence})),
    suggestion:!marked.length?'尚未录入，暂不调整策略。':teachingDiscussion?'至少两道不同题有具体错因记录：先讨论是否同一思考步骤反复受阻，再决定是否补讲本方法。':concerns.length?'先选本方法的新练习复核；记录卡住步骤，暂不据单题补教。':'安排隔次复习或近迁移练习；本次结果不自动等于掌握。'};
  }));
- const chapters=terms.flatMap(term=>content.terms[term].chapters.map(c=>({id:c.id,title:c.title,term,...totals(records.filter(r=>r.term===term&&content.terms[term].methods.some(m=>m.id===r.q.methodId&&m.chapter===c.id)))})));
+ const chapters=terms.flatMap(term=>content.terms[term].chapters.map(c=>({id:c.id,title:c.title,term,...totals(records.filter(r=>r.term===term&&(r.q.methodSnapshot?.chapter??r.q.chapter??content.terms[term].methods.find(m=>m.id===r.q.methodId)?.chapter)===c.id))})));
  return {term,year,papers:papers.length,...totals(records),methods,chapters,
   note:'先整理纸卷结果，再讨论出题策略。未录入不算错；综合题的总结果不能定位到每个关联方法；重复题不增加独立题目的证据数量。',delivery:'结果保存在本服务器；尚未配置 Grok 教学评估自动投递。'};
 }
@@ -102,11 +132,23 @@ export function createFlow({dataDir,body,json}){
  const view=p=>{const {key,...rest}=p;return rest;};
  return async(req,res,url)=>{
   const pathname=url.pathname;if(!pathname.startsWith('/api/flow/'))return false;
-  if(pathname==='/api/flow/terms'&&req.method==='GET'){json(res,200,{terms:Object.values(content.terms).map(({id,title})=>({id,title})),route:content.teachingRoute||[]});return true;}
-  if(pathname==='/api/flow/catalog'&&req.method==='GET'){json(res,200,{version:content.version,...copy(termFor(url.searchParams.get('term')||'6a'))});return true;}
+  if(pathname==='/api/flow/terms'&&req.method==='GET'){json(res,200,{terms:Object.values(content.terms).filter(t=>visibleTerm(t.id,t)).map(({id,title})=>({id,title})),route:(content.teachingRoute??CURRENT_ROUTE).map(r=>({...r,title:content.terms[r.term]?.chapters.find(c=>c.id===r.chapter)?.title||''})),deferredTerms:['9a','9b']});return true;}
+  if(pathname==='/api/flow/catalog'&&req.method==='GET'){
+   const term=url.searchParams.get('term')||'6a',bank=openTerm(term),linked=url.searchParams.get('assets')==='linked',cacheKey=term+':'+linked;
+   res.setHeader('Vary','Accept-Encoding');
+   if(/(?:^|,)\s*gzip\s*(?:,|$)/i.test(req.headers['accept-encoding']||'')){
+    if(!compressedCatalogs.has(cacheKey)){
+     const pending=compressCatalog(JSON.stringify(catalogPayload(term,bank,linked)),{level:2});
+     compressedCatalogs.set(cacheKey,pending);pending.catch(()=>compressedCatalogs.delete(cacheKey));
+    }
+    const data=await compressedCatalogs.get(cacheKey);
+    res.writeHead(200,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','Content-Encoding':'gzip','Content-Length':data.length});res.end(data);
+   }else json(res,200,catalogPayload(term,bank,linked));
+   return true;
+  }
   if(pathname==='/api/flow/inventory'&&req.method==='GET'){
    const book=url.searchParams.get('book'),page=Number(url.searchParams.get('page'));
-   if(book&&page){const p=inventory.pages.find(p=>p.book===book&&p.pdf===page);if(!p)throw fail('该页不在习题范围。',404);json(res,200,p);}
+   if(book&&page){const p=inventory.pages.find(p=>p.book===book&&p.pdf===page);if(!p)throw fail('该页不在习题范围。',404);json(res,200,inventoryPageView(p,content.terms));}
    else json(res,200,{version:inventory.version,status:inventory.status,books:inventory.books,pages:inventory.pages.map(({text,candidates,...p})=>({...p,candidateCount:candidates.length}))});return true;
   }
   if(pathname==='/api/flow/profiles'&&req.method==='POST'){
@@ -142,22 +184,37 @@ export function createFlow({dataDir,body,json}){
    }
   }
   if(action==='taught'&&req.method==='PATCH'){
-   const t=termFor(input.term);yearFor(input.year);if(!t.methods.some(m=>m.id===input.methodId)||typeof input.taught!=='boolean')throw fail('方法标记无效。');
+   const t=openTerm(input.term);yearFor(input.year);if(!t.methods.some(m=>m.id===input.methodId)||typeof input.taught!=='boolean')throw fail('方法标记无效。');
    if(input.revision!==p.revision)throw fail('档案已被其他页面更新，请刷新后重试。',409);
-   const k=scope(input.term,input.year),ids=new Set(p.taught[k]||[]);if(input.taught)ids.add(input.methodId);else ids.delete(input.methodId);p.taught[k]=[...ids];p.revision++;save(p);json(res,200,view(p));return true;
+   const k=scope(input.term,input.year),ids=new Set(p.taught[k]||[]);if(input.taught)ids.add(input.methodId);else ids.delete(input.methodId);p.taught[k]=[...ids];const m=t.methods.find(m=>m.id===input.methodId);p.taughtRevisions||={};p.taughtRevisions[k]||={};if(input.taught)p.taughtRevisions[k][m.id]=m.methodRevision??m.revision??1;else delete p.taughtRevisions[k][m.id];p.revision++;save(p);json(res,200,view(p));return true;
   }
   if(action==='exposures'&&req.method==='POST'){
-   const t=termFor(input.term);yearFor(input.year);
+   const t=openTerm(input.term);yearFor(input.year);
    const q=t.questions.find(q=>q.id===input.questionId);
    if(!q||!['question','solution','source-page','outside'].includes(input.kind))throw fail('题目接触记录无效。');
    if(input.kind==='source-page'&&(q.source.kind!=='original'||!Number.isInteger(q.source.pdf)))throw fail('配套改编没有可登记为原题的整张来源页。');
    const displayedPage=input.pdfPage??q.source.pdf;
    if(input.kind==='source-page'&&(!Number.isInteger(displayedPage)||!(q.sourcePages||[q.source.pdf]).includes(displayedPage)))throw fail('展示页必须属于本题已核验的来源页。');
    if(input.revision!==p.revision)throw fail('档案已更新，请刷新后重试。',409);
-   const keys=input.kind==='source-page'?[`page:${input.term}-${q.source.book}:${displayedPage}`,...t.questions.filter(x=>x.source.kind==='original'&&x.source.book===q.source.book&&(x.sourcePages||[x.source.pdf]).includes(displayedPage)).map(x=>x.sourceKey)]:t.questions.filter(x=>x.sourceKey===q.sourceKey||(q.exposureGroup&&x.exposureGroup===q.exposureGroup)).map(x=>x.sourceKey);
-   if(q.exposureGroup)keys.push('group:'+q.exposureGroup);
+   const members=input.kind==='source-page'?t.questions.filter(x=>x.source.kind==='original'&&x.source.book===q.source.book&&(x.sourcePages||[x.source.pdf]).includes(displayedPage)):[q];
+   const bank=Object.values(content.terms).flatMap(term=>term.questions);
+   const identities=independentQuestionKeys(bank);
+   const families=new Set(members.map(member=>identities.get(member.id)));
+   const keys=new Set();
+   for(const member of bank)if(families.has(identities.get(member.id))){
+    keys.add(member.sourceKey);
+    if(member.exposureGroup)keys.add('group:'+member.exposureGroup);
+   }
+   if(input.kind==='source-page')keys.add(`page:${input.term}-${q.source.book}:${displayedPage}`);
    p.exposures||=[];
-   for(const sourceKey of new Set(keys))if(!p.exposures.some(x=>x.sourceKey===sourceKey))p.exposures.push({sourceKey,term:input.term,year:input.year,kind:input.kind,at:new Date().toISOString()});
+   for(const sourceKey of keys)if(sourceKey&&!p.exposures.some(x=>x.sourceKey===sourceKey))p.exposures.push({sourceKey,term:input.term,year:input.year,kind:input.kind,at:new Date().toISOString()});
+   for(const member of members){
+    const record=p.exposures.find(event=>event.sourceKey===member.sourceKey);
+    if(record&&!record.question){
+     const fields=['id','stableId','sourceKey','familyId','sourceIdentity','exposureGroup','parentId','parentQuestionKey','sourceQuestionId','sourceAliases','confirmedSameSourceGroups','aliases','sameAs','duplicateOf','canonicalId','originId','crossPageOf','adaptedFrom','adaptation','relations'];
+     record.question=Object.fromEntries(fields.filter(field=>member[field]!=null).map(field=>[field,member[field]]));
+    }
+   }
    p.revision++;save(p);json(res,200,view(p));return true;
   }
   if(action==='papers'&&!paperId&&req.method==='POST'){

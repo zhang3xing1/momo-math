@@ -12,7 +12,7 @@ const state=()=>({taught:Object.fromEntries(Object.entries(content.terms).map(([
 const options=(term='7a',methodIds=['10-01'],count=1)=>({year:'2026',purpose:'check',maxLevel:4,repeatPolicy:'new-only',checkStage:'immediate',quotaRows:[{term,chapterIds:[Number(methodIds[0].split('-')[0])],methodIds,version:'mixed',count}]});
 
 test('grade-seven release preserves inherited question objects and fixed route, with no source-review inflation',()=>{
- const baseline=JSON.parse(fs.readFileSync(new URL('./fixtures/pre-grade7-flow-content.json',import.meta.url)));
+ const baseline=JSON.parse(fs.readFileSync(new URL('./fixtures/pre-grade7-content.json',import.meta.url)));
  assert.deepEqual(content.terms['6a'],baseline.terms['6a']);
  for(const q of baseline.terms['6b'].questions)assert.deepEqual(content.terms['6b'].questions.find(item=>item.id===q.id),q);
  const oldIds=new Set(baseline.terms['6b'].questions.map(q=>q.id));
