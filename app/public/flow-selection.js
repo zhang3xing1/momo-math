@@ -98,7 +98,7 @@ function stageMatches(q,options){
 function lectureOrigins(methods,identities){
  return new Set(methods.flatMap(m=>m.lectureExclusionIds??m.teach??[]).map(id=>identities.get(id)).filter(Boolean));
 }
-function paperInventory(catalogs,term,scopeIds,options,profile,identities,excluded,version='mixed'){
+function paperInventory(catalogs,term,scopeIds,options,profile,identities,excluded,version='mixed',pending){
  const methods=new Set(scopeIds),questions=[],diagnostics=[];
  for(const q of catalogs[term].questions){
   if(!methods.has(q.methodId)||!stageMatches(q,options)||q.level>options.maxLevel)continue;
@@ -114,7 +114,8 @@ function paperInventory(catalogs,term,scopeIds,options,profile,identities,exclud
   }
   const missing=questionReadinessDiagnostics(q,catalogs,term,profile,options.year);
   if(missing.length){
-   diagnostics.push(...missing.map(gap=>({term,questionId:q.id,path:gap.path,message:gap.reason,kind:'required-method'})));
+   if(pending && missing.every(gap=>!gap.unresolved)) pending.push({question:q,missing});
+   else diagnostics.push(...missing.map(gap=>({term,questionId:q.id,path:gap.path,message:(gap.unresolved?'题库引用待修正：':'')+gap.reason,kind:'required-method'})));
    continue;
   }
   questions.push(q);
@@ -247,11 +248,44 @@ function allocateQuotas(rows,options,history,identities,catalogs){
  }
  return choices.filter(c=>!c.edge.capacity).map(c=>({...c.q,quotaRowIndex:c.index}));
 }
+
+function questionTeachingGaps(row, pending, rows, selected, options, profile, history, identities, catalogs){
+ const families=new Set(row.eligible.map(question=>identities.get(question.id)));
+ const methods=new Map(), candidates=new Map();
+ for(const {question,missing} of pending){
+  const family=identities.get(question.id);
+  if(families.has(family)||(options.repeatPolicy==='new-only'&&questionSeen(history,question)))continue;
+  candidates.set(family,question);
+  for(const gap of missing){
+   const key=`${gap.term}:${gap.id}`;
+   if(!methods.has(key)){
+    const method=catalogs[gap.term].methods.find(item=>item.id===gap.id);
+    const recorded=profile.taught?.[`${options.year}:${gap.term}`]?.includes(gap.id);
+    methods.set(key,{term:gap.term,id:gap.id,chapter:method.chapter,title:method.title,
+     status:recorded?'revision':'untaught',questions:new Map()});
+   }
+   const {term,book,page,pdf,number,kind,part,subquestion}=question.source;
+   methods.get(key).questions.set(question.id,{id:question.id,source:{term,book,page,pdf,number,kind,part,subquestion}});
+  }
+ }
+ let expand=false;
+ if(row.shortfall && candidates.size){
+  const assigned=new Set(selected.map(question=>identities.get(question.id)));
+  expand=[...candidates.keys()].some(family=>!assigned.has(family));
+  if(!expand){
+   const possible=rows.map(other=>other===row?{...row,eligible:[...row.eligible,...candidates.values()]}:other);
+   expand=allocateQuotas(possible,options,history,identities,catalogs).length>selected.length;
+  }
+ }
+ return {expand,questionCount:candidates.size,methods:[...methods.values()].map(method=>({...method,questions:[...method.questions.values()]}))};
+}
+
 export function quotaPreview(catalogs,input,profile){
  const options=normalizeQuotaOptions(catalogs,input),history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),blockers=[];
  const identities=independentQuestionKeys(Object.values(catalogs).flatMap(t=>t.questions));
  const scopes=options.quotaRows.map(row=>resolveScope(catalogs[row.term],{...row,selectionMode:'chapters'},[]));
  const excluded=lectureOrigins(scopes.flatMap(scope=>scope.targets),identities);
+ const pendingByRow=options.quotaRows.map(()=>[]);
  const rows=options.quotaRows.map((row,index)=>{
   const t=catalogs[row.term],scope=scopes[index];
   const rowBlockers=[],warnings=[],excludedMethods=[],prerequisiteGaps=[];
@@ -268,7 +302,7 @@ export function quotaPreview(catalogs,input,profile){
   }
   const methods=scope.targets.filter(m=>isMethodTaught(catalogs,row.term,m,profile,options.year)&&!excludedMethods.includes(m.id)).map(m=>({id:m.id,title:m.title,chapter:m.chapter})),methodIds=methods.map(m=>m.id);
   if(!methods.length)rowBlockers.push('没有可选方法，请检查已讲内容、先修要求或调整范围。');
-  const {questions:pool,diagnostics:contentDiagnostics}=paperInventory(catalogs,row.term,methodIds,options,profile,identities,excluded,row.version);
+  const {questions:pool,diagnostics:contentDiagnostics}=paperInventory(catalogs,row.term,methodIds,options,profile,identities,excluded,row.version,pendingByRow[index]);
   const eligible=pool.filter(q=>options.repeatPolicy!=='new-only'||!questionSeen(history,q)).sort((a,b)=>a.id.localeCompare(b.id));
   rowBlockers.forEach(s=>blockers.push(`第${index+1}行：${s}`));
   return {...row,index,scopeMethods:scope.targets.map(({id,title,chapter})=>({id,title,chapter})),methods,methodIds,contentDiagnostics,warnings,excludedMethods,prerequisiteGaps,teachingGaps,title:`${termLabel(row.term)} · ${row.chapterIds.map(id=>'第'+id+'章').join('、')}`,available:new Set(eligible.map(q=>identities.get(q.id))).size,newCount:new Set(pool.filter(q=>!questionSeen(history,q)).map(q=>identities.get(q.id))).size,eligible,blockers:rowBlockers};
@@ -276,6 +310,7 @@ export function quotaPreview(catalogs,input,profile){
  const selected=allocateQuotas(rows,options,history,identities,catalogs);
  for(const row of rows){
   row.allocated=selected.filter(q=>q.quotaRowIndex===row.index).length;row.shortfall=row.count-row.allocated;
+  row.questionTeachingGaps=questionTeachingGaps(row,pendingByRow[row.index],rows,selected,options,profile,history,identities,catalogs);
   if(row.shortfall){const message=`第${row.index+1}行：计划${row.count}题，可用${row.available}题，同卷去重后可分配${row.allocated}题，缺${row.shortfall}题。请调整条件；不会从其他行或版本补题。`;blockers.push(message);row.blockers.push(message);}
  }
  return {options,rows,selected,blockers,available:new Set(rows.flatMap(r=>r.eligible.map(q=>identities.get(q.id)))).size,total:options.count,count:options.count,allocated:selected.length,canGenerate:!blockers.length&&selected.length===options.count,title:rows.map(r=>`${r.title} ${r.count}题`).join(' + ')};
