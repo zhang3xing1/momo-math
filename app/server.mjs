@@ -90,6 +90,7 @@ export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'd
         do { const alphabet = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; code = Array.from(crypto.randomBytes(6), b => alphabet[b % alphabet.length]).join(''); } while (fs.existsSync(filename(code)));
         const now = new Date().toISOString();
         const room = { code, curriculumId: curriculum.id, title: clean(input.title, 40) || '我们的数学课堂', teacherKey: token(), createdAt: now, updatedAt: now, revision: 1, questionId: curriculum.questions[0].id, mode: 'teach', revealed: 0, hintVisible: false, board: '', teacherNote: '', progress: {}, learners: [], responses: [] };
+        room.exposureHistory = { [room.questionId]: { steps: 0, hint: false } };
         if (curriculum.id === '6a') room.questionSnapshots = { [room.questionId]: structuredClone(roomQuestion(room)) };
         save(room); return json(res, 201, { code, key: room.teacherKey, state: view(room, { teacher: true }) });
       }
@@ -162,6 +163,8 @@ export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'd
             if (target.role === 'practice' && !methodReady(room, target.methodId)) throw fail(409, '请先完成本方法教学并记录；第1章可先记录完整独立初检。');
           }
           if (input.questionId && input.questionId !== room.questionId) {
+            room.exposureHistory ||= {};
+            room.exposureHistory[room.questionId] ||= { steps: room.revealed, hint: room.hintVisible };
             room.questionId = input.questionId; room.revealed = 0; room.hintVisible = false; room.conceptVisible = false; room.board = '';
             room.mode = ['practice','diagnostic'].includes(roomQuestion(room).role) ? 'practice' : 'teach';
           }
@@ -214,13 +217,17 @@ export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'd
         }
         if (action === 'responses' && req.method === 'POST') {
           if (who.teacher) throw fail(403, '请在学习者页面提交思路。');
-          if (input.questionId !== room.questionId) throw fail(409, '教师已经切换题目，请查看当前题目后再提交。');
           const text = clean(input.text, 2000), feeling = clean(input.feeling, 20);
           if (!text) throw fail(400, '先写一点你的思路或问题吧。');
           if (!['need-help', 'with-hint', 'independent'].includes(feeling)) throw fail(400, '请选择当前理解程度。');
           const requestId = clean(input.requestId, 80);
           if (!requestId) throw fail(400, '提交编号缺失，请重试。');
-          if (room.responses.some(r => r.learnerId === who.learner.id && r.requestId === requestId)) return json(res, 200, view(room, who));
+          const previous = room.responses.find(r => r.learnerId === who.learner.id && r.requestId === requestId);
+          if (previous) {
+            if (previous.questionId !== input.questionId || previous.text !== text || previous.feeling !== feeling) throw fail(409, '此提交编号已记录不同的作答。');
+            return json(res, 200, view(room, who));
+          }
+          if (input.questionId !== room.questionId) throw fail(409, '教师已经切换题目，请查看当前题目后再提交。');
           if (room.responses.length >= 5000) throw fail(409, '此课堂记录已满，请导出后创建新课堂。');
           const prior = room.exposureHistory?.[room.questionId] || { steps: 0, hint: false };
           if (room.curriculumId === '6a') { room.questionSnapshots ||= {}; room.questionSnapshots[room.questionId] ||= structuredClone(roomQuestion(room)); }

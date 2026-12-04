@@ -32,5 +32,23 @@ function paper(m,ids,kind){if(kind==='test'&&(!eligible(m)||!m.test.length))retu
  append({type:kind==='classroom'?'classroom':'paper',methodId:m.id,questionIds:ids,paperId,kind,purpose,exposure:history,repeat,snapshots});download(`数学练习-${paperId}.html`,body,'text/html;charset=utf-8');render();}
 document.getElementById('chapter').onchange=e=>{chapter=e.target.value;const rows=DATA.methods.filter(m=>chapter==='all'||String(m.chapter)===chapter);selected=rows[0].id;render();};
 document.getElementById('export-log').onclick=()=>download('六上教学记录-'+Date.now()+'.json',JSON.stringify({schema:1,version:DATA.version,exportedAt:stamp(),events:journal},null,2),'application/json');
-document.getElementById('import-log').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const d=JSON.parse(await file.text());if(d.schema!==1||d.version!==DATA.version||!Array.isArray(d.events)||!d.events.every(x=>x&&typeof x==='object'&&DATA.methods.some(m=>m.id===x.methodId)&&['teaching','observation','paper','classroom'].includes(x.type)))throw Error();let added=0;for(const x of d.events){if(!journal.some(y=>JSON.stringify(y)===JSON.stringify(x))){journal.push(x);added++;}}localStorage.setItem(storageKey,JSON.stringify(journal));render();document.getElementById('notice').textContent=`已合并 ${added} 条记录，原有记录保留。`;}catch{document.getElementById('notice').textContent='导入失败：需要本版本导出的完整记录文件；原有记录保留。';}e.target.value='';};
+document.getElementById('import-log').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ try{
+  const data=JSON.parse(await file.text());
+  if(data.schema!==1||data.version!==DATA.version||!Array.isArray(data.events)||!data.events.every(validEvent))throw Error();
+  const merged=[...journal],known=new Set(journal.map(event=>JSON.stringify(event)));
+  for(const event of data.events){const identity=JSON.stringify(event);if(!known.has(identity)){known.add(identity);merged.push(event);}}
+  const added=merged.length-journal.length;
+  localStorage.setItem(storageKey,JSON.stringify(merged));journal=merged;storageError='';render();
+  document.getElementById('notice').textContent=`已合并 ${added} 条记录，原有记录保留。`;
+ }catch{document.getElementById('notice').textContent='未能导入，请检查文件版本、记录格式和本机存储空间；原有记录保留。';}
+ e.target.value='';
+};
+function validEvent(event){
+ if(!event||!DATA.methods.some(method=>method.id===event.methodId))return false;
+ if(event.type==='teaching')return typeof event.note==='string'&&!!event.note.trim();
+ if(event.type==='observation')return typeof event.evidence==='string'&&!!event.evidence.trim();
+ return ['paper','classroom'].includes(event.type)&&Array.isArray(event.questionIds)&&event.questionIds.every(id=>typeof id==='string'&&Object.hasOwn(questions,id));
+}
 render();

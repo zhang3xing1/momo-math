@@ -58,11 +58,12 @@ document.addEventListener('submit', async event => {
 });
 document.addEventListener('click', async event => {
   const button=event.target.closest('[data-action]');if(!button||busy)return;
+  busy=true;
   try{
     if(button.dataset.action==='open'){showPaper(await api(`${route()}/${button.dataset.id}`));$('#result').scrollIntoView({behavior:'smooth'});}
     if(button.dataset.action==='student')download(await api(`${route()}/${current.id}/student`,'GET',undefined,true),`${current.id}-学习者.html`,'text/html;charset=utf-8');
     if(button.dataset.action==='teacher')download(JSON.stringify(current,null,2),`${current.id}-教师.json`,'application/json');
-  }catch(e){message(e.message);}
+  }catch(e){message(e.message);}finally{busy=false;}
 });
 async function boot(){
   try{

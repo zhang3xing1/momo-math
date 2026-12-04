@@ -80,6 +80,7 @@ export function independentQuestionKeys(questions){
  }
  return new Map(questions.map(q=>[q.id,root('id:'+q.id)]));
 }
+export const profileQuestionKeys=(catalogs,profile)=>independentQuestionKeys([...(profile.papers||[]).flatMap(p=>p.items||[]),...Object.values(catalogs).flatMap(t=>t.questions)]);
 export function questionReadinessDiagnostics(q,catalogs,term,profile,year){
  const gaps=[];
  for(const ref of questionReferences(q,term)){
@@ -158,7 +159,7 @@ export function questionHistory(profile,term,year){
 }
 export function selectionPreview(catalog,options,profile,catalogs={[options.term]:catalog}){
  const taught=profile.taught?.[`${options.year}:${options.term}`]||[],scope=resolveScope(catalog,options,taught);
- const history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),rows=[],identities=independentQuestionKeys(Object.values(catalogs).flatMap(t=>t.questions));
+ const history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),rows=[],identities=profileQuestionKeys(catalogs,profile);
  const blockers=[];
  const {questions:pool,diagnostics:contentDiagnostics}=paperInventory(catalogs,options.term,scope.ids,options,profile,identities,lectureOrigins(scope.targets,identities));
  if(!scope.ids.length)blockers.push('当前范围没有可选方法。请标记已讲完的方法，或调整章节和范围。');
@@ -282,7 +283,7 @@ function questionTeachingGaps(row, pending, rows, selected, options, profile, hi
 
 export function quotaPreview(catalogs,input,profile){
  const options=normalizeQuotaOptions(catalogs,input),history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),blockers=[];
- const identities=independentQuestionKeys(Object.values(catalogs).flatMap(t=>t.questions));
+ const identities=profileQuestionKeys(catalogs,profile);
  const scopes=options.quotaRows.map(row=>resolveScope(catalogs[row.term],{...row,selectionMode:'chapters'},[]));
  const excluded=lectureOrigins(scopes.flatMap(scope=>scope.targets),identities);
  const pendingByRow=options.quotaRows.map(()=>[]);

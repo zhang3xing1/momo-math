@@ -36,6 +36,9 @@ test('upper classroom teaching gate, private guidance, shared evidence, snapshot
   await api(route,'PATCH',{questionId:'U083-12'},key);
   const practice=(await api(route,'GET',undefined,learner)).data;
   assert.equal(practice.mode,'practice');assert.equal(practice.concept,null);assert.equal(practice.board,'');assert.equal(practice.question.answer,null);
+  await api(route,'PATCH',{questionId:'U082-4'},key);
+  assert.equal((await api(route+'/assessments','POST',{chapters:[4],purpose:'retest',methodIds:['4-03'],count:1,maxLevel:3,reuse:'avoid',requestId:'avoid-shown'},key)).status,409);
+  await api(route,'PATCH',{questionId:'U083-12'},key);
   const response={questionId:'U083-12',text:'9.5 cm，因为AD=5、CD=2.5。',feeling:'independent',requestId:'one'};
   assert.equal((await api(route+'/responses','POST',response,learner)).status,201);
   await api(route+'/responses','POST',response,learner);

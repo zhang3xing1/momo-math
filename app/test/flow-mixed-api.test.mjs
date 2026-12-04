@@ -85,7 +85,7 @@ test('mixed API: exact 7+3, read-only preview, archived five synthetic legacy pa
 });
 
 test('mixed API: shuffle snapshot and request retry are stable; student projection omits teacher fields',async t=>{
- const h=await harness(t),opts={...options(),order:'shuffle'},request={...opts,requestId:'shuffle-fixed'};
+ const h=await harness(t),opts={...options(),order:'shuffle'},request={...opts,requestId:'__proto__'};
  const simultaneous=await Promise.all([h.api(h.route+'/papers','POST',request),h.api(h.route+'/papers','POST',request)]);
  assert.deepEqual(simultaneous.map(r=>r.status).sort(),[200,201]);assert.deepEqual(simultaneous[0].data,simultaneous[1].data);
  const first=simultaneous.find(r=>r.status===201);

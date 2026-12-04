@@ -29,6 +29,7 @@ export function buildUpperAssessment(input,room){
       const reasons=[];
       if((room.assessments||[]).some(p=>p.items.some(i=>i.sourceKey===q.sourceKey)))reasons.push('已被本课堂试卷选用');
       if(q.id===room.questionId)reasons.push('当前课堂正在展示本题');
+      else if(room.exposureHistory?.[q.id])reasons.push('课堂曾展示本题');
       if(room.responses?.some(r=>r.questionId===q.id))reasons.push('已有课堂作答');
       if(room.exposureHistory?.[q.id]?.hint||room.exposureHistory?.[q.id]?.steps>0)reasons.push('课堂曾展示提示或解法');
       if(room.progress?.[q.id])reasons.push('已有课堂观察记录');

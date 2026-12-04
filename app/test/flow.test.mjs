@@ -52,10 +52,14 @@ test('flow API persists immutable papers, idempotence, conflicting revisions, au
  assert.equal((await api('/profiles/'+id,'GET',null,'invalid')).status,401);
  let r=await api('/profiles/'+id+'/taught','PATCH',{term:'6a',year:'2026',methodId:'1-07',taught:true,revision:state.revision});assert.equal(r.status,200);state=r.data;
  for(const methodId of input.methodIds){r=await api('/profiles/'+id+'/taught','PATCH',{term:'6a',year:'2026',methodId,taught:true,revision:state.revision});assert.equal(r.status,200);state=r.data;}
- const req={...input,requestId:'one'};r=await api('/profiles/'+id+'/papers','POST',req);assert.equal(r.status,201);const paper=r.data;
+ const req={...input,requestId:'__proto__'};r=await api('/profiles/'+id+'/papers','POST',req);assert.equal(r.status,201);const paper=r.data;
  assert.equal((await api('/profiles/'+id+'/papers','POST',req)).data.id,paper.id);
  assert.equal((await api('/profiles/'+id+'/papers','POST',{...req,count:8})).status,409);
  const original=JSON.stringify(paper);
+ const before=(await api('/profiles/'+id)).data;
+ assert.equal((await api('/profiles/'+id+'/taught/'+paper.id,'PATCH',{term:'6a',year:'2026',methodId:'1-01',taught:false,revision:before.revision})).status,404);
+ assert.equal((await api('/profiles/'+id+'/results/'+paper.id+'/student','PATCH',{revision:0,entries:{}})).status,404);
+ assert.deepEqual((await api('/profiles/'+id)).data,before);
  const entries={[paper.items[0].id]:{status:'partial',evidence:'漏写单位'}};
  r=await api('/profiles/'+id+'/results/'+paper.id,'PATCH',{entries,revision:0});assert.equal(r.status,200);assert.equal(r.data.revision,1);
  assert.equal((await api('/profiles/'+id+'/results/'+paper.id,'PATCH',{entries,revision:0})).status,409);

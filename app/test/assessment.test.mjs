@@ -49,6 +49,9 @@ test('reserved, discussed and answered questions are avoided without declaring u
   const second = buildAssessment({ ...options, chapters: [5], count: 4 }, room);
   assert.ok(!second.items.some(q => first.items.some(old => old.id === q.id)));
   const linked = { ...options, chapters: [5], methodIds: ['linked-ratio'], count: 1 };
+  const displayed = { ...emptyRoom(), exposureHistory: { '02-p2': { steps: 0, hint: false } } };
+  assert.throws(() => buildAssessment(linked, displayed), /没有可用题/);
+  assert.ok(buildAssessment({ ...linked, reuse: 'allow' }, displayed).items[0].exposure.classroomRecorded);
   room.progress['02-p2'] = { status: 'discussed' };
   assert.throws(() => buildAssessment(linked, room), /没有可用题/);
   const reused = buildAssessment({ ...linked, reuse: 'allow' }, room);

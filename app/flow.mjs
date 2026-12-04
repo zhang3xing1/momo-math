@@ -9,7 +9,7 @@ import {gzip} from 'node:zlib';
 import {promisify} from 'node:util';
 const compressCatalog=promisify(gzip);
 const compressedCatalogs=new Map();
-import {resolveScope,selectionPreview,normalizeQuotaOptions,quotaPreview,independentQuestionKeys} from './public/flow-selection.js';
+import {resolveScope,selectionPreview,normalizeQuotaOptions,quotaPreview,independentQuestionKeys,profileQuestionKeys} from './public/flow-selection.js';
 // Catalog navigation may use the same content-addressed student image that is
 // embedded in the canonical record. Saved papers keep their original snapshot.
 function catalogPayload(term,bank,linked){
@@ -70,7 +70,7 @@ export function buildPaper(input,profile){
  if(!eligible.length)throw fail(options.purpose==='review'?'所选方法或难度下没有已核验题目。':'所选方法或难度下没有新题（或尚无核验题）。可改选复习、提高难度范围或换一组方法。',409);
  const buckets=new Map(targets.map(m=>[m.id,eligible.filter(q=>q.methodId===m.id).sort((a,b)=>
    (options.purpose==='review'?0:Number(a.role!=='practice')-Number(b.role!=='practice'))||a.level-b.level||a.id.localeCompare(b.id))]));
- const selected=[],counts=new Map(),keys=new Set(),identities=independentQuestionKeys(Object.values(content.terms).flatMap(t=>t.questions));
+ const selected=[],counts=new Map(),keys=new Set(),identities=profileQuestionKeys(content.terms,profile);
  while(selected.length<options.count){
   const candidates=targets.map(m=>({m,q:buckets.get(m.id).find(q=>!keys.has(identities.get(q.id)))})).filter(x=>x.q);
   if(!candidates.length)break;
@@ -107,7 +107,7 @@ export function strategy(profile,term,year){
  const belongs=(q,p)=>terms.includes(q.source?.term||p.options.term);
  const papers=profile.papers.filter(p=>p.options.year===year&&p.items.some(q=>belongs(q,p))),records=[];
  for(const p of papers)for(const q of p.items){if(belongs(q,p)){const result=profile.results?.[p.id]?.entries?.[q.id];records.push({q,paper:p.id,term:q.source?.term||p.options.term,result});}}
- const identities=independentQuestionKeys([...Object.values(content.terms).flatMap(t=>t.questions),...records.map(r=>r.q)]);
+ const identities=profileQuestionKeys(content.terms,profile);
  const independent=r=>identities.get(r.q.id)||r.q.sourceKey;
  const totals=rows=>{const marked=rows.filter(r=>r.result?.status);return {total:rows.length,recorded:marked.length,unrecorded:rows.length-marked.length,correct:marked.filter(r=>r.result.status==='correct').length,partial:marked.filter(r=>r.result.status==='partial').length,wrong:marked.filter(r=>r.result.status==='wrong').length,distinctQuestions:new Set(marked.map(independent)).size};};
  const savedMethods=term=>[...new Map([...content.terms[term].methods,...records.filter(r=>r.term===term).map(r=>r.q.methodSnapshot||{id:r.q.methodId,title:r.q.methodTitle||r.q.methodId,chapter:r.q.chapter})].map(m=>[m.id,m])).values()];
@@ -160,6 +160,7 @@ export function createFlow({dataDir,body,json}){
   const [,id,action,paperId,output]=match;
   // Read only after awaiting the body: the remaining transaction is synchronous and atomic in this process.
   const input=['POST','PATCH'].includes(req.method)?await body(req):null,p=read(id);auth(req,p);
+  if((output&&action!=='papers')||(paperId&&!(action==='templates'?paperId.startsWith('T-'):['papers','results'].includes(action)&&paperId.startsWith('F-'))))throw fail('没有找到此接口。',404);
   if(!action&&req.method==='GET'){json(res,200,view(p));return true;}
   if(!action&&req.method==='DELETE'){fs.unlinkSync(file(id));json(res,200,{deleted:true});return true;}
   if(action==='preview'&&!paperId&&req.method==='POST'){
@@ -232,7 +233,7 @@ export function createFlow({dataDir,body,json}){
     json(res,200,p.papers.find(x=>x.id===prev.id));return true;
    }
    if(p.papers.length>=500)throw fail('本档案已保存500份试卷，请导出后另建档案。',409);
-   const paper=buildPaper(input,p);p.papers.push(paper);p.requests[input.requestId]={id:paper.id,fingerprint};p.revision++;save(p);json(res,201,paper);return true;
+   const paper=buildPaper(input,p);p.papers.push(paper);p.requests={...p.requests,[input.requestId]:{id:paper.id,fingerprint}};p.revision++;save(p);json(res,201,paper);return true;
   }
   if(action==='papers'&&paperId&&req.method==='GET'){
    const paper=p.papers.find(x=>x.id===paperId);if(!paper)throw fail('试卷不存在。',404);json(res,200,output?studentView(paper):paper);return true;
@@ -254,9 +255,9 @@ export function createFlow({dataDir,body,json}){
    const result={revision:prior.revision+1,entries,history:[...prior.history,{at:new Date().toISOString(),before:prior.entries,after:entries}]};p.results[paperId]=result;p.revision++;save(p);json(res,200,result);return true;
   }
   if(action==='import'&&req.method==='POST'){
-   yearFor(input.year);if(!/^[A-Z2-9]{6}$/.test(input.code)||typeof input.key!=='string')throw fail('旧课堂入口无效。');
+   yearFor(input.year);if(typeof input.code!=='string'||!/^[A-Z2-9]{6}$/.test(input.code)||typeof input.key!=='string'||!input.key)throw fail('旧课堂入口无效。');
    let room;try{room=JSON.parse(fs.readFileSync(path.join(dataDir,input.code+'.json'),'utf8'));}catch{throw fail('旧课堂不存在。',404);}
-   const a=Buffer.from(input.key),b=Buffer.from(room.teacherKey||'');if(a.length!==b.length||!crypto.timingSafeEqual(a,b))throw fail('需要旧课堂教师身份。',401);
+   const a=Buffer.from(input.key),b=Buffer.from(room.teacherKey||'');if(!b.length||a.length!==b.length||!crypto.timingSafeEqual(a,b))throw fail('需要旧课堂教师身份。',401);
    const term=room.curriculumId||'6b',t=termFor(term),sourceKeys=[];
    for(const paper of room.assessments||[])for(const q of paper.items){const matching=t.questions.find(x=>x.id===q.id||x.id===q.appQuestionId||x.source.book===q.source?.book&&x.source.pdf===q.source?.pdf&&String(x.source.number)===String(q.source?.number));if(matching)sourceKeys.push(matching.sourceKey);}
    const record={code:input.code,year:input.year,term,sourceKeys:[...new Set(sourceKeys)],at:new Date().toISOString(),paperCount:(room.assessments||[]).length};p.imports=p.imports.filter(x=>!(x.code===input.code&&x.year===input.year));p.imports.push(record);p.revision++;save(p);json(res,200,record);return true;

@@ -48,6 +48,14 @@ test('classroom permissions, releases, learner evidence and persistence', async 
   const switched = (await api(`/rooms/${code}`, 'GET', undefined, learner)).data;
   assert.equal(switched.mode, 'practice'); assert.equal(switched.question.answer, null); assert.deepEqual(switched.question.steps, []); assert.equal(switched.board, '');
   assert.equal((await api(`/rooms/${code}/responses`, 'POST', { ...response, requestId: 'stale' }, learner)).status, 409);
+  const replay = await api(`/rooms/${code}/responses`, 'POST', response, learner);
+  assert.equal(replay.status, 200); assert.equal(replay.data.revision, switched.revision);
+  assert.equal((await api(`/rooms/${code}/responses`, 'POST', { ...response, questionId: '01-p' }, learner)).status, 409);
+  await api(`/rooms/${code}`, 'PATCH', { questionId: '01-a' }, teacher);
+  for (const change of [{ text: '修改后的答案' }, { feeling: 'independent' }]) {
+    assert.equal((await api(`/rooms/${code}/responses`, 'POST', { ...response, ...change }, learner)).status, 409);
+  }
+  await api(`/rooms/${code}`, 'PATCH', { questionId: '01-p' }, teacher);
   assert.equal((await api(`/rooms/${code}`, 'PATCH', { expectedQuestionId: '01-a', board: 'stale board' }, teacher)).status, 409);
   await new Promise(resolve => server.close(resolve));
   server = createApp({ dataDir }); await new Promise(resolve => server.listen(0, '127.0.0.1', resolve)); base = `http://127.0.0.1:${server.address().port}`;

@@ -93,6 +93,17 @@ test('repeat rules use same profile/year across old and mixed papers plus import
 const tiny=(questions)=>({'6a':{chapters:[{id:1,title:'one'}],methods:['A','B'].map((id,i)=>({id,title:id,chapter:1,routePosition:i,prerequisites:[]})),questions:questions.map(([id,methodId])=>({id,methodId,prompt:'Synthetic test question',answer:'Synthetic test answer',sourceKey:id,methodIds:[methodId],verified:true,verification:{mathIndependent:true,sourceVisual:true,publisherAnswerChecked:true,formulaTranscriptionChecked:true,status:'verified'},level:1,role:'practice',source:{term:'6a',book:'enhanced',kind:'original'}}))}});
 const tinyState=()=>({...profile(),taught:{'2026:6a':['A','B']}});
 const tinyOpts=(rows)=>({...input,quotaRows:rows.map(r=>({term:'6a',chapterIds:[1],version:'enhanced',count:1,taughtOnly:false,...r}))});
+test('a filtered or historical bridge cannot split a source family into two quota slots',()=>{
+ const catalogs=tiny([['left','A'],['right','B'],['bridge','A']]);
+ const bridge=catalogs['6a'].questions.at(-1);
+ Object.assign(bridge,{verified:false,sourceAliases:['left','right']});
+ const state=tinyState(),opts={...tinyOpts([{methodIds:['A']},{methodIds:['B']}]),repeatPolicy:'allow'};
+ for(const historical of [false,true]){
+  if(historical){catalogs['6a'].questions.pop();state.papers.push({items:[bridge],options:{year:'2025'}});}
+  const view=quotaPreview(catalogs,opts,state);
+  assert.equal(view.available,1);assert.equal(view.allocated,1);assert.equal(view.canGenerate,false);
+ }
+});
 test('residual matching reallocates broad rows to satisfy narrower rows',()=>{
  const catalogs=tiny([['X','A'],['Z','B']]);const view=quotaPreview(catalogs,tinyOpts([{}, {methodIds:['A']}]),tinyState());
  assert.equal(view.canGenerate,true);assert.equal(view.rows[1].allocated,1);assert.equal(view.selected.find(q=>q.quotaRowIndex===1).id,'X');

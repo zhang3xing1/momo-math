@@ -139,16 +139,22 @@ function renderRoom() {
   if(activeId&&$(`#${activeId}`)){const el=$(`#${activeId}`);el.focus({preventScroll:true});if(typeof selectionStart==='number'&&el.setSelectionRange)el.setSelectionRange(selectionStart,selectionEnd);}
 }
 async function enter(code,key,state) {
-  sessionGeneration++; auth={code,key}; room=state||await api(`/rooms/${code}`); catalog=await api(`/rooms/${code}/catalog`); selectedCurriculum=room.curriculumId||'6b'; openGroup=room.question.groupId;
-  drafts.clear(); boardDrafts.clear(); noteDraft=undefined; filter='all'; search=''; mobileRoute=false;
+  const generation=++sessionGeneration; auth={code,key}; room=null;
+  const nextRoom=state||await api(`/rooms/${code}`);
+  if(generation!==sessionGeneration)return;
+  const nextCatalog=await api(`/rooms/${code}/catalog`);
+  if(generation!==sessionGeneration)return;
+  room=nextRoom; catalog=nextCatalog; selectedCurriculum=room.curriculumId||'6b'; openGroup=room.question.groupId;
+  drafts.clear(); boardDrafts.clear(); methodDrafts.clear(); noteDraft=undefined; filter='all'; search=''; mobileRoute=false;
   remember({code,key,role:room.role,title:room.title,curriculumId:room.curriculumId});
   history.replaceState(null,'',`#room=${code}&role=${room.role}`); online=true; renderRoom();
 }
 async function update(data) {
   if(busy)return false; busy=true;
+  const generation=sessionGeneration;
   document.querySelectorAll('button[data-action]').forEach(button=>{button.disabled=true;});
-  try { const state=await api(`/rooms/${room.code}`,'PATCH',data); if(state.revision>=room.revision)room=state; online=true;renderRoom();return true; }
-  catch(e){toast(e.message); if(e.status===409){busy=false;await refresh(true);}return false;}
+  try { const state=await api(`/rooms/${room.code}`,'PATCH',data); if(generation!==sessionGeneration)return false; if(state.revision>=room.revision)room=state; online=true;renderRoom();return true; }
+  catch(e){if(generation!==sessionGeneration)return false;toast(e.message); if(e.status===409){busy=false;await refresh(true);}return false;}
   finally{busy=false;if(room)renderRoom();}
 }
 async function refresh(force=false) {
@@ -166,31 +172,34 @@ async function refresh(force=false) {
 function openDialog(title,body,wide=false){const dlg=$('#dialog');dlg.className=wide?'source-dialog':'';$('#dialog-content').innerHTML=`<div class="dialog-head"><h2>${title}</h2><button class="text-btn" data-action="close-dialog" aria-label="关闭">${icon('close')}</button></div><div class="dialog-body">${body}</div>`;dlg.showModal();}
 function shareDialog(){const url=`${location.origin}/#join=${room.code}`;openDialog('一起加入这间课堂',`<p class="micro">学习者在已连接 Tailscale 的设备上打开链接，填写称呼即可加入。</p><div class="share-code">${room.code}</div><label class="label" for="share-url">学习者入口</label><input id="share-url" value="${esc(url)}" readonly><div class="dialog-actions"><button class="btn secondary" data-action="copy-link">复制链接</button><a class="btn primary" href="${url}" target="_blank" rel="noopener">打开学习者入口 ↗</a></div><p class="micro spaced">教师入口保存在当前浏览器的“最近课堂”中。课堂码仅用于加入，不包含教师权限。</p>`);}
 async function copyLink(){const input=$('#share-url');try{await navigator.clipboard.writeText(input.value);toast('学习者链接已复制。');}catch{input.select();const ok=document.execCommand('copy');toast(ok?'学习者链接已复制。':'请复制已选中的链接。');}}
-async function exportRecord(){const data=await api(`/rooms/${room.code}/export`);const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`数学课堂-${room.code}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
+async function exportRecord(){const generation=sessionGeneration,code=room.code;const data=await api(`/rooms/${code}/export`);if(generation!==sessionGeneration)return;const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`数学课堂-${code}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
 function historyDialog(){openDialog('这间课堂的学习记录',`<p class="micro">${room.role==='teacher'?'自述理解程度是交流线索，是否掌握还需结合独立作答。':'这里保存着你提交过的思路。'}</p>${room.responses.length?room.responses.slice().reverse().map(r=>`<div class="history-row"><h3>${esc(qById(r.questionId)?.title||r.questionId)} · ${esc(r.name)}</h3><p>${esc(r.text)}</p><small>${feelingNames[r.feeling]} · ${new Date(r.at).toLocaleString('zh-CN')} · 已展开 ${r.support.steps} 步${r.support.hint?'，已给提示':''}${priorSupport(r)}</small></div>`).join(''):'<p class="micro">还没有提交记录。</p>'}${room.role==='teacher'?'<div class="dialog-actions"><button class="btn secondary" data-action="export">导出课堂记录</button></div>':''}`);}
 
 document.addEventListener('change',event=>{if(event.target.id==='curriculum-select'){selectedCurriculum=event.target.value;showWelcome();}});
 document.addEventListener('input',event=>{
   if(event.target.hasAttribute('data-method-draft')&&room){methodDrafts.set(room.question.id,{...(methodDrafts.get(room.question.id)||{}),[event.target.id]:event.target.value});}
   if(event.target.id==='search'){search=event.target.value;renderRoom();}
-  if(event.target.id==='answer-text'){const d=drafts.get(room.question.id)||{};drafts.set(room.question.id,{...d,text:event.target.value});}
-  if(event.target.name==='feeling'){const d=drafts.get(room.question.id)||{};drafts.set(room.question.id,{...d,feeling:event.target.value});}
+  if(event.target.id==='answer-text'){const d=drafts.get(room.question.id)||{};drafts.set(room.question.id,{...d,text:event.target.value,requestId:undefined});}
+  if(event.target.name==='feeling'){const d=drafts.get(room.question.id)||{};drafts.set(room.question.id,{...d,feeling:event.target.value,requestId:undefined});}
   if(event.target.id==='board')boardDrafts.set(room.question.id,event.target.value);
   if(event.target.id==='teacher-note')noteDraft=event.target.value;
 });
 document.addEventListener('submit',async event=>{
   const form=event.target;if(!['create-form','join-form','response-form'].includes(form.id))return;
   event.preventDefault();if(busy)return;busy=true;const button=$('button[type=submit]',form);button.disabled=true;
+  const generation=sessionGeneration;
   try{
-    if(form.id==='create-form'){auth=null;const result=await api('/rooms','POST',{title:$('#class-title').value,curriculumId:$('#curriculum-select').value});await enter(result.code,result.key,result.state);}
-    if(form.id==='join-form'){auth=null;const code=$('#join-code').value.trim().toUpperCase();if(!/^[A-Z2-9]{6}$/.test(code))throw Error('请填写 6 位课堂码。');const result=await api(`/rooms/${code}/join`,'POST',{name:$('#learner-name').value});await enter(code,result.key,result.state);}
+    if(form.id==='create-form'){auth=null;const result=await api('/rooms','POST',{title:$('#class-title').value,curriculumId:$('#curriculum-select').value});if(generation===sessionGeneration)await enter(result.code,result.key,result.state);}
+    if(form.id==='join-form'){auth=null;const code=$('#join-code').value.trim().toUpperCase();if(!/^[A-Z2-9]{6}$/.test(code))throw Error('请填写 6 位课堂码。');const result=await api(`/rooms/${code}/join`,'POST',{name:$('#learner-name').value});if(generation===sessionGeneration)await enter(code,result.key,result.state);}
     if(form.id==='response-form'){
       const qid=room.question.id, d=drafts.get(qid)||{text:$('#answer-text').value,feeling:new FormData(form).get('feeling')};
       const requestId=d.requestId||`${Date.now()}-${Math.random().toString(36).slice(2)}`;drafts.set(qid,{...d,requestId});
-      room=await api(`/rooms/${room.code}/responses`,'POST',{questionId:qid,text:d.text,feeling:d.feeling,requestId});
-      drafts.delete(qid);renderRoom();toast('想法已提交，老师可以看到了。');
+      const state=await api(`/rooms/${room.code}/responses`,'POST',{questionId:qid,text:d.text,feeling:d.feeling,requestId});
+      if(generation!==sessionGeneration)return;
+      if(state.revision>=room.revision)room=state;
+      if(drafts.get(qid)?.requestId===requestId)drafts.delete(qid);renderRoom();toast('想法已提交，老师可以看到了。');
     }
-  }catch(e){toast(e.message);if(e.status===409){busy=false;await refresh(true);}}
+  }catch(e){if(generation!==sessionGeneration)return;toast(e.message);if(e.status===409){busy=false;await refresh(true);}}
   finally{busy=false;if(button.isConnected)button.disabled=false;}
 });
 document.addEventListener('click',async event=>{
@@ -203,7 +212,7 @@ document.addEventListener('click',async event=>{
     if(action==='filter'){filter=button.dataset.value;renderRoom();}
     if(action==='route'){mobileRoute=!mobileRoute;renderRoom();}
     if(action==='question'){mobileRoute=false;openGroup=qById(button.dataset.id).groupId;await update({questionId:button.dataset.id});}
-    if(action==='mode')await update({mode:button.dataset.value});
+    if(action==='mode')await update({expectedQuestionId:room.question.id,mode:button.dataset.value});
     if(action==='concept')await update({expectedQuestionId:room.question.id,conceptVisible:!room.concept});
     if(action==='record-teaching'){const qid=room.question.id;if(await update({expectedQuestionId:qid,teaching:{note:$('#teaching-evidence').value}})){methodDrafts.delete(qid);renderRoom();toast('方法教学记录已保存在课堂中。');}}
     if(action==='record-observation'){const qid=room.question.id;const observation={basis:$('#ob-basis').value,selection:$('#ob-r0').value,execution:$('#ob-r1').value,explanation:$('#ob-r2').value,support:$('#ob-support').value,evidence:$('#ob-evidence').value,next:$('#ob-next').value};if(await update({expectedQuestionId:qid,observation})){methodDrafts.delete(qid);renderRoom();toast('作答依据与下一步已保存。');}}

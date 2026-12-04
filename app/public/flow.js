@@ -144,7 +144,7 @@ function render(){
  if(step==='teach')target.innerHTML=`<div class="layout">${sidebar()}${teachPanel()}</div>`;
  if(step==='papers')target.innerHTML=paperPanel();
  if(step==='history')target.innerHTML=historyPanel();
- if(step==='results')target.innerHTML=resultPanel();if(step==='overview')target.innerHTML=overview();if(step==='inventory')target.innerHTML=inventoryPanel();if(step==='strategy')target.innerHTML=strategyPanel();if(step==='settings')target.innerHTML=settings();
+ if(step==='results'){target.innerHTML=resultPanel();$('#results')?.insertAdjacentHTML('beforeend',' <button type="button" data-action="reload-results">重新载入已保存结果</button>');}if(step==='overview')target.innerHTML=overview();if(step==='inventory')target.innerHTML=inventoryPanel();if(step==='strategy')target.innerHTML=strategyPanel();if(step==='settings')target.innerHTML=settings();
 }
 function download(name,data){const url=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
 async function loadPage(book,n){pageData=await api(`/inventory?book=${encodeURIComponent(book)}&page=${n}`);render();}
@@ -160,11 +160,13 @@ app.addEventListener('submit',e=>{e.preventDefault();const f=e.target,form=new F
  }
  if(f.id==='results'){
   const entries=Object.fromEntries(currentPaper.items.map(q=>[q.id,{status:form.get('status-'+q.id),evidence:form.get('evidence-'+q.id),...Object.fromEntries(['methodSelection','execution','explanation','support'].map(k=>[k,form.get(k+'-'+q.id)]))}]));
-  await api(endpoint()+'/results/'+currentPaper.id,'PATCH',{entries,revision:Number(form.get('revision'))});dirty=false;profile=await api(endpoint());render();notices('纸卷结果已保存。');
+  const saved=await api(endpoint()+'/results/'+currentPaper.id,'PATCH',{entries,revision:Number(form.get('revision'))});profile.results[currentPaper.id]=saved;dirty=false;render();notices('纸卷结果已保存。');
  }
 });});
 app.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;run(async()=>{
- const a=b.dataset.action;if(a==='view-classroom'||a==='view-preparation'){teacherPrep=a==='view-preparation';revealedSolutions.clear();render();return;}if(a==='show-solution'){revealedSolutions.add(b.dataset.id);render();return;}if(!['taught','copy-link','export','export-report'].includes(a)&&!leaveGuard())return;
+ const a=b.dataset.action;
+ if(a==='reload-results'){if(dirty&&!window.confirm('放弃此页尚未保存的修改，重新读取服务器上的结果？'))return;profile=await api(endpoint());dirty=false;render();return;}
+ if(a==='view-classroom'||a==='view-preparation'){teacherPrep=a==='view-preparation';revealedSolutions.clear();render();return;}if(a==='show-solution'){revealedSolutions.add(b.dataset.id);render();return;}if(!['taught','copy-link','export','export-report'].includes(a)&&!leaveGuard())return;
  if(a==='open')return enter(loadEntries().find(x=>x.id===b.dataset.id));
  if(a==='home'){resetView();auth=null;profile=null;history.replaceState(null,'',location.pathname);welcome();return;}
  if(a==='step'){step=b.dataset.step;profile=await api(endpoint());render();}
@@ -248,6 +250,6 @@ const hash=new URLSearchParams(location.hash.slice(1));
 if(hash.has('room')||hash.has('join'))location.replace((location.pathname==='/upper6.html'?'/legacy-upper6.html':'/legacy.html')+location.hash);
 else await run(async()=>{
  const id=hash.get('profile'),key=hash.get('key');
- if(id&&key){history.replaceState(null,'',location.pathname);await enter({id,key});}
+ if(id&&key){history.replaceState(null,'',location.pathname);try{await enter({id,key});}catch(e){auth=null;profile=null;welcome();notices(e.message);}}
  else{const saved=loadEntries().find(e=>e.id===localStorage.getItem('momo-flow-active'));if(saved){try{await enter(saved);}catch(e){welcome();notices(e.message);}}else welcome();}
 });

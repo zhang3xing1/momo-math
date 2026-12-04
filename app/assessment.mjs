@@ -46,8 +46,8 @@ function exposure(q, room) {
   const observed = q.appQuestionId && room.progress?.[q.appQuestionId];
   const currentlyShown = q.appQuestionId && room.questionId === q.appQuestionId;
   const reasons = [reserved && '已被本课堂试卷选用', (prior?.hint || prior?.steps > 0) && '课堂曾展示提示或解法',
-    responded && '已有课堂作答', observed && '已有课堂观察记录', currentlyShown && '当前课堂正在展示本题'].filter(Boolean);
-  return { reserved, classroomRecorded: !!(responded || observed || currentlyShown || prior?.hint || prior?.steps > 0),
+    responded && '已有课堂作答', observed && '已有课堂观察记录', currentlyShown ? '当前课堂正在展示本题' : prior && '课堂曾展示本题'].filter(Boolean);
+  return { reserved, classroomRecorded: !!(responded || observed || currentlyShown || prior),
     outsideClassroom: 'unknown', reasons };
 }
 export function buildAssessment(input, room) {
