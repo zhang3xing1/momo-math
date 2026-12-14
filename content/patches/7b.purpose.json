@@ -1,0 +1,845 @@
+{
+  "methods": {},
+  "questions": {
+    "7b-normal-pdf5-q1": {
+      "purpose": "按比较符号辨别不等式与等式、代数式。"
+    },
+    "7b-normal-pdf5-q2": {
+      "purpose": "用双闭区间准确描述最低至最高温。"
+    },
+    "7b-normal-pdf5-q3": {
+      "purpose": "用平方非负证明恒成立，并用零检验严格关系。"
+    },
+    "7b-normal-pdf5-q7": {
+      "purpose": "说明没有未知数的大小关系也能是不等式。"
+    },
+    "7b-normal-pdf5-q8(1)": {
+      "purpose": "用作差比较两个负分数并给出严格关系。"
+    },
+    "7b-normal-pdf5-q8(3)": {
+      "purpose": "以平方的最小值说明2x²+1恒正。"
+    },
+    "7b-normal-pdf5-q9": {
+      "purpose": "把方程正根转成参数的严格下界，再选最小整数。"
+    },
+    "7b-normal-pdf6-q12": {
+      "purpose": "把交通标志译为可取上限并核对各量的实际下界。"
+    },
+    "7b-normal-pdf6-q13(1)": {
+      "purpose": "用绝对值表示数轴上到1的距离限制。"
+    },
+    "7b-normal-pdf6-q13(2)": {
+      "purpose": "逐个代入距离式，辨明恰等于3也不符合严格要求。"
+    },
+    "7b-normal-pdf6-q14(1)": {
+      "purpose": "比较三组代入值并找出4m与m²+4取等的情形。"
+    },
+    "7b-normal-pdf7-q1": {
+      "purpose": "按同加减和同乘正数的规则查出方向正确的一项。"
+    },
+    "7b-normal-pdf7-q4(2)": {
+      "purpose": "由正数作被除数、商为负逆推非零除数的符号。"
+    },
+    "7b-normal-pdf7-q4(3)": {
+      "purpose": "除以正数后保留乘积可为零的情形。"
+    },
+    "7b-normal-pdf7-q5": {
+      "purpose": "由化简时不等号反向推断m必须为负。"
+    },
+    "7b-normal-pdf7-q6(1)": {
+      "purpose": "先读出c与a的次序，再比较同加b的结果。"
+    },
+    "7b-normal-pdf7-q6(2)": {
+      "purpose": "由数轴确定a和c异号，再判乘积符号。"
+    },
+    "7b-normal-pdf7-q6(4)": {
+      "purpose": "解释为何同除负数b后c与b的次序反转。"
+    },
+    "7b-normal-pdf7-q7(1)": {
+      "purpose": "连续两次乘除负数，跟踪不等号方向。"
+    },
+    "7b-normal-pdf7-q7(2)": {
+      "purpose": "先消去两侧的x再由负系数判断y的符号。"
+    },
+    "7b-normal-pdf7-q7(4)": {
+      "purpose": "先判正数减负数的符号，再判断与负数z的积。"
+    },
+    "7b-normal-pdf7-q8": {
+      "purpose": "将两个负数取相反数后统一加m完成排序。"
+    },
+    "7b-normal-pdf8-q10(1)": {
+      "purpose": "两边同时减3x，把未知量集中到一侧。"
+    },
+    "7b-normal-pdf8-q10(2)": {
+      "purpose": "同除−2时反向并正确计算临界值。"
+    },
+    "7b-normal-pdf8-q11": {
+      "purpose": "按a正负分支，同时满足两条乘积符号限制。"
+    },
+    "7b-normal-pdf8-q12": {
+      "purpose": "利用总和为1改写成倒数差，再比较异号和同负的倒数。"
+    },
+    "7b-normal-pdf19-q10": {
+      "purpose": "把恰好两轮退出分成第一轮继续与第二轮停止两个条件。"
+    },
+    "7b-enhanced-pdf22-q1": {
+      "purpose": "用公共边及反向射线辨别邻补关系。"
+    },
+    "7b-enhanced-pdf22-q3": {
+      "purpose": "将对顶角折半再求相邻补角。"
+    },
+    "7b-enhanced-pdf22-q4": {
+      "purpose": "在入射点作法线，按对称方向确定反射光经过的点。"
+    },
+    "7b-enhanced-pdf23-q6": {
+      "purpose": "保留平行前提，只对待证平行关系作反设。"
+    },
+    "7b-enhanced-pdf23-q7": {
+      "purpose": "先取138°的补角，再用图中等角还原所求角。"
+    },
+    "7b-enhanced-pdf23-q8": {
+      "purpose": "替换一组对顶角，使三个编号角拼成平角。"
+    },
+    "7b-enhanced-pdf23-q10": {
+      "purpose": "辨认从不同顶点出发的垂线段及对应垂足。"
+    },
+    "7b-enhanced-pdf23-q11": {
+      "purpose": "用同点同垂的唯一性解释三点共线。"
+    },
+    "7b-enhanced-pdf23-q12(1)": {
+      "purpose": "依同平面无交点判两条不同直线平行。"
+    },
+    "7b-enhanced-pdf23-q12(3)": {
+      "purpose": "从两个不同公共点推出两直线重合。"
+    },
+    "7b-enhanced-pdf24-q13": {
+      "purpose": "保持导尺固定，检验平移后尺边是否贴合另一条直线。"
+    },
+    "7b-enhanced-pdf24-q14": {
+      "purpose": "说明EF与CD可借共同平行线AB判平行。"
+    },
+    "7b-enhanced-pdf24-q16": {
+      "purpose": "将邻补角的总量和BOD的平分关系联用。"
+    },
+    "7b-enhanced-pdf24-q17": {
+      "purpose": "按垂直给出的90°总量列出两小角的关系。"
+    },
+    "7b-enhanced-pdf25-q21": {
+      "purpose": "由两次角平分说明两半角之和为直角的一半。"
+    },
+    "7b-enhanced-pdf25-q22(1)": {
+      "purpose": "根据各家的位置选择到道路的垂线段并读长度。"
+    },
+    "7b-enhanced-pdf25-q22(2)": {
+      "purpose": "过C向道路AB作垂线并标明垂足D。"
+    },
+    "7b-enhanced-pdf26-q26(1)": {
+      "purpose": "按新定义在154°钝角内扣出一个直角。"
+    },
+    "7b-enhanced-pdf27-q4": {
+      "purpose": "用同位角确定目标方向，再计算绕O转过的角度。"
+    },
+    "7b-enhanced-pdf28-q7": {
+      "purpose": "逐条选择截线，列全中心交点处角的同位角。"
+    },
+    "7b-enhanced-pdf28-q8": {
+      "purpose": "检查BA与BD两种截线，数全∠ABD的内错角。"
+    },
+    "7b-enhanced-pdf28-q9": {
+      "purpose": "反设平行，由同位角应相等导出矛盾。"
+    },
+    "7b-enhanced-pdf28-q10": {
+      "purpose": "从AB延长射线识别同位角相等所判定的两条直线。"
+    },
+    "7b-enhanced-pdf29-q14": {
+      "purpose": "借三条平行线转移35°，再按FC位置拆角。"
+    },
+    "7b-enhanced-pdf29-q15": {
+      "purpose": "把两地测得的方位都反向到C岛比较。"
+    },
+    "7b-enhanced-pdf29-q20": {
+      "purpose": "按三角板不同边的方向枚举平行时刻并按转速换算。"
+    },
+    "7b-enhanced-pdf129-q17": {
+      "purpose": "在最大最小运算中排除两个输入相等的整数。"
+    },
+    "7b-enhanced-pdf133-q3": {
+      "purpose": "把整数解个数转换成开上界的允许范围再反求a。"
+    },
+    "7b-enhanced-pdf33-q4": {
+      "purpose": "将北偏东方位换成水平夹角并处理道路的反向射线。"
+    },
+    "7b-enhanced-pdf34-q12": {
+      "purpose": "借两组平行把角度传到B，再扣除已知部分。"
+    },
+    "7b-enhanced-pdf34-q14": {
+      "purpose": "先判EF平行CD，再移角求折线的夹角。"
+    },
+    "7b-enhanced-pdf35-q18": {
+      "purpose": "用平行辅助线统一起点和终点方向，逐次追踪转向。"
+    },
+    "7b-enhanced-pdf35-q20": {
+      "purpose": "按E的位置分别讨论折角与其补角。"
+    },
+    "7b-enhanced-pdf36-q24(1)": {
+      "purpose": "以EC为截线，在不同交点列出满足指定位置的角。"
+    },
+    "7b-enhanced-pdf37-q25(任务一)": {
+      "purpose": "结合反弹等角与台边平行，反判两段球路平行。"
+    },
+    "7b-enhanced-pdf38-q3": {
+      "purpose": "区分逆命题存在与逆命题为真。"
+    },
+    "7b-enhanced-pdf39-q7": {
+      "purpose": "依据能否判断真假筛选命题，不排除假命题。"
+    },
+    "7b-enhanced-pdf39-q9": {
+      "purpose": "按两对射线同向或反向论证相等与互补两类结论。"
+    },
+    "7b-enhanced-pdf40-q17": {
+      "purpose": "过P作平行线，把折角拆开后表示三角间的数量关系。"
+    },
+    "7b-enhanced-pdf40-q19": {
+      "purpose": "设分角为未知数，借两组平行消去中间角。"
+    },
+    "7b-enhanced-pdf46-q17": {
+      "purpose": "把70°移到对顶位置，再按三比二分配。"
+    },
+    "7b-enhanced-pdf46-q19": {
+      "purpose": "从目标角的补角出发，利用两条平分线列角方程。"
+    },
+    "7b-enhanced-pdf47-q23": {
+      "purpose": "先沿BD判AB平行CD，再换截线证明目标等角。"
+    },
+    "7b-enhanced-pdf49-q26(1)": {
+      "purpose": "把相对法线的等角转换为相对镜面的等角。"
+    },
+    "7b-enhanced-pdf49-q26(2)": {
+      "purpose": "由连续两次反射的角关系反求镜面夹角。"
+    },
+    "7b-enhanced-pdf49-q26(3)": {
+      "purpose": "用平行出射条件追踪两种射线位置，核对两个可行角。"
+    },
+    "7b-enhanced-pdf66-q26(2)": {
+      "purpose": "用同一射线上的远近两交点检验两边一非夹角的局限。"
+    },
+    "7b-enhanced-pdf66-q26(4)": {
+      "purpose": "从交点个数说明附加什么限制才能唯一确定非退化三角形。"
+    },
+    "7b-enhanced-pdf67-q27(1)": {
+      "purpose": "利用折痕垂直原像点连线说明折叠后的平行关系。"
+    },
+    "7b-enhanced-pdf67-q27(2)": {
+      "purpose": "过P复制∠PBC，用同位角相等作BC的平行线并留痕。"
+    },
+    "7b-enhanced-pdf68-q1": {
+      "purpose": "用同底等高与放缩反例区分等面积、等角与全等。"
+    },
+    "7b-enhanced-pdf69-q6": {
+      "purpose": "把四边形剩余两角的关系转为全等判定，再检验各项。"
+    },
+    "7b-enhanced-pdf69-q8": {
+      "purpose": "读取格点位移，借对应直角三角形验证夹角。"
+    },
+    "7b-enhanced-pdf69-q10": {
+      "purpose": "从D向OB补垂线，用角平分线上的等距转移长度。"
+    },
+    "7b-enhanced-pdf69-q11": {
+      "purpose": "过D作平行线，把四边形面积转为可计算的底高关系。"
+    },
+    "7b-enhanced-pdf70-q14": {
+      "purpose": "过E向AD作垂线，用公共斜边和等角追出所求角。"
+    },
+    "7b-enhanced-pdf70-q15": {
+      "purpose": "按D、E在顶角外侧的顺序拼出全等所需夹角。"
+    },
+    "7b-enhanced-pdf70-q18": {
+      "purpose": "用摆线等长和余角相等把高度变化转成线段差。"
+    },
+    "7b-enhanced-pdf72-q24(1)": {
+      "purpose": "以公共CE与相等夹角说明两侧三角形全等。"
+    },
+    "7b-enhanced-pdf73-q27": {
+      "purpose": "分P、Q所在边和直角边对应方式求时刻并验位置。"
+    },
+    "7b-enhanced-pdf74-q3": {
+      "purpose": "按格距比较三边，辨认旋转或翻转后的全等图形。"
+    },
+    "7b-enhanced-pdf74-q4": {
+      "purpose": "辨认平分线上的E到BA、BC的两条垂距。"
+    },
+    "7b-enhanced-pdf75-q9": {
+      "purpose": "按五比三分割BC并取靠C的那份。"
+    },
+    "7b-enhanced-pdf75-q13": {
+      "purpose": "把平分线等距转成DA与DE相等，再核对长度和。"
+    },
+    "7b-enhanced-pdf75-q14": {
+      "purpose": "按指定边序确定全等对应，再转移交叠图中的角。"
+    },
+    "7b-enhanced-pdf76-q16": {
+      "purpose": "固定底边BC，交换两腰次序并排除原点A。"
+    },
+    "7b-enhanced-pdf76-q18": {
+      "purpose": "区分两种夹角邻边对应，分别求动点速度。"
+    },
+    "7b-enhanced-pdf76-q20": {
+      "purpose": "从正方形面积恢复三边长度，借垂直关系求组合面积。"
+    },
+    "7b-enhanced-pdf76-q21(1)": {
+      "purpose": "用两对垂线找相等锐角，再从全等转出BD与BC相等。"
+    },
+    "7b-enhanced-pdf77-q24": {
+      "purpose": "在CB延长线上截取DF的等长段，把线段和转为整段。"
+    },
+    "7b-enhanced-pdf91-q6": {
+      "purpose": "从首个70°底角追踪后续各步的减半规律。"
+    },
+    "7b-enhanced-pdf92-q7": {
+      "purpose": "用等腰底边上的高平分底边，简化周长关系。"
+    },
+    "7b-enhanced-pdf92-q8": {
+      "purpose": "由作弧等长建立底角关系，消去原直角三角形的锐角变量。"
+    },
+    "7b-enhanced-pdf92-q15": {
+      "purpose": "用高与腰垂直表示底角，再由角和写顶角的通式。"
+    },
+    "7b-enhanced-pdf93-q21": {
+      "purpose": "用平行线搬运半角，找出EF与CF所对的等角。"
+    },
+    "7b-enhanced-pdf94-q22": {
+      "purpose": "在DC上截取DB的等长段，把长度和转成同一直线上的两段。"
+    },
+    "7b-enhanced-pdf94-q23": {
+      "purpose": "倍长AE并利用BD中点处的对顶角构造全等。"
+    },
+    "7b-enhanced-pdf94-q24": {
+      "purpose": "由公共AF证两侧投影对应相等，再把边差转成两倍BG。"
+    },
+    "7b-enhanced-pdf95-q25(1)": {
+      "purpose": "由原底角72°追踪分割后的等腰角组。"
+    },
+    "7b-enhanced-pdf96-q26(任务三)": {
+      "purpose": "结合箭头的轴对称与矩形对边相等表示两端余量。"
+    },
+    "7b-enhanced-pdf96-q27(2)": {
+      "purpose": "用邻边比表示两平分线在DC所在直线的交点，分点序求解。"
+    },
+    "7b-enhanced-pdf80-q6": {
+      "purpose": "按高的垂足位置检验两边及其中一边上的高能否定形。"
+    },
+    "7b-enhanced-pdf83-q23": {
+      "purpose": "在AB上截取AD的等长段，利用角平分得到的全等拼长。"
+    },
+    "7b-enhanced-pdf84-q24(1)": {
+      "purpose": "从两组互余关系找出相等的角，进而判定AD与CD相等。"
+    },
+    "7b-enhanced-pdf86-q2": {
+      "purpose": "识别垂足在BC延长线上的高AF。"
+    },
+    "7b-enhanced-pdf86-q3": {
+      "purpose": "把网格中横纵位移互换的角配成直角再求和。"
+    },
+    "7b-enhanced-pdf87-q9": {
+      "purpose": "把三角都用∠A表示，正确保留多出的40°。"
+    },
+    "7b-enhanced-pdf87-q14": {
+      "purpose": "由面积反求AE，再用两个直角三角形的对应关系求长。"
+    },
+    "7b-enhanced-pdf90-q24(2)": {
+      "purpose": "按运动前后分段列等式，剔除不在时间范围内的零解。"
+    },
+    "7b-enhanced-pdf97-q1": {
+      "purpose": "由三等分和等边条件识别相等线段，再求外侧角。"
+    },
+    "7b-enhanced-pdf97-q4": {
+      "purpose": "利用斜边中点确定半径，区分扇形与三角形的面积。"
+    },
+    "7b-enhanced-pdf98-q6": {
+      "purpose": "把三组等腰要求转成距离组合，剔除重合与共线位置。"
+    },
+    "7b-enhanced-pdf98-q8": {
+      "purpose": "将两条平分线和过O平行线给出的等腰关系用于化简周长。"
+    },
+    "7b-enhanced-pdf99-q15": {
+      "purpose": "区分整条直线与射线的取点限制，核对各类等腰位置。"
+    },
+    "7b-enhanced-pdf99-q18": {
+      "purpose": "用绕B的60°旋转对应A与D、E与C，逐项检验结论。"
+    },
+    "7b-enhanced-pdf100-q23": {
+      "purpose": "绕A旋转60°，把三段距离和转为折线路径作比较。"
+    },
+    "7b-enhanced-pdf103-q27(3)": {
+      "purpose": "先判定M为中点，再按等腰顶角所在位置分类追角。"
+    },
+    "7b-enhanced-pdf105-q13": {
+      "purpose": "由中垂线夹角还原所在直线的夹角，保留补角分支。"
+    },
+    "7b-enhanced-pdf106-q15": {
+      "purpose": "连OA，按外心相对弦的位置区分圆心角关系。"
+    },
+    "7b-enhanced-pdf106-q18": {
+      "purpose": "用中垂线等距和垂足条件还原45°三角形的长度关系。"
+    },
+    "7b-enhanced-pdf106-q20": {
+      "purpose": "利用房梁对称性替换等长段，再求实际尺寸。"
+    },
+    "7b-enhanced-pdf107-q23": {
+      "purpose": "平移村庄位置消去渠道宽度，把等距离要求转为中垂线作图。"
+    },
+    "7b-enhanced-pdf108-q26(1)": {
+      "purpose": "用斜边中点等距等关系构造分割线，逐侧验证等腰。"
+    },
+    "7b-enhanced-pdf109-q27(1)": {
+      "purpose": "追踪两块三角板的对应锐角，按位置区分可取角度。"
+    },
+    "7b-enhanced-pdf109-q27(3)": {
+      "purpose": "分别检验直角出现在哪个顶点，并回查三角板位置。"
+    },
+    "7b-enhanced-pdf110-q1": {
+      "purpose": "把两航向换成同一方位基准，利用等速和直角求相对航向。"
+    },
+    "7b-enhanced-pdf110-q4": {
+      "purpose": "按外心与B分居AC两侧的图形推导角度关系。"
+    },
+    "7b-enhanced-pdf110-q5": {
+      "purpose": "将BCN绕B旋转60°，用对应角判定新三角形类型。"
+    },
+    "7b-enhanced-pdf111-q8": {
+      "purpose": "倍长中线构造全等，再由严格边长不等式约束半段。"
+    },
+    "7b-enhanced-pdf112-q15": {
+      "purpose": "分直角在A或B，利用平行线间距分别求长。"
+    },
+    "7b-enhanced-pdf112-q18": {
+      "purpose": "从100°顶角求等底角，再沿BD的平分关系追角。"
+    },
+    "7b-enhanced-pdf113-q21(3)": {
+      "purpose": "先作BC中点，在AD小于BD的图形中保留辅助作图痕迹。"
+    },
+    "7b-enhanced-pdf114-q25(3)": {
+      "purpose": "按P在等边三角形外的位置决定各分面积的加减。"
+    },
+    "7b-enhanced-pdf115-q26(2)": {
+      "purpose": "先核实内部交点与延长顺序，再使用新定义规定的角关系。"
+    },
+    "7b-normal-pdf156-q23": {
+      "purpose": "把唯一公共解译成两个可取边界重合，再反求参数。"
+    },
+    "7b-normal-pdf156-q24(2)": {
+      "purpose": "逐次检查程序停止条件，特别验证首轮输出为零的情形。"
+    },
+    "7b-adapted-17-altitude-bisector-difference-ind-1": {
+      "purpose": "以BC的垂线为基准比较高与平分线方向，论证充要条件，举出非等边例子。"
+    },
+    "7b-adapted-17-angle-bisector-fixed-point-triangle-invariants-ind-1": {
+      "purpose": "将四边形沿OP拆成两块面积，用实际数值检验所给规则。"
+    },
+    "7b-adapted-17-angle-bisector-fixed-point-triangle-invariants-ind-2": {
+      "purpose": "将面积写成截长的函数，由不随截长变化反推两垂距相等。"
+    },
+    "7b-adapted-17-angle-bisector-length-extension-ind-1": {
+      "purpose": "延长OM截取ON的等长段，用夹角全等替换PN。"
+    },
+    "7b-adapted-17-angle-change-conservation-ind-1": {
+      "purpose": "利用内角总和不变求第三角变化并区分变化量与新角度。"
+    },
+    "7b-adapted-17-angle-change-conservation-ind-2": {
+      "purpose": "用正负号表示增减，联立二倍关系和变化总和。"
+    },
+    "7b-adapted-17-angle-change-conservation-ind-3": {
+      "purpose": "核对三角变化量的代数和，并构造可行角组。"
+    },
+    "7b-adapted-17-angle-ratio-equation-ind-1": {
+      "purpose": "以最小角为变量表示最大角，结合钝角和正角限制范围。"
+    },
+    "7b-adapted-17-angle-sum-parallel-proof-ind-1": {
+      "purpose": "用过顶点的平行线将两个底角移到同一平角。"
+    },
+    "7b-adapted-17-bisector-reference-triangle-ind-1": {
+      "purpose": "区分角平分射线与从顶点到对边的完整线段。"
+    },
+    "7b-adapted-17-bisector-reference-triangle-ind-2": {
+      "purpose": "固定被平分的角和对边，辨明AD属于哪个三角形。"
+    },
+    "7b-adapted-17-bisector-side-difference-ind-1": {
+      "purpose": "截取AD的等长段造全等，再在小三角形中比较边差。"
+    },
+    "7b-adapted-17-bisector-side-difference-ind-2": {
+      "purpose": "将异侧距离转回同一射线，用严格三角不等式限定差值。"
+    },
+    "7b-adapted-17-bouncing-segment-position-ind-1": {
+      "purpose": "以到达B为分界写出往返两段距A的表达式。"
+    },
+    "7b-adapted-17-bouncing-segment-position-ind-2": {
+      "purpose": "由往返时间反求岸距，再按航行阶段确定位置。"
+    },
+    "7b-adapted-17-boundary-half-perimeter-point-ind-1": {
+      "purpose": "比较半周长与前两边累计长度，确定铁丝中点距B多远。"
+    },
+    "7b-adapted-17-boundary-half-perimeter-point-ind-2": {
+      "purpose": "分别沿两条方向累计边长，由半周长倒推接缝位置。"
+    },
+    "7b-adapted-17-center-square-quadrant-area-ind-1": {
+      "purpose": "用绕中心90°旋转说明四块全等，再由总面积求单块。"
+    },
+    "7b-adapted-17-circle-radius-construction-ind-1": {
+      "purpose": "用两个定半径圆的交点作图，说明线段两侧各有一解。"
+    },
+    "7b-adapted-17-circle-radius-construction-ind-2": {
+      "purpose": "比较两半径和与桩距，区分外切与相离。"
+    },
+    "7b-adapted-17-collinear-point-order-cases-ind-1": {
+      "purpose": "按Q在P左侧或右侧分别求到B的距离。"
+    },
+    "7b-adapted-17-collinear-point-order-cases-ind-2": {
+      "purpose": "分M、N顺序比较两端长度和，检验相等是否迫使重合。"
+    },
+    "7b-adapted-17-collinear-point-order-cases-ind-3": {
+      "purpose": "按两个折痕的先后顺序分别使用线段加法和减法。"
+    },
+    "7b-adapted-17-concave-configuration-angle-chain-ind-1": {
+      "purpose": "延长内射线并连续使用外角定理，把已知角移到目标处。"
+    },
+    "7b-adapted-17-concave-configuration-angle-chain-ind-2": {
+      "purpose": "延长LT到KM，以外角关系追踪凹折角的变化量。"
+    },
+    "7b-adapted-17-concave-quadrilateral-triangulation-ind-1": {
+      "purpose": "沿AC拆分凹四边形，区分反角与缺口角。"
+    },
+    "7b-adapted-17-concave-quadrilateral-triangulation-ind-2": {
+      "purpose": "由缺口求凹内角，再检验剩余两等角的可行性。"
+    },
+    "7b-adapted-17-congruence-definition-ind-1": {
+      "purpose": "构造同周长的不同边长组，检验能成形且不全等。"
+    },
+    "7b-adapted-17-congruence-dissection-area-ind-1": {
+      "purpose": "用等斜边和互余锐角证明中心为正方形，再算面积。"
+    },
+    "7b-adapted-17-congruence-dissection-area-ind-2": {
+      "purpose": "从外方面积扣去中心空隙，反求单片面积及两直角边。"
+    },
+    "7b-adapted-17-congruence-overlap-angle-ind-1": {
+      "purpose": "从全等对应角中扣除公共部分，比较剩余两角。"
+    },
+    "7b-adapted-17-congruence-overlap-angle-ind-2": {
+      "purpose": "用两角各68°与非重叠部分还原公共角。"
+    },
+    "7b-adapted-17-congruence-overlap-segment-ind-1": {
+      "purpose": "在同一数轴定位平移后的端点，分别求交叠长与覆盖长。"
+    },
+    "7b-adapted-17-congruence-parallel-condition-ind-1": {
+      "purpose": "在基线同侧按同向射线建立平行与角相等的对应。"
+    },
+    "7b-adapted-17-congruence-parallel-condition-ind-2": {
+      "purpose": "在基线异侧检验对应射线何时能平行。"
+    },
+    "7b-adapted-17-congruence-union-frame-length-ind-1": {
+      "purpose": "从两个周长中辨出共用杆的重复计数。"
+    },
+    "7b-adapted-17-congruence-union-frame-length-ind-2": {
+      "purpose": "计算链式拼接的总杆长，两条公共边各只扣一次。"
+    },
+    "7b-adapted-17-construction-mirror-branches-ind-1": {
+      "purpose": "区分在水平基线上下两侧复制40°所得的射线。"
+    },
+    "7b-adapted-17-construction-mirror-branches-ind-2": {
+      "purpose": "用带符号的两次转角列全终边方向并说明回到原位的条件。"
+    },
+    "7b-adapted-17-coordinate-metric-audit-ind-1": {
+      "purpose": "联立直线求交点，再检验它是否落在指定线段内。"
+    },
+    "7b-adapted-17-coordinate-metric-audit-ind-2": {
+      "purpose": "用坐标求顶点并分别核实等腰和直角条件。"
+    },
+    "7b-adapted-17-coordinate-metric-audit-ind-3": {
+      "purpose": "用参数定位交点，辨别交在原线段还是延长线上。"
+    },
+    "7b-adapted-17-crossed-bisector-angle-balance-ind-1": {
+      "purpose": "从两侧角和式中消去相等的对顶角，建立角差关系。"
+    },
+    "7b-adapted-17-crossed-bisector-angle-balance-ind-2": {
+      "purpose": "将两个外角中的半角还原为整角，说明直接作差的错误。"
+    },
+    "7b-adapted-17-crossed-triangle-configuration-count-ind-1": {
+      "purpose": "按交叉点两侧独立选边，重算删除连线后的组合数。"
+    },
+    "7b-adapted-17-crossed-triangle-configuration-count-ind-2": {
+      "purpose": "按对顶扇区配对，求破坏所有八字形至少要删的线数。"
+    },
+    "7b-adapted-17-crossed-triangles-angle-balance-ind-1": {
+      "purpose": "利用两侧三角形对顶角相等求未知端角。"
+    },
+    "7b-adapted-17-crossed-triangles-angle-balance-ind-2": {
+      "purpose": "先求一侧两端角总量，再按另一侧的比例分配。"
+    },
+    "7b-adapted-17-crossed-trisector-angle-balance-ind-1": {
+      "purpose": "借公共对顶角说明分角比例如何影响两侧角差。"
+    },
+    "7b-adapted-17-crossed-trisector-angle-balance-ind-2": {
+      "purpose": "把两侧相等角与共同交点角设为未知量，联立外角关系。"
+    },
+    "7b-adapted-17-cut-triangle-angle-cases-ind-1": {
+      "purpose": "用切口处两角互补检验能否同时剪出指定角型。"
+    },
+    "7b-adapted-17-cut-triangle-angle-cases-ind-2": {
+      "purpose": "给出一组具体钝角三角形并检验切分后两部分角度。"
+    },
+    "7b-adapted-17-defined-threefold-angle-cases-ind-1": {
+      "purpose": "分别以顶角和底角作三倍角，列全等腰角组。"
+    },
+    "7b-adapted-17-defined-uneven-triangle-ind-1": {
+      "purpose": "把相邻边差的不等式化为中间边限制，构造周长24的例子。"
+    },
+    "7b-adapted-17-defined-uneven-triangle-ind-2": {
+      "purpose": "先由x大于3确定三杆次序，再比较相邻长度差。"
+    },
+    "7b-adapted-17-double-angle-pair-cases-ind-1": {
+      "purpose": "将105°按一比二分配，保留A、B交换后的角组。"
+    },
+    "7b-adapted-17-double-angle-pair-cases-ind-2": {
+      "purpose": "用C比A少30°消元，再分A、B谁为倍角。"
+    },
+    "7b-adapted-17-double-corner-fold-angle-sum-ind-1": {
+      "purpose": "把两个折痕的底角写成原底角的函数，通过角和消元。"
+    },
+    "7b-adapted-17-double-corner-fold-angle-sum-ind-2": {
+      "purpose": "由折后标角和之差反推原底角差，再与总和联立。"
+    },
+    "7b-adapted-17-drawn-triangle-pair-enumeration-ind-1": {
+      "purpose": "按已画对角线列出闭合三边，核对矩形两半的对应顺序。"
+    },
+    "7b-adapted-17-drawn-triangle-pair-enumeration-ind-2": {
+      "purpose": "辨别有三条实画边的三角形，排除需要补线的组合。"
+    },
+    "7b-adapted-17-drawn-triangle-pair-enumeration-ind-3": {
+      "purpose": "排除对角线上的共线点组，用半对角线识别成对全等。"
+    },
+    "7b-adapted-17-equal-oblique-segment-review-ind-1": {
+      "purpose": "从EF为中垂线取得等长，再用直角三角形对应转移AG。"
+    },
+    "7b-adapted-17-equal-oblique-segment-review-ind-2": {
+      "purpose": "沿中垂线和等斜边关系求BU，并检验删去条件后的唯一性。"
+    },
+    "7b-adapted-17-exterior-angle-inequality-ind-1": {
+      "purpose": "构造相邻内角为钝角的例子，逐一比较外角与三个内角。"
+    },
+    "7b-adapted-17-fixed-side-altitude-angle-branches-ind-1": {
+      "purpose": "按垂足在A的哪一侧区分30°和150°两种顶角。"
+    },
+    "7b-adapted-17-fixed-side-altitude-angle-branches-ind-2": {
+      "purpose": "由垂距不超过斜边判断唯一构形与无解的高度。"
+    },
+    "7b-adapted-17-fixed-side-congruence-circle-branches-ind-1": {
+      "purpose": "依固定边是腰还是底列出可能顶点，避免重复计数。"
+    },
+    "7b-adapted-17-fold-line-to-line-construction-ind-1": {
+      "purpose": "用两次折痕各自垂直的对象解释为何第二折平行原线。"
+    },
+    "7b-adapted-17-fold-line-to-line-construction-ind-2": {
+      "purpose": "指出重复在原线上取点折叠为何只能再次得到垂线。"
+    },
+    "7b-adapted-17-integer-angle-ratio-recognition-ind-1": {
+      "purpose": "用120°外角恢复另外两个内角并按题设逐项核验。"
+    },
+    "7b-adapted-17-integer-angle-ratio-recognition-ind-2": {
+      "purpose": "列出各组三个角的无序角对，逐对检验倍数要求。"
+    },
+    "7b-adapted-17-interior-exterior-bisectors-ind-1": {
+      "purpose": "由内外半角之差反求顶角，再核对三角形类型。"
+    },
+    "7b-adapted-17-kite-adjacent-pair-cases-ind-1": {
+      "purpose": "按筝形相等邻边的两种配对选择对角线证全等。"
+    },
+    "7b-adapted-17-kite-adjacent-pair-cases-ind-2": {
+      "purpose": "分别以两条对角线为对称轴，结合角和核对未知角。"
+    },
+    "7b-adapted-17-median-boundary-perimeter-cases-ind-1": {
+      "purpose": "利用腰上中点抵消两条外周的等长段，推得第三边也等长。"
+    },
+    "7b-adapted-17-median-boundary-perimeter-cases-ind-2": {
+      "purpose": "按底边取值还原两条外周路径，验算三边能否成形。"
+    },
+    "7b-adapted-17-median-concurrency-ind-1": {
+      "purpose": "用三中线共点定位第三边中点并辨认重心位置。"
+    },
+    "7b-adapted-17-median-concurrency-ind-2": {
+      "purpose": "由两中线的交点和第三顶点定直线，判断第三杆能否偏离中点。"
+    },
+    "7b-adapted-17-median-side-bound-range-ind-1": {
+      "purpose": "倍长中线考查边和上限，再加入边差限制重新判断短中线。"
+    },
+    "7b-adapted-17-median-side-bound-range-ind-2": {
+      "purpose": "由重心分中线的比例将两条已知中线转为第三条的严格范围。"
+    },
+    "7b-adapted-17-metric-consistency-audit-ind-1": {
+      "purpose": "以底边中点为原点，联用两端距离求中线长度。"
+    },
+    "7b-adapted-17-metric-consistency-audit-ind-2": {
+      "purpose": "用底边两端对称的坐标检验三边与所记中线是否相容。"
+    },
+    "7b-adapted-17-metric-consistency-audit-ind-3": {
+      "purpose": "将两腰平方相加消去横坐标一次项，检验记录值。"
+    },
+    "7b-adapted-17-motion-metric-audit-ind-1": {
+      "purpose": "列出三种等腰边对的距离平方等式并筛选轨道内时刻。"
+    },
+    "7b-adapted-17-motion-metric-audit-ind-2": {
+      "purpose": "先排除斜边作等腰的可能，再由两直角边求时刻与周长。"
+    },
+    "7b-adapted-17-motion-metric-audit-ind-3": {
+      "purpose": "用关于纵轴对称的距离式说明等腰条件是否贯穿全程。"
+    },
+    "7b-adapted-17-moving-congruence-time-ind-1": {
+      "purpose": "将两段行程按两种直角边对应方式匹配，要求时刻一致。"
+    },
+    "7b-adapted-17-moving-congruence-time-ind-2": {
+      "purpose": "分别匹配可变直角边与6、8，核实共同可行时刻。"
+    },
+    "7b-adapted-17-moving-polyline-congruence-ind-1": {
+      "purpose": "剔除前段投影重合的退化情形，再按转折后的竖直距离求时刻。"
+    },
+    "7b-adapted-17-opposite-bisectors-angle-difference-ind-1": {
+      "purpose": "相减对角线两侧的角和式，检验一端平分时另一端的条件。"
+    },
+    "7b-adapted-17-opposite-bisectors-angle-difference-ind-2": {
+      "purpose": "沿PR消去R处半角，分角差方向求Q的可能值。"
+    },
+    "7b-adapted-17-parallelogram-basic-proof-ind-1": {
+      "purpose": "连接AC，用两组内错角及公共边证明两组对边相等。"
+    },
+    "7b-adapted-17-parallelogram-basic-proof-ind-2": {
+      "purpose": "先证对边相等，再用交点两侧的全等关系求半对角线与全长。"
+    },
+    "7b-adapted-17-parallelogram-basic-proof-ind-3": {
+      "purpose": "由对角线两侧全等反查工匠记录中互相冲突的对边。"
+    },
+    "7b-adapted-17-perpendicular-congruent-pairs-ind-1": {
+      "purpose": "用同向旋转90°同时说明连接线段等长且垂直。"
+    },
+    "7b-adapted-17-quadrilateral-angle-sum-ind-1": {
+      "purpose": "沿对角线拆成两个三角形，用360°扣除三个已知角。"
+    },
+    "7b-adapted-17-quadrilateral-angle-sum-ind-2": {
+      "purpose": "由首尾差求三个间隔的公差，再以平均角90°恢复四角。"
+    },
+    "7b-adapted-17-rectangle-square-basic-facts-ind-1": {
+      "purpose": "从矩形的直角定位与AB垂直的邻边，分清邻边与对边。"
+    },
+    "7b-adapted-17-rectangle-square-basic-facts-ind-2": {
+      "purpose": "比较中心到边中点的垂距与到顶点的斜距。"
+    },
+    "7b-adapted-17-rectangle-square-basic-facts-ind-3": {
+      "purpose": "用非正方形矩形反驳充分性并补相邻边相等条件。"
+    },
+    "7b-adapted-17-repeated-inner-outer-bisectors-ind-1": {
+      "purpose": "逐轮追踪内外平分后顶角减半，将停止范围倒推回原角。"
+    },
+    "7b-adapted-17-repeated-inner-outer-bisectors-ind-2": {
+      "purpose": "从末轮角度逆推原顶角，核验它能否满足初始要求。"
+    },
+    "7b-adapted-17-right-congruence-correspondence-cases-ind-1": {
+      "purpose": "交换两直角边的配对，再检查短边限制对解数的影响。"
+    },
+    "7b-adapted-17-right-isosceles-quadrilateral-area-ind-1": {
+      "purpose": "用四角三角形全等算出中点围成的面积，再检验改动后的构形。"
+    },
+    "7b-adapted-17-right-isosceles-quadrilateral-area-ind-2": {
+      "purpose": "检查直角、锐角和斜边能否确定所剪图形，再回补面积。"
+    },
+    "7b-adapted-17-self-crossing-turning-sum-ind-1": {
+      "purpose": "用截角前后总转向不变求六尖角和，检验是否必须等分转角。"
+    },
+    "7b-adapted-17-self-crossing-turning-sum-ind-2": {
+      "purpose": "用五个转角的总和判断绕行圈数并与凸五边形区分。"
+    },
+    "7b-adapted-17-set-square-angle-composition-ind-1": {
+      "purpose": "分同侧作差与异侧求和，列全两三角板的夹角。"
+    },
+    "7b-adapted-17-shared-base-triangle-pairs-ind-1": {
+      "purpose": "分别按异侧配对和任意两顶点配对计数。"
+    },
+    "7b-adapted-17-shared-base-triangle-pairs-ind-2": {
+      "purpose": "核对每个顶点是否实际连到底边两端，排除缺边的D。"
+    },
+    "7b-adapted-17-side-angle-order-ind-1": {
+      "purpose": "先排出38°、76°和剩余角的大小，再按对边排序。"
+    },
+    "7b-adapted-17-side-angle-order-ind-2": {
+      "purpose": "构造跨三角形的反例，说明大边对大角的适用范围。"
+    },
+    "7b-adapted-17-simultaneous-defined-angle-cases-ind-1": {
+      "purpose": "按角从小到大的顺序枚举倍角组合，取两组都满足的x。"
+    },
+    "7b-adapted-17-simultaneous-defined-angle-cases-ind-2": {
+      "purpose": "将三个样板值代入两组三角形，按要求逐一排除。"
+    },
+    "7b-adapted-17-speed-time-segment-ind-1": {
+      "purpose": "扣除Q迟出的两秒，再由同一时刻的两段路程求相遇时间。"
+    },
+    "7b-adapted-17-ssa-nonacute-uniqueness-ind-1": {
+      "purpose": "用垂足在120°射线反向的事实判断交点唯一性。"
+    },
+    "7b-adapted-17-ssa-nonacute-uniqueness-ind-2": {
+      "purpose": "比较斜边s与直角边6，区分不存在、退化与指定侧唯一。"
+    },
+    "7b-adapted-17-ssa-two-intersections-ind-1": {
+      "purpose": "借垂足左右的水平距离求两交点并核实在正半轴。"
+    },
+    "7b-adapted-17-ssa-two-intersections-ind-2": {
+      "purpose": "比较半径与垂距、AB长，逐段判断射线上的有效交点数。"
+    },
+    "7b-adapted-17-straightedge-compass-tools-ind-1": {
+      "purpose": "区分圆规可转移的长度与无单位时无法直接量取的数值。"
+    },
+    "7b-adapted-17-three-corner-fold-angle-sum-ind-1": {
+      "purpose": "从等腰折片的底角还原各原角，再核验角和。"
+    },
+    "7b-adapted-17-three-corner-fold-angle-sum-ind-2": {
+      "purpose": "将钝底角产生的有向负值改为相机记录的小夹角后重算总和。"
+    },
+    "7b-adapted-17-translation-area-subtraction-ind-1": {
+      "purpose": "由平移起止位置确定扫过区的外边界，区分并集与重复面积。"
+    },
+    "7b-adapted-17-translation-area-subtraction-ind-2": {
+      "purpose": "用45°斜边写出重叠高度随位移的变化，核对唯一解。"
+    },
+    "7b-adapted-17-triangle-bound-absolute-value-ind-1": {
+      "purpose": "用第三边严格范围拆开两处绝对值，解释端点退化。"
+    },
+    "7b-adapted-17-triangle-count-common-altitude-ind-1": {
+      "purpose": "固定顶点S列全底边组合，再按垂足是否在底边内部筛选。"
+    },
+    "7b-adapted-17-triangle-count-common-altitude-ind-2": {
+      "purpose": "比较全部底边数与端点分居H两侧的底边数。"
+    },
+    "7b-adapted-17-triangle-rigidity-sss-ind-1": {
+      "purpose": "用三边定形解释三杆框稳定，指出四杆框可变的原因。"
+    },
+    "7b-adapted-17-triangle-side-inequality-ind-1": {
+      "purpose": "由平均数与严格边和分别给出最长边可取下界和不可取上界。"
+    },
+    "7b-adapted-17-triangle-side-inequality-ind-2": {
+      "purpose": "逐组并列比较短杆和与最长杆，剔除只能拉直的组合。"
+    },
+    "7b-adapted-17-two-base-height-area-ind-1": {
+      "purpose": "用同一面积在AB和AC两种底高配对之间换算。"
+    },
+    "7b-adapted-17-two-base-height-area-ind-2": {
+      "purpose": "由等面积说明底边比与高的比相反，再恢复各自长度。"
+    },
+    "7b-adapted-17-two-congruences-segment-sum-ind-1": {
+      "purpose": "分两次用夹角全等转移长度，只把共线且首尾相接的对应段相加。"
+    },
+    "7b-adapted-17-two-exterior-bisectors-ind-1": {
+      "purpose": "把两个外半角表示为原底角的函数，再反推顶角并验证。"
+    },
+    "7b-adapted-17-vertex-triple-enumeration-ind-1": {
+      "purpose": "从所有三点组中扣除四个共线点内部产生的退化组。"
+    },
+    "7b-adapted-17-vertex-triple-enumeration-ind-2": {
+      "purpose": "将交点O计入两条线的点数，各自扣除共线三点组合。"
+    }
+  }
+}

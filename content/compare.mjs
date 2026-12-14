@@ -61,7 +61,7 @@ for(const [term,book] of Object.entries(content.terms)){
   const stock={};
   for(const [purpose,checkStage] of [['check','immediate'],['check','delayed'],['review','any']]){
     const request={year:'2026',purpose,checkStage,maxLevel:4,includeAdapted:true,repeatPolicy:'new-only',
-      quotaRows:[{term,chapterIds:book.chapters.map(c=>c.id),version:term==='6a'?'enhanced':'mixed',count:1}]};
+      quotaRows:[{term,methodIds:book.methods.filter(m=>m.enabled!==false).map(m=>m.id),chapterIds:book.chapters.map(c=>c.id),version:term==='6a'?'enhanced':'mixed',count:1}]};
     const inventory=terms=>{
       const {rows:[r]}=quotaPreview(terms,request,profile);
       assert.equal(r.teachingGaps.length+r.prerequisiteGaps.length,0);

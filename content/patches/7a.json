@@ -750,7 +750,7 @@
       "difficultyReason": "编写判断（未实测）：奇数边与偶数边正多边形的轴经过不同位置，偶数边还需画齐两类轴。"
     },
     "7a-normal-pdf125-q12-sfig1": {
-      "difficultyReason": "编写判断（未实测）：候选轴为斜向时行列要互换并反向，且新增两格必须都是空格。"
+      "difficultyReason": "编写判断（未实测）：以右上至左下的网格对角线为轴时行列要互换并反向，且新增两格必须都是空格。"
     },
     "7a-normal-pdf125-q12-sfig2": {
       "difficultyReason": "编写判断（未实测）：补三格产生奇数个涂色格，除成对补足外还须安排落在斜轴上的自对称格。"
@@ -915,7 +915,7 @@
       "difficultyReason": "编写判断（未实测）：图1的A与D重合，不能直接作它们连线的中垂线，应另选分离的像点。"
     },
     "7a-normal-pdf134-q12-sfig2": {
-      "difficultyReason": "编写判断（未实测）：图2的B与E为固定点，需借C与F定轴再核查该轴是否经过固定点。"
+      "difficultyReason": "编写判断（未实测）：图2的B与E重合于同一固定点，需借C与F定轴再核查该轴是否经过固定点。"
     },
     "7a-normal-pdf135-q13-s1": {
       "difficultyReason": "编写判断（未实测）：同心圆与三辐图的反射性质相近，半周转动却不同，须分别检验两类对称。"
@@ -954,7 +954,7 @@
       "difficultyReason": "编写判断（未实测）：两个相邻正方形共用一边，半周旋转时共边端点要互换而非各自固定。"
     },
     "7a-normal-pdf137-q9": {
-      "difficultyReason": "编写判断（未实测）：外段BE和重合段FC分别是底边与位移的和与差，需联立求位移。"
+      "difficultyReason": "编写判断（未实测）：全段BE和重合段FC分别是底边与位移的和与差，需联立求位移。"
     },
     "7a-normal-pdf137-q10": {
       "difficultyReason": "编写判断（未实测）：先在像图借垂线与55°转角求锐角，再按对应关系换回原角。"
@@ -1404,7 +1404,7 @@
       "difficultyReason": "编写判断（未实测）：等长与垂直无法区分两个相反的四分之一转，还需核对像所在象限。"
     },
     "ADP-7a-full-14-coordinate-area-orientation-proof-teach": {
-      "difficultyReason": "编写判断（未实测）：交换两顶点会使有向面积变号，普通面积却须取绝对值再减半。"
+      "difficultyReason": "编写判断（未实测）：交换两顶点会使行列式变号，普通面积须取行列式绝对值的一半。"
     },
     "ADP-7a-full-14-coordinate-area-orientation-proof-practice": {
       "difficultyReason": "编写判断（未实测）：普通面积给出两个相反参数，需借顺时针的符号条件筛去一支。"

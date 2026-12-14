@@ -1,0 +1,7798 @@
+{
+  "methods": {
+    "normal-polygon-interior-sum": {
+      "guide": {
+        "pitfalls": [
+          "由内角和除以180°得到的是三角形个数，边数还要加2。"
+        ]
+      }
+    },
+    "normal-polygon-exterior-sum": {
+      "guide": {
+        "pitfalls": [
+          "最大内角与最小外角配对，不能同向排序。"
+        ]
+      }
+    },
+    "normal-polygon-diagonal-count": {
+      "guide": {
+        "pitfalls": [
+          "一个顶点排除自身和两邻点，全图计数还需去重。"
+        ]
+      }
+    },
+    "normal-coordinate-sign-distance": {
+      "guide": {
+        "pitfalls": [
+          "到横轴看纵坐标的绝对值，距离不带象限符号。"
+        ]
+      }
+    },
+    "normal-coordinate-parameter-range": {
+      "guide": {
+        "pitfalls": [
+          "象限不含坐标轴，两条不等式须同时成立。"
+        ]
+      }
+    },
+    "normal-coordinate-equal-axis-distance": {
+      "guide": {
+        "pitfalls": [
+          "两坐标绝对值相等还包括互为相反数。"
+        ]
+      }
+    },
+    "normal-coordinate-axis-parallel": {
+      "guide": {
+        "pitfalls": [
+          "平行于横轴要求纵坐标相同，还需排除两点重合。"
+        ]
+      }
+    },
+    "normal-coordinate-distance-formula": {
+      "guide": {
+        "pitfalls": [
+          "坐标差先加括号再平方，折线路程要分段求长。"
+        ]
+      }
+    },
+    "normal-coordinate-distance-extremum": {
+      "guide": {
+        "pitfalls": [
+          "配方所得零平方项可能在给定线段之外。"
+        ]
+      }
+    },
+    "normal-coordinate-isosceles-classification": {
+      "guide": {
+        "pitfalls": [
+          "指定腰时不能把它当底，重合点也不能构成三角形。"
+        ]
+      }
+    },
+    "normal-function-variables": {
+      "guide": {
+        "pitfalls": [
+          "取一次观测值不会让整个模型的变量变成常量。"
+        ]
+      }
+    },
+    "normal-function-substitution": {
+      "guide": {
+        "pitfalls": [
+          "给出函数值时应解输入方程，不能把输出直接代入。"
+        ]
+      }
+    },
+    "normal-function-model-linear": {
+      "guide": {
+        "pitfalls": [
+          "常数项可能来自总量扣减，先数清重复的量。"
+        ]
+      }
+    },
+    "normal-rational-integer-values": {
+      "guide": {
+        "pitfalls": [
+          "分母须非零，整除后还要验正性及奇偶要求。"
+        ]
+      }
+    },
+    "normal-direct-proportion-definition": {
+      "guide": {
+        "pitfalls": [
+          "零截距还不够，系数必须恒定且非零。"
+        ]
+      }
+    },
+    "normal-direct-proportion-coefficient": {
+      "guide": {
+        "pitfalls": [
+          "由变化量求系数要用纵向变化除以横向变化，保留符号。"
+        ]
+      }
+    },
+    "normal-direct-proportion-parameter": {
+      "guide": {
+        "pitfalls": [
+          "指数合格仍可能因系数为零而失去一次项。"
+        ]
+      }
+    },
+    "normal-direct-proportion-monotonicity": {
+      "guide": {
+        "pitfalls": [
+          "比例系数前的负号会改变参数的符号判断。"
+        ]
+      }
+    },
+    "normal-linear-function-definition": {
+      "guide": {
+        "pitfalls": [
+          "合并同类项后一次项可能抵消，须看化简结果。"
+        ]
+      }
+    },
+    "normal-linear-function-parameter": {
+      "guide": {
+        "pitfalls": [
+          "指数为1的候选还需代回首项系数。"
+        ]
+      }
+    },
+    "normal-linear-function-range": {
+      "guide": {
+        "pitfalls": [
+          "除以负斜率时不等号反向，开闭端点也要随之对应。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-definition": {
+      "guide": {
+        "pitfalls": [
+          "分母含自变量不代表乘积恒定，须检验xy。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-parameter": {
+      "guide": {
+        "pitfalls": [
+          "幂次为−1时若系数为零，仍不能判为反比例。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-coefficient": {
+      "guide": {
+        "pitfalls": [
+          "先认准与因变量相乘的整体，平方量还原时勿漏负根。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-composition": {
+      "guide": {
+        "pitfalls": [
+          "比例常数各自独立，代换时保留整段分母。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-monotonicity": {
+      "guide": {
+        "pitfalls": [
+          "跨过零点不能沿用同一支上的单调关系。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-range": {
+      "guide": {
+        "pitfalls": [
+          "区间跨零要断开，开端点的界值未必能取到。"
+        ]
+      }
+    },
+    "normal-parallelogram-properties": {
+      "guide": {
+        "pitfalls": [
+          "对角相等与邻角互补不能混用，底和高也须配对。"
+        ]
+      }
+    },
+    "normal-parallelogram-angle-bisector": {
+      "guide": {
+        "pitfalls": [
+          "角平分只给半角相等，需借平行线将等角落在同一三角形内。"
+        ]
+      }
+    },
+    "normal-parallelogram-area": {
+      "guide": {
+        "pitfalls": [
+          "斜边长不能直接作高，须选与底垂直的距离。"
+        ]
+      }
+    },
+    "normal-parallelogram-criteria": {
+      "guide": {
+        "pitfalls": [
+          "一组平行和另一组等长可能构成等腰梯形。"
+        ]
+      }
+    },
+    "normal-rectangle-criteria": {
+      "guide": {
+        "pitfalls": [
+          "仅对角线相等不能判矩形，须先补足平分条件或另证平行四边形。"
+        ]
+      }
+    },
+    "normal-rectangle-bisector-metric": {
+      "guide": {
+        "pitfalls": [
+          "角平分给等角，垂直平分给等距，依据不可对调。"
+        ]
+      }
+    },
+    "normal-rectangle-overlap": {
+      "guide": {
+        "pitfalls": [
+          "位移超过边长时交叠宽为零，不能用两段负长度相乘。"
+        ]
+      }
+    },
+    "normal-rhombus-area": {
+      "guide": {
+        "pitfalls": [
+          "面积公式中的两条对角线取全长，勾股所用的是半长。"
+        ]
+      }
+    },
+    "normal-rhombus-diagonal-metric": {
+      "guide": {
+        "pitfalls": [
+          "菱形的两条对角线通常不等，不能互换半长。"
+        ]
+      }
+    },
+    "normal-triangle-midsegment": {
+      "guide": {
+        "pitfalls": [
+          "使用半长关系前要指出两个中点属于同一个三角形的哪两边。"
+        ]
+      }
+    },
+    "normal-function-piecewise-program": {
+      "guide": {
+        "pitfalls": [
+          "分支比较用输入值，端点只交给含等号的一支。"
+        ]
+      }
+    },
+    "normal-linear-from-two-points": {
+      "guide": {
+        "pitfalls": [
+          "斜率是两种增量之比，截距不能直接取第一行输出。"
+        ]
+      }
+    },
+    "normal-function-moving-area": {
+      "guide": {
+        "pitfalls": [
+          "动点经过相遇时刻后，带符号的坐标差不能直接作底长。"
+        ]
+      }
+    },
+    "normal-equilateral-height": {
+      "guide": {
+        "pitfalls": [
+          "等边高平分底边，勾股时斜边仍取完整边长。"
+        ]
+      }
+    },
+    "normal-isosceles-height-area": {
+      "guide": {
+        "pitfalls": [
+          "只有顶角所对底边被顶角的高平分，不能平分任一腰。"
+        ]
+      }
+    },
+    "normal-linear-chain-overlap": {
+      "guide": {
+        "pitfalls": [
+          "线性连接n件通常只有n−1个接头，第一件不扣重叠。"
+        ]
+      }
+    },
+    "normal-proportion-shifted-variable": {
+      "guide": {
+        "pitfalls": [
+          "比例系数乘整个括号，不能把平移量漏在乘法之外。"
+        ]
+      }
+    },
+    "normal-linear-composed-relations": {
+      "guide": {
+        "pitfalls": [
+          "两个分量的比例系数未必相同，先分设再按总量合并。"
+        ]
+      }
+    },
+    "normal-function-model-area": {
+      "guide": {
+        "pitfalls": [
+          "固定底时面积与垂直高度成正比，斜长不能替代高度。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-model": {
+      "guide": {
+        "pitfalls": [
+          "固定乘积需要正的实际量，不能允许零宽或零耗时。"
+        ]
+      }
+    },
+    "normal-inverse-equilateral-geometry": {
+      "guide": {
+        "pitfalls": [
+          "顶点横坐标须扣除水平底边左端横坐标才是半底。"
+        ]
+      }
+    },
+    "normal-inverse-rhombus-model": {
+      "guide": {
+        "pitfalls": [
+          "菱形两对角线的积为面积的两倍，不能漏掉系数2。"
+        ]
+      }
+    },
+    "normal-coordinate-grid-reading": {
+      "guide": {
+        "pitfalls": [
+          "一格未必是一个单位，须先定原点和坐标轴方向。"
+        ]
+      }
+    },
+    "normal-coordinate-defined-relation": {
+      "guide": {
+        "pitfalls": [
+          "消元得到的关系还要附上象限或参数范围。"
+        ]
+      }
+    },
+    "normal-coordinate-defined-operation": {
+      "guide": {
+        "pitfalls": [
+          "新定义按指定次序运算，反求时先验输出是否可达。"
+        ]
+      }
+    },
+    "normal-coordinate-parallelogram": {
+      "guide": {
+        "pitfalls": [
+          "沿四边形同一绕行方向的两对边位移相反，不能直接相加。"
+        ]
+      }
+    },
+    "normal-coordinate-triangle-area": {
+      "guide": {
+        "pitfalls": [
+          "轴平行底的高取另一坐标的绝对差，别漏底两侧的位置。"
+        ]
+      }
+    },
+    "normal-direct-proportion-graph": {
+      "guide": {
+        "pitfalls": [
+          "过原点还要选另一不同点，比较斜率须统一横向单位。"
+        ]
+      }
+    },
+    "normal-vertical-line-distance": {
+      "guide": {
+        "pitfalls": [
+          "同横坐标只说明竖直对齐，纵坐标次序可能交换。"
+        ]
+      }
+    },
+    "normal-function-distance-time": {
+      "guide": {
+        "pitfalls": [
+          "路程图的纵坐标差除以时间差才给平均变化率，下降段速率取正。"
+        ]
+      }
+    },
+    "normal-coordinate-square-proportion": {
+      "guide": {
+        "pitfalls": [
+          "边长取坐标差，只有以坐标轴为基准边时才可读取单个坐标的绝对值。"
+        ]
+      }
+    },
+    "normal-quadratic-root-proportion": {
+      "guide": {
+        "pitfalls": [
+          "代根所得参数可能使原方程降次，须复核原题次数要求。"
+        ]
+      }
+    },
+    "normal-function-segment-intersection": {
+      "guide": {
+        "pitfalls": [
+          "直线相交不保证线段相交，须把交点放回端点范围。"
+        ]
+      }
+    },
+    "normal-coordinate-reflection-shortest": {
+      "guide": {
+        "pitfalls": [
+          "镜像后最短线段必须穿过允许的折点范围。"
+        ]
+      }
+    },
+    "normal-linear-graph-sign": {
+      "guide": {
+        "pitfalls": [
+          "纵截距决定穿过纵轴的位置，不能用它判增减。"
+        ]
+      }
+    },
+    "normal-linear-graph-intercepts": {
+      "guide": {
+        "pitfalls": [
+          "求横截距令纵坐标为零，勿把横坐标置零。"
+        ]
+      }
+    },
+    "normal-linear-intercept-area": {
+      "guide": {
+        "pitfalls": [
+          "负截距的绝对值才是边长，面积反推时须分位置。"
+        ]
+      }
+    },
+    "normal-linear-coordinate-composite": {
+      "guide": {
+        "pitfalls": [
+          "一点满足表达式不能证明所有距离或面积断言。"
+        ]
+      }
+    },
+    "normal-coordinate-fold-equal-distance": {
+      "guide": {
+        "pitfalls": [
+          "只有折痕上的点对原像等距，解出后仍要检查点位。"
+        ]
+      }
+    },
+    "normal-linear-graph-drawing": {
+      "guide": {
+        "pitfalls": [
+          "两点须不同，画整条直线不要停在两点之间。"
+        ]
+      }
+    },
+    "normal-linear-coordinate-area-points": {
+      "guide": {
+        "pitfalls": [
+          "由面积反求的高没有方向，需按底边两侧找点。"
+        ]
+      }
+    },
+    "normal-linear-absolute-area": {
+      "guide": {
+        "pitfalls": [
+          "底所在直线不一定是横轴，高应减去底的纵坐标再取绝对值。"
+        ]
+      }
+    },
+    "normal-coordinate-parallelogram-all-orders": {
+      "guide": {
+        "pitfalls": [
+          "顺序未定时第四点有三种对角配对，别固定一种。"
+        ]
+      }
+    },
+    "normal-coordinate-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "中点取两端同名坐标平均，不取差的一半。"
+        ]
+      }
+    },
+    "normal-coordinate-stair-separation": {
+      "guide": {
+        "pitfalls": [
+          "用横坐标除不等式前必须判正负，纵轴上不能作此除法。"
+        ]
+      }
+    },
+    "normal-shifted-proportion": {
+      "guide": {
+        "pitfalls": [
+          "成比例的对象含平移量时，原变量未必成正比。"
+        ]
+      }
+    },
+    "normal-coordinate-equal-angle-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "同高不足以推出全等，须再核角与对应边。"
+        ]
+      }
+    },
+    "normal-triangle-area-ratio-cut": {
+      "guide": {
+        "pitfalls": [
+          "同高时才能直接用底边比，换交边后须重选三角形。"
+        ]
+      }
+    },
+    "normal-linear-data-outlier": {
+      "guide": {
+        "pitfalls": [
+          "任取两点可能包含错点，需用其他数据复核。"
+        ]
+      }
+    },
+    "normal-rounded-increment-fee": {
+      "guide": {
+        "pitfalls": [
+          "不足一档向上计费，反推预算可买档数却向下取整。"
+        ]
+      }
+    },
+    "normal-function-unit-conversion": {
+      "guide": {
+        "pitfalls": [
+          "公式的自变量单位必须与给定数值对应。"
+        ]
+      }
+    },
+    "normal-ladder-midpoint-height": {
+      "guide": {
+        "pitfalls": [
+          "中点高度是两端离同一基准的高度平均，勿取高度差。"
+        ]
+      }
+    },
+    "normal-function-composition-substitution": {
+      "guide": {
+        "pitfalls": [
+          "代入中间式必须连括号一起代，尤其注意负号。"
+        ]
+      }
+    },
+    "normal-quadratic-profit-constraint": {
+      "guide": {
+        "pitfalls": [
+          "总利润等于单位利润乘销量，二次根还要按经营条件筛。"
+        ]
+      }
+    },
+    "normal-linear-applied-domain": {
+      "guide": {
+        "pitfalls": [
+          "图的截距必须按实际起点解释，不能任意外推。"
+        ]
+      }
+    },
+    "normal-linear-base-plus-increment": {
+      "guide": {
+        "pitfalls": [
+          "基础费已含首段，续费只乘超出量。"
+        ]
+      }
+    },
+    "normal-piecewise-travel-time": {
+      "guide": {
+        "pitfalls": [
+          "停留段时间计入总历时，路程不增加。"
+        ]
+      }
+    },
+    "normal-piecewise-travel-encounter": {
+      "guide": {
+        "pitfalls": [
+          "两者开始时刻不同，不能直接给同一运动时长。"
+        ]
+      }
+    },
+    "normal-piecewise-travel-distance": {
+      "guide": {
+        "pitfalls": [
+          "一方到站后位置固定，不能延长原速度公式。"
+        ]
+      }
+    },
+    "normal-coordinate-light-reflection": {
+      "guide": {
+        "pitfalls": [
+          "反射后要连像点与另一端点，真实光路仍经过镜面。"
+        ]
+      }
+    },
+    "normal-piecewise-revenue-profit": {
+      "guide": {
+        "pitfalls": [
+          "降价只影响后段收入，整批成本不能按已售件数扣。"
+        ]
+      }
+    },
+    "normal-linear-plan-cost-difference": {
+      "guide": {
+        "pitfalls": [
+          "同费点只给一条等式，比较优劣还需判差的符号。"
+        ]
+      }
+    },
+    "normal-linear-system-unit-price": {
+      "guide": {
+        "pitfalls": [
+          "同种商品两次采购共用一个单价，勿错配件数。"
+        ]
+      }
+    },
+    "normal-integer-purchase-plans": {
+      "guide": {
+        "pitfalls": [
+          "预算上限未必全部花完，件数须满足整数限制。"
+        ]
+      }
+    },
+    "normal-linear-integer-profit": {
+      "guide": {
+        "pitfalls": [
+          "利润方向由消元后的斜率决定，端点须为合法整数。"
+        ]
+      }
+    },
+    "normal-linear-plan-feasibility": {
+      "guide": {
+        "pitfalls": [
+          "严格高于目标不能取相等点，须先查销量上限。"
+        ]
+      }
+    },
+    "normal-fraction-unit-price": {
+      "guide": {
+        "pitfalls": [
+          "固定金额除以单价才是件数，单价还须为正。"
+        ]
+      }
+    },
+    "normal-coordinate-angle-bisector": {
+      "guide": {
+        "pitfalls": [
+          "必须借平行线转出第二个等角，平分本身不保证等腰。"
+        ]
+      }
+    },
+    "normal-linear-square-intersection": {
+      "guide": {
+        "pitfalls": [
+          "边长取坐标绝对值，原点不能构成正方形。"
+        ]
+      }
+    },
+    "normal-fraction-equation-integer-parameter": {
+      "guide": {
+        "pitfalls": [
+          "去分母后得到的整数根仍可能是原式禁值。"
+        ]
+      }
+    },
+    "normal-coordinate-line-angle45": {
+      "guide": {
+        "pitfalls": [
+          "旋转的是相对顶点的方向，不能直接旋转绝对坐标。"
+        ]
+      }
+    },
+    "normal-linear-parallel-slope": {
+      "guide": {
+        "pitfalls": [
+          "同斜率时还须比较截距，重合不算两条平行线。"
+        ]
+      }
+    },
+    "normal-coordinate-collinearity-slope": {
+      "guide": {
+        "pitfalls": [
+          "竖直线斜率不存在，不能用分母为零的比值判共线。"
+        ]
+      }
+    },
+    "normal-linear-monotonicity": {
+      "guide": {
+        "pitfalls": [
+          "同一条线上纵坐标差与截距无关，负斜率时次序反转。"
+        ]
+      }
+    },
+    "normal-linear-parameter-monotonicity": {
+      "guide": {
+        "pitfalls": [
+          "截距方程给出的两根都要再验斜率条件。"
+        ]
+      }
+    },
+    "normal-linear-quadrant-parameter": {
+      "guide": {
+        "pitfalls": [
+          "不经过某象限要覆盖整个半轴，不能只试一个点。"
+        ]
+      }
+    },
+    "normal-coordinate-right-isosceles": {
+      "guide": {
+        "pitfalls": [
+          "旋转方向有两种，若直角顶点未定还须换中心。"
+        ]
+      }
+    },
+    "normal-symmetric-ratio-parameter": {
+      "guide": {
+        "pitfalls": [
+          "约去总和或公共因子前须分零值，否则丢掉整支解。"
+        ]
+      }
+    },
+    "normal-coordinate-fold-target-line": {
+      "guide": {
+        "pitfalls": [
+          "像点在线上还要满足折叠保距，交点可能有两个。"
+        ]
+      }
+    },
+    "normal-linear-system-intersection": {
+      "guide": {
+        "pitfalls": [
+          "联立得到的两个数须按横纵顺序回代两式。"
+        ]
+      }
+    },
+    "normal-linear-interval-extremum": {
+      "guide": {
+        "pitfalls": [
+          "比较差值前固定相减顺序，开端点未必取到极值。"
+        ]
+      }
+    },
+    "normal-coordinate-square-vertices": {
+      "guide": {
+        "pitfalls": [
+          "旋转边向量后要加回起点，并核另两点所在侧。"
+        ]
+      }
+    },
+    "normal-square-diagonal-rotation": {
+      "guide": {
+        "pitfalls": [
+          "等长仅给等腰关系，判平行仍要落实等角或等距位置。"
+        ]
+      }
+    },
+    "normal-linear-graph-equation": {
+      "guide": {
+        "pitfalls": [
+          "方程的解是交点横坐标，不能把纵坐标当答案。"
+        ]
+      }
+    },
+    "normal-linear-graph-inequality": {
+      "guide": {
+        "pitfalls": [
+          "严格不等式排除等值点，带等号时才包含。"
+        ]
+      }
+    },
+    "normal-linear-graph-comparison": {
+      "guide": {
+        "pitfalls": [
+          "交点两侧高低相反，必须在同一横坐标处比较。"
+        ]
+      }
+    },
+    "normal-linear-graph-double-inequality": {
+      "guide": {
+        "pitfalls": [
+          "连续不等式的条件须同时成立，不能取并集。"
+        ]
+      }
+    },
+    "normal-inequality-solution-parameter": {
+      "guide": {
+        "pitfalls": [
+          "同一个端点是否包含会影响参数能否取等。"
+        ]
+      }
+    },
+    "normal-linear-parameter-inequality": {
+      "guide": {
+        "pitfalls": [
+          "代入负表达式时须加括号，比较绝对值要确保平方等价。"
+        ]
+      }
+    },
+    "normal-linear-threshold-universal": {
+      "guide": {
+        "pitfalls": [
+          "对所有输入成立要求区间包含，仅有交点不够。"
+        ]
+      }
+    },
+    "normal-inverse-physical-threshold": {
+      "guide": {
+        "pitfalls": [
+          "乘过分母前先说明实际变量为正。"
+        ]
+      }
+    },
+    "normal-shifted-inverse-profit-model": {
+      "guide": {
+        "pitfalls": [
+          "单件利润是售价减进价，不能把销售额视为利润。"
+        ]
+      }
+    },
+    "normal-piecewise-linear-inverse-threshold": {
+      "guide": {
+        "pitfalls": [
+          "各段求出的阈值要与本段区间取交再合并。"
+        ]
+      }
+    },
+    "normal-rational-iteration-cycle": {
+      "guide": {
+        "pitfalls": [
+          "只见某项重复还需确认递推可继续且不触禁值。"
+        ]
+      }
+    },
+    "normal-inverse-vertical-trapezoid-sequence": {
+      "guide": {
+        "pitfalls": [
+          "竖线间距才是梯形高，两底取同横坐标的纵差。"
+        ]
+      }
+    },
+    "normal-inverse-garden-ratio": {
+      "guide": {
+        "pitfalls": [
+          "边长比给出正比例，乘积方程的负根不合题意。"
+        ]
+      }
+    },
+    "normal-cyclic-heating-cost": {
+      "guide": {
+        "pitfalls": [
+          "首次升温可能不在循环内，余时只计实际通电部分。"
+        ]
+      }
+    },
+    "normal-inverse-sales-profit-target": {
+      "guide": {
+        "pitfalls": [
+          "销量反比售价只保证销售额恒定，成本还随销量改变。"
+        ]
+      }
+    },
+    "normal-inverse-fixed-area-height": {
+      "guide": {
+        "pitfalls": [
+          "固定面积三角形换底时对应的高也要换。"
+        ]
+      }
+    },
+    "normal-inverse-square-quarter-turn": {
+      "guide": {
+        "pitfalls": [
+          "对顶点同时变号保持乘积，邻顶点转90°才使积反号。"
+        ]
+      }
+    },
+    "normal-inverse-rhombus-coordinate-area": {
+      "guide": {
+        "pitfalls": [
+          "菱形边长不能当对应高，须另找垂距或用对角线。"
+        ]
+      }
+    },
+    "normal-inverse-isosceles-right-chain": {
+      "guide": {
+        "pitfalls": [
+          "相邻端点的平均数与半差分别给顶点横坐标和高度。"
+        ]
+      }
+    },
+    "normal-inverse-rectangle-bound-domain": {
+      "guide": {
+        "pitfalls": [
+          "正数取倒数时不等号反向，两边限制须同时保留。"
+        ]
+      }
+    },
+    "normal-inverse-wall-cost": {
+      "guide": {
+        "pitfalls": [
+          "不同墙面的单价与面积要分别匹配，先分清哪些边需要新砌。"
+        ]
+      }
+    },
+    "normal-line-inverse-sign-consistency": {
+      "guide": {
+        "pitfalls": [
+          "同一参数在直线和双曲线中可能带不同符号。"
+        ]
+      }
+    },
+    "normal-two-inverse-vertical-area": {
+      "guide": {
+        "pitfalls": [
+          "竖边长与横距都取正，第二象限不能直接用负横坐标作高。"
+        ]
+      }
+    },
+    "normal-inverse-special-triangle-intersections": {
+      "guide": {
+        "pitfalls": [
+          "特殊角确定分量比例后还要检查坐标所在象限。"
+        ]
+      }
+    },
+    "normal-inverse-coordinate-parallelogram": {
+      "guide": {
+        "pitfalls": [
+          "补点后还要核实曲线交点在线段内而非延长线上。"
+        ]
+      }
+    },
+    "normal-two-inverse-rectangle-area": {
+      "guide": {
+        "pitfalls": [
+          "面积中用两横坐标的距离，异号时不能直接相减绝对值。"
+        ]
+      }
+    },
+    "normal-inverse-four-rectangle-products": {
+      "guide": {
+        "pitfalls": [
+          "轴分矩形是相对两块的面积积相等，不是面积和相等。"
+        ]
+      }
+    },
+    "normal-inverse-parallelogram-all-orders": {
+      "guide": {
+        "pitfalls": [
+          "中点相同仍可能重合或四点共线，须逐组检查。"
+        ]
+      }
+    },
+    "normal-line-inverse-vertical-gap": {
+      "guide": {
+        "pitfalls": [
+          "竖直移动保持横坐标，向下的有向增量为负。"
+        ]
+      }
+    },
+    "normal-line-inverse-inequality": {
+      "guide": {
+        "pitfalls": [
+          "跨过零点时分母变号，不能只按两交点划区。"
+        ]
+      }
+    },
+    "normal-absolute-denominator-domain": {
+      "guide": {
+        "pitfalls": [
+          "绝对值不取负值，分母零点可能有零、一或两个。"
+        ]
+      }
+    },
+    "normal-absolute-inverse-drawing": {
+      "guide": {
+        "pitfalls": [
+          "对称轴是纵轴，复制右半图时保留纵坐标及对称禁值。"
+        ]
+      }
+    },
+    "normal-absolute-inverse-equal-height": {
+      "guide": {
+        "pitfalls": [
+          "绝对值相等包括同一点，题设两点不同才取对称支。"
+        ]
+      }
+    },
+    "normal-absolute-inverse-inequality": {
+      "guide": {
+        "pitfalls": [
+          "换元后须保留非负域，乘分母前按符号拆段。"
+        ]
+      }
+    },
+    "normal-fold-line-inverse-coefficient": {
+      "guide": {
+        "pitfalls": [
+          "保长不等于保坐标，须由像射线的象限定分量符号。"
+        ]
+      }
+    },
+    "normal-inverse-parameter-quadratic": {
+      "guide": {
+        "pitfalls": [
+          "二次根须满足原图增减要求并避开横坐标零点。"
+        ]
+      }
+    },
+    "normal-inverse-product-from-squares": {
+      "guide": {
+        "pitfalls": [
+          "和的平方比平方和多两倍乘积，求积时记得除2。"
+        ]
+      }
+    },
+    "normal-line-inverse-joint-model": {
+      "guide": {
+        "pitfalls": [
+          "同一点必须满足两种函数，不能把两式的系数当成同一个数。"
+        ]
+      }
+    },
+    "normal-inverse-point-from-area": {
+      "guide": {
+        "pitfalls": [
+          "面积给的是轴距，须按图恢复有向坐标。"
+        ]
+      }
+    },
+    "normal-inverse-horizontal-translation": {
+      "guide": {
+        "pitfalls": [
+          "水平平移时纵坐标不变，同一图形各点横向增量必须一致。"
+        ]
+      }
+    },
+    "normal-equal-angle-axis-two-positions": {
+      "guide": {
+        "pitfalls": [
+          "与基准成等角常有两支，射线反向延长所得交点不算。"
+        ]
+      }
+    },
+    "normal-inverse-coefficient-from-box": {
+      "guide": {
+        "pitfalls": [
+          "边界能否接触决定是否含等号，负坐标乘不等式会反向。"
+        ]
+      }
+    },
+    "normal-inverse-parallelogram-area": {
+      "guide": {
+        "pitfalls": [
+          "用竖边作底时高是水平距离，动点越过竖边后须改符号。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-drawing": {
+      "guide": {
+        "pitfalls": [
+          "双曲线两支不连接，不经过原点也不碰坐标轴。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-area-constant": {
+      "guide": {
+        "pitfalls": [
+          "三角形面积为坐标积绝对值的一半，面积不能直接确定k的符号。"
+        ]
+      }
+    },
+    "normal-inverse-proportion-cross-branches": {
+      "guide": {
+        "pitfalls": [
+          "先按零点拆开，同支才按递增或递减排序。"
+        ]
+      }
+    },
+    "normal-shifted-inverse-substitution": {
+      "guide": {
+        "pitfalls": [
+          "平移后禁值由整个分母为零确定，未必仍为零。"
+        ]
+      }
+    },
+    "normal-shifted-inverse-drawing": {
+      "guide": {
+        "pitfalls": [
+          "平移后两支围绕新中心对称，不能直接把新坐标都变号。"
+        ]
+      }
+    },
+    "normal-shifted-inverse-properties": {
+      "guide": {
+        "pitfalls": [
+          "横移改变分支区间，竖移改变中心高度，增减按各支分别判断。"
+        ]
+      }
+    },
+    "normal-shifted-inverse-inequality": {
+      "guide": {
+        "pitfalls": [
+          "先扣掉竖直偏移，再判断分式正负和分母禁值。"
+        ]
+      }
+    },
+    "normal-coordinate-quarter-turn": {
+      "guide": {
+        "pitfalls": [
+          "非原点旋转先减中心，转完还要加回中心。"
+        ]
+      }
+    },
+    "normal-coordinate-rotation-scale-cycle": {
+      "guide": {
+        "pitfalls": [
+          "转过一周只恢复方向，长度倍率仍要连乘。"
+        ]
+      }
+    },
+    "normal-coordinate-congruent-classification": {
+      "guide": {
+        "pitfalls": [
+          "共用同一边不表示端点对应唯一，须核边长和两侧位置。"
+        ]
+      }
+    },
+    "normal-coordinate-nonnegative-sum": {
+      "guide": {
+        "pitfalls": [
+          "各项非负才可由零和推出逐项为零，先检查根式有意义。"
+        ]
+      }
+    },
+    "normal-coordinate-right-triangle-metric": {
+      "guide": {
+        "pitfalls": [
+          "勾股逆定理中平方和对应的边才是斜边，不能预设直角。"
+        ]
+      }
+    },
+    "normal-coordinate-right-angle-classification": {
+      "guide": {
+        "pitfalls": [
+          "三个直角顶点须分别讨论，三点共线或重合不成三角形。"
+        ]
+      }
+    },
+    "normal-coordinate-distance-difference": {
+      "guide": {
+        "pitfalls": [
+          "距离差达到两定点间长要求共线且动点不在两点严格之间。"
+        ]
+      }
+    },
+    "normal-coordinate-area-height": {
+      "guide": {
+        "pitfalls": [
+          "换底时原来的高不能沿用，面积保持不变。"
+        ]
+      }
+    },
+    "normal-coordinate-rotation-congruence": {
+      "guide": {
+        "pitfalls": [
+          "必须绕同一中心同向转动整段，两端都要找对应像。"
+        ]
+      }
+    },
+    "normal-coordinate-translation": {
+      "guide": {
+        "pitfalls": [
+          "平移用像减原求位移，所有点共享同一有向增量。"
+        ]
+      }
+    },
+    "normal-coordinate-translation-overlap": {
+      "guide": {
+        "pitfalls": [
+          "交叠宽取区间交集长度，不能将进入阶段的式子一直外推。"
+        ]
+      }
+    },
+    "normal-coordinate-grid-integer-region": {
+      "guide": {
+        "pitfalls": [
+          "内部格点不含边界，严格整数上界不能直接取等。"
+        ]
+      }
+    },
+    "normal-coordinate-segment-axis-intersection": {
+      "guide": {
+        "pitfalls": [
+          "与纵轴相交要查横坐标是否夹零，端点接触也算相交。"
+        ]
+      }
+    },
+    "normal-coordinate-translation-sequence": {
+      "guide": {
+        "pitfalls": [
+          "两步为一组时奇数项要另补一步，别套用偶数下标。"
+        ]
+      }
+    },
+    "normal-coordinate-angle-position-cases": {
+      "guide": {
+        "pitfalls": [
+          "两射线在基准同侧取角差，异侧取角和，重合位置另验。"
+        ]
+      }
+    },
+    "normal-coordinate-axis-reflection": {
+      "guide": {
+        "pitfalls": [
+          "关于横轴反射保持横坐标，不能把同名坐标变号。"
+        ]
+      }
+    },
+    "normal-coordinate-offset-reflection": {
+      "guide": {
+        "pitfalls": [
+          "平行坐标轴的镜线未必过原点，变动坐标的平均数应落在轴上。"
+        ]
+      }
+    },
+    "normal-coordinate-piecewise-reflection": {
+      "guide": {
+        "pitfalls": [
+          "反求新定义的原像时须用原输入检查分支条件。"
+        ]
+      }
+    },
+    "normal-coordinate-reflection-cycle": {
+      "guide": {
+        "pitfalls": [
+          "交替两种反射不一定两步复原，轴上的点还可能原地不动。"
+        ]
+      }
+    },
+    "normal-coordinate-rhombus-all-orders": {
+      "guide": {
+        "pitfalls": [
+          "三点中必须存在两条等长邻边，补成一般平行四边形还不够。"
+        ]
+      }
+    },
+    "normal-coordinate-distance-sum": {
+      "guide": {
+        "pitfalls": [
+          "两距离和取直线距离时动点必须在线段上，只共线不够。"
+        ]
+      }
+    },
+    "normal-coordinate-convex-quadrilateral-area": {
+      "guide": {
+        "pitfalls": [
+          "字母次序不一定是凸包次序，连错会产生交叉或凹角。"
+        ]
+      }
+    },
+    "normal-coordinate-motion-piecewise": {
+      "guide": {
+        "pitfalls": [
+          "转过顶点后用剩余路程，不能把累计路程直接写成新坐标。"
+        ]
+      }
+    },
+    "normal-coordinate-isosceles-all-branches": {
+      "guide": {
+        "pitfalls": [
+          "等距方程可能给出已有顶点，最后须逐点排重合。"
+        ]
+      }
+    },
+    "normal-coordinate-moving-isosceles": {
+      "guide": {
+        "pitfalls": [
+          "比较三边平方时要在每段有效时间内分别筛根。"
+        ]
+      }
+    },
+    "normal-coordinate-line-reflection": {
+      "guide": {
+        "pitfalls": [
+          "中点在镜线上仍不够，原像连线还要垂直镜线。"
+        ]
+      }
+    },
+    "normal-polygon-angle-chase": {
+      "guide": {
+        "pitfalls": [
+          "复合图中的标角未必是所选多边形的内角，应先换补角。"
+        ]
+      }
+    },
+    "normal-polygon-vertex-tiling": {
+      "guide": {
+        "pitfalls": [
+          "共顶点拼角须满一周，若还要求铺满平面需另核能否延拓。"
+        ]
+      }
+    },
+    "normal-polygon-crossed-angle": {
+      "guide": {
+        "pitfalls": [
+          "交叉折线不能直接套简单多边形内角和。"
+        ]
+      }
+    },
+    "normal-polygon-bisector-angle": {
+      "guide": {
+        "pitfalls": [
+          "内角与外角的平分线不同，取半前先核要平分的角。"
+        ]
+      }
+    },
+    "normal-polygon-fold-angle": {
+      "guide": {
+        "pitfalls": [
+          "原像夹角与折痕夹角相差一倍，还要分清反向射线。"
+        ]
+      }
+    },
+    "normal-polygon-exterior-walk": {
+      "guide": {
+        "pitfalls": [
+          "行走时转过的是外角，不能拿它直接作正多边形内角。"
+        ]
+      }
+    },
+    "normal-polygon-cut-corner": {
+      "guide": {
+        "pitfalls": [
+          "割线穿过原顶点不会增加新顶点，剪一角并非必加一边。"
+        ]
+      }
+    },
+    "normal-polygon-bisector-iteration": {
+      "guide": {
+        "pitfalls": [
+          "每次减半的是两个底角的和，顶角要用180°再扣除。"
+        ]
+      }
+    },
+    "normal-polygon-short-diagonal-angle": {
+      "guide": {
+        "pitfalls": [
+          "连续三个顶点构成等腰三角形，底角是外角的一半。"
+        ]
+      }
+    },
+    "normal-rotation-equilateral-pythagorean": {
+      "guide": {
+        "pitfalls": [
+          "旋转60°先锁定对应点，搬移线段后须另证直角。"
+        ]
+      }
+    },
+    "normal-quadrilateral-supplementary-opposites": {
+      "guide": {
+        "pitfalls": [
+          "外角与同顶点内角互补，不能直接视为相等。"
+        ]
+      }
+    },
+    "normal-quadrilateral-bisector-position-cases": {
+      "guide": {
+        "pitfalls": [
+          "平分线交点在多边形外时不能照搬内部四边形的角和式。"
+        ]
+      }
+    },
+    "normal-parallelogram-congruent-subtriangles": {
+      "guide": {
+        "pitfalls": [
+          "取平行四边形的对边和对角作全等条件时要核实顶点对应。"
+        ]
+      }
+    },
+    "normal-parallelogram-fold-angle": {
+      "guide": {
+        "pitfalls": [
+          "折叠保角但改变射线方向，交点另一侧常需取补角。"
+        ]
+      }
+    },
+    "normal-parallelogram-rotation-metric": {
+      "guide": {
+        "pitfalls": [
+          "旋转保长不保投影，像点所在直线两侧需按题意筛选。"
+        ]
+      }
+    },
+    "normal-parallelogram-metric-equations": {
+      "guide": {
+        "pitfalls": [
+          "两个直角三角形须共用同一高才能相减消去平方项。"
+        ]
+      }
+    },
+    "normal-parallelogram-perpendicular-projections": {
+      "guide": {
+        "pitfalls": [
+          "对称的是对应垂足，须证底线也映回自身。"
+        ]
+      }
+    },
+    "normal-parallelogram-center-transversal": {
+      "guide": {
+        "pitfalls": [
+          "截线须经过中心，普通平行边上的截点未必对称。"
+        ]
+      }
+    },
+    "normal-parallelogram-diagonal-right-metric": {
+      "guide": {
+        "pitfalls": [
+          "对角线互相平分不等于互相垂直，勾股前另找直角。"
+        ]
+      }
+    },
+    "normal-parallelogram-diagonal-perimeter": {
+      "guide": {
+        "pitfalls": [
+          "小三角形周长相减抵消公共段，相加时该段计两次。"
+        ]
+      }
+    },
+    "normal-parallelogram-diagonal-area-height": {
+      "guide": {
+        "pitfalls": [
+          "中点到定底的高减半要求另一端在底线上。"
+        ]
+      }
+    },
+    "normal-parallelogram-angle-bisector-cases": {
+      "guide": {
+        "pitfalls": [
+          "未说明分段次序时不能默认较短段靠近指定顶点。"
+        ]
+      }
+    },
+    "normal-parallelogram-dissection-metric": {
+      "guide": {
+        "pitfalls": [
+          "拼片移动保长，拼后哪些点共线须按新图确定。"
+        ]
+      }
+    },
+    "normal-parallelogram-diagonal-proof": {
+      "guide": {
+        "pitfalls": [
+          "证明对角线互相平分时不能预先把交点当中点。"
+        ]
+      }
+    },
+    "normal-parallelogram-orthogonal-congruence": {
+      "guide": {
+        "pitfalls": [
+          "两组垂直得到的角可能互补，须先核所在锐角。"
+        ]
+      }
+    },
+    "normal-parallelogram-congruent-criterion": {
+      "guide": {
+        "pitfalls": [
+          "局部全等只提供部分条件，仍需指明用于判定的对边或对角线。"
+        ]
+      }
+    },
+    "normal-parallelogram-central-pairing": {
+      "guide": {
+        "pitfalls": [
+          "两点到中心等距还须在同一直线两侧才能互为中心像。"
+        ]
+      }
+    },
+    "normal-parallelogram-parallel-enumeration": {
+      "guide": {
+        "pitfalls": [
+          "方向相同不保证能围成图形，要检查四个交点都在已画线段上。"
+        ]
+      }
+    },
+    "normal-parallelogram-sum-of-squares": {
+      "guide": {
+        "pitfalls": [
+          "平方和等于零才可逐项归零，不能把平方和误配成和的平方。"
+        ]
+      }
+    },
+    "normal-parallelogram-triangle-assembly": {
+      "guide": {
+        "pitfalls": [
+          "共边两端的对应会改变拼法，半转拼接要交换端点。"
+        ]
+      }
+    },
+    "normal-equilateral-congruence-parallelogram": {
+      "guide": {
+        "pitfalls": [
+          "SAS要求两边之间的夹角，减60°前应核射线顺序。"
+        ]
+      }
+    },
+    "normal-parallelogram-condition-combinations": {
+      "guide": {
+        "pitfalls": [
+          "验证充分性需从条件推出结论，特例成立不能代替证明。"
+        ]
+      }
+    },
+    "normal-parallelogram-diagonal-criterion": {
+      "guide": {
+        "pitfalls": [
+          "两条对角线必须有共同中点，还要排除四点共线。"
+        ]
+      }
+    },
+    "normal-parallelogram-unordered-sides": {
+      "guide": {
+        "pitfalls": [
+          "边序未定要允许交换配对，但每条边只能用一次。"
+        ]
+      }
+    },
+    "normal-parallelogram-moving-opposite-sides": {
+      "guide": {
+        "pitfalls": [
+          "等长方程所得时间要落在两点共同运动范围内。"
+        ]
+      }
+    },
+    "normal-parallelogram-shuttle-motion": {
+      "guide": {
+        "pitfalls": [
+          "折返后的起点距离是全程减返程，不能继续用累计路程。"
+        ]
+      }
+    },
+    "normal-parallelogram-midpoint-perpendicular": {
+      "guide": {
+        "pitfalls": [
+          "只有垂直又经过中点才能用垂直平分线等距。"
+        ]
+      }
+    },
+    "normal-parallelogram-fold-position": {
+      "guide": {
+        "pitfalls": [
+          "镜像坐标要取相对折痕的对称值，不能把折痕位置当位移。"
+        ]
+      }
+    },
+    "normal-parallelogram-linkage": {
+      "guide": {
+        "pitfalls": [
+          "只知杆长不变不能断定夹角不变，须另外求开度。"
+        ]
+      }
+    },
+    "normal-parallelogram-rotation-criterion": {
+      "guide": {
+        "pitfalls": [
+          "旋转给的是对应角相等，说明平行还要找准同一截线。"
+        ]
+      }
+    },
+    "normal-parallelogram-length-sum-criterion": {
+      "guide": {
+        "pitfalls": [
+          "两短边和等于最长边时已退化，不能当成可行三角形。"
+        ]
+      }
+    },
+    "normal-rectangle-frame-invariants": {
+      "guide": {
+        "pitfalls": [
+          "框架变形保持边长，对角线与面积可能变化。"
+        ]
+      }
+    },
+    "normal-rectangle-moving-diagonal-area": {
+      "guide": {
+        "pitfalls": [
+          "沿对角线量出的距离不能直接当高，只能按比例传递。"
+        ]
+      }
+    },
+    "normal-rectangle-moving-congruence-cases": {
+      "guide": {
+        "pitfalls": [
+          "两直角边可交换对应，所得时间还须满足运动限制。"
+        ]
+      }
+    },
+    "normal-rectangle-internal-right-angle-metric": {
+      "guide": {
+        "pitfalls": [
+          "等腰底角相等后还要借垂直关系转角，不能直接认定相邻边等长。"
+        ]
+      }
+    },
+    "normal-rectangle-dissection-projection": {
+      "guide": {
+        "pitfalls": [
+          "斜边长度不能直接加到竖直高度，应先求该方向的投影。"
+        ]
+      }
+    },
+    "normal-rectangle-diagonal-midpoint-metric": {
+      "guide": {
+        "pitfalls": [
+          "对角线交点只平分原对角线，不自动平分外延段。"
+        ]
+      }
+    },
+    "normal-rectangle-distance-bisector": {
+      "guide": {
+        "pitfalls": [
+          "用角平分线逆定理时距离必须是到两边所在直线的垂距。"
+        ]
+      }
+    },
+    "normal-median-bisector-isosceles": {
+      "guide": {
+        "pitfalls": [
+          "中线单独不能作高，需先由平分角或面积补出等腰。"
+        ]
+      }
+    },
+    "normal-rectangle-perpendicular-foot-distance": {
+      "guide": {
+        "pitfalls": [
+          "斜边高由两直角边之积除以斜边得到，别漏掉换底。"
+        ]
+      }
+    },
+    "normal-rhombus-equilateral-subtriangle": {
+      "guide": {
+        "pitfalls": [
+          "60°菱形只有短对角线与边等长，别取成长对角线。"
+        ]
+      }
+    },
+    "normal-rhombus-right-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "菱形对角线交点是中点，使用斜边中点定理还须有直角。"
+        ]
+      }
+    },
+    "normal-rectangle-inscribed-rhombus-ratio": {
+      "guide": {
+        "pitfalls": [
+          "菱形边与矩形余段须等长，平方后仍需核余段为正。"
+        ]
+      }
+    },
+    "normal-rhombus-fold-equal-distance": {
+      "guide": {
+        "pitfalls": [
+          "折痕上的点对原像等距，坐标根还须落在菱形指定边内。"
+        ]
+      }
+    },
+    "normal-rhombus-right-triangle-area": {
+      "guide": {
+        "pitfalls": [
+          "截线过一条边的中点不代表任意两段等长，要由平行角证明。"
+        ]
+      }
+    },
+    "normal-rhombus-criteria": {
+      "guide": {
+        "pitfalls": [
+          "邻边相等只能在平行四边形前提下推出菱形。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-rhombus": {
+      "guide": {
+        "pitfalls": [
+          "折叠直接给两组等距，四边全等还需连接两组的额外依据。"
+        ]
+      }
+    },
+    "normal-square-criteria": {
+      "guide": {
+        "pitfalls": [
+          "单独证成菱形或矩形均不足以判正方形。"
+        ]
+      }
+    },
+    "normal-square-equilateral-angle": {
+      "guide": {
+        "pitfalls": [
+          "等边三角形在正方形内外时可能分别取角差或角和。"
+        ]
+      }
+    },
+    "normal-square-double-fold-common-image": {
+      "guide": {
+        "pitfalls": [
+          "折到同一点不代表折痕重合，要用公共折痕点的三段等距。"
+        ]
+      }
+    },
+    "normal-square-diagonal-extension": {
+      "guide": {
+        "pitfalls": [
+          "外部小正方形的边对应原图半对角线，别当成原边长。"
+        ]
+      }
+    },
+    "normal-square-orthogonal-center-area": {
+      "guide": {
+        "pitfalls": [
+          "两截段只有转到同一边且首尾相接才可直接相加。"
+        ]
+      }
+    },
+    "normal-square-fold-to-diagonal": {
+      "guide": {
+        "pitfalls": [
+          "折后保持的是对应边角，像点所在的对角线全长不是折边长。"
+        ]
+      }
+    },
+    "normal-square-perpendicular-diagonals-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "两对角线必须先证垂直，才能把连接远端的线段当斜边。"
+        ]
+      }
+    },
+    "normal-square-half-angle-length": {
+      "guide": {
+        "pitfalls": [
+          "半个45°不能直接作等腰直角的锐角，需另用平行线转出等角。"
+        ]
+      }
+    },
+    "normal-square-fold-coordinate-area": {
+      "guide": {
+        "pitfalls": [
+          "像点等距方程可能还含原来位置，面积要核实是否退化。"
+        ]
+      }
+    },
+    "normal-square-incenter-distances": {
+      "guide": {
+        "pitfalls": [
+          "角平分线交点给的是到边等距，判小正方形还需直角关系。"
+        ]
+      }
+    },
+    "normal-square-complementary-congruence": {
+      "guide": {
+        "pitfalls": [
+          "垂直关系常先给互余，须找出同角的余角才相等。"
+        ]
+      }
+    },
+    "normal-square-quarter-turn-moving-point": {
+      "guide": {
+        "pitfalls": [
+          "只给垂直等长时可能有两个转向，必须用点的区域筛选。"
+        ]
+      }
+    },
+    "normal-square-equal-perpendicular-diagonals": {
+      "guide": {
+        "pitfalls": [
+          "等长且垂直的对角线若不互相平分，仍不能判正方形。"
+        ]
+      }
+    },
+    "normal-rhombus-compass-bisector": {
+      "guide": {
+        "pitfalls": [
+          "同圆半径相等与两圆等半径是不同依据，先核圆心。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-range": {
+      "guide": {
+        "pitfalls": [
+          "等距解出的参数必须同时让折痕端点与像点留在规定边上。"
+        ]
+      }
+    },
+    "normal-square-angle-bisector-distance": {
+      "guide": {
+        "pitfalls": [
+          "对角线平分顶角只保证到角两边等距，不保证到两个顶点等距。"
+        ]
+      }
+    },
+    "normal-rectangle-moving-opposite-points": {
+      "guide": {
+        "pitfalls": [
+          "最早时刻须先排除此前所有分段，出发时的重合不计。"
+        ]
+      }
+    },
+    "normal-rhombus-frame-special-angle": {
+      "guide": {
+        "pitfalls": [
+          "框架不变的是边长，不能把正方形对角线沿用为菱形对角线。"
+        ]
+      }
+    },
+    "normal-right-triangle-fold-right-angle-cases": {
+      "guide": {
+        "pitfalls": [
+          "折后出现的直角不一定就是目标三角形的直角，仍须换顶点。"
+        ]
+      }
+    },
+    "normal-square-rotated-chord-angle": {
+      "guide": {
+        "pitfalls": [
+          "两条弦的交角须比较各自中垂线方向，别把整转角当半角。"
+        ]
+      }
+    },
+    "normal-rectangle-complementary-bisectors": {
+      "guide": {
+        "pitfalls": [
+          "只有相邻两角互补时其对应平分线才由半角和直接推出垂直。"
+        ]
+      }
+    },
+    "normal-rhombus-perpendicular-center": {
+      "guide": {
+        "pitfalls": [
+          "截线垂直一条对角线还必须过中心，才能得到互相平分。"
+        ]
+      }
+    },
+    "normal-rhombus-area-from-diagonal-sum": {
+      "guide": {
+        "pitfalls": [
+          "半对角线和要先除2，面积为两半长乘积的两倍。"
+        ]
+      }
+    },
+    "normal-orthogonal-equal-leg-projection": {
+      "guide": {
+        "pitfalls": [
+          "两斜边相等本身不足以判全等，还须借垂直找对应锐角。"
+        ]
+      }
+    },
+    "normal-square-quarter-turn-segment-relation": {
+      "guide": {
+        "pitfalls": [
+          "旋转定位的是有向坐标，求边段长度须按内外位置取绝对值。"
+        ]
+      }
+    },
+    "normal-centroid-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "顶点到重心仅是中线的一部分，需延长到对边才得中点。"
+        ]
+      }
+    },
+    "normal-centroid-area-partition": {
+      "guide": {
+        "pitfalls": [
+          "从重心到中点只占中线三分之一，别用成三分之二。"
+        ]
+      }
+    },
+    "normal-centroid-grid": {
+      "guide": {
+        "pitfalls": [
+          "重心取三个顶点坐标平均，不能把三个点依次两两平均。"
+        ]
+      }
+    },
+    "normal-centroid-height-area": {
+      "guide": {
+        "pitfalls": [
+          "高的三分之一从底边量起，不能从顶点量起。"
+        ]
+      }
+    },
+    "normal-centroid-isosceles-metric": {
+      "guide": {
+        "pitfalls": [
+          "等腰轴兼高和中线，重心只分中线，不能把腰也分成2比1。"
+        ]
+      }
+    },
+    "normal-centroid-right-median": {
+      "guide": {
+        "pitfalls": [
+          "斜边中线先取斜边的一半，再按重心位置分段。"
+        ]
+      }
+    },
+    "normal-centroid-perpendicular-medians": {
+      "guide": {
+        "pitfalls": [
+          "垂直中线构成的小直角三角形用重心段，不能代整条中线。"
+        ]
+      }
+    },
+    "normal-centroid-reflect-median": {
+      "guide": {
+        "pitfalls": [
+          "延长应过边中点并取等长，不能直接加倍顶点到重心的长段。"
+        ]
+      }
+    },
+    "normal-centroid-length-triangle-area": {
+      "guide": {
+        "pitfalls": [
+          "三条重心距原本共点，求围成面积须先拼成闭合三角形。"
+        ]
+      }
+    },
+    "normal-centroid-midpoint-quadrilateral": {
+      "guide": {
+        "pitfalls": [
+          "四边形各边可能来自不同母三角形，不能都按同一底折半。"
+        ]
+      }
+    },
+    "normal-centroid-midpoint-square": {
+      "guide": {
+        "pitfalls": [
+          "等腰轴上重心不一定是高的中点，用三分关系确定纵坐标。"
+        ]
+      }
+    },
+    "normal-centroid-reflected-height": {
+      "guide": {
+        "pitfalls": [
+          "镜线平分的是原像连线，须先证对应中点再认中线。"
+        ]
+      }
+    },
+    "normal-centroid-scaled-isosceles-perimeter": {
+      "guide": {
+        "pitfalls": [
+          "重心分段比只作用于中线，比较周长需分别求各边的倍数。"
+        ]
+      }
+    },
+    "normal-median-isosceles-height": {
+      "guide": {
+        "pitfalls": [
+          "点在垂直平分线上说明到两端点等距，另需中点才可指定底边高。"
+        ]
+      }
+    },
+    "normal-isosceles-equal-medians": {
+      "guide": {
+        "pitfalls": [
+          "等腰三角形等长的是两腰上的中线，底边中线未必同长。"
+        ]
+      }
+    },
+    "normal-midsegment-parallelogram": {
+      "guide": {
+        "pitfalls": [
+          "取中点后要找准所对第三边，判四边形还需检查边序。"
+        ]
+      }
+    },
+    "normal-midpoint-quadrilateral-proof": {
+      "guide": {
+        "pitfalls": [
+          "中点条件允许若干点共线，判形前要排除零面积。"
+        ]
+      }
+    },
+    "normal-midpoint-square-criterion": {
+      "guide": {
+        "pitfalls": [
+          "中点四边形相邻边对应原对角线，不能用原邻边代替。"
+        ]
+      }
+    },
+    "normal-external-squares-midpoint-square": {
+      "guide": {
+        "pitfalls": [
+          "只有同一中心同向转90°才把一整条连线映到另一条。"
+        ]
+      }
+    },
+    "normal-external-right-isosceles-midpoints": {
+      "guide": {
+        "pitfalls": [
+          "直角顶点距斜边中点为半斜边，两处外作都要按各自内侧判向。"
+        ]
+      }
+    },
+    "normal-internal-right-isosceles-midpoints": {
+      "guide": {
+        "pitfalls": [
+          "内作可能使两顶点与中点重合，零长不能作正方形边。"
+        ]
+      }
+    },
+    "normal-midpoint-locus-right-triangles": {
+      "guide": {
+        "pitfalls": [
+          "中点到直角顶点等距只给轨迹限制，还要验证反向构造。"
+        ]
+      }
+    },
+    "normal-midsegment-angle-bisector": {
+      "guide": {
+        "pitfalls": [
+          "半角导出的等长段可能只是底的一部分，须先求余段再折半。"
+        ]
+      }
+    },
+    "normal-midsegment-bisector-reflection": {
+      "guide": {
+        "pitfalls": [
+          "作反射时要明确哪一点固定，不能把两垂足直接当中点。"
+        ]
+      }
+    },
+    "normal-midsegment-bisector-perimeter": {
+      "guide": {
+        "pitfalls": [
+          "两等距段可能交叠，求中位线前要按端点次序加减。"
+        ]
+      }
+    },
+    "normal-midsegment-fold-perimeter": {
+      "guide": {
+        "pitfalls": [
+          "折痕平分的是高，说明它与底平行后才能推出两腰中点。"
+        ]
+      }
+    },
+    "normal-midsegment-isosceles-cases": {
+      "guide": {
+        "pitfalls": [
+          "已知两条中位线不等时，恢复两边后两种腰都须验三角不等式。"
+        ]
+      }
+    },
+    "normal-midsegment-isosceles-diagonal": {
+      "guide": {
+        "pitfalls": [
+          "对角线为边的两倍时，等腰用半对角线与边，垂足平分的是底。"
+        ]
+      }
+    },
+    "normal-midsegment-perpendicular-metric": {
+      "guide": {
+        "pitfalls": [
+          "平行只提供方向，需先有一个中点才能推出另一个中点。"
+        ]
+      }
+    },
+    "normal-midsegment-proof-constructions": {
+      "guide": {
+        "pitfalls": [
+          "证明中位线定理时不能先引用待证的平行或半长结论。"
+        ]
+      }
+    },
+    "normal-midsegment-right-hypotenuse": {
+      "guide": {
+        "pitfalls": [
+          "斜边中线半长依赖直角，中位线半长依赖两个中点。"
+        ]
+      }
+    },
+    "normal-midsegment-sixty-metric": {
+      "guide": {
+        "pitfalls": [
+          "只有把较长边折半后与邻边相等，60°才可直接构造等边。"
+        ]
+      }
+    },
+    "normal-parallel-section-special-quadrilaterals": {
+      "guide": {
+        "pitfalls": [
+          "对边平行先给一般形，升为矩形或菱形需各自额外依据。"
+        ]
+      }
+    },
+    "normal-polygon-damaged-angle": {
+      "guide": {
+        "pitfalls": [
+          "割线上的残角不是正多边形完整内角，先用四边形补足。"
+        ]
+      }
+    },
+    "normal-rectangle-half-diagonal-angle": {
+      "guide": {
+        "pitfalls": [
+          "矩形半对角线彼此等长，只有再等于所夹边才成等边。"
+        ]
+      }
+    },
+    "normal-rectangle-distance-sum-area": {
+      "guide": {
+        "pitfalls": [
+          "距离和能直接提出共同系数要求两底等长，半对角线别用成全长。"
+        ]
+      }
+    },
+    "normal-rectangle-double-fold-angle": {
+      "guide": {
+        "pitfalls": [
+          "同像产生等腰，图示外角可能还需取补角才能当顶角。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-parallel-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "折痕垂直原像连线，转到平行线后才知道哪条边是斜边。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-right-cases": {
+      "guide": {
+        "pitfalls": [
+          "射线允许越过线段端点，参数只按题给方向限制并排除退化。"
+        ]
+      }
+    },
+    "normal-rectangle-rotation-congruence": {
+      "guide": {
+        "pitfalls": [
+          "两个直角相等不能单独证全等，要再找旋转保长与对应锐角。"
+        ]
+      }
+    },
+    "normal-rhombus-moving-isosceles-cases": {
+      "guide": {
+        "pitfalls": [
+          "方程满足等边条件仍可能点重合，边界根须逐个回图检查。"
+        ]
+      }
+    },
+    "normal-right-midpoint-moving-circle": {
+      "guide": {
+        "pitfalls": [
+          "斜边中点定距给圆，实际动点可能只走一段圆弧。"
+        ]
+      }
+    },
+    "normal-square-perpendicular-transversal": {
+      "guide": {
+        "pitfalls": [
+          "两截线垂直不能直接推出长度相等，需借正方形边配全等。"
+        ]
+      }
+    },
+    "normal-square-fold-perpendicular-length": {
+      "guide": {
+        "pitfalls": [
+          "折痕和平移的垂线不能混作同一线，要核实各自垂直对象。"
+        ]
+      }
+    },
+    "normal-square-exterior-equal-leg": {
+      "guide": {
+        "pitfalls": [
+          "外延点使一部分角需加减90°，不能照图认作45°。"
+        ]
+      }
+    },
+    "normal-square-exterior-midpoint-distance": {
+      "guide": {
+        "pitfalls": [
+          "未确定中点位置前不能固定斜率，垂直与平行条件要分别使用。"
+        ]
+      }
+    },
+    "normal-symmetry-shortest-centroid": {
+      "guide": {
+        "pitfalls": [
+          "先剔除固定边长，反射后要检查共线取等点在允许范围内。"
+        ]
+      }
+    },
+    "normal-triangle-midsegment-area": {
+      "guide": {
+        "pitfalls": [
+          "底高若同时折半，面积缩成四分之一，不能只算一次减半。"
+        ]
+      }
+    },
+    "normal-triangle-midsegment-extension": {
+      "guide": {
+        "pitfalls": [
+          "截线可能需延长才交到中点，不能把原端点直接当中点。"
+        ]
+      }
+    },
+    "normal-two-centroids-distance": {
+      "guide": {
+        "pitfalls": [
+          "共底三角形的重心位移等于顶点位移的三分之一，需区分同侧与异侧。"
+        ]
+      }
+    },
+    "normal-square-shared-diagonal-angle": {
+      "guide": {
+        "pitfalls": [
+          "共用对角线在两图中长度一致，另一条对角线未必相同。"
+        ]
+      }
+    },
+    "normal-square-perpendicular-center-area": {
+      "guide": {
+        "pitfalls": [
+          "过中心的两线垂直仍需等距才能由旋转对应两个边上点。"
+        ]
+      }
+    },
+    "normal-square-fold-statement-audit": {
+      "guide": {
+        "pitfalls": [
+          "折叠只保证对应图形全等，其他面积等式需另算底高。"
+        ]
+      }
+    },
+    "normal-rhombus-center-perpendicular-rectangle": {
+      "guide": {
+        "pitfalls": [
+          "中心到四边等距不表示四垂足构成正方形，还需核邻边长。"
+        ]
+      }
+    },
+    "normal-square-external-equilateral-angle": {
+      "guide": {
+        "pitfalls": [
+          "外作角相加可得150°，余下两底角才各为15°。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-square-proof": {
+      "guide": {
+        "pitfalls": [
+          "折痕平分直角只给方向，取正方形仍需证明两邻边等长。"
+        ]
+      }
+    },
+    "normal-inverse-linear-shared-parameter-graph": {
+      "guide": {
+        "pitfalls": [
+          "直线截距可能与双曲线系数反号，须逐式看参数位置。"
+        ]
+      }
+    },
+    "normal-parallelogram-sixty-double-side-statements": {
+      "guide": {
+        "pitfalls": [
+          "60°边的水平投影为半边，勿将该投影当高度。"
+        ]
+      }
+    },
+    "normal-coordinate-rectangle-diagonal-angle": {
+      "guide": {
+        "pitfalls": [
+          "半对角线提供距离，开平方后要回到顶点的实际象限筛符号。"
+        ]
+      }
+    },
+    "normal-inverse-square-height": {
+      "guide": {
+        "pitfalls": [
+          "同积消去高度前先说明它为正，并区分矩形高与正方形边。"
+        ]
+      }
+    },
+    "normal-linear-profit-from-sales-graph": {
+      "guide": {
+        "pitfalls": [
+          "销量乘售价是收入，求利润还要减去每件成本。"
+        ]
+      }
+    },
+    "normal-linear-budget-comparison": {
+      "guide": {
+        "pitfalls": [
+          "分段反解后要检查数量属于原档，按次消费还须取整数。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-angle-cases": {
+      "guide": {
+        "pitfalls": [
+          "端点重合和射线重合给出的折痕依据不同，先确认折叠对象。"
+        ]
+      }
+    },
+    "normal-rectangle-fold-segment-feasibility": {
+      "guide": {
+        "pitfalls": [
+          "反射像与直线相交未必落在两条指定线段上，要双向验点。"
+        ]
+      }
+    },
+    "normal-area-altitude-angle45": {
+      "guide": {
+        "pitfalls": [
+          "双算面积求的是垂距，45°三角形中斜边还要乘根号2。"
+        ]
+      }
+    },
+    "normal-rectangle-hypotenuse-angle-congruence": {
+      "guide": {
+        "pitfalls": [
+          "延长线上的射线可能反向，先核同位角或补角再用全等。"
+        ]
+      }
+    },
+    "normal-parallelogram-bisector-height-area": {
+      "guide": {
+        "pitfalls": [
+          "高是垂直分量，平分角给出的等边长度不能直接当高。"
+        ]
+      }
+    },
+    "enhanced-polygon-angle-sum": {
+      "guide": {
+        "pitfalls": [
+          "多边形内角和随边数变化，同向每顶点取一外角总和才恒为360°。"
+        ]
+      }
+    },
+    "enhanced-polygon-equal-angles": {
+      "guide": {
+        "pitfalls": [
+          "所有内角相等并不保证边长相等，求单角只需等角条件。"
+        ]
+      }
+    },
+    "enhanced-polygon-diagonals": {
+      "guide": {
+        "pitfalls": [
+          "从一顶点发出有n−3条，全图汇总时每条被数两遍。"
+        ]
+      }
+    },
+    "enhanced-polygon-angle-range": {
+      "guide": {
+        "pitfalls": [
+          "凸内角严格介于0°和180°，区间端点不能当作候选。"
+        ]
+      }
+    },
+    "enhanced-angle-chasing": {
+      "guide": {
+        "pitfalls": [
+          "给折线补边后别漏减新增的角，也要辨别凹角。"
+        ]
+      }
+    },
+    "enhanced-angle-bisectors": {
+      "guide": {
+        "pitfalls": [
+          "外角平分前应先取内角的补角，不能直接套内角交角公式。"
+        ]
+      }
+    },
+    "enhanced-fold-angle-invariance": {
+      "guide": {
+        "pitfalls": [
+          "折后两射线可在基准两侧，需按位置选择倍角的和或差。"
+        ]
+      }
+    },
+    "enhanced-polygon-tiling": {
+      "guide": {
+        "pitfalls": [
+          "若要求两种砖都出现，两个计数都必须是正整数。"
+        ]
+      }
+    },
+    "enhanced-sector-area-sum": {
+      "guide": {
+        "pitfalls": [
+          "只有半径相等才能直接合并圆心角，六边形内角总和是两周。"
+        ]
+      }
+    },
+    "enhanced-square-diagonal": {
+      "guide": {
+        "pitfalls": [
+          "正方形对角线平分直角，菱形对角线平分的顶角未必为直角。"
+        ]
+      }
+    },
+    "enhanced-coordinate-axes": {
+      "guide": {
+        "pitfalls": [
+          "点在横轴上说明纵坐标为零，别把横坐标置零。"
+        ]
+      }
+    },
+    "enhanced-coordinate-quadrants": {
+      "guide": {
+        "pitfalls": [
+          "象限是两个严格符号条件的交集，任一坐标为零都在轴上。"
+        ]
+      }
+    },
+    "enhanced-coordinate-absolute-values": {
+      "guide": {
+        "pitfalls": [
+          "绝对值只决定大小，未给方向时两侧都要取。"
+        ]
+      }
+    },
+    "enhanced-coordinate-distance": {
+      "guide": {
+        "pitfalls": [
+          "平方要包住整个坐标差，距离本身须取非负根。"
+        ]
+      }
+    },
+    "enhanced-coordinate-reflection": {
+      "guide": {
+        "pitfalls": [
+          "连续反射要按顺序更新当前坐标，不能每步都从原来位置重算。"
+        ]
+      }
+    },
+    "enhanced-coordinate-translation": {
+      "guide": {
+        "pitfalls": [
+          "对应位移用终点减起点，反求原来位置应做逆向平移。"
+        ]
+      }
+    },
+    "enhanced-coordinate-quarter-turn": {
+      "guide": {
+        "pitfalls": [
+          "绕B旋转应先求从B出发的差向量，顺逆方向不能混用。"
+        ]
+      }
+    },
+    "enhanced-coordinate-right-triangle": {
+      "guide": {
+        "pitfalls": [
+          "两边等长只说明等腰，直角还要核平方和或垂直。"
+        ]
+      }
+    },
+    "enhanced-coordinate-area": {
+      "guide": {
+        "pitfalls": [
+          "坐标可负而底高取正，割补时各块要不重不漏。"
+        ]
+      }
+    },
+    "enhanced-nonnegative-zero": {
+      "guide": {
+        "pitfalls": [
+          "非负和为零时每项都为零，根号内表达式也须核定义域。"
+        ]
+      }
+    },
+    "enhanced-function-uniqueness": {
+      "guide": {
+        "pitfalls": [
+          "不同输入可共用输出，违反函数定义的是一个合法输入出现多个输出。"
+        ]
+      }
+    },
+    "enhanced-function-substitution": {
+      "guide": {
+        "pitfalls": [
+          "代入负数要整体加括号，多根输入则逐个取值。"
+        ]
+      }
+    },
+    "enhanced-proportional-definition": {
+      "guide": {
+        "pitfalls": [
+          "判正比例须同时核一次幂、零常数项和非零系数。"
+        ]
+      }
+    },
+    "enhanced-linear-definition": {
+      "guide": {
+        "pitfalls": [
+          "一次函数允许常数项为零，但一次项系数不能消失。"
+        ]
+      }
+    },
+    "enhanced-linear-parameter-fit": {
+      "guide": {
+        "pitfalls": [
+          "增量比确定斜率，只有过原点才可直接用纵横坐标之比。"
+        ]
+      }
+    },
+    "enhanced-linear-monotonicity": {
+      "guide": {
+        "pitfalls": [
+          "斜率决定同一直线上各点的排序，跨直线还要顾及截距。"
+        ]
+      }
+    },
+    "enhanced-linear-inequalities": {
+      "guide": {
+        "pitfalls": [
+          "由图反推区间时须保留一次项不为零的约束。"
+        ]
+      }
+    },
+    "enhanced-piecewise-function": {
+      "guide": {
+        "pitfalls": [
+          "分段端点按等号归属，累计计费还要保留之前各档。"
+        ]
+      }
+    },
+    "enhanced-quadratic-parameter-degeneration": {
+      "guide": {
+        "pitfalls": [
+          "不动点解的是函数值等于输入，先看参数是否让方程降次。"
+        ]
+      }
+    },
+    "enhanced-inverse-definition": {
+      "guide": {
+        "pitfalls": [
+          "反比例的乘积必须是不随输入改变的非零常数。"
+        ]
+      }
+    },
+    "enhanced-inverse-constant-product": {
+      "guide": {
+        "pitfalls": [
+          "坐标积可以为负，实际量乘积还要受单位与正值限制。"
+        ]
+      }
+    },
+    "enhanced-inverse-monotonicity": {
+      "guide": {
+        "pitfalls": [
+          "正支和负支不能跨零套同一增减方向。"
+        ]
+      }
+    },
+    "enhanced-inverse-line-intersection": {
+      "guide": {
+        "pitfalls": [
+          "联立后若平方等于正数通常有两根，须分别配回纵坐标。"
+        ]
+      }
+    },
+    "enhanced-fractional-equation-check": {
+      "guide": {
+        "pitfalls": [
+          "解出的分式根须避开原分母禁值并满足图像对参数的约束。"
+        ]
+      }
+    },
+    "enhanced-radical-domain-transfer": {
+      "guide": {
+        "pitfalls": [
+          "根号在分母时被开方数须严格为正，普通分子则可为零。"
+        ]
+      }
+    },
+    "enhanced-coordinate-perpendicular-congruence": {
+      "guide": {
+        "pitfalls": [
+          "垂直等长旋转后水平与竖直分量交换，不能沿原方向对应。"
+        ]
+      }
+    },
+    "enhanced-geometry-equal-sides-cases": {
+      "guide": {
+        "pitfalls": [
+          "指定腰或顶点会限制可用的等边组合，不能随意增加底边分支。"
+        ]
+      }
+    },
+    "enhanced-function-parity": {
+      "guide": {
+        "pitfalls": [
+          "判奇偶先检查定义域关于零对称，单个例子只能用来否定。"
+        ]
+      }
+    },
+    "enhanced-nonnegative-product-minimum": {
+      "guide": {
+        "pitfalls": [
+          "平方非负导出的下界只有在两项相等且合法时才取到。"
+        ]
+      }
+    },
+    "enhanced-telescoping-area-differences": {
+      "guide": {
+        "pitfalls": [
+          "差项求和时首末项保留，末项下标常比项数多1。"
+        ]
+      }
+    },
+    "enhanced-inverse-rectangle-boundary": {
+      "guide": {
+        "pitfalls": [
+          "边内点和顶点对应开闭端点不同，共顶点不能重复计为两个交点。"
+        ]
+      }
+    },
+    "enhanced-translated-inverse-function": {
+      "guide": {
+        "pitfalls": [
+          "拆分子时须补足分母的倍数，不能遗漏余数和禁值。"
+        ]
+      }
+    },
+    "enhanced-quadratic-factor-check": {
+      "guide": {
+        "pitfalls": [
+          "分解所得根未必都使点落在指定象限，须验原式。"
+        ]
+      }
+    },
+    "enhanced-quadrilateral-coordinate-properties": {
+      "guide": {
+        "pitfalls": [
+          "边长为正不表示坐标全正，要先依据顶点方位定符号。"
+        ]
+      }
+    },
+    "enhanced-coordinate-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "两端点各坐标相加后都要除2，竖直边上的横坐标保持不变。"
+        ]
+      }
+    },
+    "enhanced-special-right-triangle-transfer": {
+      "guide": {
+        "pitfalls": [
+          "30°所对的是短直角边，转入坐标后还要按象限定号。"
+        ]
+      }
+    },
+    "enhanced-equal-height-area-ratio": {
+      "guide": {
+        "pitfalls": [
+          "面积比化成底边比依赖同高，在线段外还须另查相反方向。"
+        ]
+      }
+    },
+    "enhanced-piecewise-threshold": {
+      "guide": {
+        "pitfalls": [
+          "阈值方程只在本段有效，合并时不能把中间空隙算入。"
+        ]
+      }
+    },
+    "enhanced-inverse-linear-inequality": {
+      "guide": {
+        "pitfalls": [
+          "直线与双曲线的交点外，还要在零分母处断开。"
+        ]
+      }
+    },
+    "enhanced-inverse-positive-graph": {
+      "guide": {
+        "pitfalls": [
+          "正支仅取正横坐标，不能把首个样点和原点连接。"
+        ]
+      }
+    },
+    "enhanced-cycle-time-origin": {
+      "guide": {
+        "pitfalls": [
+          "同样的降温形式可能用全局时刻也可能用局部计时，不能自行重启周期。"
+        ]
+      }
+    },
+    "enhanced-sum-proportional-inverse": {
+      "guide": {
+        "pitfalls": [
+          "正比项与反比项有各自系数，通乘自变量后正比项变二次。"
+        ]
+      }
+    },
+    "enhanced-isosceles-right-coordinate-cases": {
+      "guide": {
+        "pitfalls": [
+          "等腰直角若指定直角边，直角只可能在该边两端；每端还须查转向。"
+        ]
+      }
+    },
+    "enhanced-quadratic-complete-square-transfer": {
+      "guide": {
+        "pitfalls": [
+          "配方开平方要带正负号，舍根依据应是坐标域或原图位置。"
+        ]
+      }
+    },
+    "enhanced-indexed-coordinate-pattern": {
+      "guide": {
+        "pitfalls": [
+          "起始编号为0和为1时分组余数不同，整除项尤其容易错位。"
+        ]
+      }
+    },
+    "enhanced-coordinate-section-ratio": {
+      "guide": {
+        "pitfalls": [
+          "内分距离占整段的比例用两段之和作分母，方向从所选起点算。"
+        ]
+      }
+    },
+    "enhanced-complete-square-extremum": {
+      "guide": {
+        "pitfalls": [
+          "平方为零的位置可能超出实际区间，分段时须比较各段最大值。"
+        ]
+      }
+    },
+    "enhanced-profit-carryover": {
+      "guide": {
+        "pitfalls": [
+          "亏损只按题意结转一次，已扣过的研发成本不能再次全额扣除。"
+        ]
+      }
+    },
+    "enhanced-linear-system-modeling": {
+      "guide": {
+        "pitfalls": [
+          "两轮总价共享同一组单价，系数必须按物品类别排列。"
+        ]
+      }
+    },
+    "enhanced-quadratic-formula-domain-transfer": {
+      "guide": {
+        "pitfalls": [
+          "求根公式给出的是当前分支代数根，必须回原分段函数筛选。"
+        ]
+      }
+    },
+    "enhanced-quadratic-real-root-count-transfer": {
+      "guide": {
+        "pitfalls": [
+          "两个不同实根须判别式严格为正，至多一个还包括无根。"
+        ]
+      }
+    },
+    "enhanced-direct-square-root-transfer": {
+      "guide": {
+        "pitfalls": [
+          "开平方产生两种符号，舍去某一支必须指明原条件。"
+        ]
+      }
+    },
+    "enhanced-sector-angle-proportion": {
+      "guide": {
+        "pitfalls": [
+          "只有内外半径固定时，环扇面积才随角度成正比。"
+        ]
+      }
+    },
+    "enhanced-inverse-rectangle-region": {
+      "guide": {
+        "pitfalls": [
+          "只求上下界还未说明中间值可达，边界是否包含也需检查。"
+        ]
+      }
+    },
+    "enhanced-triangle-inequality-range": {
+      "guide": {
+        "pitfalls": [
+          "两边之差的绝对值与两边之和都是严格边界，等号只得到共线图形。"
+        ]
+      }
+    },
+    "enhanced-centroid-median-identification": {
+      "guide": {
+        "pitfalls": [
+          "顶点与重心的连线要延伸到对边才是完整中线。"
+        ]
+      }
+    },
+    "enhanced-central-parallel-cut": {
+      "guide": {
+        "pitfalls": [
+          "切后剩一组平行边仍不够，须让新切边平行于对应边。"
+        ]
+      }
+    },
+    "enhanced-geometric-coordinate-recurrence": {
+      "guide": {
+        "pitfalls": [
+          "每步增加的几何长度不是下一项的坐标，还须加上当前起点。"
+        ]
+      }
+    },
+    "enhanced-linear-two-point-graph": {
+      "guide": {
+        "pitfalls": [
+          "画一次函数应取横坐标不同的两点，画线时须向两端延长。"
+        ]
+      }
+    },
+    "enhanced-ray-distance-motion": {
+      "guide": {
+        "pitfalls": [
+          "射线路程非负，通过定点后的距离要随位置改变符号。"
+        ]
+      }
+    },
+    "enhanced-ordered-congruence-constraints": {
+      "guide": {
+        "pitfalls": [
+          "全等的书写顺序已经规定对应顶点，不得为配长度随意交换。"
+        ]
+      }
+    },
+    "enhanced-unique-isosceles-point-count": {
+      "guide": {
+        "pitfalls": [
+          "不同等边方程可能指向同一点，计数前排除退化并去重。"
+        ]
+      }
+    },
+    "enhanced-grid-area-bisection": {
+      "guide": {
+        "pitfalls": [
+          "一条线过某个小块中心不能保证整图平分，余块也要核面积。"
+        ]
+      }
+    },
+    "enhanced-coordinate-fortyfive-direction": {
+      "guide": {
+        "pitfalls": [
+          "取和差构造45°方向要求原向量与垂直向量等长，并核转向。"
+        ]
+      }
+    },
+    "enhanced-function-graph-reading": {
+      "guide": {
+        "pitfalls": [
+          "图中纵坐标可能是剩余路程，下降不等于倒车。"
+        ]
+      }
+    },
+    "enhanced-quantity-units-rate": {
+      "guide": {
+        "pitfalls": [
+          "先将路程、时间或质量换到题目单位，再计算每单位变化。"
+        ]
+      }
+    },
+    "enhanced-bisector-parallel-isosceles": {
+      "guide": {
+        "pitfalls": [
+          "平行角必须与半角落入同一三角形，才可把截段替换为等腰边。"
+        ]
+      }
+    },
+    "enhanced-linear-combination-elimination": {
+      "guide": {
+        "pitfalls": [
+          "两个参数未必能各自确定，但题求的线性组合可能固定。"
+        ]
+      }
+    },
+    "enhanced-linear-intersection-system": {
+      "guide": {
+        "pitfalls": [
+          "求交时两个式子共用同一横坐标，解后需核纵坐标及图上位置。"
+        ]
+      }
+    },
+    "enhanced-isosceles-right-hypotenuse-apex": {
+      "guide": {
+        "pitfalls": [
+          "等腰直角的斜边中点到直角顶点为半斜边长，垂线两侧皆须考虑。"
+        ]
+      }
+    },
+    "enhanced-linear-graph-comparison": {
+      "guide": {
+        "pitfalls": [
+          "比较两图要固定同一输入，严格不等式不含相交点。"
+        ]
+      }
+    },
+    "enhanced-coordinate-thirty-degree-direction": {
+      "guide": {
+        "pitfalls": [
+          "30°对边为斜边一半，投影到哪条轴取决于角的起始方向。"
+        ]
+      }
+    },
+    "enhanced-point-versus-locus-quantifier": {
+      "guide": {
+        "pitfalls": [
+          "一个满足条件的点只能证存在，反驳恒成立只需一个合法反例。"
+        ]
+      }
+    },
+    "enhanced-positive-intercept-identity": {
+      "guide": {
+        "pitfalls": [
+          "正半轴的截距本身为正，以−c/k表示横截距时别漏负号。"
+        ]
+      }
+    },
+    "enhanced-oblique-intercept-fixed-point": {
+      "guide": {
+        "pitfalls": [
+          "用倒数作内分权重须先验证权和为1，方向不同要换单位向量。"
+        ]
+      }
+    },
+    "enhanced-motion-relative-distance": {
+      "guide": {
+        "pitfalls": [
+          "各自路程之差未必是两者距离，先统一出发地与方向。"
+        ]
+      }
+    },
+    "enhanced-integer-allocation-optimization": {
+      "guide": {
+        "pitfalls": [
+          "消元后仍需把每一类的正整数限制带回，不可只保留总数约束。"
+        ]
+      }
+    },
+    "enhanced-ceiling-tariff-comparison": {
+      "guide": {
+        "pitfalls": [
+          "恰在整档末端不加收下一档，比较方案要统一各自分界点。"
+        ]
+      }
+    },
+    "enhanced-reflection-ray-linear": {
+      "guide": {
+        "pitfalls": [
+          "镜像的一端只用来求反射点，真实入射线仍从原来位置出发。"
+        ]
+      }
+    },
+    "enhanced-central-area-bisection": {
+      "guide": {
+        "pitfalls": [
+          "过中心的直线平分中心对称图形，多个图形须分别检查中心位置。"
+        ]
+      }
+    },
+    "enhanced-parallelogram-coordinate-cases": {
+      "guide": {
+        "pitfalls": [
+          "顶点次序未定要枚举对角配对，给定次序时不能随意交换。"
+        ]
+      }
+    },
+    "enhanced-rational-equation-check": {
+      "guide": {
+        "pitfalls": [
+          "去分母后须验单价为正、件数合理，不能只看整式方程。"
+        ]
+      }
+    },
+    "enhanced-reflection-path-minimum": {
+      "guide": {
+        "pitfalls": [
+          "拉直后的线段须穿过允许的折点或桥位，固定段长度仍要计入。"
+        ]
+      }
+    },
+    "enhanced-triangle-distance-difference-bound": {
+      "guide": {
+        "pitfalls": [
+          "距离差的绝对值有上界，去绝对值前还要核对谁更远。"
+        ]
+      }
+    },
+    "enhanced-angle-position-cases": {
+      "guide": {
+        "pitfalls": [
+          "同一组角随动点跨过水平线会从相加变为相减，临界点另核。"
+        ]
+      }
+    },
+    "enhanced-coordinate-offset-reflection": {
+      "guide": {
+        "pitfalls": [
+          "关于非零坐标的平行轴反射时，新旧坐标和为轴坐标两倍。"
+        ]
+      }
+    },
+    "enhanced-coordinate-transformation-drawing": {
+      "guide": {
+        "pitfalls": [
+          "逐点变换后要按原邻接次序连边，反射会颠倒绕行方向。"
+        ]
+      }
+    },
+    "enhanced-rolling-triangle-index": {
+      "guide": {
+        "pitfalls": [
+          "翻滚一周顶点次序复原，但整体沿地面前进了一个周长。"
+        ]
+      }
+    },
+    "enhanced-coordinate-grid-frame": {
+      "guide": {
+        "pitfalls": [
+          "先以坐标差除格数校准单位，再反向找原点，不能默认左下角为零。"
+        ]
+      }
+    },
+    "enhanced-real-cube-root-transfer": {
+      "guide": {
+        "pitfalls": [
+          "负数有实立方根，根号内的负号移至外面后要保留已有负号。"
+        ]
+      }
+    },
+    "enhanced-defined-max-distance": {
+      "guide": {
+        "pitfalls": [
+          "最大值的下界还须展示可达点，两个分量未必同时取各自最小值。"
+        ]
+      }
+    },
+    "enhanced-quadrilateral-property-classification": {
+      "guide": {
+        "pitfalls": [
+          "从性质反推特殊四边形前先核基础形状，单个直角并不充分。"
+        ]
+      }
+    },
+    "enhanced-triangle-midsegment": {
+      "guide": {
+        "pitfalls": [
+          "先在同一三角形中找齐两个中点，别把中线和中位线混作一条。"
+        ]
+      }
+    },
+    "enhanced-triangle-centroid-ratio": {
+      "guide": {
+        "pitfalls": [
+          "重心距顶点是距边中点的两倍，网格图也须先认准顶点。"
+        ]
+      }
+    },
+    "enhanced-right-hypotenuse-midpoint": {
+      "guide": {
+        "pitfalls": [
+          "三顶点到斜边中点等距依赖直角，任意三角形不成立。"
+        ]
+      }
+    },
+    "enhanced-square-rotation-transfer": {
+      "guide": {
+        "pitfalls": [
+          "旋转的一整条边两端要同时对应，拼合后仍需验点序和夹角。"
+        ]
+      }
+    },
+    "enhanced-quadratic-double-root-transfer": {
+      "guide": {
+        "pitfalls": [
+          "相同的两个长度要求重根且为正，判别式为零只保证重根。"
+        ]
+      }
+    },
+    "enhanced-line-square-boundary-intersection": {
+      "guide": {
+        "pitfalls": [
+          "斜率按相对定点的纵差除横差计算，负分子下极值角点会变化。"
+        ]
+      }
+    },
+    "enhanced-rhombus-coordinate-exhaustion": {
+      "guide": {
+        "pitfalls": [
+          "给定两点可能相邻也可能相对，前者看等边，后者看中垂线。"
+        ]
+      }
+    },
+    "enhanced-geometric-area-function": {
+      "guide": {
+        "pitfalls": [
+          "变化底可能是全长扣已走路程，梯形则还要加上固定底。"
+        ]
+      }
+    },
+    "enhanced-parallelogram-properties": {
+      "guide": {
+        "pitfalls": [
+          "对边相等、对角线互相平分不代表邻边相等或两对角线等长。"
+        ]
+      }
+    },
+    "enhanced-parallelogram-bisector-isosceles": {
+      "guide": {
+        "pitfalls": [
+          "由半角转出的等边应按截点所在射线区分内分与外分。"
+        ]
+      }
+    },
+    "enhanced-synthetic-congruence-transfer": {
+      "guide": {
+        "pitfalls": [
+          "由全等换边角时要先写顶点配对，公共点不一定对应同一方向。"
+        ]
+      }
+    },
+    "enhanced-parallelogram-altitude-area": {
+      "guide": {
+        "pitfalls": [
+          "换底高不改变面积，若取两点的高度差要先核实它们在同侧。"
+        ]
+      }
+    },
+    "enhanced-synthetic-pythagorean": {
+      "guide": {
+        "pitfalls": [
+          "勾股列式须先定斜边，求出多根后按线段位置舍去无效值。"
+        ]
+      }
+    },
+    "enhanced-fold-distance-invariance": {
+      "guide": {
+        "pitfalls": [
+          "只有折痕上点才自动到原像等距，不能把任一邻点当等距点。"
+        ]
+      }
+    },
+    "enhanced-synthetic-isosceles-cases": {
+      "guide": {
+        "pitfalls": [
+          "未指定腰时要轮换三条底边，所得位置仍须满足点在线段上的条件。"
+        ]
+      }
+    },
+    "enhanced-perpendicular-bisector-equidistance": {
+      "guide": {
+        "pitfalls": [
+          "中垂线上的点到端点等距，不能推断它也平分其余边。"
+        ]
+      }
+    },
+    "enhanced-reflecting-motion-stages": {
+      "guide": {
+        "pitfalls": [
+          "折返前后坐标速度方向相反，停点和重合点须按题意保留或排除。"
+        ]
+      }
+    },
+    "enhanced-synthetic-angle-position": {
+      "guide": {
+        "pitfalls": [
+          "角的分拆要先认准内部射线，射线上的点还须判断是否越过端点。"
+        ]
+      }
+    },
+    "enhanced-parallelogram-central-bisection": {
+      "guide": {
+        "pitfalls": [
+          "面积平分依赖半转把完整图形映回自身，不能只凭直线经过两边。"
+        ]
+      }
+    },
+    "enhanced-coordinate-distance-audit": {
+      "guide": {
+        "pitfalls": [
+          "平方距离会丢失方向，须用有向坐标回验；反驳全称时一个合法反例即可。"
+        ]
+      }
+    },
+    "enhanced-parallelogram-criteria": {
+      "guide": {
+        "pitfalls": [
+          "一组边平行而另一组边相等不足以判定，避免先用待证性质。"
+        ]
+      }
+    },
+    "enhanced-moving-parallelogram-cases": {
+      "guide": {
+        "pitfalls": [
+          "平行且等长必须对应同一组对边，所得时刻还受先到终点者限制。"
+        ]
+      }
+    },
+    "enhanced-right-triangle-thirty": {
+      "guide": {
+        "pitfalls": [
+          "30°对应短直角边，60°对应长直角边，不能把高度直接取为斜边一半。"
+        ]
+      }
+    },
+    "enhanced-translation-shortest-path": {
+      "guide": {
+        "pitfalls": [
+          "桥长是固定路段，平移时扣的是相应有向位移，求总长要加回桥长。"
+        ]
+      }
+    },
+    "enhanced-rectangle-properties-criteria": {
+      "guide": {
+        "pitfalls": [
+          "证明矩形时不能预用其对角线相等，已知矩形才可直接换半对角线。"
+        ]
+      }
+    },
+    "enhanced-rhombus-properties-criteria": {
+      "guide": {
+        "pitfalls": [
+          "菱形对角线互相垂直平分但通常不等，四边等长才可跨边转移。"
+        ]
+      }
+    },
+    "enhanced-equilateral-angle-transfer": {
+      "guide": {
+        "pitfalls": [
+          "两个60°角要在同一射线顺序下作差，得到的必须是已知两边的夹角。"
+        ]
+      }
+    },
+    "enhanced-rotation-distance-angle": {
+      "guide": {
+        "pitfalls": [
+          "同一旋转保对应线段长度，像点所在边或延长线要另用交点条件。"
+        ]
+      }
+    },
+    "enhanced-piece-reassembly-area-ratio": {
+      "guide": {
+        "pitfalls": [
+          "面积相等不代表长宽分别相等，解出后要核拼块的正长度和次序。"
+        ]
+      }
+    },
+    "enhanced-fold-min-perpendicular-distance": {
+      "guide": {
+        "pitfalls": [
+          "折叠给出的最小距离必须能由实际折痕实现，垂足需落在目标边上。"
+        ]
+      }
+    },
+    "enhanced-definition-isosceles-supplement": {
+      "guide": {
+        "pitfalls": [
+          "两个顶点在同一中垂线上仅保证各自等腰，和谐条件还要求顶角互补。"
+        ]
+      }
+    },
+    "enhanced-successive-halving-area": {
+      "guide": {
+        "pitfalls": [
+          "编号从第1个图开始时第n个只经历n减1次变换，先核首项。"
+        ]
+      }
+    },
+    "enhanced-square-criterion": {
+      "guide": {
+        "pitfalls": [
+          "判特殊形状要明确基础图形，角、边与对角线各自提供不同充分条件。"
+        ]
+      }
+    },
+    "enhanced-square-diagonal-transfer": {
+      "guide": {
+        "pitfalls": [
+          "正方形对角线平分直角，图中外延射线形成的角可能是45°的补角。"
+        ]
+      }
+    },
+    "enhanced-square-congruence-transfer": {
+      "guide": {
+        "pitfalls": [
+          "判全等的两边一角应核夹角位置，两角一边应核边的对应。"
+        ]
+      }
+    },
+    "enhanced-square-pythagorean-domain": {
+      "guide": {
+        "pitfalls": [
+          "平方方程可给负长或边外位置，列式前先登记未知段的范围。"
+        ]
+      }
+    },
+    "enhanced-square-angle-position": {
+      "guide": {
+        "pitfalls": [
+          "合角时先核射线是否夹在目标角内部，外作等边常涉及150°。"
+        ]
+      }
+    },
+    "enhanced-square-folding-equidistance": {
+      "guide": {
+        "pitfalls": [
+          "折过去的线段与像等长，不能把像所在整条边当作像段。"
+        ]
+      }
+    },
+    "enhanced-square-isosceles-three-cases": {
+      "guide": {
+        "pitfalls": [
+          "三个等边分支可能重复或使三点共线，计数时应按有效位置去重。"
+        ]
+      }
+    },
+    "enhanced-square-area-dissection": {
+      "guide": {
+        "pitfalls": [
+          "面积相减前要保证补块恰好覆盖剩余区域，换底时则要重找高。"
+        ]
+      }
+    },
+    "enhanced-rotation-isometry-transfer": {
+      "guide": {
+        "pitfalls": [
+          "转动前后的同名点不能混用，计算位移要先统一投影方向。"
+        ]
+      }
+    },
+    "enhanced-square-quarter-turn-transfer": {
+      "guide": {
+        "pitfalls": [
+          "绕同一中心同向转90°才会把一段整体映到对应的垂直等长段。"
+        ]
+      }
+    },
+    "enhanced-square-moving-points": {
+      "guide": {
+        "pitfalls": [
+          "同一时刻动点可能处在不同边上，当前边的长度式不能跨过转折点。"
+        ]
+      }
+    },
+    "enhanced-orthodiagonal-side-squares": {
+      "guide": {
+        "pitfalls": [
+          "垂直对角线只保证可用勾股拆平方，不一定互相平分。"
+        ]
+      }
+    },
+    "enhanced-square-length-equations": {
+      "guide": {
+        "pitfalls": [
+          "总长计数要考虑同一尺寸出现几次，面积方程的根还须满足长宽关系。"
+        ]
+      }
+    },
+    "enhanced-square-grid-shear-area": {
+      "guide": {
+        "pitfalls": [
+          "斜格边的长度不能直接代垂高，水平错位与竖直缩放对面积作用不同。"
+        ]
+      }
+    },
+    "enhanced-square-projection-audit": {
+      "guide": {
+        "pitfalls": [
+          "有向位移与无向长度不可混用，绝对值方程的两支还须核原像身份。"
+        ]
+      }
+    },
+    "enhanced-triangle-midsegment-transfer": {
+      "guide": {
+        "pitfalls": [
+          "中位线与第三边平行且仅为其一半，逆求原边时要加倍。"
+        ]
+      }
+    },
+    "enhanced-midpoint-quadrilateral": {
+      "guide": {
+        "pitfalls": [
+          "原对角线等长对应新邻边等长，原对角线垂直才对应新直角。"
+        ]
+      }
+    },
+    "enhanced-square-polygon-angle-transfer": {
+      "guide": {
+        "pitfalls": [
+          "转角对应外角，内外角互补；只有外角相等时才可直接用整周除以单角。"
+        ]
+      }
+    }
+  },
+  "questions": {
+    "8b-normal-pdf5-q4": {
+      "purpose": "由900°反求整数边数。"
+    },
+    "8b-normal-pdf8-q1": {
+      "purpose": "从总和中先扣整周外角。"
+    },
+    "8b-normal-pdf10-q9": {
+      "purpose": "用缺角的开区间筛180°的倍数。"
+    },
+    "8b-normal-pdf9-q11-s1": {
+      "purpose": "由等外角算顶点数。"
+    },
+    "8b-normal-pdf8-q6": {
+      "purpose": "按比分配外角再逆序找最大内角。"
+    },
+    "8b-normal-pdf10-q7": {
+      "purpose": "补齐D处外角再取补角。"
+    },
+    "8b-normal-pdf6-q11": {
+      "purpose": "从对角线条数等于边数反推内角和。"
+    },
+    "8b-normal-pdf8-q8": {
+      "purpose": "由内外角和的倍数求边数再去重。"
+    },
+    "8b-role-6545b338a05df3ea652c": {
+      "purpose": "由内外角总和恢复对角线数。"
+    },
+    "8b-normal-pdf54-q2": {
+      "purpose": "用第二象限确定两坐标符号。"
+    },
+    "8b-normal-pdf54-q7": {
+      "purpose": "保留乘积为负的两种异号组合。"
+    },
+    "8b-normal-pdf61-q5": {
+      "purpose": "将绝对值等式化为大小关系筛点。"
+    },
+    "8b-normal-pdf54-q11-s1": {
+      "purpose": "求第四象限对应的开区间。"
+    },
+    "8b-normal-pdf54-q8": {
+      "purpose": "在第二象限范围内另验格点条件。"
+    },
+    "8b-role-305ce124d221b815d4c9": {
+      "purpose": "用第二象限符号去掉轴距绝对值。"
+    },
+    "8b-normal-pdf54-q10": {
+      "purpose": "列全两支参数方程。"
+    },
+    "8b-normal-pdf61-q10-s2": {
+      "purpose": "先求变换后的坐标再比较轴距。"
+    },
+    "8b-normal-pdf62-q13-s2": {
+      "purpose": "按完美点定义解正负两支。"
+    },
+    "8b-normal-pdf56-q10": {
+      "purpose": "从水平条件反求M。"
+    },
+    "8b-normal-pdf63-q5": {
+      "purpose": "固定横坐标后区分内分和外分。"
+    },
+    "8b-normal-pdf80-q22-s1": {
+      "purpose": "按图上方位交叉取对角顶点的坐标。"
+    },
+    "8b-normal-pdf63-q1": {
+      "purpose": "用两轴上的截距构造直角边。"
+    },
+    "8b-normal-pdf66-q6": {
+      "purpose": "分别计算经过图书馆的两段路。"
+    },
+    "8b-normal-pdf78-q11": {
+      "purpose": "联立等距条件并删去已知点B。"
+    },
+    "8b-normal-pdf63-q9": {
+      "purpose": "消去三次项后最小化距离平方。"
+    },
+    "8b-adapted-24-36e39a5125bf": {
+      "purpose": "用取等位置判断象限。"
+    },
+    "8b-adapted-24-dbd477f937b8": {
+      "purpose": "辨别垂足越界并比较端点。"
+    },
+    "8b-normal-pdf63-q10": {
+      "purpose": "分清AB作为腰的两种配对。"
+    },
+    "8b-role-129bfd53a79e9fff3193": {
+      "purpose": "枚举轴上点的三种等边关系。"
+    },
+    "8b-adapted-24-180b3196142e": {
+      "purpose": "识别中垂线上重合的等腰条件。"
+    },
+    "8b-normal-pdf82-q1": {
+      "purpose": "区分话费初值、单价和余额。"
+    },
+    "8b-adapted-ch25-733bb1dd8e": {
+      "purpose": "辨清三边围栏中的定长与变化边。"
+    },
+    "8b-adapted-ch25-abeb3e79cb": {
+      "purpose": "区分固定山顶读数和不同海拔取值。"
+    },
+    "8b-normal-pdf82-q2": {
+      "purpose": "将3代入一次式。"
+    },
+    "8b-normal-pdf82-q5": {
+      "purpose": "从给定输出反求a。"
+    },
+    "8b-normal-pdf85-q11-s2": {
+      "purpose": "先定比例系数再代入负自变量。"
+    },
+    "8b-normal-pdf82-q8": {
+      "purpose": "扣除两个相等的角。"
+    },
+    "8b-normal-pdf93-q10": {
+      "purpose": "区分首重费用和折后续重。"
+    },
+    "8b-normal-pdf82-q3": {
+      "purpose": "按靠墙方向数出两条相等边。"
+    },
+    "8b-normal-pdf82-q7": {
+      "purpose": "拆出整数部分并保留禁值1。"
+    },
+    "8b-adapted-ch25-b56da1f760": {
+      "purpose": "从12的因数筛正奇数。"
+    },
+    "8b-adapted-ch25-6bc09a9ba3": {
+      "purpose": "用分母下界筛7的因数。"
+    },
+    "8b-normal-pdf85-q2": {
+      "purpose": "辨别一次幂和非零倍数。"
+    },
+    "8b-normal-pdf133-q3": {
+      "purpose": "说明固定身高为何使BMI正比于体重。"
+    },
+    "8b-normal-pdf85-q3": {
+      "purpose": "辨认含参数的非零比例系数。"
+    },
+    "8b-normal-pdf85-q5": {
+      "purpose": "从负横坐标求系数。"
+    },
+    "8b-normal-pdf85-q6": {
+      "purpose": "用分数输入定系数再逆求输入。"
+    },
+    "8b-normal-pdf85-q10": {
+      "purpose": "根据带方向的增量求比值。"
+    },
+    "8b-normal-pdf85-q7": {
+      "purpose": "从零截距候选中剔除零系数。"
+    },
+    "8b-normal-pdf85-q8": {
+      "purpose": "联查指数、系数和常数项。"
+    },
+    "8b-normal-pdf89-q8": {
+      "purpose": "消去二次项后复查一次项。"
+    },
+    "8b-normal-pdf89-q4": {
+      "purpose": "由负分数系数判断增减。"
+    },
+    "8b-normal-pdf89-q2": {
+      "purpose": "从m为负推断−m的符号并排序。"
+    },
+    "8b-normal-pdf89-q6": {
+      "purpose": "由第三象限推出和的符号再判图像。"
+    },
+    "8b-normal-pdf93-q1": {
+      "purpose": "将隐式关系整理成一次式。"
+    },
+    "8b-normal-pdf93-q5": {
+      "purpose": "辨明正比例与一次函数的包含关系。"
+    },
+    "8b-normal-pdf93-q2": {
+      "purpose": "由周长关系解出一次式并限制边长。"
+    },
+    "8b-normal-pdf93-q3": {
+      "purpose": "解绝对值指数条件并排除降次。"
+    },
+    "8b-role-0979487237d60222262d": {
+      "purpose": "保留平方方程的正负根。"
+    },
+    "8b-adapted-ch25-6f6abb26fa": {
+      "purpose": "检验高次项消失后剩余项次数。"
+    },
+    "8b-normal-pdf93-q11-s3": {
+      "purpose": "同步变换三段不等式。"
+    },
+    "8b-normal-pdf118-q21-s2": {
+      "purpose": "用递减直线反推横坐标限制。"
+    },
+    "8b-adapted-ch25-e7088d3ba9": {
+      "purpose": "反向求解并保留一开一闭的端点。"
+    },
+    "8b-normal-pdf120-q1": {
+      "purpose": "排除分母带常数加项的式子。"
+    },
+    "8b-role-0da91ac5135a5548c450": {
+      "purpose": "区分倒数关系与和固定。"
+    },
+    "8b-role-1961b7e771fdcd9287e5": {
+      "purpose": "对比正反比例所需指数和系数。"
+    },
+    "8b-normal-pdf120-q5": {
+      "purpose": "解线性指数条件后验系数。"
+    },
+    "8b-normal-pdf122-q4": {
+      "purpose": "从绝对值指数的两根中筛掉零系数。"
+    },
+    "8b-normal-pdf127-q5": {
+      "purpose": "分别检验正负参数对幂和系数的影响。"
+    },
+    "8b-normal-pdf121-q11-s3": {
+      "purpose": "区分与平方成反比和与底数成反比。"
+    },
+    "8b-normal-pdf122-q9": {
+      "purpose": "借竖直边确定D再求常数积。"
+    },
+    "8b-normal-pdf130-q4": {
+      "purpose": "由给定正值数据确定乘积。"
+    },
+    "8b-normal-pdf121-q8": {
+      "purpose": "消去含倍数的中间量z。"
+    },
+    "8b-normal-pdf128-q11-s1": {
+      "purpose": "分别求出两系数再复合。"
+    },
+    "8b-adapted-ch26-4-c": {
+      "purpose": "将固定乘积写成关于u的分式。"
+    },
+    "8b-normal-pdf122-q2": {
+      "purpose": "用已知点的乘积逐点核验。"
+    },
+    "8b-role-37df8529b5b0544b39ae": {
+      "purpose": "以纵坐标符号区分两支。"
+    },
+    "8b-normal-pdf125-q7": {
+      "purpose": "从右支递增反推系数符号。"
+    },
+    "8b-normal-pdf122-q10": {
+      "purpose": "由负区间上的函数值倒推系数符号。"
+    },
+    "8b-role-991408f8ddeb498bbe32": {
+      "purpose": "先算根式坐标积再判区间变化。"
+    },
+    "8b-normal-pdf127-q9": {
+      "purpose": "将小于2的输入按零禁值拆开。"
+    },
+    "8b-normal-pdf13-q1": {
+      "purpose": "从对角等量推出其余角。"
+    },
+    "8b-normal-pdf13-q5": {
+      "purpose": "把对边相等写成未知数方程。"
+    },
+    "8b-role-feda033ab9c6445a11e1": {
+      "purpose": "用两种底高表达同一面积。"
+    },
+    "8b-normal-pdf13-q4": {
+      "purpose": "用内错角转移半角。"
+    },
+    "8b-normal-pdf13-q8": {
+      "purpose": "结合对边长度确定被截边段。"
+    },
+    "8b-normal-pdf25-q7": {
+      "purpose": "由邻角互补推出两条平分线的夹角。"
+    },
+    "8b-normal-pdf13-q6": {
+      "purpose": "按短边匹配给定高。"
+    },
+    "8b-role-b7526e2e0b298f27d839": {
+      "purpose": "由半对角线恢复菱形底边。"
+    },
+    "8b-23-adapt-normal-parallelogram-area-initialCheck-d401b0e8": {
+      "purpose": "先算面积再反求另一底的高。"
+    },
+    "8b-normal-pdf18-q1": {
+      "purpose": "辨认两组对边分别相等的充分性。"
+    },
+    "8b-normal-pdf18-q6": {
+      "purpose": "筛选平行且相等落在同一对边的组合。"
+    },
+    "8b-normal-pdf23-q14-s1": {
+      "purpose": "把同旁内角关系转成第二组平行。"
+    },
+    "8b-normal-pdf27-q1": {
+      "purpose": "区分互相平分与等长的作用。"
+    },
+    "8b-normal-pdf28-q11-s1": {
+      "purpose": "从对顶角与平行角建立全等。"
+    },
+    "8b-normal-pdf149-q21-s1": {
+      "purpose": "由等长差恢复一组相等对边。"
+    },
+    "8b-normal-pdf27-q4": {
+      "purpose": "作垂线把矩形宽转为直角边。"
+    },
+    "8b-normal-pdf28-q6": {
+      "purpose": "用中垂线转移到两端点的距离。"
+    },
+    "8b-normal-pdf33-q5": {
+      "purpose": "用半直角找等腰直角结构。"
+    },
+    "8b-normal-pdf27-q5": {
+      "purpose": "从水平与竖直余量限定重叠范围。"
+    },
+    "8b-role-d3131dcec687e2c39c73": {
+      "purpose": "分别取两轴区间的交集。"
+    },
+    "8b-23-adapt-normal-rectangle-overlap-initialCheck-4199bbac": {
+      "purpose": "由并集恢复重叠面积并筛位移根。"
+    },
+    "8b-normal-pdf50-q8": {
+      "purpose": "说明对角线乘积为何折半。"
+    },
+    "8b-normal-pdf30-q5": {
+      "purpose": "用半对角线和边长切换面积算法。"
+    },
+    "8b-normal-pdf145-q24-s2-2": {
+      "purpose": "从折叠对应关系中找等边和等角。"
+    },
+    "8b-normal-pdf30-q6": {
+      "purpose": "由周长还原直角三角形斜边。"
+    },
+    "8b-normal-pdf30-q4": {
+      "purpose": "将两候选边长分别代回几何限制。"
+    },
+    "8b-normal-pdf31-q12-s2": {
+      "purpose": "由平分角和邻边相等还原平行关系。"
+    },
+    "8b-normal-pdf30-q7": {
+      "purpose": "用菱形对角线交点定位中点。"
+    },
+    "8b-normal-pdf40-q5": {
+      "purpose": "在MBC中由中位线反求底边。"
+    },
+    "8b-normal-pdf46-q4": {
+      "purpose": "把三条中位线分别加倍还原三边。"
+    },
+    "8b-normal-pdf82-q6": {
+      "purpose": "先判负输入所在分支再取绝对值。"
+    },
+    "8b-role-878a4f8fd4bea4bb5f8f": {
+      "purpose": "将两个方程根分别送回程序。"
+    },
+    "8b-adapted-ch25-57af749b4f": {
+      "purpose": "分清5与6对应的计算式。"
+    },
+    "8b-normal-pdf82-q9": {
+      "purpose": "在弹性限度内从表格读单位变化。"
+    },
+    "8b-normal-pdf94-q13-s1": {
+      "purpose": "相减消去截距后回代。"
+    },
+    "8b-normal-pdf119-q23-s2": {
+      "purpose": "用多数共线数据检出错列。"
+    },
+    "8b-normal-pdf83-q10": {
+      "purpose": "用余下的PC作底。"
+    },
+    "8b-adapted-ch25-60d45ad4bb": {
+      "purpose": "从初距扣除两点相向路程。"
+    },
+    "8b-adapted-ch25-274971112b": {
+      "purpose": "由背向路程之和与共同高列面积。"
+    },
+    "8b-normal-pdf83-q11-s1": {
+      "purpose": "用半底写高与边长的关系。"
+    },
+    "8b-normal-pdf89-q10": {
+      "purpose": "用图示上半平面确定纵坐标的符号。"
+    },
+    "8b-adapted-ch25-231165efb0": {
+      "purpose": "识别折痕为高并用半底计算。"
+    },
+    "8b-normal-pdf83-q12-s2": {
+      "purpose": "由腰10和半底6求固定高。"
+    },
+    "8b-adapted-ch25-ea11bd3890": {
+      "purpose": "先从周长扣底再还原单腰。"
+    },
+    "8b-adapted-ch25-b062096531": {
+      "purpose": "由等边特例确定公共高。"
+    },
+    "8b-normal-pdf84-q13-s2": {
+      "purpose": "按链节间隙数扣重复长度。"
+    },
+    "8b-adapted-ch25-8e0a6cd5b7": {
+      "purpose": "由两件的总增量反求净增量。"
+    },
+    "8b-adapted-ch25-47f033c3f2": {
+      "purpose": "从板数与接缝数写出净宽。"
+    },
+    "8b-normal-pdf86-q12-s1": {
+      "purpose": "用平移后的输入定系数。"
+    },
+    "8b-normal-pdf94-q14-s1": {
+      "purpose": "展开两端平移量找截距。"
+    },
+    "8b-role-dff58ba6feaedd35aaf6": {
+      "purpose": "对含倍数的输入整体分配系数。"
+    },
+    "8b-normal-pdf86-q13-s1": {
+      "purpose": "分别还原移项后的两个分量。"
+    },
+    "8b-normal-pdf92-q12": {
+      "purpose": "保留第二分量的常数项。"
+    },
+    "8b-adapted-ch25-b5211abac0": {
+      "purpose": "展开含括号的分量再代值。"
+    },
+    "8b-normal-pdf86-q14-s1": {
+      "purpose": "从底8提取面积系数。"
+    },
+    "8b-adapted-ch25-1d615bd24a": {
+      "purpose": "解释固定底与系数恒定的关系。"
+    },
+    "8b-adapted-ch25-d58653c89c": {
+      "purpose": "把正纵坐标识别为到OA的高。"
+    },
+    "8b-normal-pdf120-q7": {
+      "purpose": "把固定面积改写为一边关于另一边的函数。"
+    },
+    "8b-normal-pdf132-q11-s1": {
+      "purpose": "用120定乘积和取值范围。"
+    },
+    "8b-normal-pdf131-q7": {
+      "purpose": "用水量连接流量和时长。"
+    },
+    "8b-normal-pdf121-q10": {
+      "purpose": "把等边高代入双曲线并筛正根。"
+    },
+    "8b-role-f06282e98a96bc9f4a56": {
+      "purpose": "由垂足分解OB得到高和半底。"
+    },
+    "8b-adapted-ch26-8-c": {
+      "purpose": "从给定高度反推半底长度。"
+    },
+    "8b-normal-pdf121-q13-s2": {
+      "purpose": "由面积与一条对角线求另一条。"
+    },
+    "8b-adapted-ch26-9-b": {
+      "purpose": "跨两菱形比较不变乘积。"
+    },
+    "8b-adapted-ch26-9-c": {
+      "purpose": "将长短差与常数积联立后验根。"
+    },
+    "8b-normal-pdf56-q11-s1": {
+      "purpose": "按向左向下的位移写负坐标。"
+    },
+    "8b-normal-pdf54-q1": {
+      "purpose": "用棋子间距校准单位。"
+    },
+    "8b-normal-pdf58-q3": {
+      "purpose": "用已知两点反推原来位置置。"
+    },
+    "8b-normal-pdf55-q12-s1": {
+      "purpose": "从横坐标反解a再代纵坐标。"
+    },
+    "8b-adapted-24-4e16d174a7cd": {
+      "purpose": "在消元直线上取第三象限部分。"
+    },
+    "8b-adapted-24-89e403a0c3e5": {
+      "purpose": "从给定定义恢复横纵坐标倍数。"
+    },
+    "8b-normal-pdf55-q13-s2": {
+      "purpose": "由两次运算结果联立反求输入。"
+    },
+    "8b-adapted-24-a5d7e3b6fb0b": {
+      "purpose": "将第一次变换的整对输出再作输入。"
+    },
+    "8b-adapted-24-4ed01dbbc618": {
+      "purpose": "借输出的倍数约束排除不可达点。"
+    },
+    "8b-normal-pdf56-q11-s3": {
+      "purpose": "按ABCD顺序找AD的同向位移。"
+    },
+    "8b-normal-pdf23-q13-s1": {
+      "purpose": "由BC分量同时确定方向与长度。"
+    },
+    "8b-normal-pdf145-q23-s3": {
+      "purpose": "用对角顶点坐标和消去B。"
+    },
+    "8b-normal-pdf57-q13-s2": {
+      "purpose": "用右侧限制确定水平边的端点。"
+    },
+    "8b-normal-pdf57-q14-s2": {
+      "purpose": "由两种底高条件保留坐标正负支。"
+    },
+    "8b-normal-pdf79-q19-s3": {
+      "purpose": "设轴上动点后用坐标差表示高。"
+    },
+    "8b-normal-pdf87-q4": {
+      "purpose": "选原点和单位横坐标点连线。"
+    },
+    "8b-normal-pdf87-q3": {
+      "purpose": "先由象限分系数正负。"
+    },
+    "8b-normal-pdf89-q3": {
+      "purpose": "由增减与乘积符号联合筛图。"
+    },
+    "8b-normal-pdf88-q12-s2": {
+      "purpose": "用同一m表示三个纵坐标。"
+    },
+    "8b-adapted-ch25-d5fec72632": {
+      "purpose": "按两直线相交位置分距离符号。"
+    },
+    "8b-adapted-ch25-faf534bbbd": {
+      "purpose": "将到横轴的距离写成函数值绝对值。"
+    },
+    "8b-normal-pdf88-q13-s2": {
+      "purpose": "用四小时的行程定速度。"
+    },
+    "8b-role-46fd0d178f50a9b26b92": {
+      "purpose": "由两个时刻的剩余路程求速率。"
+    },
+    "8b-role-c17da833458c128cfe40": {
+      "purpose": "结合总程与用时核实货车数据。"
+    },
+    "8b-normal-pdf89-q9": {
+      "purpose": "由底边在横轴上固定上边高度。"
+    },
+    "8b-adapted-ch25-e9d3614b62": {
+      "purpose": "在左端横坐标上加边长定位右端。"
+    },
+    "8b-adapted-ch25-7ffa8c99ab": {
+      "purpose": "由右边到纵轴的距离定边长和顶点。"
+    },
+    "8b-normal-pdf91-q3": {
+      "purpose": "检验零根给出的两组m。"
+    },
+    "8b-adapted-ch25-d14654e6d6": {
+      "purpose": "检查常数项为零时的首项。"
+    },
+    "8b-adapted-ch25-5753ad6267": {
+      "purpose": "把1代回并检查参数造成的退化。"
+    },
+    "8b-normal-pdf91-q6": {
+      "purpose": "由水平线求交后核横坐标。"
+    },
+    "8b-adapted-ch25-bcc65ddadf": {
+      "purpose": "用闭区间限制含参交点。"
+    },
+    "8b-adapted-ch25-dae3d741d0": {
+      "purpose": "将交点两坐标和线段位置对照。"
+    },
+    "8b-normal-pdf64-q12-s1": {
+      "purpose": "用横轴对称把PA换成等长段。"
+    },
+    "8b-normal-pdf91-q10": {
+      "purpose": "交换横纵坐标作斜轴镜像。"
+    },
+    "8b-role-b8f3ba4d2562bcb5be0f": {
+      "purpose": "由旋转确定端点再核最短路径。"
+    },
+    "8b-normal-pdf95-q1": {
+      "purpose": "分别读出上升方向和负截距。"
+    },
+    "8b-normal-pdf98-q2": {
+      "purpose": "从所过三个象限反推两系数。"
+    },
+    "8b-normal-pdf116-q9": {
+      "purpose": "构造正斜率负截距的实例。"
+    },
+    "8b-normal-pdf95-q4": {
+      "purpose": "由两个截点确定一次式。"
+    },
+    "8b-normal-pdf96-q11-s3": {
+      "purpose": "先由两点定直线再求零点。"
+    },
+    "8b-adapted-ch25-d27777fff0": {
+      "purpose": "竖直平移后重新求轴交点。"
+    },
+    "8b-normal-pdf95-q6": {
+      "purpose": "从已知点求斜率再找两截距。"
+    },
+    "8b-normal-pdf95-q7": {
+      "purpose": "由面积和纵截距反推横轴上原点左右的两个位置。"
+    },
+    "8b-adapted-ch25-d1a3d8b926": {
+      "purpose": "用平行斜率求新截距与面积。"
+    },
+    "8b-normal-pdf95-q9": {
+      "purpose": "由两截点建式逐项验算。"
+    },
+    "8b-adapted-ch25-c6c1f16e3e": {
+      "purpose": "把候选点代入直线核共线。"
+    },
+    "8b-adapted-ch25-dbd735ad04": {
+      "purpose": "区分交点位置和到横轴的距离。"
+    },
+    "8b-normal-pdf151-q24-s2": {
+      "purpose": "由两轴截点建等距方程。"
+    },
+    "8b-normal-pdf96-q10": {
+      "purpose": "利用折叠保长限制像点。"
+    },
+    "8b-normal-pdf148-q17": {
+      "purpose": "在水平边限定区间内筛折点。"
+    },
+    "8b-role-87168304492ace7b46a1": {
+      "purpose": "代A求系数后选描点。"
+    },
+    "8b-role-9dcf42169aa45a0e7b1f": {
+      "purpose": "借原点和整数格点画正比例线。"
+    },
+    "8b-adapted-ch25-36dc7d6f4b": {
+      "purpose": "辨明线段和整条函数图像。"
+    },
+    "8b-normal-pdf97-q12-s2": {
+      "purpose": "读图定线后反求指定面积点。"
+    },
+    "8b-normal-pdf103-q13-s2": {
+      "purpose": "从已知点找截点并定位底高。"
+    },
+    "8b-normal-pdf118-q21-s3": {
+      "purpose": "由面积比求目标高再找Q。"
+    },
+    "8b-normal-pdf97-q13-s1": {
+      "purpose": "用纵坐标绝对值表示到OA的高。"
+    },
+    "8b-adapted-ch25-0cb153a439": {
+      "purpose": "区分有向纵坐标与实际高度。"
+    },
+    "8b-adapted-ch25-7246da79de": {
+      "purpose": "相对水平线y=2建立面积方程。"
+    },
+    "8b-normal-pdf97-q14-s1": {
+      "purpose": "轮换D的对角点。"
+    },
+    "8b-normal-pdf22-q8": {
+      "purpose": "用坐标和写出三组候选。"
+    },
+    "8b-normal-pdf151-q24-s3": {
+      "purpose": "先折叠定位C再补第四点。"
+    },
+    "8b-role-7e86801e465502019656": {
+      "purpose": "保留水平边共同纵坐标。"
+    },
+    "8b-role-dedebdeb0cd81606ed71": {
+      "purpose": "用已知点恢复反比系数再定位中点。"
+    },
+    "8b-role-f11c3500db6d619debc0": {
+      "purpose": "辨认AB为斜边后找其中点。"
+    },
+    "8b-normal-pdf116-q6": {
+      "purpose": "从总宽还原每级台阶坐标。"
+    },
+    "8b-adapted-ch25-ecad6433eb": {
+      "purpose": "用三个正横坐标点的比值排序。"
+    },
+    "8b-adapted-ch25-8db0470cd8": {
+      "purpose": "负横坐标下反向比较斜率。"
+    },
+    "8b-normal-pdf116-q7": {
+      "purpose": "把两边偏移同时纳入比例式。"
+    },
+    "8b-role-8adcb2b1b095f71f0728": {
+      "purpose": "由零点1写出成比例的整体。"
+    },
+    "8b-role-ddee842186d1e3ccd754": {
+      "purpose": "展开后检查常数项能否抵消。"
+    },
+    "8b-normal-pdf117-q17": {
+      "purpose": "从两截距求中心点坐标。"
+    },
+    "8b-adapted-24-72168724df14": {
+      "purpose": "用两直角、等边和等角判AAS。"
+    },
+    "8b-adapted-24-edba12d5074e": {
+      "purpose": "由45°位移确定水平增量。"
+    },
+    "8b-normal-pdf117-q18": {
+      "purpose": "借边中点分半总面积。"
+    },
+    "8b-adapted-ch25-6c8d3ba680": {
+      "purpose": "从目标面积反推BD长度。"
+    },
+    "8b-adapted-ch25-806b2eb6a0": {
+      "purpose": "用辅助线建立连续同高面积比。"
+    },
+    "8b-adapted-ch25-ba34893c4f": {
+      "purpose": "由两点拟式后检验其余观测。"
+    },
+    "8b-adapted-ch25-ec68ce0988": {
+      "purpose": "用四点共线锁定偏离项。"
+    },
+    "8b-adapted-ch25-7d8edf396a": {
+      "purpose": "比较预测值与实测值的差额。"
+    },
+    "8b-adapted-ch25-e9d66d766c": {
+      "purpose": "将1.01千克超额折为整档。"
+    },
+    "8b-adapted-ch25-c0aeba7e1b": {
+      "purpose": "由预算限定最高收费档。"
+    },
+    "8b-adapted-ch25-4743edfb8a": {
+      "purpose": "从两档费用倒推左开右闭时间段。"
+    },
+    "8b-normal-pdf112-q4": {
+      "purpose": "把海拔米换成千米再代温度。"
+    },
+    "8b-role-1463f96681cfe17c58e0": {
+      "purpose": "由质量体积商确定单位质量。"
+    },
+    "8b-adapted-ch25-9bf5f1586e": {
+      "purpose": "将千米化为米后用速度求时间。"
+    },
+    "8b-normal-pdf113-q8": {
+      "purpose": "把下滑后的顶高与地面高度平均。"
+    },
+    "8b-adapted-ch25-5401f841fa": {
+      "purpose": "用对角线平分求中心高度。"
+    },
+    "8b-adapted-ch25-da1d69a71c": {
+      "purpose": "从中点与低端反求高端。"
+    },
+    "8b-normal-pdf113-q10-s2": {
+      "purpose": "从图读价格关系并传递给下一变量。"
+    },
+    "8b-adapted-ch25-4fff08a3b8": {
+      "purpose": "将温度表达式整体代入速度式。"
+    },
+    "8b-adapted-ch25-7b2bf1182c": {
+      "purpose": "把每天通话时间换入余额式。"
+    },
+    "8b-normal-pdf114-q12-s2": {
+      "purpose": "由表定销量再建利润方程。"
+    },
+    "8b-adapted-ch25-6c0591f20f": {
+      "purpose": "把两因子积配方求备选售价。"
+    },
+    "8b-adapted-ch25-f827427f13": {
+      "purpose": "由利润下限求可行价区间。"
+    },
+    "8b-normal-pdf108-q2": {
+      "purpose": "从两个温度点求每千米温差。"
+    },
+    "8b-normal-pdf112-q2": {
+      "purpose": "核对初末水位与斜率方向。"
+    },
+    "8b-adapted-ch25-467edcc3f9": {
+      "purpose": "把载荷增量还原成每克伸长量。"
+    },
+    "8b-normal-pdf108-q4": {
+      "purpose": "扣去首千克后列式。"
+    },
+    "8b-normal-pdf109-q8": {
+      "purpose": "由超过10千克的两点求续重单价。"
+    },
+    "8b-normal-pdf150-q22-s1": {
+      "purpose": "以无优惠单价作比较基准。"
+    },
+    "8b-normal-pdf108-q3": {
+      "purpose": "用前后两段分别求行进速度。"
+    },
+    "8b-normal-pdf115-q5": {
+      "purpose": "由钟面差换算每分钟路程。"
+    },
+    "8b-adapted-ch25-737b8b91df": {
+      "purpose": "合并两次骑行用时以分离停留。"
+    },
+    "8b-normal-pdf108-q1": {
+      "purpose": "扣除兔子晚出发的时差。"
+    },
+    "8b-normal-pdf109-q7": {
+      "purpose": "用剩余路程变化写位置关系。"
+    },
+    "8b-normal-pdf109-q10": {
+      "purpose": "扣除停留后恢复去程用时。"
+    },
+    "8b-normal-pdf109-q11-s3": {
+      "purpose": "在乙在途时比较同一时刻位置。"
+    },
+    "8b-normal-pdf150-q23-s3": {
+      "purpose": "单列乙未出发的距离表达式。"
+    },
+    "8b-role-9f4bec4a4ab444d73e72": {
+      "purpose": "以停留起止时间分段处理快车位置。"
+    },
+    "8b-normal-pdf108-q5": {
+      "purpose": "把A反射至横轴下方后定直线。"
+    },
+    "8b-role-c6ef4a635ce64738019a": {
+      "purpose": "从接收端作镜像求反射点。"
+    },
+    "8b-adapted-24-db5b9a3e71b3": {
+      "purpose": "由镜像点求斜率再核镜面交点。"
+    },
+    "8b-normal-pdf108-q6": {
+      "purpose": "从折点区分两种销售单价。"
+    },
+    "8b-adapted-ch25-45314604f6": {
+      "purpose": "比较首段最高回款和整批成本。"
+    },
+    "8b-adapted-ch25-8c1a1848fd": {
+      "purpose": "追踪余货再分批计算收入。"
+    },
+    "8b-normal-pdf109-q9": {
+      "purpose": "在含固定费时用交点约束单价差。"
+    },
+    "8b-normal-pdf113-q6": {
+      "purpose": "由旧价格线恢复单位费用。"
+    },
+    "8b-adapted-ch25-1e94773632": {
+      "purpose": "按次数增量抵消年卡固定费。"
+    },
+    "8b-normal-pdf110-q12-s1": {
+      "purpose": "按两次采购量对应列式。"
+    },
+    "8b-role-cb258824ee829044b821": {
+      "purpose": "分设两种进价消元。"
+    },
+    "8b-adapted-ch25-83edc84dc2": {
+      "purpose": "利用互换系数作差求单价差。"
+    },
+    "8b-normal-pdf110-q12-s2": {
+      "purpose": "先定单价再消去一类件数。"
+    },
+    "8b-adapted-ch25-df7ba2561b": {
+      "purpose": "用固定总数建立预算不等式。"
+    },
+    "8b-adapted-ch25-2a4bc4a7b0": {
+      "purpose": "由最大座位数排除少车方案。"
+    },
+    "8b-normal-pdf110-q12-s3": {
+      "purpose": "把预算换成件数关系后求可行范围。"
+    },
+    "8b-normal-pdf111-q14-s2": {
+      "purpose": "从进价与售价提取两种单件利润。"
+    },
+    "8b-role-654362c785d9fe7fc838": {
+      "purpose": "由两批采购还原成本再比较组合。"
+    },
+    "8b-normal-pdf110-q13-s3": {
+      "purpose": "由工资图确定提成率。"
+    },
+    "8b-adapted-ch25-4dd445da3e": {
+      "purpose": "用可达最高工资排除方案。"
+    },
+    "8b-adapted-ch25-67d9821dc0": {
+      "purpose": "在销量端点检验补贴差额。"
+    },
+    "8b-role-0e099ef75259d73c652b": {
+      "purpose": "将等件数转成分式等式。"
+    },
+    "8b-normal-pdf111-q14-s1": {
+      "purpose": "把价差和件数关系分别入式。"
+    },
+    "8b-adapted-ch25-9531326fa2": {
+      "purpose": "用两笔金额反解正单价。"
+    },
+    "8b-normal-pdf78-q13": {
+      "purpose": "从水平斜边定位中垂线和顶点。"
+    },
+    "8b-normal-pdf104-q3": {
+      "purpose": "从截点恢复斜边长再定位M。"
+    },
+    "8b-adapted-24-887932904d0e": {
+      "purpose": "由内错角与半角推出等边。"
+    },
+    "8b-normal-pdf105-q7": {
+      "purpose": "用第一象限条件直接令两坐标相等。"
+    },
+    "8b-adapted-ch25-0bdddc8cc0": {
+      "purpose": "把宽高相等代入直线。"
+    },
+    "8b-adapted-ch25-99df811c9c": {
+      "purpose": "在全平面分同号和异号并排零。"
+    },
+    "8b-normal-pdf105-q8": {
+      "purpose": "排除2再由整式根限制参数。"
+    },
+    "8b-adapted-ch25-f57d6fbb4e": {
+      "purpose": "检查参数使根等于1的情形。"
+    },
+    "8b-adapted-ch25-4dea86f648": {
+      "purpose": "用平移后的根筛整数和禁值。"
+    },
+    "8b-normal-pdf105-q9": {
+      "purpose": "借横截点作垂线建立直角结构。"
+    },
+    "8b-role-839a7a2538262d055d40": {
+      "purpose": "从方向分量求夹角对应的新方向。"
+    },
+    "8b-role-95841611329aaab02077": {
+      "purpose": "从非原点B起算旋转位移。"
+    },
+    "8b-normal-pdf107-q14-s2": {
+      "purpose": "检验横坐标差非零再列斜率。"
+    },
+    "8b-normal-pdf148-q18": {
+      "purpose": "从两组平行边确定分割线的两种斜率。"
+    },
+    "8b-adapted-ch25-bceebac604": {
+      "purpose": "由指定点定截距并排查重合。"
+    },
+    "8b-normal-pdf107-q14-s3": {
+      "purpose": "按同一基点比较两个斜率。"
+    },
+    "8b-adapted-24-eed1d0c87c1c": {
+      "purpose": "先排u=1再解斜率等式。"
+    },
+    "8b-adapted-24-f68a5dad984b": {
+      "purpose": "单独识别竖直共线并说明交叉乘法。"
+    },
+    "8b-normal-pdf98-q4": {
+      "purpose": "消去共同参数比较纵坐标。"
+    },
+    "8b-normal-pdf98-q5": {
+      "purpose": "构造过指定点的递减直线。"
+    },
+    "8b-role-bf2aad6c22c1159a4369": {
+      "purpose": "从严格反序反推参数不等式。"
+    },
+    "8b-normal-pdf98-q3": {
+      "purpose": "从负截距保留正负候选。"
+    },
+    "8b-normal-pdf116-q14": {
+      "purpose": "将递减条件与纵截点位置取交。"
+    },
+    "8b-normal-pdf98-q7": {
+      "purpose": "用斜率与截距共同核验象限断言。"
+    },
+    "8b-normal-pdf98-q6": {
+      "purpose": "观察负向远端排除负斜率。"
+    },
+    "8b-normal-pdf106-q12-s1": {
+      "purpose": "从避开第三象限限制斜率。"
+    },
+    "8b-adapted-ch25-48c28072fc": {
+      "purpose": "检查零斜率边界与负半轴符号。"
+    },
+    "8b-normal-pdf98-q8": {
+      "purpose": "由两个截点写BA的相对位移。"
+    },
+    "8b-normal-pdf147-q10": {
+      "purpose": "绕B双向旋转后还原坐标。"
+    },
+    "8b-role-6b87f710d58715bb4f29": {
+      "purpose": "先由D与E定直线约束候选点。"
+    },
+    "8b-normal-pdf98-q9": {
+      "purpose": "把循环三式化为同一总和。"
+    },
+    "8b-adapted-ch25-1700a5ebee": {
+      "purpose": "给出总和为零时的非零分量例子。"
+    },
+    "8b-adapted-ch25-e7c1997b3a": {
+      "purpose": "逐支检查1+r是否可约。"
+    },
+    "8b-normal-pdf98-q10": {
+      "purpose": "把F的像代入以A为心的距离式。"
+    },
+    "8b-role-f595df56e9b2453db06a": {
+      "purpose": "用BA保长限定像点。"
+    },
+    "8b-adapted-24-bfb52896f577": {
+      "purpose": "将水平线上像点代入等距平方。"
+    },
+    "8b-normal-pdf99-q11-s2-1": {
+      "purpose": "先定两条直线再联立。"
+    },
+    "8b-role-cf0e353849a9e50b969d": {
+      "purpose": "从图中两点恢复第一段路程关系。"
+    },
+    "8b-normal-pdf115-q2": {
+      "purpose": "以共同交点逐项检验断言。"
+    },
+    "8b-normal-pdf99-q12-s2": {
+      "purpose": "把线段上的P写成单变量坐标。"
+    },
+    "8b-adapted-ch25-b3b72d9a09": {
+      "purpose": "从差函数递减判断极值方向。"
+    },
+    "8b-adapted-ch25-83ecef7d2f": {
+      "purpose": "将节省额按B减A求最大值。"
+    },
+    "8b-normal-pdf100-q13-s1": {
+      "purpose": "用截点坐标计算边的位移。"
+    },
+    "8b-adapted-24-5d2c7c77475e": {
+      "purpose": "左转后以A为起点补D。"
+    },
+    "8b-adapted-24-eb00c4300ceb": {
+      "purpose": "从同一法向位移求另两顶点。"
+    },
+    "8b-normal-pdf100-q13-s2": {
+      "purpose": "按正方形方位恢复其余顶点。"
+    },
+    "8b-adapted-ch25-4503624b40": {
+      "purpose": "根据射线方向确定等腰顶角。"
+    },
+    "8b-adapted-ch25-196649733d": {
+      "purpose": "借对角线中垂关系构造直角三角形。"
+    },
+    "8b-normal-pdf101-q1": {
+      "purpose": "解释零点和横截距的对应。"
+    },
+    "8b-normal-pdf101-q4": {
+      "purpose": "由交点纵坐标反求方程根。"
+    },
+    "8b-adapted-ch25-735f1c4f7f": {
+      "purpose": "说明两图等值为何对应交点。"
+    },
+    "8b-normal-pdf101-q2": {
+      "purpose": "将代数边界对应到图上纵截点。"
+    },
+    "8b-normal-pdf101-q7": {
+      "purpose": "用正纵截距与下降趋势选区间。"
+    },
+    "8b-normal-pdf115-q4": {
+      "purpose": "根据单位增量定式再求阈值。"
+    },
+    "8b-normal-pdf101-q3": {
+      "purpose": "用交点3分左右判断上下。"
+    },
+    "8b-normal-pdf102-q8": {
+      "purpose": "从斜率与纵截距核符号判断。"
+    },
+    "8b-role-19a9976c995806ab2771": {
+      "purpose": "说明换侧后函数大小如何变化。"
+    },
+    "8b-normal-pdf102-q10": {
+      "purpose": "先求递减直线非负的范围。"
+    },
+    "8b-normal-pdf106-q12-s3": {
+      "purpose": "代入参数后反向解双重不等式。"
+    },
+    "8b-normal-pdf103-q13-s3": {
+      "purpose": "用两线交点和截距分别定界。"
+    },
+    "8b-normal-pdf102-q9": {
+      "purpose": "比较含等号上界与严格上界1。"
+    },
+    "8b-adapted-ch25-8f41aa3f1d": {
+      "purpose": "识别一个条件完全覆盖另一个的情形。"
+    },
+    "8b-adapted-ch25-a90ca77bec": {
+      "purpose": "由目标严格左界反推b。"
+    },
+    "8b-normal-pdf103-q12-s2": {
+      "purpose": "把m−n中的n整体替换。"
+    },
+    "8b-adapted-ch25-e72cc736fb": {
+      "purpose": "由坐标约束反解含等号范围。"
+    },
+    "8b-adapted-ch25-9d83360531": {
+      "purpose": "解释两侧非负后平方的等价性。"
+    },
+    "8b-normal-pdf103-q12-s3": {
+      "purpose": "由负斜率和已知点找严格解集。"
+    },
+    "8b-adapted-ch25-ba17bc71b3": {
+      "purpose": "用闭起点对照开区间判断能否取3。"
+    },
+    "8b-adapted-ch25-cb44b7496b": {
+      "purpose": "辨析输入本身不含上界的情形。"
+    },
+    "8b-normal-pdf130-q2": {
+      "purpose": "用电压恒定建立电流电阻模型。"
+    },
+    "8b-role-05dacf6db3b655006b9c": {
+      "purpose": "用两对坐标验证乘积一致。"
+    },
+    "8b-normal-pdf133-q2": {
+      "purpose": "把压强阈值转换为正体积范围。"
+    },
+    "8b-normal-pdf130-q5": {
+      "purpose": "把进价30从售价中扣除再设乘积。"
+    },
+    "8b-adapted-ch26-11-b": {
+      "purpose": "从原销量与利润定常数。"
+    },
+    "8b-adapted-ch26-11-c": {
+      "purpose": "以两档销量反求未知进价。"
+    },
+    "8b-normal-pdf139-q19-s2": {
+      "purpose": "截取升温段内满足温度下限的时段。"
+    },
+    "8b-normal-pdf135-q12-s2": {
+      "purpose": "将反比阈值限于前段定义域。"
+    },
+    "8b-role-9f98534962c1c594c256": {
+      "purpose": "由两点恢复首段线性模型。"
+    },
+    "8b-normal-pdf131-q9": {
+      "purpose": "从分数初值追踪负倒数循环。"
+    },
+    "8b-adapted-ch26-13-b": {
+      "purpose": "验证回到2且全程避开1。"
+    },
+    "8b-adapted-ch26-13-c": {
+      "purpose": "说明非零输入经两次操作复原。"
+    },
+    "8b-normal-pdf131-q10-s2": {
+      "purpose": "写相邻两项竖边长度。"
+    },
+    "8b-adapted-ch26-14-b": {
+      "purpose": "识别间距为2时的纵差变化。"
+    },
+    "8b-adapted-ch26-14-c": {
+      "purpose": "用t−1作高建立面积关系。"
+    },
+    "8b-normal-pdf132-q11-s2": {
+      "purpose": "联立7.5倍与定面积求正边长。"
+    },
+    "8b-adapted-ch26-15-b": {
+      "purpose": "按2比3引入共同正尺度。"
+    },
+    "8b-adapted-ch26-15-c": {
+      "purpose": "由宽求长后按围栏实际边数计长。"
+    },
+    "8b-normal-pdf132-q12-s3": {
+      "purpose": "扣除初次升温后分整周期。"
+    },
+    "8b-adapted-ch26-16-b": {
+      "purpose": "由周期数反推降温时长。"
+    },
+    "8b-adapted-ch26-16-c": {
+      "purpose": "按余数所在断电段统计工作时间。"
+    },
+    "8b-normal-pdf133-q5": {
+      "purpose": "由销售额定反比后写总利润。"
+    },
+    "8b-adapted-ch26-17-b": {
+      "purpose": "借正销量说明收入上界不能取到。"
+    },
+    "8b-adapted-ch26-17-c": {
+      "purpose": "在单位利润乘销量后再扣固定费。"
+    },
+    "8b-normal-pdf134-q7": {
+      "purpose": "用平行线说明高固定。"
+    },
+    "8b-normal-pdf137-q9": {
+      "purpose": "将面积1转为乘积2。"
+    },
+    "8b-adapted-ch26-18-c": {
+      "purpose": "由OA底高求面积再换底表示。"
+    },
+    "8b-normal-pdf134-q8": {
+      "purpose": "辨认同一双曲线上的对顶点。"
+    },
+    "8b-role-45e26bff979a9404b3c1": {
+      "purpose": "用非零乘积约束顶点分量。"
+    },
+    "8b-adapted-ch26-19-c": {
+      "purpose": "直接计算一次旋转前后乘积。"
+    },
+    "8b-normal-pdf134-q9": {
+      "purpose": "代反比式定两点再求邻边长。"
+    },
+    "8b-role-4f29c17b1d723b301d4e": {
+      "purpose": "用两对角线求面积。"
+    },
+    "8b-adapted-ch26-20-c": {
+      "purpose": "由OC等长和轴上位置确定A。"
+    },
+    "8b-normal-pdf134-q10": {
+      "purpose": "从斜边两端表示等腰直角顶点。"
+    },
+    "8b-adapted-ch26-21-b": {
+      "purpose": "用和差积化出相邻平方差。"
+    },
+    "8b-adapted-ch26-21-c": {
+      "purpose": "由顶点坐标积递推端点位置。"
+    },
+    "8b-normal-pdf135-q13-s1": {
+      "purpose": "用固定面积消去正边长y。"
+    },
+    "8b-adapted-ch26-22-b": {
+      "purpose": "分辨严格上限和非严格下限对应的端点。"
+    },
+    "8b-adapted-ch26-22-c": {
+      "purpose": "联立两边上限并检查是否有可行尺寸。"
+    },
+    "8b-normal-pdf135-q13-s2": {
+      "purpose": "按新旧墙分别合计长度再乘高。"
+    },
+    "8b-adapted-ch26-23-b": {
+      "purpose": "用24除以一边还原另一边计费。"
+    },
+    "8b-adapted-ch26-23-c": {
+      "purpose": "先用长宽比求实长再分墙面。"
+    },
+    "8b-normal-pdf136-q4": {
+      "purpose": "由双曲线象限核直线下降与截距。"
+    },
+    "8b-role-a4cc60138e5adea3caab": {
+      "purpose": "比较a、b与ab的符号是否相容。"
+    },
+    "8b-role-6e36689449f68a83357c": {
+      "purpose": "由二四象限限制另一图的参数。"
+    },
+    "8b-normal-pdf136-q5": {
+      "purpose": "用纵差与正横距消去t。"
+    },
+    "8b-normal-pdf137-q10": {
+      "purpose": "在负半轴核实纵差和高的符号。"
+    },
+    "8b-adapted-ch26-25-c": {
+      "purpose": "跨横轴求竖边全长再算面积。"
+    },
+    "8b-normal-pdf136-q6": {
+      "purpose": "由等腰直角条件定等坐标点。"
+    },
+    "8b-adapted-ch26-26-b": {
+      "purpose": "以u写两点并约束正坐标。"
+    },
+    "8b-adapted-ch26-26-c": {
+      "purpose": "用半长关系恢复坐标积。"
+    },
+    "8b-normal-pdf137-q12": {
+      "purpose": "由B和D对角配对求C与系数。"
+    },
+    "8b-adapted-ch26-27-b": {
+      "purpose": "用补出的C定位乘积20的曲线。"
+    },
+    "8b-adapted-ch26-27-c": {
+      "purpose": "从E定系数后以轴上D表示平行边。"
+    },
+    "8b-normal-pdf137-q13": {
+      "purpose": "在纵轴两侧表示共同高度下的边长。"
+    },
+    "8b-adapted-ch26-28-b": {
+      "purpose": "以两系数之差消去公共高度。"
+    },
+    "8b-role-cb65f2bf41a356b570bb": {
+      "purpose": "用正方形边长同时表示横纵距离。"
+    },
+    "8b-normal-pdf137-q15": {
+      "purpose": "用左宽和上下高表示三顶点。"
+    },
+    "8b-adapted-ch26-29-b": {
+      "purpose": "把四面积分成行高列宽的乘积。"
+    },
+    "8b-adapted-ch26-29-c": {
+      "purpose": "由已知分块面积反推缺失边长。"
+    },
+    "8b-normal-pdf138-q16": {
+      "purpose": "从三种配对中剔除Q与A重合。"
+    },
+    "8b-role-b4c2aadf468a6adf84f7": {
+      "purpose": "平移定双曲线后识别共线退化组。"
+    },
+    "8b-adapted-ch26-30-c": {
+      "purpose": "把三种坐标和分别代入xy=3。"
+    },
+    "8b-normal-pdf138-q17-s2": {
+      "purpose": "先求原点B的纵坐标再算移动量。"
+    },
+    "8b-adapted-ch26-31-b": {
+      "purpose": "对照目标和原高度判断方向。"
+    },
+    "8b-adapted-ch26-31-c": {
+      "purpose": "将上移2写成两函数的等量式。"
+    },
+    "8b-normal-pdf139-q20-s2": {
+      "purpose": "求直线与双曲线交点并加零分界。"
+    },
+    "8b-role-8a562a4c83643cc43ee3": {
+      "purpose": "由负横坐标交点恢复反比关系。"
+    },
+    "8b-normal-pdf140-q21-s2": {
+      "purpose": "用已定两交点分别比较各段高低。"
+    },
+    "8b-normal-pdf140-q22-s1": {
+      "purpose": "排除绝对值等于3的两点。"
+    },
+    "8b-adapted-ch26-33-b": {
+      "purpose": "按−a的符号判断禁值个数。"
+    },
+    "8b-adapted-ch26-33-c": {
+      "purpose": "由两禁值间距核对平移参数。"
+    },
+    "8b-normal-pdf140-q22-s2": {
+      "purpose": "对分母含绝对值的图像先画右半。"
+    },
+    "8b-adapted-ch26-34-b": {
+      "purpose": "反射成对样点并保留轴上点。"
+    },
+    "8b-adapted-ch26-34-c": {
+      "purpose": "复制负纵坐标支而不翻转正负。"
+    },
+    "8b-normal-pdf140-q22-s3": {
+      "purpose": "从同一非零分子推出两分母相等。"
+    },
+    "8b-adapted-ch26-35-b": {
+      "purpose": "在距2为3的两侧取点。"
+    },
+    "8b-adapted-ch26-35-c": {
+      "purpose": "由−3与7等距定位对称轴。"
+    },
+    "8b-normal-pdf140-q22-s4": {
+      "purpose": "辨认r大于3时自动满足的分支。"
+    },
+    "8b-adapted-ch26-36-b": {
+      "purpose": "区分1左侧负值和1处无定义。"
+    },
+    "8b-adapted-ch26-36-c": {
+      "purpose": "在2两侧解阈值再还原绝对值。"
+    },
+    "8b-normal-pdf127-q3": {
+      "purpose": "从两截距长还原特殊直角关系。"
+    },
+    "8b-adapted-ch26-37-b": {
+      "purpose": "将长度4分解到60°方向。"
+    },
+    "8b-adapted-ch26-37-c": {
+      "purpose": "在第二象限恢复150°像点的负横坐标。"
+    },
+    "8b-normal-pdf127-q7": {
+      "purpose": "先由递减确定系数正负。"
+    },
+    "8b-role-17d2a13731208f64c1a5": {
+      "purpose": "用两点同积列关于n的方程。"
+    },
+    "8b-adapted-ch26-38-c": {
+      "purpose": "同时检验配方所得两组系数。"
+    },
+    "8b-normal-pdf128-q10": {
+      "purpose": "把矩形周长转为两正坐标之和。"
+    },
+    "8b-adapted-ch26-39-b": {
+      "purpose": "用差的平方还原两距离之积。"
+    },
+    "8b-adapted-ch26-39-c": {
+      "purpose": "由100与58之差求乘积。"
+    },
+    "8b-normal-pdf128-q12-s1": {
+      "purpose": "由B定乘积再补A的纵坐标。"
+    },
+    "8b-role-220e50dd7f3103fa1d46": {
+      "purpose": "先由第二象限交点定反比系数。"
+    },
+    "8b-normal-pdf138-q17-s1": {
+      "purpose": "把交点代直线反求截距。"
+    },
+    "8b-normal-pdf128-q12-s2": {
+      "purpose": "先定两图再求轴上截点。"
+    },
+    "8b-normal-pdf138-q18-s2": {
+      "purpose": "利用菱形边长恢复负半轴附近的点。"
+    },
+    "8b-normal-pdf140-q21-s1": {
+      "purpose": "从截距三角形面积反求点位。"
+    },
+    "8b-normal-pdf129-q13-s3": {
+      "purpose": "由中心点纵坐标求左移距离。"
+    },
+    "8b-role-2cbad0939310c4402eb2": {
+      "purpose": "联立两像点的坐标积求同一右移量。"
+    },
+    "8b-adapted-ch26-42-c": {
+      "purpose": "比较两点所需位移的方向和长度。"
+    },
+    "8b-normal-pdf129-q14-s2": {
+      "purpose": "辨别从A出发的两条等角方向。"
+    },
+    "8b-adapted-24-ddfbb9e260ce": {
+      "purpose": "由45°确定左右等大的水平位移。"
+    },
+    "8b-adapted-24-6444ab347a4e": {
+      "purpose": "检查向右射线能否到纵轴。"
+    },
+    "8b-normal-pdf125-q1": {
+      "purpose": "把竖边内的高度限制化为系数范围。"
+    },
+    "8b-role-a0078a202307809bf935": {
+      "purpose": "由正方形位置求两顶点坐标。"
+    },
+    "8b-adapted-ch26-43-c": {
+      "purpose": "合并两个窗口给出的开闭限制。"
+    },
+    "8b-normal-pdf125-q10": {
+      "purpose": "用a与k除以a构成底高积。"
+    },
+    "8b-adapted-ch26-44-b": {
+      "purpose": "按到两竖边的距离分别列面积。"
+    },
+    "8b-adapted-ch26-44-c": {
+      "purpose": "从总面积扣除两侧三角形。"
+    },
+    "8b-adapted-ch26-45-a": {
+      "purpose": "由第一象限样点中心对称作另一支。"
+    },
+    "8b-adapted-ch26-45-b": {
+      "purpose": "补充分数横坐标对应的高点。"
+    },
+    "8b-adapted-ch26-45-c": {
+      "purpose": "根据负乘积在二四象限取点。"
+    },
+    "8b-normal-pdf126-q12-s2": {
+      "purpose": "由底和面积还原第一象限点。"
+    },
+    "8b-role-3698bbe3572d00b95461": {
+      "purpose": "在第二象限处理负横坐标。"
+    },
+    "8b-adapted-ch26-46-c": {
+      "purpose": "证明向任一轴投影所得面积相同。"
+    },
+    "8b-normal-pdf123-q13-s2": {
+      "purpose": "用正系数判定同支变化。"
+    },
+    "8b-normal-pdf126-q13": {
+      "purpose": "按a和a+3的符号分区。"
+    },
+    "8b-normal-pdf137-q11": {
+      "purpose": "用恒正系数先比较跨支点的正负。"
+    },
+    "8b-normal-pdf124-q14-s1-1": {
+      "purpose": "避开−1填写函数值表。"
+    },
+    "8b-adapted-ch26-48-b": {
+      "purpose": "先检查各组分母再代值。"
+    },
+    "8b-adapted-ch26-48-c": {
+      "purpose": "由禁值位置反求h。"
+    },
+    "8b-role-563ebf282f41f78ca6ae": {
+      "purpose": "按禁值两侧分组描点。"
+    },
+    "8b-adapted-ch26-49-b": {
+      "purpose": "绕新中心(2,0)补另一支。"
+    },
+    "8b-adapted-ch26-49-c": {
+      "purpose": "由原负系数图选点后整体移动。"
+    },
+    "8b-normal-pdf124-q14-s2": {
+      "purpose": "从表格找断点两侧的变化。"
+    },
+    "8b-adapted-ch26-50-b": {
+      "purpose": "平移坐标还原负系数反比例。"
+    },
+    "8b-adapted-ch26-50-c": {
+      "purpose": "由两组点解出系数与竖移量。"
+    },
+    "8b-normal-pdf124-q14-s4": {
+      "purpose": "用新中心定位平移后的两支。"
+    },
+    "8b-adapted-ch26-51-b": {
+      "purpose": "由负分子与正商反推分母负。"
+    },
+    "8b-adapted-ch26-51-c": {
+      "purpose": "在−1右侧解上界并核端点。"
+    },
+    "8b-normal-pdf59-q11-s3": {
+      "purpose": "写出顺时针四分之一周变换。"
+    },
+    "8b-normal-pdf68-q14-s2": {
+      "purpose": "列全等长垂直的两种位移。"
+    },
+    "8b-normal-pdf145-q23-s2": {
+      "purpose": "以A为固定中心旋转B的相对坐标。"
+    },
+    "8b-adapted-24-c64432593f2c": {
+      "purpose": "计算八次转动后的长度因子。"
+    },
+    "8b-adapted-24-dc57c5e20c09": {
+      "purpose": "按模4余数定位坐标轴。"
+    },
+    "8b-adapted-24-a3095e75f78b": {
+      "purpose": "由三次倍率反求正比例因子。"
+    },
+    "8b-normal-pdf60-q12-s2": {
+      "purpose": "由三边平方不同确定对应。"
+    },
+    "8b-adapted-24-7926afbd8349": {
+      "purpose": "固定两端找另一侧的镜像。"
+    },
+    "8b-adapted-24-47981440eeb7": {
+      "purpose": "从两端等距和给定方向选纵坐标。"
+    },
+    "8b-normal-pdf62-q14-s1": {
+      "purpose": "解释平方根与绝对值同时为零。"
+    },
+    "8b-role-e2989c59a64f8ce668fc": {
+      "purpose": "分别令两项为零求参数。"
+    },
+    "8b-role-4eaf85b844453bfd797a": {
+      "purpose": "把三项零条件与c的下界合并。"
+    },
+    "8b-normal-pdf67-q11-s2": {
+      "purpose": "验三边平方关系证明AC垂直BC。"
+    },
+    "8b-normal-pdf66-q3": {
+      "purpose": "由A处直角列式并限制轴上动点。"
+    },
+    "8b-normal-pdf143-q20-s2": {
+      "purpose": "先用逆定理证直角再用勾股求BE。"
+    },
+    "8b-normal-pdf64-q11-s3": {
+      "purpose": "上下移动保横坐标且不强限格点。"
+    },
+    "8b-normal-pdf66-q10": {
+      "purpose": "排除恒共线组后对其余点对去重。"
+    },
+    "8b-adapted-24-fb4c4d92572c": {
+      "purpose": "按三处直角求水平线上的全部位置。"
+    },
+    "8b-normal-pdf64-q12-s2": {
+      "purpose": "从两点坐标算出距离差上界。"
+    },
+    "8b-adapted-24-7bc367dc0253": {
+      "purpose": "检验共线等号点是否可达。"
+    },
+    "8b-adapted-24-5e018bf90930": {
+      "purpose": "核对射线上点的先后与端点取等。"
+    },
+    "8b-normal-pdf65-q13-s3": {
+      "purpose": "由竖直BD和横向距离先求面积。"
+    },
+    "8b-adapted-24-319e06554439": {
+      "purpose": "以AB为便捷底求面积再换底。"
+    },
+    "8b-adapted-24-7008edf67340": {
+      "purpose": "用两种底高积联立含根式方程。"
+    },
+    "8b-normal-pdf68-q15-s2": {
+      "purpose": "把CB整体搬到DA。"
+    },
+    "8b-adapted-24-357fc6b9a457": {
+      "purpose": "由P的像Q把BP转为AQ。"
+    },
+    "8b-adapted-24-c6f2b1c1b0e8": {
+      "purpose": "用旋转保长把分散长度拼到一起。"
+    },
+    "8b-normal-pdf69-q2": {
+      "purpose": "从B到B₁的位移恢复A₁。"
+    },
+    "8b-normal-pdf78-q9": {
+      "purpose": "移动含参数点并保留原范围。"
+    },
+    "8b-normal-pdf71-q12-s2": {
+      "purpose": "辨认左5上4的坐标变化。"
+    },
+    "8b-normal-pdf69-q5": {
+      "purpose": "分别写出两正方形的轴向范围。"
+    },
+    "8b-adapted-24-819cee444c05": {
+      "purpose": "按边界相遇时刻拆分重叠宽。"
+    },
+    "8b-adapted-24-dcdfb8776203": {
+      "purpose": "由固定重合高度反推所需最小宽度。"
+    },
+    "8b-normal-pdf70-q8": {
+      "purpose": "将正方形内部与三角形内部取交。"
+    },
+    "8b-adapted-24-3492faccacdb": {
+      "purpose": "逐个整数横坐标列可行纵坐标。"
+    },
+    "8b-adapted-24-64ca1e68647c": {
+      "purpose": "从矩形格点中扣除不合斜边限制的点。"
+    },
+    "8b-normal-pdf70-q9-s2": {
+      "purpose": "由同高两端点判断平移后的轴交。"
+    },
+    "8b-adapted-24-ba45b01002f9": {
+      "purpose": "把两端横坐标夹零写成双不等式。"
+    },
+    "8b-adapted-24-f4ee821c58f1": {
+      "purpose": "分别核横纵坐标夹零条件。"
+    },
+    "8b-normal-pdf70-q10": {
+      "purpose": "从相邻顶点归纳符号交替。"
+    },
+    "8b-role-9b2ffc69905e41008dda": {
+      "purpose": "建立东西与南北的有向坐标。"
+    },
+    "8b-adapted-24-4406bb77d2d7": {
+      "purpose": "用两步净位移表示偶数项。"
+    },
+    "8b-normal-pdf71-q13-s2": {
+      "purpose": "按O与延长线交点分区追角。"
+    },
+    "8b-role-f8295caddedfdd6c804f": {
+      "purpose": "由非负和定位定点再按水平射线分区。"
+    },
+    "8b-adapted-24-f51204e91b72": {
+      "purpose": "比较动点高度与两端高度并核临界值。"
+    },
+    "8b-normal-pdf77-q8-s1": {
+      "purpose": "对比两条轴的反射规则。"
+    },
+    "8b-normal-pdf72-q5": {
+      "purpose": "把横坐标相等与纵坐标相反联立。"
+    },
+    "8b-normal-pdf75-q12-s3": {
+      "purpose": "由原像距离为轴距两倍分支求参。"
+    },
+    "8b-normal-pdf72-q9": {
+      "purpose": "用横坐标平均为2反解未知量。"
+    },
+    "8b-normal-pdf74-q7": {
+      "purpose": "用竖直线段中点确定水平镜线。"
+    },
+    "8b-normal-pdf73-q12-s3": {
+      "purpose": "绕x=1反射含参点。"
+    },
+    "8b-normal-pdf73-q13-s1": {
+      "purpose": "按大小关系选择反射轴。"
+    },
+    "8b-adapted-24-90cca8fa2544": {
+      "purpose": "分别反求两支后核可行性。"
+    },
+    "8b-adapted-24-b40cddcd17ed": {
+      "purpose": "每次变换后重新判断坐标积符号。"
+    },
+    "8b-normal-pdf75-q10": {
+      "purpose": "逐项追踪根式坐标符号。"
+    },
+    "8b-adapted-24-6ef69c977ec1": {
+      "purpose": "用相同反射抵消简化三步操作。"
+    },
+    "8b-adapted-24-86ee0128b2ba": {
+      "purpose": "单独处理初始点落在轴上的情形。"
+    },
+    "8b-normal-pdf78-q14": {
+      "purpose": "选出等长边的公共顶点。"
+    },
+    "8b-adapted-24-efc19fd697ab": {
+      "purpose": "逐个检查三种补点是否成菱形。"
+    },
+    "8b-adapted-24-507a2b35137d": {
+      "purpose": "解释等边三角形为何允许三个公共顶点。"
+    },
+    "8b-normal-pdf78-q16": {
+      "purpose": "由根式找两定点并检查等号。"
+    },
+    "8b-adapted-24-b577b37035ef": {
+      "purpose": "让两端分居横轴两侧以便拉直。"
+    },
+    "8b-adapted-24-a5cef3a34d7e": {
+      "purpose": "根据参数符号证明连线必穿横轴。"
+    },
+    "8b-normal-pdf78-q17": {
+      "purpose": "在负半轴情形重排顶点。"
+    },
+    "8b-adapted-24-64b823a9e008": {
+      "purpose": "用相邻边转向验证绕行顺序。"
+    },
+    "8b-adapted-24-1656677bd090": {
+      "purpose": "排除退化值和内点情形。"
+    },
+    "8b-normal-pdf79-q20-s3": {
+      "purpose": "用第一象限位置把轴距转成高度。"
+    },
+    "8b-normal-pdf80-q22-s2-2": {
+      "purpose": "从三秒总路程扣去第一条边。"
+    },
+    "8b-adapted-24-c215eee3113a": {
+      "purpose": "由转弯时刻平移第二段计时起点。"
+    },
+    "8b-normal-pdf80-q23-s2": {
+      "purpose": "用轴上距离绝对值枚举腰底关系。"
+    },
+    "8b-role-e023bd1f4868c90b4bbb": {
+      "purpose": "按同一时刻表示P和Q再检查重合。"
+    },
+    "8b-role-6f1915d84bf56f35bc38": {
+      "purpose": "以AB为已知长分解轴上等边条件。"
+    },
+    "8b-normal-pdf81-q24-s3": {
+      "purpose": "写出同步动点的三个距离平方。"
+    },
+    "8b-adapted-24-11028b37ae28": {
+      "purpose": "利用横向位置差比较两条斜边。"
+    },
+    "8b-adapted-24-09ae8ed9dfc6": {
+      "purpose": "由两条变化直角边限制等腰时刻。"
+    },
+    "8b-role-b1e17a0a528045fa4ae7": {
+      "purpose": "把矩形上边的动点代入折叠约束。"
+    },
+    "8b-adapted-24-7a224e8b3d30": {
+      "purpose": "先求斜镜线上的垂足再倍长。"
+    },
+    "8b-role-9788b57bc27a7887132b": {
+      "purpose": "按轴上矩形位置恢复顶点再作镜像。"
+    },
+    "8b-normal-pdf5-q1": {
+      "purpose": "由正五边形单角还原局部角。"
+    },
+    "8b-normal-pdf5-q5": {
+      "purpose": "借四边形ABDE求两角和。"
+    },
+    "8b-normal-pdf6-q10": {
+      "purpose": "把108°与正方形对角线45°结合。"
+    },
+    "8b-normal-pdf5-q2": {
+      "purpose": "用一个三角形与两个等角反推边数。"
+    },
+    "8b-normal-pdf7-q13-s3": {
+      "purpose": "检验正方形与三角砖的边长和角和。"
+    },
+    "8b-role-eac3ecb142928f81e1bd": {
+      "purpose": "逐项核对组合能否凑整周。"
+    },
+    "8b-normal-pdf6-q9": {
+      "purpose": "连CD分出五边形求局部角和。"
+    },
+    "8b-normal-pdf9-q13": {
+      "purpose": "以对顶角连接两个三角形。"
+    },
+    "8b-role-de37a93d383fe2278e2c": {
+      "purpose": "从四边形ABPO还原标角之和。"
+    },
+    "8b-normal-pdf6-q12-s1": {
+      "purpose": "由两个半底角反求交角。"
+    },
+    "8b-normal-pdf8-q9": {
+      "purpose": "从五边形总和恢复内角再转外角。"
+    },
+    "8b-role-92f5bab6eec2a63c5505": {
+      "purpose": "用邻角互补判两条内角平分线垂直。"
+    },
+    "8b-normal-pdf8-q2": {
+      "purpose": "将折叠等角与平角条件联立。"
+    },
+    "8b-role-82f9eb30fd60b27ad8c8": {
+      "purpose": "设两端折痕角表达折前顶角。"
+    },
+    "8b-role-0496455f62c87535ba97": {
+      "purpose": "借平行与共线把标角移回折痕处。"
+    },
+    "8b-normal-pdf8-q7": {
+      "purpose": "用20°同向转角判断闭合边数。"
+    },
+    "8b-23-adapt-normal-polygon-exterior-walk-test-c05fb8f2": {
+      "purpose": "由18°步转求一周步数。"
+    },
+    "8b-23-adapt-normal-polygon-exterior-walk-initialCheck-578ffc29": {
+      "purpose": "用两步方向差和角度范围求单步转角。"
+    },
+    "8b-normal-pdf10-q8": {
+      "purpose": "分类数四边形剪角后的边数。"
+    },
+    "8b-23-adapt-normal-polygon-cut-corner-test-4569e622": {
+      "purpose": "先由单顶点对角线数恢复新边数。"
+    },
+    "8b-23-adapt-normal-polygon-cut-corner-initialCheck-a246ac08": {
+      "purpose": "按新增内点数统一表示边数变化。"
+    },
+    "8b-normal-pdf10-q10": {
+      "purpose": "从四边形内角和确定初始底角和。"
+    },
+    "8b-23-adapt-normal-polygon-bisector-iteration-test-a4924a53": {
+      "purpose": "跟踪128°连续减半的递推。"
+    },
+    "8b-23-adapt-normal-polygon-bisector-iteration-initialCheck-144fff8d": {
+      "purpose": "从初值180°归纳第k次底角和。"
+    },
+    "8b-normal-pdf11-q12-s1": {
+      "purpose": "从正n边形内角推底角表达式。"
+    },
+    "8b-23-adapt-normal-polygon-short-diagonal-angle-test-ff7964ac": {
+      "purpose": "由五边形108°求底角。"
+    },
+    "8b-23-adapt-normal-polygon-short-diagonal-angle-initialCheck-4be098a8": {
+      "purpose": "用两邻边相等连接边数与底角。"
+    },
+    "8b-normal-pdf11-q13-s2": {
+      "purpose": "从四边形总角和找旋转后角度条件。"
+    },
+    "8b-23-adapt-normal-rotation-equilateral-pythagorean-test-a3aba068": {
+      "purpose": "用B到D的对应把BP移成DQ。"
+    },
+    "8b-23-adapt-normal-rotation-equilateral-pythagorean-initialCheck-564cbebd": {
+      "purpose": "由等边BPQ把PQ换成已知长度。"
+    },
+    "8b-normal-pdf12-q14-s1": {
+      "purpose": "由四角总和求另一对角的和。"
+    },
+    "8b-23-adapt-normal-quadrilateral-supplementary-opposites-test-76aeb0b1": {
+      "purpose": "先把68°外角换为内角。"
+    },
+    "8b-23-adapt-normal-quadrilateral-supplementary-opposites-initialCheck-ccaf8790": {
+      "purpose": "用外角变量消去P处内角。"
+    },
+    "8b-normal-pdf12-q14-s3": {
+      "purpose": "由对角互补得到两半角和为直角。"
+    },
+    "8b-23-adapt-normal-quadrilateral-bisector-position-cases-test-4d22516a": {
+      "purpose": "用统一方向表示两平分线位置。"
+    },
+    "8b-23-adapt-normal-quadrilateral-bisector-position-cases-initialCheck-4a40937f": {
+      "purpose": "结合B角和半角和求交角。"
+    },
+    "8b-normal-pdf14-q12-s1": {
+      "purpose": "对应AD与CB及其端角。"
+    },
+    "8b-normal-pdf13-q2": {
+      "purpose": "从AB平行CD转出一对内错角。"
+    },
+    "8b-normal-pdf31-q11-s1": {
+      "purpose": "用平行角和对顶角建立角对应。"
+    },
+    "8b-normal-pdf13-q3": {
+      "purpose": "先将交点56°换为三角形内角。"
+    },
+    "8b-23-adapt-normal-parallelogram-fold-angle-test-eaff1955": {
+      "purpose": "按上下两种方向写反射后的倍角。"
+    },
+    "8b-23-adapt-normal-parallelogram-fold-angle-initialCheck-6d4720b1": {
+      "purpose": "由对角线45°找折痕半角。"
+    },
+    "8b-normal-pdf13-q9": {
+      "purpose": "借旋转等长作高求BE。"
+    },
+    "8b-23-adapt-normal-parallelogram-rotation-metric-test-b39c0012": {
+      "purpose": "识别三点共线退化并定位另一个像点。"
+    },
+    "8b-23-adapt-normal-parallelogram-rotation-metric-initialCheck-dbbbac6c": {
+      "purpose": "由指定半平面选唯一像点再算周长。"
+    },
+    "8b-normal-pdf14-q10": {
+      "purpose": "用两组等距消高求边内DE。"
+    },
+    "8b-normal-pdf15-q3": {
+      "purpose": "比较两对角线平方消去垂高。"
+    },
+    "8b-role-4ffa3b90056c4a0a2c18": {
+      "purpose": "按延长线点序写水平差再相减。"
+    },
+    "8b-normal-pdf14-q13-s1": {
+      "purpose": "用平行角与直角对齐两组三角形。"
+    },
+    "8b-normal-pdf16-q12-s1": {
+      "purpose": "由半对角线与对顶角作全等。"
+    },
+    "8b-23-adapt-normal-parallelogram-perpendicular-projections-initialCheck-efcc81c2": {
+      "purpose": "用垂足唯一性说明半转配对。"
+    },
+    "8b-normal-pdf15-q1": {
+      "purpose": "由AO与CO相等转出AE与CF相等。"
+    },
+    "8b-normal-pdf16-q11": {
+      "purpose": "用平行角和对顶角判全等。"
+    },
+    "8b-normal-pdf17-q13-s2": {
+      "purpose": "从半对角线5恢复两侧截段。"
+    },
+    "8b-normal-pdf15-q2": {
+      "purpose": "将两对角线分别折半。"
+    },
+    "8b-normal-pdf15-q6": {
+      "purpose": "先在大直角三角形求AC再折半。"
+    },
+    "8b-normal-pdf15-q8": {
+      "purpose": "借45°和垂足求斜边投影。"
+    },
+    "8b-normal-pdf15-q4": {
+      "purpose": "用半对角线相等化简周长差。"
+    },
+    "8b-23-adapt-normal-parallelogram-diagonal-perimeter-test-4ad68ad6": {
+      "purpose": "借对边等长和平行角证明两半相等。"
+    },
+    "8b-23-adapt-normal-parallelogram-diagonal-perimeter-initialCheck-847c3e27": {
+      "purpose": "在周长和中保留两份AO。"
+    },
+    "8b-normal-pdf15-q7": {
+      "purpose": "由半对角线和直角关系恢复面积。"
+    },
+    "8b-role-e3ca309e570cfd1d4c22": {
+      "purpose": "用两直角边先算面积再换底。"
+    },
+    "8b-23-adapt-normal-parallelogram-diagonal-area-height-initialCheck-08349237": {
+      "purpose": "用同高面积比追踪AP占比。"
+    },
+    "8b-normal-pdf15-q9": {
+      "purpose": "分别用1和2匹配等腰边。"
+    },
+    "8b-23-adapt-normal-parallelogram-angle-bisector-cases-test-52c6e9fe": {
+      "purpose": "从平行半角找出BE所等的边。"
+    },
+    "8b-23-adapt-normal-parallelogram-angle-bisector-cases-initialCheck-b5fd5aba": {
+      "purpose": "同时利用两处等腰关系比较截段。"
+    },
+    "8b-normal-pdf16-q10": {
+      "purpose": "用斜边与短边平方差求拼接长度。"
+    },
+    "8b-23-adapt-normal-parallelogram-dissection-metric-test-daccbd7d": {
+      "purpose": "由斜边直线定位T再还原水平边。"
+    },
+    "8b-23-adapt-normal-parallelogram-dissection-metric-initialCheck-74f6bc6f": {
+      "purpose": "由共线基准确定两顶点的投影差。"
+    },
+    "8b-normal-pdf17-q13-s1": {
+      "purpose": "由两对内错角和对边作全等。"
+    },
+    "8b-role-8c5949096cd9c7239caf": {
+      "purpose": "从AB与CD的平行等长建立对应。"
+    },
+    "8b-23-adapt-normal-parallelogram-diagonal-proof-initialCheck-78fff69e": {
+      "purpose": "用中心像的平行方向唯一确定第四点。"
+    },
+    "8b-normal-pdf17-q14": {
+      "purpose": "用共顶点直角转移等角。"
+    },
+    "8b-role-10585de10a96c0fad4ca": {
+      "purpose": "以互余关系匹配两直角三角形。"
+    },
+    "8b-23-adapt-normal-parallelogram-orthogonal-congruence-initialCheck-62fe6d56": {
+      "purpose": "由四分之一周旋转直接说明垂直等长。"
+    },
+    "8b-normal-pdf20-q14-s1": {
+      "purpose": "从中点重合复原等段和平行关系。"
+    },
+    "8b-normal-pdf18-q3": {
+      "purpose": "用对顶角与给定边核全等所需条件。"
+    },
+    "8b-normal-pdf35-q14-s1-2": {
+      "purpose": "从ADF与CDE全等补出判定等量。"
+    },
+    "8b-normal-pdf18-q5": {
+      "purpose": "认出正六边形的三组对顶点。"
+    },
+    "8b-normal-pdf21-q3": {
+      "purpose": "由两组半长比较ON和OM。"
+    },
+    "8b-role-d3e3be6afb283af0c2c4": {
+      "purpose": "借半转说明垂足关于中心配对。"
+    },
+    "8b-normal-pdf19-q7": {
+      "purpose": "将已有线段按方向成对枚举。"
+    },
+    "8b-normal-pdf20-q14-s2": {
+      "purpose": "借中线和平行关系定位可用顶点。"
+    },
+    "8b-23-adapt-normal-parallelogram-parallel-enumeration-initialCheck-45664ff6": {
+      "purpose": "从三条竖线中任取两条并去重。"
+    },
+    "8b-normal-pdf19-q8": {
+      "purpose": "移项配成两组对边差的平方。"
+    },
+    "8b-23-adapt-normal-parallelogram-sum-of-squares-test-3a94f4c8": {
+      "purpose": "利用平方和非负刻画取等。"
+    },
+    "8b-23-adapt-normal-parallelogram-sum-of-squares-initialCheck-4de045f5": {
+      "purpose": "由取等参数恢复两组等长对边。"
+    },
+    "8b-normal-pdf19-q9": {
+      "purpose": "轮换公共边并让两片分居两侧。"
+    },
+    "8b-normal-pdf143-q17": {
+      "purpose": "用三种边长区分可拼形状。"
+    },
+    "8b-23-adapt-normal-parallelogram-triangle-assembly-initialCheck-a1e3eebe": {
+      "purpose": "由半转说明其余对应边平行且相等。"
+    },
+    "8b-normal-pdf20-q13": {
+      "purpose": "借等边两组等长匹配B处夹角。"
+    },
+    "8b-normal-pdf23-q12": {
+      "purpose": "连CE后从公共角扣出等角。"
+    },
+    "8b-role-b2a0fc4add91983949ac": {
+      "purpose": "依据原图次序识别C处相等夹角。"
+    },
+    "8b-normal-pdf21-q2": {
+      "purpose": "区别同组平行等长与互相平分。"
+    },
+    "8b-normal-pdf22-q9": {
+      "purpose": "逐组核对能否补齐第二组平行。"
+    },
+    "8b-normal-pdf24-q1": {
+      "purpose": "从已有DE平行BC寻找另一方向。"
+    },
+    "8b-normal-pdf21-q7": {
+      "purpose": "核实作图得到同一中点且不退化。"
+    },
+    "8b-normal-pdf22-q11": {
+      "purpose": "由对顶角全等证明截段也被平分。"
+    },
+    "8b-normal-pdf21-q4": {
+      "purpose": "检查旋转后中点条件及共线临界。"
+    },
+    "8b-normal-pdf21-q5": {
+      "purpose": "将另两边分别与5和7配对。"
+    },
+    "8b-23-adapt-normal-parallelogram-unordered-sides-test-ccc9c9a4": {
+      "purpose": "轮换4和7对应的代数式解参。"
+    },
+    "8b-23-adapt-normal-parallelogram-unordered-sides-initialCheck-e8e9a457": {
+      "purpose": "由最短边也须成对排除唯一最短情形。"
+    },
+    "8b-normal-pdf19-q10": {
+      "purpose": "按共同截止时刻写两段路程。"
+    },
+    "8b-normal-pdf26-q12": {
+      "purpose": "由固定平行边确定F的水平位置。"
+    },
+    "8b-role-46ea2cbfa7667be85ded": {
+      "purpose": "剔除起终点导致的退化时刻。"
+    },
+    "8b-normal-pdf22-q10": {
+      "purpose": "由运动时刻表示剩余PD。"
+    },
+    "8b-23-adapt-normal-parallelogram-shuttle-motion-test-2450c6c6": {
+      "purpose": "按4秒转向分段比较AP与BQ。"
+    },
+    "8b-23-adapt-normal-parallelogram-shuttle-motion-initialCheck-35a6d382": {
+      "purpose": "对照上下轨的分段位置函数。"
+    },
+    "8b-normal-pdf23-q14-s2": {
+      "purpose": "用平行角建立垂直或等角依据。"
+    },
+    "8b-normal-pdf25-q6": {
+      "purpose": "把AO与CO相等和OE垂直合用。"
+    },
+    "8b-role-605c2ff49a90bbced8ff": {
+      "purpose": "利用矩形中心对称配对E与F。"
+    },
+    "8b-normal-pdf25-q9": {
+      "purpose": "用30°边比先建立坐标基准。"
+    },
+    "8b-23-adapt-normal-parallelogram-fold-position-test-6ba9beef": {
+      "purpose": "由两像点的坐标和比较对角线中点。"
+    },
+    "8b-23-adapt-normal-parallelogram-fold-position-initialCheck-a23bd802": {
+      "purpose": "从含参中点反求折痕位置。"
+    },
+    "8b-normal-pdf25-q10-s1": {
+      "purpose": "用两对等长连杆先判平行四边形。"
+    },
+    "8b-role-454383d5bc6a661cecd9": {
+      "purpose": "由60°和等长木条确定端点间距。"
+    },
+    "8b-23-adapt-normal-parallelogram-linkage-initialCheck-51ca6e1e": {
+      "purpose": "从5、12及斜边核直角开度。"
+    },
+    "8b-normal-pdf25-q11-s1": {
+      "purpose": "用旋转等角和等腰底角衔接。"
+    },
+    "8b-role-f3e6b68489f3e1ef6be2": {
+      "purpose": "将两个矩形的直角与旋转对应边配对。"
+    },
+    "8b-23-adapt-normal-parallelogram-rotation-criterion-initialCheck-bc54f1e3": {
+      "purpose": "借反射中点和等腰关系定位方向。"
+    },
+    "8b-normal-pdf26-q13-s2": {
+      "purpose": "在长底截出等于短底的一段。"
+    },
+    "8b-23-adapt-normal-parallelogram-length-sum-criterion-test-369a8fe6": {
+      "purpose": "用9与5加4相等排除非退化情形。"
+    },
+    "8b-23-adapt-normal-parallelogram-length-sum-criterion-initialCheck-1d8130d8": {
+      "purpose": "平移一腰后以底差检验三角不等式。"
+    },
+    "8b-normal-pdf27-q3": {
+      "purpose": "由固定四边和新直角判断形状。"
+    },
+    "8b-role-03347f7e14e119ce09f0": {
+      "purpose": "从正方形对角线还原不变边长。"
+    },
+    "8b-23-adapt-normal-rectangle-frame-invariants-initialCheck-2fefd057": {
+      "purpose": "比较60°时的等边结构与变形后距离。"
+    },
+    "8b-normal-pdf28-q7": {
+      "purpose": "先求整条BD再表示剩余BM。"
+    },
+    "8b-23-adapt-normal-rectangle-moving-diagonal-area-test-9d034878": {
+      "purpose": "由同底面积比还原P的垂高。"
+    },
+    "8b-23-adapt-normal-rectangle-moving-diagonal-area-initialCheck-dae39658": {
+      "purpose": "将BP占比转成局部面积。"
+    },
+    "8b-normal-pdf28-q8": {
+      "purpose": "按速度表示两条变化边再配对。"
+    },
+    "8b-23-adapt-normal-rectangle-moving-congruence-cases-test-af8a7898": {
+      "purpose": "在共同时间内比较两组直角边。"
+    },
+    "8b-23-adapt-normal-rectangle-moving-congruence-cases-initialCheck-93aa3bbc": {
+      "purpose": "检验交换对应是否造成常数矛盾。"
+    },
+    "8b-normal-pdf28-q9": {
+      "purpose": "从CP等于CD确定两底角。"
+    },
+    "8b-role-6e5f7d25958e22b65fdd": {
+      "purpose": "延长至G构造与BE相等的辅助段。"
+    },
+    "8b-23-adapt-normal-rectangle-internal-right-angle-metric-initialCheck-590536ea": {
+      "purpose": "由45°建立两侧三角形的角对应。"
+    },
+    "8b-normal-pdf28-q10": {
+      "purpose": "由中心距离复原矩形再累计两片的高度。"
+    },
+    "8b-role-2b99ade30b45708ceead": {
+      "purpose": "核实翻转后另一条直角边的两种方向。"
+    },
+    "8b-role-f3e83b42d6933ced0504": {
+      "purpose": "分别计算水平差和高度差再求PQ。"
+    },
+    "8b-normal-pdf28-q11-s2": {
+      "purpose": "由全等确定延长后端点对应。"
+    },
+    "8b-23-adapt-normal-rectangle-diagonal-midpoint-metric-test-60eac8b2": {
+      "purpose": "先由等对角线证矩形再求边长。"
+    },
+    "8b-23-adapt-normal-rectangle-diagonal-midpoint-metric-initialCheck-506cdc12": {
+      "purpose": "以正边长参数统一表示矩形顶点。"
+    },
+    "8b-normal-pdf29-q12-s1": {
+      "purpose": "以公共斜边和相等直角边证全等。"
+    },
+    "8b-23-adapt-normal-rectangle-distance-bisector-test-a3bc6164": {
+      "purpose": "用PM与PN等长建立HL条件。"
+    },
+    "8b-23-adapt-normal-rectangle-distance-bisector-initialCheck-eb2c432b": {
+      "purpose": "将直角三角形全等转成平分角。"
+    },
+    "8b-normal-pdf29-q13-s2": {
+      "purpose": "借中点和平行角建立全等。"
+    },
+    "8b-23-adapt-normal-median-bisector-isosceles-test-d2db313f": {
+      "purpose": "用相等垂距和等面积推两腰相等。"
+    },
+    "8b-23-adapt-normal-median-bisector-isosceles-initialCheck-7555c37e": {
+      "purpose": "把中点设为原点检验顶点横坐标。"
+    },
+    "8b-normal-pdf29-q14-s2": {
+      "purpose": "以3和4求斜边再双算面积。"
+    },
+    "8b-23-adapt-normal-rectangle-perpendicular-foot-distance-test-30087060": {
+      "purpose": "在斜边10上求高后处理对称距离。"
+    },
+    "8b-23-adapt-normal-rectangle-perpendicular-foot-distance-initialCheck-a1ea949e": {
+      "purpose": "由半矩形面积反求对角线上的垂高。"
+    },
+    "8b-normal-pdf30-q3": {
+      "purpose": "连接BD分出两个等边三角形。"
+    },
+    "8b-23-adapt-normal-rhombus-equilateral-subtriangle-test-5bd5b7ae": {
+      "purpose": "以短对角线匹配SAS所用边。"
+    },
+    "8b-23-adapt-normal-rhombus-equilateral-subtriangle-initialCheck-72180df7": {
+      "purpose": "围绕D转动等边结构寻找对应段。"
+    },
+    "8b-normal-pdf31-q8": {
+      "purpose": "由半长还原BD后反求另一对角线。"
+    },
+    "8b-role-985730635faca8ddcc2e": {
+      "purpose": "用半转与垂直确认菱形条件。"
+    },
+    "8b-23-adapt-normal-rhombus-right-midpoint-initialCheck-67c618fb": {
+      "purpose": "从面积求BD再用直角斜边中点。"
+    },
+    "8b-normal-pdf31-q9": {
+      "purpose": "用长边减去AM表示MD。"
+    },
+    "8b-23-adapt-normal-rectangle-inscribed-rhombus-ratio-test-3c188c53": {
+      "purpose": "按3比5设段并把MB替换成MD。"
+    },
+    "8b-23-adapt-normal-rectangle-inscribed-rhombus-ratio-initialCheck-8073e20a": {
+      "purpose": "将勾股平方与余段平方相减消元。"
+    },
+    "8b-normal-pdf31-q10": {
+      "purpose": "用边长2与60°定位斜边端点。"
+    },
+    "8b-normal-pdf143-q18": {
+      "purpose": "按图形朝向确定负坐标后列等距。"
+    },
+    "8b-role-6878c89ab97f35f3ef76": {
+      "purpose": "以公共边长为尺度写出截点位置。"
+    },
+    "8b-normal-pdf31-q11-s2": {
+      "purpose": "用ADE和FCE全等恢复底边。"
+    },
+    "8b-23-adapt-normal-rhombus-right-triangle-area-test-328a2b75": {
+      "purpose": "从中点和两平行线组成ASA。"
+    },
+    "8b-23-adapt-normal-rhombus-right-triangle-area-initialCheck-e7d46e0a": {
+      "purpose": "由BM等于CM和对顶角确定CQ。"
+    },
+    "8b-normal-pdf31-q12-s1": {
+      "purpose": "从等腰底角找另一组平行。"
+    },
+    "8b-normal-pdf143-q20-s1": {
+      "purpose": "借角平分与平行转出相等邻边。"
+    },
+    "8b-role-8e5b85cd76b39aa42482": {
+      "purpose": "先用两组平行确定AEDF的基础形状。"
+    },
+    "8b-normal-pdf32-q13-s1": {
+      "purpose": "分别写出P和F到原像的等距。"
+    },
+    "8b-normal-pdf145-q24-s2-1": {
+      "purpose": "合并折叠半角与平行线角。"
+    },
+    "8b-role-799ed31e226c7057cba8": {
+      "purpose": "用CF平行EH把折叠等角落到同一三角形。"
+    },
+    "8b-normal-pdf33-q1": {
+      "purpose": "分清给定条件中平行、等边与直角的作用。"
+    },
+    "8b-role-89fce12068f2aa63ee2c": {
+      "purpose": "由补充AC等于BC得到两对角线等长。"
+    },
+    "8b-23-adapt-normal-square-criteria-initialCheck-4f7136c7": {
+      "purpose": "区分等半径产生的等边与中垂关系。"
+    },
+    "8b-normal-pdf33-q2": {
+      "purpose": "由90°与60°的差找等腰顶角。"
+    },
+    "8b-role-756d3849038545d3fb93": {
+      "purpose": "用150°及等腰关系求底角。"
+    },
+    "8b-23-adapt-normal-square-equilateral-angle-initialCheck-084a0e50": {
+      "purpose": "核实外侧射线需相加后再追角。"
+    },
+    "8b-normal-pdf33-q3": {
+      "purpose": "由EA与ED共同等于EG定中点。"
+    },
+    "8b-23-adapt-normal-square-double-fold-common-image-test-08bff23f": {
+      "purpose": "由E在AB上且到三点等距定半径。"
+    },
+    "8b-23-adapt-normal-square-double-fold-common-image-initialCheck-9974ed7e": {
+      "purpose": "由M处等距确定P的半圆轨迹。"
+    },
+    "8b-normal-pdf33-q4": {
+      "purpose": "从AC换算原边及中心到底边距离。"
+    },
+    "8b-23-adapt-normal-square-diagonal-extension-test-cedf1cf6": {
+      "purpose": "由平行、直角、邻边等长证明OCPD为正方形。"
+    },
+    "8b-23-adapt-normal-square-diagonal-extension-initialCheck-2031d002": {
+      "purpose": "联立两条外侧平行线定位P。"
+    },
+    "8b-normal-pdf34-q6": {
+      "purpose": "核实AD经逆时针旋转落到哪条边。"
+    },
+    "8b-role-7a751b0ee90cd01b7f2f": {
+      "purpose": "用中心半径和45°配对截段。"
+    },
+    "8b-23-adapt-normal-square-orthogonal-center-area-initialCheck-4ddd5495": {
+      "purpose": "由AB转到BC确定边上像点。"
+    },
+    "8b-normal-pdf34-q7": {
+      "purpose": "将AG换为AB并恢复像直角。"
+    },
+    "8b-role-9a95dc2700117c258324": {
+      "purpose": "由BA′与BC等长找等腰结构。"
+    },
+    "8b-23-adapt-normal-square-fold-to-diagonal-initialCheck-c2482630": {
+      "purpose": "把折痕点到B与H等距写成坐标式。"
+    },
+    "8b-normal-pdf34-q8": {
+      "purpose": "恢复大正方形边长后取AF的一半。"
+    },
+    "8b-role-f82e22839ae33306f528": {
+      "purpose": "由新正方形对角线平分证明中点等距。"
+    },
+    "8b-23-adapt-normal-square-perpendicular-diagonals-midpoint-initialCheck-b7c1ba32": {
+      "purpose": "以两侧45°构造直角并用斜边中点。"
+    },
+    "8b-normal-pdf34-q9": {
+      "purpose": "过F作平行辅助线定位H。"
+    },
+    "8b-23-adapt-normal-square-half-angle-length-test-dfa43bb5": {
+      "purpose": "区分OHF中的两腿与斜边。"
+    },
+    "8b-23-adapt-normal-square-half-angle-length-initialCheck-338e4c23": {
+      "purpose": "由FH折算OH再合并半对角线。"
+    },
+    "8b-normal-pdf34-q10": {
+      "purpose": "以正方形边长8建立等距坐标模型。"
+    },
+    "8b-23-adapt-normal-square-fold-coordinate-area-test-30f59006": {
+      "purpose": "检查像边高度为零时的退化。"
+    },
+    "8b-23-adapt-normal-square-fold-coordinate-area-initialCheck-0acc2268": {
+      "purpose": "用两个定点到H的距离联立求像点。"
+    },
+    "8b-normal-pdf34-q11": {
+      "purpose": "引入公共垂距OH连接两组等长。"
+    },
+    "8b-role-b725ad8b261ff5254f32": {
+      "purpose": "由相等直角边和共斜边反证平分关系。"
+    },
+    "8b-23-adapt-normal-square-incenter-distances-initialCheck-a718a6a4": {
+      "purpose": "用同一条边上的距离连接IM和IN。"
+    },
+    "8b-normal-pdf35-q12-s1": {
+      "purpose": "用正方形邻边和两组垂直配角。"
+    },
+    "8b-role-3008fa620d031704e4b9": {
+      "purpose": "在两直角三角形中匹配AB与BC。"
+    },
+    "8b-role-8da0bfd5b402772c9f2c": {
+      "purpose": "以直角旋转说明两段等长且垂直。"
+    },
+    "8b-normal-pdf35-q13-s2": {
+      "purpose": "用边长4的坐标框架追踪像点。"
+    },
+    "8b-role-b3f026d38d389d5de9fc": {
+      "purpose": "以两对角线作轴分辨正负方向。"
+    },
+    "8b-23-adapt-normal-square-quarter-turn-moving-point-initialCheck-d15f0d45": {
+      "purpose": "用投影全等解释分量的交换。"
+    },
+    "8b-normal-pdf38-q13-s1": {
+      "purpose": "从菱形已有条件找尚缺的等长关系。"
+    },
+    "8b-normal-pdf35-q14-s3": {
+      "purpose": "用两小三角形全等补足互相平分。"
+    },
+    "8b-role-7e1def92b8f14a48125a": {
+      "purpose": "由DF与AC的等量链完成判定。"
+    },
+    "8b-normal-pdf36-q2": {
+      "purpose": "从两组等距定位BF的中垂线。"
+    },
+    "8b-role-412cc1cde6566ff166dc": {
+      "purpose": "由两圆交点说明四边等长和中垂性质。"
+    },
+    "8b-23-adapt-normal-rhombus-compass-bisector-initialCheck-269c3f8b": {
+      "purpose": "把弧半径5转成菱形的边长。"
+    },
+    "8b-normal-pdf36-q3": {
+      "purpose": "检查BF上下界时是否仍可折叠。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-range-test-ed80ebcd": {
+      "purpose": "从FA等于FE求最小值并联查u与t。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-range-initialCheck-b8e810ca": {
+      "purpose": "借菱形等边检验截点越界的情形。"
+    },
+    "8b-normal-pdf36-q4": {
+      "purpose": "从AC平分顶角确定P的等距对象。"
+    },
+    "8b-role-b6981cef07a0e821ca8e": {
+      "purpose": "由两垂距相等反推点在平分线上。"
+    },
+    "8b-role-7203c7749ff0ea258d3f": {
+      "purpose": "借两个半角共有的边传递垂距。"
+    },
+    "8b-normal-pdf37-q7": {
+      "purpose": "在首段比较BP与AQ说明何时首次相等。"
+    },
+    "8b-role-ac96c560a8865b4699af": {
+      "purpose": "排除去程再在返程解非退化矩形。"
+    },
+    "8b-role-2260ea2cd91e0fbe56ae": {
+      "purpose": "区分两三角形全等条件与矩形等边条件。"
+    },
+    "8b-normal-pdf37-q8": {
+      "purpose": "从正方形对角线求木条长。"
+    },
+    "8b-role-5d5c34c6c97b942401e5": {
+      "purpose": "用60°夹角求两杆端点距离。"
+    },
+    "8b-23-adapt-normal-rhombus-frame-special-angle-initialCheck-d47a6101": {
+      "purpose": "在菱形内作高利用30°边比。"
+    },
+    "8b-normal-pdf37-q9": {
+      "purpose": "从BE与BC等长和像直角恢复局部关系。"
+    },
+    "8b-role-fe0240167315a484d50a": {
+      "purpose": "用非负射线参数表达折后位置。"
+    },
+    "8b-23-adapt-normal-right-triangle-fold-right-angle-cases-initialCheck-1a874548": {
+      "purpose": "按像点横坐标逐支检验直角顶点。"
+    },
+    "8b-normal-pdf37-q10": {
+      "purpose": "用共斜边全等确定平分关系。"
+    },
+    "8b-23-adapt-normal-square-rotated-chord-angle-test-fea9cd83": {
+      "purpose": "取两弦中点连接旋转中心。"
+    },
+    "8b-23-adapt-normal-square-rotated-chord-angle-initialCheck-0392dc6f": {
+      "purpose": "在同一方向基准下比较两条半角线。"
+    },
+    "8b-normal-pdf37-q11-s2": {
+      "purpose": "从两平分线垂直再找矩形平行边。"
+    },
+    "8b-normal-pdf141-q3": {
+      "purpose": "用两半角和解释直角来源。"
+    },
+    "8b-role-1f2705eac0fe739f2b0c": {
+      "purpose": "区分同顶点内外角平分线的方向。"
+    },
+    "8b-normal-pdf38-q12-s1": {
+      "purpose": "用AO等于CO与平行角证明截段相等。"
+    },
+    "8b-23-adapt-normal-rhombus-perpendicular-center-test-431d00b2": {
+      "purpose": "用半转保证互相平分再加垂直。"
+    },
+    "8b-23-adapt-normal-rhombus-perpendicular-center-initialCheck-5c53df18": {
+      "purpose": "借边界中心对称确定U与V的对应。"
+    },
+    "8b-normal-pdf38-q12-s2": {
+      "purpose": "先证截线平分后用和与平方和求面积。"
+    },
+    "8b-role-8445e45327a18ec28c04": {
+      "purpose": "将四边平方拆开再由半长和求积。"
+    },
+    "8b-23-adapt-normal-rhombus-area-from-diagonal-sum-initialCheck-3b198e10": {
+      "purpose": "用差平方非负检验给定总长可行性。"
+    },
+    "8b-normal-pdf39-q14-s1": {
+      "purpose": "从两组直角找出共同余角。"
+    },
+    "8b-role-ecdfe3a55fed2f019236": {
+      "purpose": "用旋转保长和锐角对应证投影全等。"
+    },
+    "8b-role-563ace7ce7075dcf03dc": {
+      "purpose": "通过旋转的两个端点说明两段垂直等长。"
+    },
+    "8b-normal-pdf39-q14-s2": {
+      "purpose": "用对角线为轴辨别像点所在半轴。"
+    },
+    "8b-role-9065104cd1f46cc03255": {
+      "purpose": "在边长4的方框中核旋转方向。"
+    },
+    "8b-role-3393e1707aab8ba5e6a9": {
+      "purpose": "由投影对应说明坐标差的大小关系。"
+    },
+    "8b-normal-pdf43-q2": {
+      "purpose": "沿两条重心连线定位D和E。"
+    },
+    "8b-normal-pdf43-q4": {
+      "purpose": "由中线平分底边补出等长边。"
+    },
+    "8b-role-287c11d840ea2c996eca": {
+      "purpose": "把CG延长至AB定位K。"
+    },
+    "8b-normal-pdf43-q3": {
+      "purpose": "固定BD按高比换算小三角形面积。"
+    },
+    "8b-normal-pdf43-q7": {
+      "purpose": "由GD占比推到BC的高度比。"
+    },
+    "8b-normal-pdf44-q11": {
+      "purpose": "先用中线二分再按重心比例分割。"
+    },
+    "8b-normal-pdf43-q1": {
+      "purpose": "按网格统一原点再平均坐标。"
+    },
+    "8b-23-adapt-normal-centroid-grid-test-abecf7ad": {
+      "purpose": "从中线2比1解释三点平均。"
+    },
+    "8b-23-adapt-normal-centroid-grid-initialCheck-e0af8ed0": {
+      "purpose": "利用共底端点坐标和为零反求顶点。"
+    },
+    "8b-normal-pdf43-q6": {
+      "purpose": "由面积求B到AC的高再缩比。"
+    },
+    "8b-role-9ff294547d3b9670939f": {
+      "purpose": "用同底DC比较重心三角形面积。"
+    },
+    "8b-role-c4414531b44c272ea754": {
+      "purpose": "从GE占比转换到BC上的垂距。"
+    },
+    "8b-normal-pdf44-q9": {
+      "purpose": "由BG恢复整条中线BD。"
+    },
+    "8b-normal-pdf47-q7": {
+      "purpose": "从GD占三分之一求其他重心段。"
+    },
+    "8b-normal-pdf47-q11-s2": {
+      "purpose": "由半底与腰求高后定位重心。"
+    },
+    "8b-normal-pdf43-q5": {
+      "purpose": "将BC折半得到AF。"
+    },
+    "8b-normal-pdf45-q13-s1": {
+      "purpose": "将BG延长到对边并恢复GD。"
+    },
+    "8b-normal-pdf47-q8": {
+      "purpose": "用5、12、13先证重心处直角。"
+    },
+    "8b-normal-pdf44-q12": {
+      "purpose": "由AF占比定位重心并找中点。"
+    },
+    "8b-23-adapt-normal-centroid-perpendicular-medians-test-0ecde13b": {
+      "purpose": "由重心距离还原两条中线。"
+    },
+    "8b-23-adapt-normal-centroid-perpendicular-medians-initialCheck-00feae85": {
+      "purpose": "在直角AGB中用10和8求AB。"
+    },
+    "8b-normal-pdf45-q14": {
+      "purpose": "以D为对称中心拼出等于CG的线段。"
+    },
+    "8b-role-a5dffa61af86c875d79c": {
+      "purpose": "沿AG延伸构造对角线互相平分。"
+    },
+    "8b-role-19c27c090caaf1444f8c": {
+      "purpose": "由重心的中心像还原三边为重心距的三角形。"
+    },
+    "8b-role-9caf0e733fa19a0071ca": {
+      "purpose": "借重心距拼出的直角三角形反求原高。"
+    },
+    "8b-role-3407409b3b18fbab1346": {
+      "purpose": "用中点反射拼成6、8、10的三角形。"
+    },
+    "8b-role-4da49ba16503ca6f7d3d": {
+      "purpose": "将原3、4、5三角形面积缩为三分之一。"
+    },
+    "8b-normal-pdf46-q2": {
+      "purpose": "分别查明DE与FG所在三角形。"
+    },
+    "8b-role-b31b5aed46da84936727": {
+      "purpose": "从BC还原DE再算周长。"
+    },
+    "8b-23-adapt-normal-centroid-midpoint-quadrilateral-initialCheck-fea6b161": {
+      "purpose": "辨别EF和HK共用BC而其余边另有来源。"
+    },
+    "8b-normal-pdf48-q12-s2": {
+      "purpose": "以底边为参数联系高度与AO。"
+    },
+    "8b-23-adapt-normal-centroid-midpoint-square-test-9582e0e7": {
+      "purpose": "用水平截线和垂直平分线定方向。"
+    },
+    "8b-23-adapt-normal-centroid-midpoint-square-initialCheck-2d44f2c6": {
+      "purpose": "从顶点高度t写出重心高度t除以3。"
+    },
+    "8b-normal-pdf47-q10": {
+      "purpose": "在底边延长线上识别对称中点。"
+    },
+    "8b-23-adapt-normal-centroid-reflected-height-test-b3a00ea1": {
+      "purpose": "由镜线上点等距建立底高关系。"
+    },
+    "8b-23-adapt-normal-centroid-reflected-height-initialCheck-96a01e9f": {
+      "purpose": "从反射垂距经勾股求中线XH。"
+    },
+    "8b-normal-pdf50-q13": {
+      "purpose": "以直角边为统一尺度表示周长6。"
+    },
+    "8b-23-adapt-normal-centroid-scaled-isosceles-perimeter-test-70b2164d": {
+      "purpose": "由半直角边求斜中线的长度系数。"
+    },
+    "8b-23-adapt-normal-centroid-scaled-isosceles-perimeter-initialCheck-5f45a562": {
+      "purpose": "用重心坐标比较OG与AG的不同倍率。"
+    },
+    "8b-normal-pdf43-q8": {
+      "purpose": "结合A、D、B次序使用AD等于CD。"
+    },
+    "8b-23-adapt-normal-median-isosceles-height-test-fdcbcdae": {
+      "purpose": "由MA等于MB说明底边中线也是高。"
+    },
+    "8b-23-adapt-normal-median-isosceles-height-initialCheck-62179a9c": {
+      "purpose": "设正高度PM后列等腰直角分解式。"
+    },
+    "8b-normal-pdf48-q12-s1": {
+      "purpose": "用两段半腰及公共顶角判全等。"
+    },
+    "8b-role-6400272446b17b89942c": {
+      "purpose": "先由面积判等腰再证两中线相等。"
+    },
+    "8b-role-1ed6059120961edcf7a7": {
+      "purpose": "反向由中线相等推出折叠对称轴。"
+    },
+    "8b-normal-pdf42-q13-s1": {
+      "purpose": "从两中点同时得平行与半长。"
+    },
+    "8b-normal-pdf52-q19-s1": {
+      "purpose": "分别从两条中位线补足两组平行。"
+    },
+    "8b-role-6c0f0c96c5817341f868": {
+      "purpose": "识别两个三角形中都对应BC的中位线。"
+    },
+    "8b-23-adapt-normal-midpoint-quadrilateral-proof-teach-f3933963": {
+      "purpose": "跨两个三角形找平行且相等的一组边。"
+    },
+    "8b-23-adapt-normal-midpoint-quadrilateral-proof-test-d5da93b3": {
+      "purpose": "用t的范围检查共线临界。"
+    },
+    "8b-23-adapt-normal-midpoint-quadrilateral-proof-initialCheck-db2f7883": {
+      "purpose": "由连续中点反推原顶点并核闭合。"
+    },
+    "8b-normal-pdf42-q14-s1": {
+      "purpose": "把对角线等长垂直传到两中位线。"
+    },
+    "8b-role-ae1c175db681b1f83d0f": {
+      "purpose": "由同向旋转证明原对角线满足双条件。"
+    },
+    "8b-role-62c9512b9fe781f9b8c7": {
+      "purpose": "区分仅等长与同时垂直所得形状。"
+    },
+    "8b-normal-pdf42-q14-s2": {
+      "purpose": "从两个正方形配出等边和夹角。"
+    },
+    "8b-23-adapt-normal-external-squares-midpoint-square-test-707bbccb": {
+      "purpose": "核对G与C是否同时转到B与E。"
+    },
+    "8b-23-adapt-normal-external-squares-midpoint-square-initialCheck-c8d6724b": {
+      "purpose": "按外作方向定坐标核垂直等长。"
+    },
+    "8b-normal-pdf48-q13-s2": {
+      "purpose": "以BC中点为基准对齐两个外作顶点。"
+    },
+    "8b-23-adapt-normal-external-right-isosceles-midpoints-test-31cdb6e4": {
+      "purpose": "比较内外两组半斜边旋转位移。"
+    },
+    "8b-23-adapt-normal-external-right-isosceles-midpoints-initialCheck-4c951f69": {
+      "purpose": "用同向外作检验MD和ME的对应。"
+    },
+    "8b-normal-pdf48-q13-s3": {
+      "purpose": "用MD非零排除退化后勾股求DE。"
+    },
+    "8b-role-5a1608db79e51c495afa": {
+      "purpose": "分别检查内外两组长度和垂直性。"
+    },
+    "8b-role-8d139eaeb78d849c6f54": {
+      "purpose": "检出参数为1时的零长度反例。"
+    },
+    "8b-normal-pdf40-q3": {
+      "purpose": "坐标化公共斜边并求中点约束。"
+    },
+    "8b-23-adapt-normal-midpoint-locus-right-triangles-test-66c38338": {
+      "purpose": "由直径圆解释到两直角顶点等距。"
+    },
+    "8b-23-adapt-normal-midpoint-locus-right-triangles-initialCheck-c292f2e7": {
+      "purpose": "先由MA等于MB限制在中垂线上。"
+    },
+    "8b-normal-pdf40-q4": {
+      "purpose": "用平行线把半角转成等腰底角。"
+    },
+    "8b-23-adapt-normal-midsegment-angle-bisector-test-450d2732": {
+      "purpose": "从半周长恢复邻边再定位截点。"
+    },
+    "8b-23-adapt-normal-midsegment-angle-bisector-initialCheck-adb61233": {
+      "purpose": "扣出EC后在BEC中使用中位线。"
+    },
+    "8b-normal-pdf41-q7": {
+      "purpose": "用13与5先恢复矩形内直角边。"
+    },
+    "8b-23-adapt-normal-midsegment-bisector-reflection-test-6186885c": {
+      "purpose": "将反射保距转为从B和C量起的长度。"
+    },
+    "8b-23-adapt-normal-midsegment-bisector-reflection-initialCheck-a9edc040": {
+      "purpose": "在同一数轴写出D、E再取中点。"
+    },
+    "8b-normal-pdf41-q9": {
+      "purpose": "用半角与垂直证明BA等于BE。"
+    },
+    "8b-role-631ba686c2effacdcd17": {
+      "purpose": "将相反端量起的两段换到统一坐标。"
+    },
+    "8b-23-adapt-normal-midsegment-bisector-perimeter-initialCheck-0572f45f": {
+      "purpose": "用两反射段总长减去底长找交叠量。"
+    },
+    "8b-normal-pdf40-q6": {
+      "purpose": "由两重垂直得EF平行BC。"
+    },
+    "8b-23-adapt-normal-midsegment-fold-perimeter-test-32af611d": {
+      "purpose": "将CH的中垂线认作三角形中位线。"
+    },
+    "8b-23-adapt-normal-midsegment-fold-perimeter-initialCheck-5f62db3c": {
+      "purpose": "从AH的中点推出两侧截点也平分边。"
+    },
+    "8b-normal-pdf46-q5": {
+      "purpose": "将6与10轮流作腰。"
+    },
+    "8b-23-adapt-normal-midsegment-isosceles-cases-test-ab588431": {
+      "purpose": "排查4作腰时能否闭合。"
+    },
+    "8b-23-adapt-normal-midsegment-isosceles-cases-initialCheck-631e0ede": {
+      "purpose": "由半周长与差恢复另外两条中位线。"
+    },
+    "8b-normal-pdf41-q11-s2": {
+      "purpose": "由OD等于AD推出E平分AO。"
+    },
+    "8b-23-adapt-normal-midsegment-isosceles-diagonal-test-d0c09c09": {
+      "purpose": "用D到A和O等距定位中垂线。"
+    },
+    "8b-23-adapt-normal-midsegment-isosceles-diagonal-initialCheck-f633137a": {
+      "purpose": "从半对角线条件确定垂足H。"
+    },
+    "8b-normal-pdf47-q6": {
+      "purpose": "由E为BC中点推出G平分CD。"
+    },
+    "8b-23-adapt-normal-midsegment-perpendicular-metric-test-e4cc584f": {
+      "purpose": "用OD与AD均为5转为中垂线条件。"
+    },
+    "8b-23-adapt-normal-midsegment-perpendicular-metric-initialCheck-ebe25c7c": {
+      "purpose": "借同一对称轴找两组半长。"
+    },
+    "8b-normal-pdf46-q3": {
+      "purpose": "用倍长后的对顶角证明全等。"
+    },
+    "8b-23-adapt-normal-midsegment-proof-constructions-test-cb5e2ac0": {
+      "purpose": "由SAS转出对应边等长与平行。"
+    },
+    "8b-23-adapt-normal-midsegment-proof-constructions-initialCheck-041fed27": {
+      "purpose": "用辅助平行四边形恢复整边长度。"
+    },
+    "8b-normal-pdf46-q1": {
+      "purpose": "从BC求DE再按比例取DF。"
+    },
+    "8b-normal-pdf49-q1": {
+      "purpose": "解释CE与DF为何各等于AB一半。"
+    },
+    "8b-role-a084f6878c3d997b7f2f": {
+      "purpose": "定位BDE中的中位线并倍长求BE。"
+    },
+    "8b-normal-pdf41-q10": {
+      "purpose": "在AM中点找到与AN相等的半长。"
+    },
+    "8b-23-adapt-normal-midsegment-sixty-metric-test-87ffeb8c": {
+      "purpose": "借AC中点与AB构成等边三角形。"
+    },
+    "8b-role-c1a438a6cd969d5153c8": {
+      "purpose": "用邻边倍数建立坐标并核直角。"
+    },
+    "8b-normal-pdf50-q10": {
+      "purpose": "分清直角和邻边相等分别能推出什么。"
+    },
+    "8b-23-adapt-normal-parallel-section-special-quadrilaterals-test-5fefc1a6": {
+      "purpose": "借折痕等距把矩形升级为正方形。"
+    },
+    "8b-23-adapt-normal-parallel-section-special-quadrilaterals-initialCheck-737dab1d": {
+      "purpose": "判断AFPE成为矩形所需的角条件。"
+    },
+    "8b-normal-pdf50-q9": {
+      "purpose": "按两交点构造PBCQ并还原完整角。"
+    },
+    "8b-role-507f1083d2c16e16107d": {
+      "purpose": "从两相等内角推出余角和与n的关系。"
+    },
+    "8b-23-adapt-normal-polygon-damaged-angle-initialCheck-60414f06": {
+      "purpose": "用16°与32°之和反推边数。"
+    },
+    "8b-normal-pdf49-q3": {
+      "purpose": "用45°直角结构检验边长断言。"
+    },
+    "8b-normal-pdf141-q5": {
+      "purpose": "由反向射线列一倍角与二倍角之和。"
+    },
+    "8b-23-adapt-normal-rectangle-half-diagonal-angle-initialCheck-aa0139ff": {
+      "purpose": "由三段同为3确认60°再追半角。"
+    },
+    "8b-normal-pdf51-q15": {
+      "purpose": "以对角线10表示各块面积。"
+    },
+    "8b-23-adapt-normal-rectangle-distance-sum-area-test-57cbea53": {
+      "purpose": "用矩形四分之一面积控制两块之和。"
+    },
+    "8b-23-adapt-normal-rectangle-distance-sum-area-initialCheck-f1b2bdf6": {
+      "purpose": "从BOC面积48反解两垂距之和。"
+    },
+    "8b-normal-pdf51-q16": {
+      "purpose": "用AP与CP共同等于边长建立等腰。"
+    },
+    "8b-23-adapt-normal-rectangle-double-fold-angle-test-832dcc49": {
+      "purpose": "由折痕交点到A、D、P等距定中点。"
+    },
+    "8b-role-8e9fa0585b45a1e93427": {
+      "purpose": "由公共中点定半圆并核等边猜想。"
+    },
+    "8b-normal-pdf53-q23-s1": {
+      "purpose": "将AE垂直DD′转为CD′垂直DD′。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-parallel-midpoint-test-5fe545a9": {
+      "purpose": "识别CD为斜边并取其中点。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-parallel-midpoint-initialCheck-161660b5": {
+      "purpose": "从直角恢复直径圆上的像点限制。"
+    },
+    "8b-normal-pdf53-q23-s2": {
+      "purpose": "以非负DE写出折叠点位置。"
+    },
+    "8b-role-b5ec4fc86f4f79de1089": {
+      "purpose": "由像直角还原等距再分三处直角。"
+    },
+    "8b-role-84292ec11c6bcb148eab": {
+      "purpose": "将E处直角转为竖直条件并检查其余分支。"
+    },
+    "8b-normal-pdf52-q20-s2": {
+      "purpose": "对应DC与FE并找矩形直角。"
+    },
+    "8b-role-d8b12d980f8b6cd91ed9": {
+      "purpose": "由90°旋转转出垂直及互余角。"
+    },
+    "8b-23-adapt-normal-rectangle-rotation-congruence-initialCheck-d5397a14": {
+      "purpose": "把6和4的分量旋转后核边角对应。"
+    },
+    "8b-normal-pdf51-q14": {
+      "purpose": "从3、4、5关系设有界AP并分支。"
+    },
+    "8b-role-c5bb7b36a7a3acc5975e": {
+      "purpose": "以CQ为参数比较三对边。"
+    },
+    "8b-role-78c94da66a373c054d10": {
+      "purpose": "比较三边平方并筛竖直边上的有效位置。"
+    },
+    "8b-normal-pdf50-q6": {
+      "purpose": "由中位线平行构造直角锁定轨迹。"
+    },
+    "8b-23-adapt-normal-right-midpoint-moving-circle-test-db117816": {
+      "purpose": "说明上半圆各点能反向满足条件。"
+    },
+    "8b-23-adapt-normal-right-midpoint-moving-circle-initialCheck-bf489676": {
+      "purpose": "从半径3检验最近点是否可取。"
+    },
+    "8b-normal-pdf52-q21-s2": {
+      "purpose": "作平行辅助线将横跨线转为直角关系。"
+    },
+    "8b-role-eefce150cfe4d5bdf8ee": {
+      "purpose": "由AD等于DC和互余角配对。"
+    },
+    "8b-role-191aa173201797bca0fb": {
+      "purpose": "用90°旋转解释对应截线等长。"
+    },
+    "8b-normal-pdf52-q21-s3": {
+      "purpose": "作FP把边长40转为投影。"
+    },
+    "8b-role-618f2ac2228c20daba25": {
+      "purpose": "以折叠保长恢复等腰关系。"
+    },
+    "8b-role-5eb6c38a0683e1386371": {
+      "purpose": "从原像等距写出折痕点方程。"
+    },
+    "8b-normal-pdf53-q22-s1": {
+      "purpose": "连接AF配对ABF与ADE。"
+    },
+    "8b-role-898e8456eb60bd901260": {
+      "purpose": "用两边及夹直角建立SAS。"
+    },
+    "8b-role-d05ccfbbb77f9338fd07": {
+      "purpose": "由边长8和外侧关系求投影。"
+    },
+    "8b-normal-pdf53-q22-s3": {
+      "purpose": "由M平分BC确定AM并求垂足H。"
+    },
+    "8b-role-42e7fc76c4263aad1827": {
+      "purpose": "借全等把BC中点条件传给CD。"
+    },
+    "8b-23-adapt-normal-square-exterior-midpoint-distance-initialCheck-ff8f3b22": {
+      "purpose": "比较两条过D的方向如何共同限定PQ。"
+    },
+    "8b-normal-pdf49-q5": {
+      "purpose": "把周长最小转成两段距离和最小。"
+    },
+    "8b-23-adapt-normal-symmetry-shortest-centroid-test-9e1b33c2": {
+      "purpose": "用轴对称将最短交点识别为重心。"
+    },
+    "8b-23-adapt-normal-symmetry-shortest-centroid-initialCheck-d0ac3924": {
+      "purpose": "从B、P、E共线恢复最优位置。"
+    },
+    "8b-normal-pdf40-q2": {
+      "purpose": "由DE平行且半长确定局部底。"
+    },
+    "8b-role-556f4197b39d7b0562de": {
+      "purpose": "从折痕平分高推小三角形面积比例。"
+    },
+    "8b-role-aa440baf070a21fde50e": {
+      "purpose": "用同底面积比换算动点高度。"
+    },
+    "8b-normal-pdf40-q1": {
+      "purpose": "延长FE至AB以平行关系定位M。"
+    },
+    "8b-role-bade4eaf3b10d7d34568": {
+      "purpose": "通过倍长和SAS补出对应等边。"
+    },
+    "8b-23-adapt-normal-triangle-midsegment-extension-initialCheck-d3fad201": {
+      "purpose": "由F为中点恢复FE再与FT比较。"
+    },
+    "8b-normal-pdf47-q9": {
+      "purpose": "用菱形半对角线求两侧重心距。"
+    },
+    "8b-role-6da52cfd38a5cf596c51": {
+      "purpose": "由地标位移验证重心方向与长度变化。"
+    },
+    "8b-role-83789817501fe49767d0": {
+      "purpose": "从两已知重心反求共底顶点间距。"
+    },
+    "8b-normal-pdf142-q9": {
+      "purpose": "由菱形半角求共用对角线再换算正方形边。"
+    },
+    "8b-23-adapt-normal-square-shared-diagonal-angle-test-0922db5a": {
+      "purpose": "从固定杆长与60°确定短对角线。"
+    },
+    "8b-23-adapt-normal-square-shared-diagonal-angle-initialCheck-eb70dad0": {
+      "purpose": "分辨正方形对角线公式与菱形半长勾股。"
+    },
+    "8b-normal-pdf142-q10": {
+      "purpose": "以中心建系确定点位与面积。"
+    },
+    "8b-role-4783dcaf347e34f7f08e": {
+      "purpose": "用OB等于OC和45°建立全等。"
+    },
+    "8b-role-25806cccd8b518a5cd68": {
+      "purpose": "借边AB旋至BC定位E的像。"
+    },
+    "8b-normal-pdf142-q13": {
+      "purpose": "逐项核验全等、线段和与面积。"
+    },
+    "8b-23-adapt-normal-square-fold-statement-audit-test-c4711b45": {
+      "purpose": "分直角位置并求等面积成立的特例。"
+    },
+    "8b-role-19b78a8ddbe78bb09c3c": {
+      "purpose": "用半圆上的反例检验等边与等面积断言。"
+    },
+    "8b-normal-pdf143-q16": {
+      "purpose": "从60°菱形的半对角线求垂足矩形周长。"
+    },
+    "8b-role-0af657e78bece1f96d25": {
+      "purpose": "比较变形前后的中心距和垂足面积。"
+    },
+    "8b-23-adapt-normal-rhombus-center-perpendicular-rectangle-initialCheck-31070eb4": {
+      "purpose": "求一个垂足后按轴对称恢复其余三点。"
+    },
+    "8b-normal-pdf144-q21": {
+      "purpose": "由AD与DE等长平分剩余角。"
+    },
+    "8b-role-64b9671503d6719b6aec": {
+      "purpose": "比较内作时的90°减60°。"
+    },
+    "8b-23-adapt-normal-square-external-equilateral-angle-initialCheck-e1535e2a": {
+      "purpose": "用有向角区别负60°方向与正方向。"
+    },
+    "8b-normal-pdf145-q24-s1": {
+      "purpose": "用矩形平行和折后等长确定形状。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-square-proof-test-09128de4": {
+      "purpose": "以纸宽作邻边恢复切折边长。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-square-proof-initialCheck-5ea9b01d": {
+      "purpose": "从坐标原点定位45°折痕及交点。"
+    },
+    "8b-normal-pdf146-q2": {
+      "purpose": "核对正k时直线方向和负截距。"
+    },
+    "8b-role-024f270144a2aa5a58f9": {
+      "purpose": "联查a、b与乘积ab所对应的图像。"
+    },
+    "8b-role-8d801945ebe95a033e2f": {
+      "purpose": "从双曲线象限反推负k对直线的限制。"
+    },
+    "8b-normal-pdf146-q4": {
+      "purpose": "以短边a建系逐条核验。"
+    },
+    "8b-23-adapt-normal-parallelogram-sixty-double-side-statements-test-b5a3e9e6": {
+      "purpose": "用两倍长的底边定位60°结构。"
+    },
+    "8b-23-adapt-normal-parallelogram-sixty-double-side-statements-initialCheck-c655b976": {
+      "purpose": "由位移长度与水平投影反证角度。"
+    },
+    "8b-normal-pdf146-q5": {
+      "purpose": "由OA与OB均为4识别等腰。"
+    },
+    "8b-adapted-24-79771f8e3cab": {
+      "purpose": "用半长5求坐标并核正负支。"
+    },
+    "8b-adapted-24-6e7933ab3ea2": {
+      "purpose": "由顶角60°的等腰关系还原坐标。"
+    },
+    "8b-normal-pdf147-q13": {
+      "purpose": "以h同时表示顶点和中点。"
+    },
+    "8b-adapted-ch26-53-b": {
+      "purpose": "用偏移8后的横坐标建立同积式。"
+    },
+    "8b-adapted-ch26-53-c": {
+      "purpose": "由含半高的坐标约去公共因子。"
+    },
+    "8b-normal-pdf148-q15": {
+      "purpose": "由两售价点求含参销量斜率。"
+    },
+    "8b-adapted-ch25-acf04d5a94": {
+      "purpose": "在售价12处读销量再计利润。"
+    },
+    "8b-adapted-ch25-0ce3a2a1b5": {
+      "purpose": "比较两个售价的销量与单位利润。"
+    },
+    "8b-adapted-ch25-07fcb4a923": {
+      "purpose": "从总额扣起步费求额外里程。"
+    },
+    "8b-adapted-ch25-dac0ce9d7a": {
+      "purpose": "由两种预算反推可支付次数。"
+    },
+    "8b-normal-pdf150-q22-s2": {
+      "purpose": "用首段最大消费额排除不合档位。"
+    },
+    "8b-normal-pdf152-q25-s1-1": {
+      "purpose": "由D折至A定位AD中点。"
+    },
+    "8b-role-8383a3195524e2524d7e": {
+      "purpose": "把边与对角线间的45°平分。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-angle-cases-initialCheck-0f0558d1": {
+      "purpose": "由直角平分确定等腰直角边长。"
+    },
+    "8b-normal-pdf152-q25-s2": {
+      "purpose": "用DE的闭区间约束折点。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-segment-feasibility-test-75c6d7b6": {
+      "purpose": "以C为参照写原向量与折痕方向。"
+    },
+    "8b-23-adapt-normal-rectangle-fold-segment-feasibility-initialCheck-1d9eaede": {
+      "purpose": "从CP保长所得两根筛线段内位置。"
+    },
+    "8b-normal-pdf142-q14": {
+      "purpose": "建立长6宽4的矩形坐标求垂足。"
+    },
+    "8b-role-cd618926b618e609dfac": {
+      "purpose": "以斜边10计算垂距并转移长度。"
+    },
+    "8b-role-6c8ead89a16c7e8cde8f": {
+      "purpose": "由面积30与底13反求高再换算。"
+    },
+    "8b-normal-pdf143-q19": {
+      "purpose": "沿CD延长线转出与AB对应的角。"
+    },
+    "8b-role-58370396f9fc45c8a66f": {
+      "purpose": "按C介于E与D之间确定射线方向。"
+    },
+    "8b-23-adapt-normal-rectangle-hypotenuse-angle-congruence-initialCheck-acc536f6": {
+      "purpose": "结合平行边和坐标核实两组三角形对应。"
+    },
+    "8b-normal-pdf149-q21-s2": {
+      "purpose": "由平分角恢复AD后用5与13求高。"
+    },
+    "8b-23-adapt-normal-parallelogram-bisector-height-area-test-15007f20": {
+      "purpose": "由底差判形后用投影3与腰5求高。"
+    },
+    "8b-23-adapt-normal-parallelogram-bisector-height-area-initialCheck-5f01d25b": {
+      "purpose": "先由半角定BE再由投影6求原面积。"
+    },
+    "8b-enhanced-pdf5-q1": {
+      "purpose": "从2160°恢复边数。"
+    },
+    "8b-enhanced-pdf5-q3": {
+      "purpose": "从整周扣除三个外角之和。"
+    },
+    "8b-enhanced-pdf5-q13": {
+      "purpose": "把四个池内扇形角合成一周。"
+    },
+    "8b-enhanced-pdf6-q20-s1": {
+      "purpose": "将六边形总角和平均。"
+    },
+    "8b-enhanced-pdf5-q2": {
+      "purpose": "由等内角推出等外角再求边数。"
+    },
+    "8b-role-9931e17d433134ff6726": {
+      "purpose": "从总角和先求n再求一个外角。"
+    },
+    "8b-enhanced-pdf6-q14": {
+      "purpose": "说明为何排除自身与两邻点。"
+    },
+    "8b-role-be9da9e7011d5327a859": {
+      "purpose": "由内外角总和求n再算全图条数。"
+    },
+    "8b-role-d4a770241acea6c230b3": {
+      "purpose": "用总条数等于边数反求角和。"
+    },
+    "8b-enhanced-pdf5-q5": {
+      "purpose": "用两缺角的和限定整数边数。"
+    },
+    "8b-enhanced-pdf6-q17": {
+      "purpose": "把一个外角的开区间转为n的范围。"
+    },
+    "8b-23-adapt-enhanced-polygon-angle-range-initialCheck-53edc3a0": {
+      "purpose": "用残片两角和恢复原正多边形边数。"
+    },
+    "8b-enhanced-pdf6-q19": {
+      "purpose": "找出ABPO的内角与标角关系。"
+    },
+    "8b-enhanced-pdf6-q15": {
+      "purpose": "用两条垂线封口并扣去附加直角。"
+    },
+    "8b-enhanced-pdf7-q22": {
+      "purpose": "连接FB拆分复合角。"
+    },
+    "8b-enhanced-pdf7-q21-s1": {
+      "purpose": "用A角表达两半底角之和。"
+    },
+    "8b-role-82bcb5c5e0610854c209": {
+      "purpose": "由其余三角恢复C与D再处理外角。"
+    },
+    "8b-role-2a87db595177463947c7": {
+      "purpose": "用相邻角平分后互余证明直角关系。"
+    },
+    "8b-enhanced-pdf7-q23-s2a": {
+      "purpose": "同时利用折痕两端的等角。"
+    },
+    "8b-role-47d04b1f64fd60daccf7": {
+      "purpose": "由交点补角恢复折叠前角度。"
+    },
+    "8b-role-251965725b6eec4600f7": {
+      "purpose": "比较向上和向下反射的两种方向。"
+    },
+    "8b-enhanced-pdf8-q24-s2": {
+      "purpose": "为两种拼片列整周角方程。"
+    },
+    "8b-role-508a1311b1234cb8ccac": {
+      "purpose": "检验三块三角砖与两块方砖的拼法。"
+    },
+    "8b-role-56e90a8a0676569626dc": {
+      "purpose": "从中心正三角形角求相邻正多边形单角。"
+    },
+    "8b-23-adapt-enhanced-sector-area-sum-teach-0a9bb2b8": {
+      "purpose": "从一周余角求未知扇形面积。"
+    },
+    "8b-23-adapt-enhanced-sector-area-sum-test-789a931a": {
+      "purpose": "用六角总和反求公共半径。"
+    },
+    "8b-role-4cae33858b25e6e94bfe": {
+      "purpose": "将喷水池直径换成半径后合算。"
+    },
+    "8b-role-e7d2132cb92306933e14": {
+      "purpose": "结合正五边形顶角与等腰结构定位方形角。"
+    },
+    "8b-role-c8ad02b08deb9d276800": {
+      "purpose": "从菱形30°半角求共用对角线。"
+    },
+    "8b-role-fbf3617c6c27d6c10c0b": {
+      "purpose": "由半对角线垂直等长证明外接小正方形。"
+    },
+    "8b-enhanced-pdf55-q4": {
+      "purpose": "由AB格差恢复坐标单位和方向。"
+    },
+    "8b-enhanced-pdf55-q3": {
+      "purpose": "从纵坐标为零反解m。"
+    },
+    "8b-enhanced-pdf55-q9": {
+      "purpose": "代回参数还原轴上点A。"
+    },
+    "8b-enhanced-pdf41-q3": {
+      "purpose": "合并第四象限两条严格不等式。"
+    },
+    "8b-enhanced-pdf42-q15": {
+      "purpose": "由分母根式严格为正反推两坐标符号。"
+    },
+    "8b-enhanced-pdf57-q22-s3": {
+      "purpose": "先按第二象限定符号再处理轴距。"
+    },
+    "8b-enhanced-pdf41-q5": {
+      "purpose": "由差的绝对值8恢复两种纵坐标。"
+    },
+    "8b-enhanced-pdf65-q15": {
+      "purpose": "把两轴距离分别落到正确坐标上。"
+    },
+    "8b-enhanced-pdf58-q23-s1a": {
+      "purpose": "设纵轴点并按纵差的绝对值分类。"
+    },
+    "8b-enhanced-pdf45-q1": {
+      "purpose": "用两个负坐标差计算实际长度。"
+    },
+    "8b-enhanced-pdf45-q9": {
+      "purpose": "把距离4化成含a的平方方程。"
+    },
+    "8b-enhanced-pdf45-q11": {
+      "purpose": "设横轴动点后以两坐标差列式。"
+    },
+    "8b-enhanced-pdf49-q1": {
+      "purpose": "先翻转横坐标再执行下一步。"
+    },
+    "8b-enhanced-pdf49-q2": {
+      "purpose": "将含参横坐标整体变号。"
+    },
+    "8b-enhanced-pdf49-q10": {
+      "purpose": "由原像连线中垂线确定反射轴。"
+    },
+    "8b-enhanced-pdf55-q10": {
+      "purpose": "算出向左3向上1的统一位移。"
+    },
+    "8b-enhanced-pdf41-q6": {
+      "purpose": "把东、北方向分别转成正增量。"
+    },
+    "8b-enhanced-pdf49-q9": {
+      "purpose": "追踪含m的纵向位移。"
+    },
+    "8b-enhanced-pdf50-q17": {
+      "purpose": "由BA位移写两种垂直等长方向。"
+    },
+    "8b-role-a34c43f8401d7339f34b": {
+      "purpose": "用图中左右位置筛转向。"
+    },
+    "8b-enhanced-pdf125-q25-s3": {
+      "purpose": "由AB顺转后的分量找C的轨迹。"
+    },
+    "8b-role-100acf6852bb91a41d3d": {
+      "purpose": "比较三边平方确定直角顶点。"
+    },
+    "8b-role-2c0e6ae2f412cd21f1cd": {
+      "purpose": "以BA的方向差寻找等长垂直边。"
+    },
+    "8b-role-db4dde9ce7af5b1425bd": {
+      "purpose": "先由BC求D再用距离检验形状。"
+    },
+    "8b-enhanced-pdf75-q23-s1": {
+      "purpose": "以竖直OC为底读P到纵轴的距离。"
+    },
+    "8b-enhanced-pdf46-q17": {
+      "purpose": "分算轴两侧面积后换BC作底。"
+    },
+    "8b-enhanced-pdf51-q19-s2": {
+      "purpose": "用外接矩形扣除三块直角三角形。"
+    },
+    "8b-enhanced-pdf43-q22-s1": {
+      "purpose": "由根式与平方同时为零解两参数。"
+    },
+    "8b-enhanced-pdf44-q25-s1": {
+      "purpose": "用所得参数恢复点的符号。"
+    },
+    "8b-role-d67938bc7a03fac9e0b1": {
+      "purpose": "将两项分别归零再代回坐标。"
+    },
+    "8b-enhanced-pdf59-q1": {
+      "purpose": "用正数有两个平方根辨别非函数。"
+    },
+    "8b-enhanced-pdf61-q21-s1": {
+      "purpose": "检查水量8与16各自只归一个档位。"
+    },
+    "8b-adapted-ch25-f6bc06d155": {
+      "purpose": "对比定积约束与和不等式下的输出唯一性。"
+    },
+    "8b-enhanced-pdf59-q7": {
+      "purpose": "将二次方程两根分别送入程序。"
+    },
+    "8b-enhanced-pdf59-q5": {
+      "purpose": "区分负一的平方与平方前负号。"
+    },
+    "8b-enhanced-pdf77-q10": {
+      "purpose": "从交点纵坐标反求横坐标并排等号。"
+    },
+    "8b-enhanced-pdf59-q3": {
+      "purpose": "按标准形式识别纯倍数关系。"
+    },
+    "8b-enhanced-pdf59-q8": {
+      "purpose": "由平方指数候选排除使系数为零的根。"
+    },
+    "8b-enhanced-pdf68-q3": {
+      "purpose": "独立核对n决定的幂次与m决定的项。"
+    },
+    "8b-enhanced-pdf72-q1": {
+      "purpose": "辨认恒为一次与仅有条件成立的式子。"
+    },
+    "8b-enhanced-pdf72-q3": {
+      "purpose": "解绝对值指数后逐根验系数。"
+    },
+    "8b-enhanced-pdf119-q3": {
+      "purpose": "区分非零斜率要求与截距限制。"
+    },
+    "8b-enhanced-pdf59-q10": {
+      "purpose": "由已知点反求正比例系数。"
+    },
+    "8b-enhanced-pdf64-q4": {
+      "purpose": "用输入差与输出差建立斜率关系。"
+    },
+    "8b-enhanced-pdf68-q2": {
+      "purpose": "先把x加1视作整体再定系数。"
+    },
+    "8b-enhanced-pdf64-q2": {
+      "purpose": "由负斜率逆序排列纵坐标。"
+    },
+    "8b-enhanced-pdf68-q9": {
+      "purpose": "从严格反序求含参斜率范围。"
+    },
+    "8b-enhanced-pdf64-q5": {
+      "purpose": "先按三条线的斜率方向分类。"
+    },
+    "8b-role-795aa37160d21417f801": {
+      "purpose": "剔除b等于1的退化情况。"
+    },
+    "8b-role-6986d428e93d60b84878": {
+      "purpose": "将纵截距为负和递减条件取交。"
+    },
+    "8b-role-2a1d09869cfefc3fb431": {
+      "purpose": "由单位载荷伸长率定关系再核限制。"
+    },
+    "8b-role-453f46129d4202c4c2a0": {
+      "purpose": "分配方程两根到不同程序分支。"
+    },
+    "8b-enhanced-pdf61-q21-s2": {
+      "purpose": "将首8立方米与超额水量分开计费。"
+    },
+    "8b-role-4cdf12e3b7bf5cc515d4": {
+      "purpose": "由AB两端定首段表达式和端点。"
+    },
+    "8b-role-a95dbadb30871c6d0a40": {
+      "purpose": "把不动点条件移项后分k是否为零。"
+    },
+    "8b-adapted-ch25-70b6b03992": {
+      "purpose": "识别参数为零时的恒等情形。"
+    },
+    "8b-adapted-ch25-9f3bcd3d5f": {
+      "purpose": "把一次唯一根和二次重根分别计入。"
+    },
+    "8b-enhanced-pdf94-q1": {
+      "purpose": "辨别能化为常数除以x的表达式。"
+    },
+    "8b-enhanced-pdf95-q12": {
+      "purpose": "把指数负一与系数非零联立。"
+    },
+    "8b-enhanced-pdf81-q1": {
+      "purpose": "由固定水池容积解释底面积和高度反比。"
+    },
+    "8b-enhanced-pdf94-q8": {
+      "purpose": "按第二象限给面积对应的积定号。"
+    },
+    "8b-enhanced-pdf100-q2": {
+      "purpose": "由根式点定常数积再补B。"
+    },
+    "8b-enhanced-pdf106-q24-s1": {
+      "purpose": "从初始点读取乘积60并迁移到新条件。"
+    },
+    "8b-enhanced-pdf94-q3": {
+      "purpose": "用负乘积检验两坐标异号。"
+    },
+    "8b-role-85b8f39df29a6cd5e5ea": {
+      "purpose": "将负半轴两函数值作差求k符号。"
+    },
+    "8b-enhanced-pdf107-q6": {
+      "purpose": "由负半轴递增判断反比系数为负。"
+    },
+    "8b-role-f857b4b3e7e3211355a0": {
+      "purpose": "由公共点分别定斜率和坐标积。"
+    },
+    "8b-adapted-ch26-57-b": {
+      "purpose": "还原正负两根对应的两个交点。"
+    },
+    "8b-adapted-ch26-57-c": {
+      "purpose": "先判m的可行符号再讨论两根对称。"
+    },
+    "8b-role-5ae5a6158512288eccac": {
+      "purpose": "去分母前登记x不能等于1。"
+    },
+    "8b-adapted-ch26-58-b": {
+      "purpose": "由根为正和禁值共同限制m。"
+    },
+    "8b-adapted-ch26-58-c": {
+      "purpose": "把象限范围和分式可行域取交。"
+    },
+    "8b-adapted-24-00ca68f9f4d2": {
+      "purpose": "合并t的开下界与闭上界。"
+    },
+    "8b-role-87bb9d8b68b39865c364": {
+      "purpose": "用xy为正排除坐标轴并定位象限。"
+    },
+    "8b-adapted-24-ed579313ad7c": {
+      "purpose": "将零输入分别代入分子和分母限制。"
+    },
+    "8b-enhanced-pdf69-q16": {
+      "purpose": "作CE垂线由全等求C与OC斜率。"
+    },
+    "8b-role-347c6e56ce2caba0152e": {
+      "purpose": "从第一象限平分线定位P再匹配BC和AD。"
+    },
+    "8b-adapted-24-50cd821c53ed": {
+      "purpose": "由左侧限制确定旋转分量符号。"
+    },
+    "8b-role-5723bbc3962de07884a1": {
+      "purpose": "由矩形边长限定AD上可取位置。"
+    },
+    "8b-role-f2d974657f092cc6f2fc": {
+      "purpose": "把轴上动点三边平方分别比较。"
+    },
+    "8b-role-7705f110e74ae7a27f92": {
+      "purpose": "代横坐标8定A再分类轴上等腰位置。"
+    },
+    "8b-adapted-ch25-8574cc21d5": {
+      "purpose": "用任意相反输入证明平方减常数为偶。"
+    },
+    "8b-adapted-ch25-64599b6e8e": {
+      "purpose": "对所有实数说明正比例式为奇。"
+    },
+    "8b-adapted-ch25-c6c191611e": {
+      "purpose": "用1和负1的输出构造反例。"
+    },
+    "8b-adapted-ch25-f7979337e3": {
+      "purpose": "从面积18推出两直角边和的下界。"
+    },
+    "8b-adapted-ch25-19ce75123d": {
+      "purpose": "将围栏长度写成定积两正项之和。"
+    },
+    "8b-adapted-ch25-8125545868": {
+      "purpose": "识别取等点4越界而下界不可达。"
+    },
+    "8b-role-c982ec462217683bb397": {
+      "purpose": "从第n个点读底高写出面积通项。"
+    },
+    "8b-adapted-ch26-59-b": {
+      "purpose": "由底4除以n和固定高恢复面积列。"
+    },
+    "8b-adapted-ch26-59-c": {
+      "purpose": "展开抵消后保留第n加1项。"
+    },
+    "8b-role-add6fef3e9fb599bf6c0": {
+      "purpose": "用上方正方形的顶点确定各边坐标范围。"
+    },
+    "8b-adapted-ch26-60-b": {
+      "purpose": "检验底边和右边内部的乘积区间是否相交。"
+    },
+    "8b-adapted-ch26-60-c": {
+      "purpose": "把两相邻边的截段都写成k减1。"
+    },
+    "8b-adapted-ch26-61-a": {
+      "purpose": "由2倍分母加3读平移量。"
+    },
+    "8b-adapted-ch26-61-b": {
+      "purpose": "把12p拆成分母倍数和常数两部分。"
+    },
+    "8b-adapted-ch26-61-c": {
+      "purpose": "从中心高度反推常数项并检查余项。"
+    },
+    "8b-role-ed44ddfc38a6eda7dd6a": {
+      "purpose": "将两点同积式整理后分别验n。"
+    },
+    "8b-role-3e456d600d2530444042": {
+      "purpose": "由根式坐标积判断可行分支。"
+    },
+    "8b-role-749a9bb56b554d4c7eef": {
+      "purpose": "用递减性和横坐标非零同步筛根。"
+    },
+    "8b-role-21e6638f39c6b64622a8": {
+      "purpose": "按第二象限给A的分量定号。"
+    },
+    "8b-role-f40a4d5a18994e60d841": {
+      "purpose": "由反比点和矩形水平边补B与C。"
+    },
+    "8b-role-9af869bdb4e3262b900a": {
+      "purpose": "以正方形正边长表达图像点。"
+    },
+    "8b-role-cb223e30ef2cb5c6f58e": {
+      "purpose": "由竖直AB的公共横坐标定位端点。"
+    },
+    "8b-role-71a431b73c569352b49f": {
+      "purpose": "先恢复反比系数再用坐标平均。"
+    },
+    "8b-enhanced-pdf75-q24-s3": {
+      "purpose": "用等腰直角斜边的中点定位Q。"
+    },
+    "8b-role-5ecf524263fef001e634": {
+      "purpose": "从OB的一半确定AB。"
+    },
+    "8b-role-28918816734a101fbbe1": {
+      "purpose": "由两个30°底角找顶角并分解坐标。"
+    },
+    "8b-role-3880f168be55ab0f6602": {
+      "purpose": "向OB作垂线求横纵分量。"
+    },
+    "8b-enhanced-pdf70-q22-s3": {
+      "purpose": "从面积减半找OP正反方向两点。"
+    },
+    "8b-role-b6b0bf4f0bc1919eb718": {
+      "purpose": "用等面积条件定位E再求反比系数。"
+    },
+    "8b-role-c862a48c056ca1e04ada": {
+      "purpose": "由同高面积比1比4确定线段内分点。"
+    },
+    "8b-role-de41ea3b6a2e115782cb": {
+      "purpose": "从燃烧段端点求速率和可行时间。"
+    },
+    "8b-role-f5ba3062e4c4ce20823f": {
+      "purpose": "由初始积60求温度界值对应读数。"
+    },
+    "8b-role-12b4dcbe191bde20ef8d": {
+      "purpose": "分别求两段满足条件的区间再合并。"
+    },
+    "8b-role-1f749663d27be263aaae": {
+      "purpose": "从负横坐标交点确定乘积并分区。"
+    },
+    "8b-role-955dd8a23b283f82f55e": {
+      "purpose": "用两交点的横坐标和零点作分界。"
+    },
+    "8b-role-2f99ae6c3d1e12da663d": {
+      "purpose": "还原两个交点后按同横坐标比较。"
+    },
+    "8b-role-903e9f51032a8c965341": {
+      "purpose": "核实四组数据乘积一致再选刻度。"
+    },
+    "8b-adapted-ch26-68-b": {
+      "purpose": "在正时间范围逐项计算纵坐标。"
+    },
+    "8b-adapted-ch26-68-c": {
+      "purpose": "用分数与整数样点展示曲线弯曲趋势。"
+    },
+    "8b-adapted-ch26-69-a": {
+      "purpose": "将第18分钟换为第二轮局部第6分钟。"
+    },
+    "8b-adapted-ch26-69-b": {
+      "purpose": "按每次接入的连续条件重算常数积。"
+    },
+    "8b-adapted-ch26-69-c": {
+      "purpose": "识别活动结束后没有定义的时刻。"
+    },
+    "8b-enhanced-pdf108-q9": {
+      "purpose": "为两个分量分别设非零系数。"
+    },
+    "8b-adapted-ch26-70-b": {
+      "purpose": "由两组观测消去反比项系数。"
+    },
+    "8b-adapted-ch26-70-c": {
+      "purpose": "将费用与长度的复合关系乘长度后联立。"
+    },
+    "8b-enhanced-pdf119-q4": {
+      "purpose": "按图中负半轴位置排除错误转向。"
+    },
+    "8b-enhanced-pdf122-q20-s3": {
+      "purpose": "先定D与E再枚举第二象限内的F。"
+    },
+    "8b-enhanced-pdf125-q25-s2": {
+      "purpose": "以AB为直角边轮换两端并筛第一象限。"
+    },
+    "8b-role-05d9ef34a0140a710a3d": {
+      "purpose": "先由截点和平移关系表示未知坐标。"
+    },
+    "8b-adapted-ch26-72-b": {
+      "purpose": "求出2加减根号6后逐根核域。"
+    },
+    "8b-adapted-ch26-72-c": {
+      "purpose": "由乘积5求两组互补横坐标。"
+    },
+    "8b-role-a2d30a53f847811643dc": {
+      "purpose": "从A₀明确首项和步数的对应。"
+    },
+    "8b-role-244fd88a5a965a2eede0": {
+      "purpose": "按每矩形四点恢复组号与组内位置。"
+    },
+    "8b-adapted-ch26-73-c": {
+      "purpose": "把第74点换成第37列第2点。"
+    },
+    "8b-role-66d28edf959c8628b554": {
+      "purpose": "把倒数之和变为定点的内分权重。"
+    },
+    "8b-adapted-24-584a35cb6a5f": {
+      "purpose": "从A走三分之二段后再加平移量。"
+    },
+    "8b-role-4281bf8ca4a04c5985cb": {
+      "purpose": "将面积比还原为线段AB上的内分比。"
+    },
+    "8b-role-04c5dacee0595856c768": {
+      "purpose": "用销量限制验证售价75可达。"
+    },
+    "8b-role-1877f653de2081b6212c": {
+      "purpose": "比较各段最大利润并解释负最大值。"
+    },
+    "8b-adapted-ch26-74-c": {
+      "purpose": "舍弃墙长不允许的顶点12并选最近端点。"
+    },
+    "8b-role-39d0a51920dfd7bd3e50": {
+      "purpose": "从分段销量建第一年净利润关系。"
+    },
+    "8b-adapted-ch26-75-b": {
+      "purpose": "由首年净亏25确定次年扣减量。"
+    },
+    "8b-adapted-ch26-75-c": {
+      "purpose": "分开核算首年亏损与次年盈余。"
+    },
+    "8b-enhanced-pdf92-q23-s1": {
+      "purpose": "分设两种进价并由两笔总量消元。"
+    },
+    "8b-role-59eaa42aab7e5b6fc161": {
+      "purpose": "用奖品搭配的件数变化联立求价。"
+    },
+    "8b-role-cc5d0e9999e1ba64ef45": {
+      "purpose": "用两组不同采购数量复核同一单价。"
+    },
+    "8b-role-b64569d832924d2ee94b": {
+      "purpose": "把负倒数点转为乘积负一并排零。"
+    },
+    "8b-adapted-ch25-af88aa769c": {
+      "purpose": "剔除小于1却来自右段的根。"
+    },
+    "8b-adapted-ch25-ee925373c7": {
+      "purpose": "把负根送回真实分支检验是否有效。"
+    },
+    "8b-role-fca96117d8a3640dd08a": {
+      "purpose": "合并递增参数条件与根数要求。"
+    },
+    "8b-adapted-ch25-e7ae5eef62": {
+      "purpose": "由判别式正求c的严格上界。"
+    },
+    "8b-adapted-ch25-c53b8ae65a": {
+      "purpose": "把无根与重根并为判别式非正。"
+    },
+    "8b-role-6e3e1093be398d05901a": {
+      "purpose": "从指数条件保留m的两个候选。"
+    },
+    "8b-role-38993623ff53d1650542": {
+      "purpose": "联合系数与常数项排除无效参数。"
+    },
+    "8b-adapted-ch25-17a4b4a447": {
+      "purpose": "令纵坐标为零后验证两根。"
+    },
+    "8b-role-b481803e4deab518359e": {
+      "purpose": "将内外两个扇形面积作差。"
+    },
+    "8b-adapted-ch25-377db5e467": {
+      "purpose": "把面积占比五分之八转换为圆心角。"
+    },
+    "8b-adapted-ch25-964c807d2e": {
+      "purpose": "从30°扇面面积求每度对应面积。"
+    },
+    "8b-role-7b2f81840a2b661b465f": {
+      "purpose": "按网格顶点恢复正矩形的坐标范围。"
+    },
+    "8b-role-1b8348c0d6820f795ed5": {
+      "purpose": "由正方形的上下边界找极端乘积。"
+    },
+    "8b-adapted-ch26-76-c": {
+      "purpose": "区分下界2可取与上界12不可取。"
+    },
+    "8b-role-8aa2c3fd3c77051ed87a": {
+      "purpose": "由两定长4与7限定第三边。"
+    },
+    "8b-23-adapt-enhanced-triangle-inequality-range-test-15b21c19": {
+      "purpose": "恢复6和10再分是否允许共线求整数范围。"
+    },
+    "8b-23-adapt-enhanced-triangle-inequality-range-initialCheck-b4f7d250": {
+      "purpose": "在3与13之间筛偶整数并排除与外边等长者。"
+    },
+    "8b-enhanced-pdf31-q1": {
+      "purpose": "从A经过重心确定BC中点D。"
+    },
+    "8b-role-0df0058471fe9dcd261e": {
+      "purpose": "把BE等于CE用于两三角形比较。"
+    },
+    "8b-role-47c1835ced9bf7ed8113": {
+      "purpose": "先取AC中点明确从B出发的中线。"
+    },
+    "8b-role-498ccf9cc8fd276d7483": {
+      "purpose": "由菱形对角线中点还原两顶点。"
+    },
+    "8b-adapted-ch25-a97d3bc60b": {
+      "purpose": "在AP平行DQ之外补齐第二组平行。"
+    },
+    "8b-adapted-ch25-19413a6021": {
+      "purpose": "验证过中心的平行截线能同时平分对边。"
+    },
+    "8b-role-93408cf4d2bd63bf6720": {
+      "purpose": "由首项2和等腰直角结构归纳三倍递推。"
+    },
+    "8b-role-a00e85cd065991a180d1": {
+      "purpose": "由A₁反求截距再追踪高度倍率。"
+    },
+    "8b-role-76ccae032774fd39cb82": {
+      "purpose": "从C₀起算每个正方形左上点与右上点。"
+    },
+    "8b-role-cd45998065545fe1252f": {
+      "purpose": "先由已知点确定系数再找第二点。"
+    },
+    "8b-enhanced-pdf67-q23-s1": {
+      "purpose": "利用原点和整数点画第一条直线。"
+    },
+    "8b-adapted-ch25-2d05b84255": {
+      "purpose": "从两点连线扩展成完整直线。"
+    },
+    "8b-role-289f7793a5273b136355": {
+      "purpose": "由A坐标恢复OA长度和运动方向。"
+    },
+    "8b-adapted-ch25-419d13120c": {
+      "purpose": "以经过(3,4)的时刻为绝对值分界。"
+    },
+    "8b-adapted-ch25-e525ab24b7": {
+      "purpose": "由每秒位移找第2秒的参照点。"
+    },
+    "8b-role-a3c3539b2ddc2eab0b27": {
+      "purpose": "按APQ与ABO的次序求两个可行时刻。"
+    },
+    "8b-adapted-ch25-555a894750": {
+      "purpose": "固定PQ后分别在左右构造R。"
+    },
+    "8b-adapted-ch25-1df848d380": {
+      "purpose": "用PR必须对应AC排除错位候选。"
+    },
+    "8b-enhanced-pdf68-q10": {
+      "purpose": "用正横坐标参数枚举等边关系。"
+    },
+    "8b-adapted-ch25-0506f6036b": {
+      "purpose": "说明斜边不能兼作等腰直角三角形的腰。"
+    },
+    "8b-adapted-ch25-a00741c4a2": {
+      "purpose": "用中垂线对称合并重复的腰条件。"
+    },
+    "8b-enhanced-pdf69-q13": {
+      "purpose": "识别相邻方格拼成的中心矩形。"
+    },
+    "8b-adapted-ch25-b5ff1f4c46": {
+      "purpose": "先平分中央矩形再核两侧余格。"
+    },
+    "8b-adapted-ch25-e962c0e56d": {
+      "purpose": "按x等于1拆核心并验证其余部分。"
+    },
+    "8b-enhanced-pdf69-q17": {
+      "purpose": "从(2,1)取等长垂直分量。"
+    },
+    "8b-enhanced-pdf71-q24-s2": {
+      "purpose": "对(3,4)作顺时针四分之一周再合成。"
+    },
+    "8b-enhanced-pdf90-q17": {
+      "purpose": "以B为基点旋转BA并恢复截点。"
+    },
+    "8b-enhanced-pdf92-q22-s1": {
+      "purpose": "解释起点880对应的实际量。"
+    },
+    "8b-role-de4415901fd7ae0b05ef": {
+      "purpose": "按终点读数500核对陈述。"
+    },
+    "8b-enhanced-pdf69-q18-s3": {
+      "purpose": "由乙的全程与终点时刻读取总用时。"
+    },
+    "8b-enhanced-pdf70-q20-s2": {
+      "purpose": "由质量体积比求单位体积质量。"
+    },
+    "8b-role-80d50a332a061551f8e6": {
+      "purpose": "把剩余路程差换成四小时实际行程。"
+    },
+    "8b-role-17ef8401f279f603c9ab": {
+      "purpose": "由100米和12.5秒求平均速率。"
+    },
+    "8b-enhanced-pdf68-q8": {
+      "purpose": "由3和4求OA再匹配等腰边。"
+    },
+    "8b-role-f70a8919683696fdb137": {
+      "purpose": "用平行内错角和DE平分角转出等边。"
+    },
+    "8b-role-0c5873110c14d777e018": {
+      "purpose": "由4和5还原总边并核两段次序。"
+    },
+    "8b-role-9d7e30aaab311fb85cfa": {
+      "purpose": "将m加两倍n合成已知函数值的倍数。"
+    },
+    "8b-role-eca4cb6f00719874590f": {
+      "purpose": "消去a后直接求2m减n。"
+    },
+    "8b-adapted-ch25-802bf75d8d": {
+      "purpose": "用等步长增量抵消两端附加量。"
+    },
+    "8b-role-6d5d3201f5eecf0e4d80": {
+      "purpose": "由两截点恢复AB再求交。"
+    },
+    "8b-role-a06352658a735a049aca": {
+      "purpose": "由4x与负x加5相等定位A。"
+    },
+    "8b-role-4583d4eb265f77fc57ad": {
+      "purpose": "根据轴上点方向定直线并核交点。"
+    },
+    "8b-adapted-ch25-3bd7eced37": {
+      "purpose": "从中点沿垂线向上向下各取3。"
+    },
+    "8b-adapted-ch25-57bb0f48fa": {
+      "purpose": "由半斜边分量恢复另一端及垂线方向。"
+    },
+    "8b-role-a623dad888ea82adf0d9": {
+      "purpose": "以AB作斜边枚举Q的两侧位置。"
+    },
+    "8b-enhanced-pdf76-q4": {
+      "purpose": "从交点两侧读出两线相对高低。"
+    },
+    "8b-role-b44e42745ae2335e0420": {
+      "purpose": "先处理前25小时固定费用再比较后段。"
+    },
+    "8b-role-46e2fa7833ab4164f54e": {
+      "purpose": "从纵坐标负8求分界横坐标再判左右。"
+    },
+    "8b-enhanced-pdf77-q15": {
+      "purpose": "从两轴交点提取旋转前方向。"
+    },
+    "8b-adapted-ch25-b6821e19ba": {
+      "purpose": "把长度2的半径拆成带符号的横纵分量。"
+    },
+    "8b-adapted-ch25-ef8e1f52a0": {
+      "purpose": "由水平分量3反求沿斜向路程。"
+    },
+    "8b-adapted-ch25-d2b1a16900": {
+      "purpose": "分别给出不动点和不满足等式的输入。"
+    },
+    "8b-adapted-ch25-5a026c58b1": {
+      "purpose": "用反例否定全称并反推恒等直线。"
+    },
+    "8b-adapted-ch25-06e1e7eee7": {
+      "purpose": "给出正值区间并用零点反驳全为正。"
+    },
+    "8b-role-59ba35626ffaf64904aa": {
+      "purpose": "用两正截距表示斜率和常数项。"
+    },
+    "8b-adapted-ch25-dc0312f159": {
+      "purpose": "代入横截距5消去直线斜率。"
+    },
+    "8b-adapted-ch25-941fadb90c": {
+      "purpose": "识别两截点式与点坐标关系等价。"
+    },
+    "8b-enhanced-pdf80-q25-s3": {
+      "purpose": "把HM与HN方向的单位位移合成为定点。"
+    },
+    "8b-adapted-ch25-3f28e7a197": {
+      "purpose": "借两权之和为1说明加权点在线段内。"
+    },
+    "8b-adapted-ch25-d3e512b92b": {
+      "purpose": "从H出发消去两条变化的距离。"
+    },
+    "8b-enhanced-pdf85-q21-s3": {
+      "purpose": "以甲晚出发时刻为界读取两条线。"
+    },
+    "8b-role-6b8d0a731b5eac9b63a4": {
+      "purpose": "从终点500反查路程图中的判断。"
+    },
+    "8b-enhanced-pdf93-q24-s3": {
+      "purpose": "由甲的首段速率表达共同时间下的位置。"
+    },
+    "8b-enhanced-pdf84-q18": {
+      "purpose": "用三类车辆总数与载量压缩整数范围。"
+    },
+    "8b-enhanced-pdf86-q23-s2": {
+      "purpose": "由奖品单价求整数搭配。"
+    },
+    "8b-enhanced-pdf87-q24-s3": {
+      "purpose": "从前段价格变化提取单位增量再筛方案。"
+    },
+    "8b-enhanced-pdf83-q12-s2": {
+      "purpose": "把不足整档的用量写成向上取整。"
+    },
+    "8b-adapted-ch25-21ef1c4ae0": {
+      "purpose": "按左开右闭逐档比较费用。"
+    },
+    "8b-adapted-ch25-7811ca102f": {
+      "purpose": "将每15分钟的费用对应到正确档位。"
+    },
+    "8b-enhanced-pdf83-q14": {
+      "purpose": "关于纵轴反射含参点并求光路线。"
+    },
+    "8b-role-2f97653b0678c39753aa": {
+      "purpose": "以横轴为镜面寻找反射直线。"
+    },
+    "8b-adapted-ch25-47988dde6c": {
+      "purpose": "由镜像直线与镜面相交恢复反射点。"
+    },
+    "8b-role-ad4a0335bd94eaf9c641": {
+      "purpose": "由水平边定位P后确定中心。"
+    },
+    "8b-adapted-ch25-c3e09f8821": {
+      "purpose": "用半转对应边上两点说明中点在中心。"
+    },
+    "8b-adapted-ch25-1328a448c2": {
+      "purpose": "连两中心求同时平分面积的直线。"
+    },
+    "8b-enhanced-pdf50-q12": {
+      "purpose": "轮换三处相邻边的公共顶点。"
+    },
+    "8b-role-98e6408516726a108dfe": {
+      "purpose": "根据正半轴截距恢复已知顶点。"
+    },
+    "8b-enhanced-pdf123-q22-s3": {
+      "purpose": "先平移求G再按对角配对排共线。"
+    },
+    "8b-role-2762a7e653c301c52a02": {
+      "purpose": "将相同数量译为两笔金额除以单价相等。"
+    },
+    "8b-role-b9a056950bd3b2ca8356": {
+      "purpose": "把300元差额加在对应商品价格上。"
+    },
+    "8b-adapted-ch25-e431670089": {
+      "purpose": "由同额少买一件建分式并验根。"
+    },
+    "8b-role-352d3a12f40b6605ee97": {
+      "purpose": "以横轴镜像求公路上的最短路线。"
+    },
+    "8b-role-8bbf13774dfc84643b43": {
+      "purpose": "从A与C确定直线方位再定位最短路径。"
+    },
+    "8b-role-8d28c67dac5e3abc59c2": {
+      "purpose": "先由旋转求C的水平轨迹再镜像A。"
+    },
+    "8b-role-4df891015ca4e0ef4b8f": {
+      "purpose": "按大减小写绝对值后定上界。"
+    },
+    "8b-role-10818494c2a888b371f3": {
+      "purpose": "检查共线等号点是否位于允许延长线。"
+    },
+    "8b-role-e91ed5aeca208212557c": {
+      "purpose": "从B介于A与P之间说明有向差恒定。"
+    },
+    "8b-role-1fd49f92bfa2f7c0716d": {
+      "purpose": "先定位A和B再按P高低判断射线顺序。"
+    },
+    "8b-role-79cd738b30ddce18b05c": {
+      "purpose": "以纵轴交点分段判断三角形外角。"
+    },
+    "8b-role-e7ecaaaa2a44736e553f": {
+      "purpose": "按水平基准比较两条仰角或俯角。"
+    },
+    "8b-enhanced-pdf50-q16": {
+      "purpose": "用横坐标平均与纵坐标相同求镜像。"
+    },
+    "8b-enhanced-pdf56-q15": {
+      "purpose": "绕水平线负1保持横坐标不动。"
+    },
+    "8b-role-38fc9c150cb1d7e926bc": {
+      "purpose": "先求纵轴像再执行下一次变换。"
+    },
+    "8b-role-16216f8f1ba9a3e504ab": {
+      "purpose": "保留横坐标并逐点翻转纵坐标。"
+    },
+    "8b-role-b496aec2a35e8e5be1b6": {
+      "purpose": "把同一左2上3的位移施于全部顶点。"
+    },
+    "8b-role-fbb6570fc741c3db1bea": {
+      "purpose": "由A至C的格差核准坐标尺度再连点。"
+    },
+    "8b-adapted-24-4e650034fe16": {
+      "purpose": "跟踪第一次绕B后A的位置。"
+    },
+    "8b-adapted-24-2aed86180398": {
+      "purpose": "按BC、CA、AB的着地次序追踪右端。"
+    },
+    "8b-adapted-24-f02550528c0a": {
+      "purpose": "用三步净位移和余步求远处顶点。"
+    },
+    "8b-role-81d27839e74db630676e": {
+      "purpose": "核实右3下2与坐标差一致。"
+    },
+    "8b-role-5408df21e7f63c14ea8f": {
+      "purpose": "用棋子之间的格差确定单位。"
+    },
+    "8b-adapted-24-8dbde4bc62e5": {
+      "purpose": "分别从横纵格差验证每格为2。"
+    },
+    "8b-adapted-24-f716955d31e9": {
+      "purpose": "由第二象限与轴距定负立方根。"
+    },
+    "8b-adapted-24-3225ca04d7cf": {
+      "purpose": "从横轴条件求u并检验横坐标符号。"
+    },
+    "8b-role-19d7cb146e4b8697920c": {
+      "purpose": "先由轴距比求负参数再化简外负号。"
+    },
+    "8b-role-b2c61907c6084c57112c": {
+      "purpose": "取横差和纵差绝对值中的较大者表示识别距离。"
+    },
+    "8b-adapted-24-d874aaba7e0b": {
+      "purpose": "由固定和反证两项不可能同时小于3。"
+    },
+    "8b-adapted-24-7ea1c74504d3": {
+      "purpose": "把固定纵差作为下界再限制横差。"
+    },
+    "8b-role-6f36a257984e0e5254b1": {
+      "purpose": "区分平行四边形升级条件与错误逆命题。"
+    },
+    "8b-role-f945c377bf1398695576": {
+      "purpose": "从折叠等长等角补足判定依据。"
+    },
+    "8b-role-f5c286826715f9646d34": {
+      "purpose": "使用原对边平行和等长检验新四边形。"
+    },
+    "8b-role-a05569133f6e6b117698": {
+      "purpose": "由斜边中线还原AB再求EF。"
+    },
+    "8b-enhanced-pdf22-q19-s1": {
+      "purpose": "在DAB中认出EO平行AB进而判矩形。"
+    },
+    "8b-role-2a93c14a9a413697d89b": {
+      "purpose": "反射补出H后在BHC中确定DE。"
+    },
+    "8b-enhanced-pdf31-q3": {
+      "purpose": "按格点坐标平均核重心。"
+    },
+    "8b-enhanced-pdf32-q8": {
+      "purpose": "由腰5底8求中线再取三分之二。"
+    },
+    "8b-enhanced-pdf113-q4": {
+      "purpose": "将AC中点与重心相连恢复BG。"
+    },
+    "8b-enhanced-pdf114-q9": {
+      "purpose": "从CD等于8反推斜边和中位线。"
+    },
+    "8b-enhanced-pdf113-q6": {
+      "purpose": "由固定斜边6说明OM不变。"
+    },
+    "8b-role-ed49156ae902408f9820": {
+      "purpose": "将AG垂直GC转成GM等于AC一半。"
+    },
+    "8b-role-500a80f7dddafe439409": {
+      "purpose": "转动DF后确认像在CB延长线上。"
+    },
+    "8b-23-adapt-enhanced-square-rotation-transfer-test-e1098a3c": {
+      "purpose": "由BP和BQ等长垂直求新增连接段。"
+    },
+    "8b-enhanced-pdf114-q16": {
+      "purpose": "把PA转移到CQ再由三边判断目标角。"
+    },
+    "8b-enhanced-pdf120-q7": {
+      "purpose": "用矩形对角线平分把题意转为重根。"
+    },
+    "8b-23-adapt-enhanced-quadratic-double-root-transfer-test-b92a62e6": {
+      "purpose": "剔除k为负4时的负长度。"
+    },
+    "8b-23-adapt-enhanced-quadratic-double-root-transfer-initialCheck-d81e11c7": {
+      "purpose": "分别检查9与负3对应的公共半长。"
+    },
+    "8b-enhanced-pdf121-q16": {
+      "purpose": "把正方形内坐标条件改写为斜率限制。"
+    },
+    "8b-adapted-ch25-36fbf2a0ee": {
+      "purpose": "从矩形各边求出比值上下界。"
+    },
+    "8b-adapted-ch25-105673cbd2": {
+      "purpose": "在纵差为负时寻找最陡和最缓位置。"
+    },
+    "8b-enhanced-pdf124-q24-s3": {
+      "purpose": "由轴上M和水平线上的A表示候选构形。"
+    },
+    "8b-adapted-ch26-77-b": {
+      "purpose": "将AB作边时分别以两端为等距中心。"
+    },
+    "8b-adapted-ch26-77-c": {
+      "purpose": "把高差3代入边长4的距离方程。"
+    },
+    "8b-enhanced-pdf60-q16": {
+      "purpose": "用8减x表示剩余BP。"
+    },
+    "8b-enhanced-pdf61-q22-s2": {
+      "purpose": "由上下两底之和乘半高建一次式。"
+    },
+    "8b-role-ab203df78b7f6fea1b27": {
+      "purpose": "将两倍时间换成路程再写PC作底。"
+    },
+    "8b-enhanced-pdf113-q3": {
+      "purpose": "用额外条件逐条辨别矩形与菱形。"
+    },
+    "8b-enhanced-pdf113-q5": {
+      "purpose": "由正半轴位置筛距离方程的根。"
+    },
+    "8b-enhanced-pdf116-q21-s1": {
+      "purpose": "借矩形对边等量连接两组给定线段。"
+    },
+    "8b-role-913598f7c2d2cc975b6f": {
+      "purpose": "解释为何邻边长既可能是3也可能是4。"
+    },
+    "8b-role-10460e256be42204ce62": {
+      "purpose": "由折叠等长和平行角寻找勾股所需直角。"
+    },
+    "8b-role-c2b87363b24575209658": {
+      "purpose": "在延长线上证BC等于CE再由高平分底。"
+    },
+    "8b-role-2891046f4d7cf73c83d4": {
+      "purpose": "用AO和CO等长配合平行角证明全等。"
+    },
+    "8b-role-1c5be9facec53cb5a109": {
+      "purpose": "借DE和CE及对顶角匹配交叉三角形。"
+    },
+    "8b-role-b8acdf0a045bdaf70f84": {
+      "purpose": "借折叠等角构造两组全等并分拆PQ。"
+    },
+    "8b-role-4ca59dffebec7c2f61b3": {
+      "purpose": "用中点平分面积再借全等转到COD。"
+    },
+    "8b-role-0f5601392576a6a4d331": {
+      "purpose": "用高度差2从面积反求BC。"
+    },
+    "8b-role-4157b0c5cd7d5d82c0c9": {
+      "purpose": "以3t和4t算面积再换底求C的高度。"
+    },
+    "8b-role-e0793e0c1c7afde6bdf9": {
+      "purpose": "由折叠保长求BF再算AE。"
+    },
+    "8b-role-22de46c47550ff7f98cd": {
+      "purpose": "用两组距离平方求AG并回验像点。"
+    },
+    "8b-role-609fb3bb0e0a9dc03685": {
+      "purpose": "旋转拼边后用平方关系识别直角。"
+    },
+    "8b-enhanced-pdf114-q14": {
+      "purpose": "用A和E两处等距确定折痕长度。"
+    },
+    "8b-enhanced-pdf118-q24-s2a": {
+      "purpose": "把F、G处原像距离分别写成平方等式。"
+    },
+    "8b-enhanced-pdf116-q20-s2": {
+      "purpose": "由OD等于PD和像直角换算周长中的PQ。"
+    },
+    "8b-enhanced-pdf10-q13": {
+      "purpose": "作高还原等腰直角投影后分类。"
+    },
+    "8b-role-2e5ad02822ec3a7c2871": {
+      "purpose": "限定AP从0到8再列等边方程。"
+    },
+    "8b-23-adapt-enhanced-synthetic-isosceles-cases-initialCheck-6b507514": {
+      "purpose": "用有界t表示到两定点的距离平方。"
+    },
+    "8b-role-3863a3c303af08fd0733": {
+      "purpose": "用BE等于DE把周长化为两邻边之和。"
+    },
+    "8b-role-1c1bb0464259fe38143e": {
+      "purpose": "从等半径作弧得到AE等于BE再验边内位置。"
+    },
+    "8b-enhanced-pdf24-q24-s1a": {
+      "purpose": "只用中垂线性质说明AB等于AC。"
+    },
+    "8b-role-bc976d13e75a837f707b": {
+      "purpose": "以剩余PD匹配BQ并核非退化时间。"
+    },
+    "8b-role-c20794ca48fbc27cbb72": {
+      "purpose": "分去程返程寻找相同正位置。"
+    },
+    "8b-role-6410dfd1b00b156767cc": {
+      "purpose": "按上轨折返时刻与下轨位置比较。"
+    },
+    "8b-role-eb06ca0a04922feb069f": {
+      "purpose": "从折叠直角和等腰角拼出两侧相等。"
+    },
+    "8b-role-0c012b4da15a6e20175c": {
+      "purpose": "比较HA₁与HC后确定相减次序。"
+    },
+    "8b-role-a6203bc58002a144923e": {
+      "purpose": "用斜边中点等距将63°拆为一份与两份。"
+    },
+    "8b-role-2cda0c5659a05f33e6ca": {
+      "purpose": "作对角线确定平分线必须经过的中心。"
+    },
+    "8b-role-bf8b8d87b8fc16796d28": {
+      "purpose": "用中心对应解释两侧截段等长。"
+    },
+    "8b-23-adapt-enhanced-parallelogram-central-bisection-initialCheck-ccd68426": {
+      "purpose": "通过半转后点的方向与距离锁定D。"
+    },
+    "8b-role-4b76ff56041f72e22038": {
+      "purpose": "用坐标反例否定边等于对角线即可判菱形。"
+    },
+    "8b-role-392022fcaa6cd7082e90": {
+      "purpose": "以原像两组距离核验AG候选值。"
+    },
+    "8b-role-ae9f847c055fc7b0fec2": {
+      "purpose": "按60°菱形位置筛折痕交点并计算段比。"
+    },
+    "8b-enhanced-pdf14-q1": {
+      "purpose": "用等腰梯形驳斥混组条件。"
+    },
+    "8b-enhanced-pdf14-q4": {
+      "purpose": "过D补平行线构造可用的平行四边形。"
+    },
+    "8b-enhanced-pdf14-q5": {
+      "purpose": "由作弧确定共同中点再引用判定。"
+    },
+    "8b-enhanced-pdf15-q13": {
+      "purpose": "比较5秒与6秒确定共同有效范围。"
+    },
+    "8b-role-84674336e9cfd50cec28": {
+      "purpose": "将两部分都非退化转为严格时间范围。"
+    },
+    "8b-enhanced-pdf18-q23-s3": {
+      "purpose": "排除0与12秒后按平行边列位置式。"
+    },
+    "8b-role-cda323e78899e1bd7c5f": {
+      "purpose": "先转移平行四边形对边再由CE求AB。"
+    },
+    "8b-role-2b491132586d26679b88": {
+      "purpose": "由两组平行与30°恢复面积所需边长。"
+    },
+    "8b-role-37e342dea9ffe6e6362d": {
+      "purpose": "从60°边长4分解出垂距与水平投影。"
+    },
+    "8b-enhanced-pdf16-q18": {
+      "purpose": "按两条垂直跨河段分别登记固定长度。"
+    },
+    "8b-23-adapt-enhanced-translation-shortest-path-test-92e59477": {
+      "purpose": "先向西平移消桥宽再作镜像拉直。"
+    },
+    "8b-23-adapt-enhanced-translation-shortest-path-initialCheck-2ce4fa88": {
+      "purpose": "从剩余位移求路上最短长度并验桥位。"
+    },
+    "8b-enhanced-pdf19-q1": {
+      "purpose": "以平行角和角平分定位CE。"
+    },
+    "8b-role-08fc509b34b310b41d55": {
+      "purpose": "由EO中位线和两条垂线判矩形。"
+    },
+    "8b-enhanced-pdf20-q7": {
+      "purpose": "用OA等于OD追角并按射线顺序作差。"
+    },
+    "8b-enhanced-pdf19-q4": {
+      "purpose": "用同半径弧识别相等边。"
+    },
+    "8b-enhanced-pdf19-q3": {
+      "purpose": "从60°与等边恢复连杆长度。"
+    },
+    "8b-role-1b1336ad6b78274b0033": {
+      "purpose": "由菱形边长和高限制折后点位。"
+    },
+    "8b-enhanced-pdf19-q5": {
+      "purpose": "按角次序将DCF与ACB配对。"
+    },
+    "8b-role-132b338916554703624f": {
+      "purpose": "用相邻两个等边三角形提供SAS条件。"
+    },
+    "8b-role-ba57fbfba1831ae8091f": {
+      "purpose": "连CE后扣除公共角得到夹角相等。"
+    },
+    "8b-enhanced-pdf20-q11": {
+      "purpose": "以AC与AC′等长限制像点位置。"
+    },
+    "8b-role-5837f065dd43e07d8583": {
+      "purpose": "由EF对应BC恢复DE再求交点。"
+    },
+    "8b-23-adapt-enhanced-rotation-distance-angle-initialCheck-62cd0f96": {
+      "purpose": "设BF为参数同步表示E与F。"
+    },
+    "8b-enhanced-pdf20-q6": {
+      "purpose": "按拼片恢复右矩形的长宽。"
+    },
+    "8b-23-adapt-enhanced-piece-reassembly-area-ratio-test-f3836f7d": {
+      "purpose": "由两块余片总面积列二次式并检验两根。"
+    },
+    "8b-23-adapt-enhanced-piece-reassembly-area-ratio-initialCheck-8c764c9e": {
+      "purpose": "联合余片面积与周长差还原原正方形面积。"
+    },
+    "8b-role-e7285bf6b1ce046a647d": {
+      "purpose": "把FA等于FE化为参数最小值并验范围。"
+    },
+    "8b-23-adapt-enhanced-fold-min-perpendicular-distance-test-5e4b0911": {
+      "purpose": "说明AF为3不可行并构造取等折痕。"
+    },
+    "8b-role-a1cf995f4c5bfbcebe45": {
+      "purpose": "把BF最大转成AF最小再核两端点都可折。"
+    },
+    "8b-enhanced-pdf24-q24-s1b": {
+      "purpose": "由顶角130°求共同底边上的底角。"
+    },
+    "8b-23-adapt-enhanced-definition-isosceles-supplement-test-76e0b417": {
+      "purpose": "把互补顶角转为两个底角的和。"
+    },
+    "8b-23-adapt-enhanced-definition-isosceles-supplement-initialCheck-607b8bfa": {
+      "purpose": "以BC为轴用坐标检验两处等距与角条件。"
+    },
+    "8b-role-0e21e96fdcd4c292bca3": {
+      "purpose": "由中心到AB距离减半确定第一次面积。"
+    },
+    "8b-23-adapt-enhanced-successive-halving-area-test-57b28b5e": {
+      "purpose": "用半转说明两块等面积。"
+    },
+    "8b-23-adapt-enhanced-successive-halving-area-initialCheck-db5d0438": {
+      "purpose": "从同底高比说明中点位置不可替换。"
+    },
+    "8b-enhanced-pdf25-q1": {
+      "purpose": "从平行四边形加直角判矩形。"
+    },
+    "8b-enhanced-pdf25-q5": {
+      "purpose": "先证中心两侧全等再补特殊判据。"
+    },
+    "8b-role-6dd1a8911596ddcba471": {
+      "purpose": "由同向90°旋转判断中点四边形。"
+    },
+    "8b-enhanced-pdf26-q10": {
+      "purpose": "从直角EBC恢复正方形边长。"
+    },
+    "8b-enhanced-pdf25-q4": {
+      "purpose": "核实B、C、E同向共线后转移45°。"
+    },
+    "8b-enhanced-pdf26-q9": {
+      "purpose": "将22.5°从直角中扣除再结合对角线角。"
+    },
+    "8b-role-fee6cf1e37ad9f01800b": {
+      "purpose": "用相等邻边与两条半边建立SAS。"
+    },
+    "8b-role-ca760fb6cc1a199aeba6": {
+      "purpose": "从共边BE和两对角推出矩形邻边等长。"
+    },
+    "8b-role-59b674ddc352fc799e4b": {
+      "purpose": "由外侧两三角形全等把目标角换成角差。"
+    },
+    "8b-role-207805463227d2b69ab3": {
+      "purpose": "认准EC是斜边再相减求BC平方。"
+    },
+    "8b-role-9870086a81ff2421425a": {
+      "purpose": "由AD扣DF得到AF后定位直角边。"
+    },
+    "8b-role-f6fa2f8e66f20a5032e7": {
+      "purpose": "在CQ闭区间内筛勾股方程所得长度。"
+    },
+    "8b-enhanced-pdf25-q3": {
+      "purpose": "将60°与90°相加恢复EDC。"
+    },
+    "8b-role-2e4e0c77ee71d181e5c6": {
+      "purpose": "用折叠等长确定等腰角的方向。"
+    },
+    "8b-role-1446aa2a1ca3c2ca5373": {
+      "purpose": "借全等将α与45°按实际角序组合。"
+    },
+    "8b-enhanced-pdf37-q14": {
+      "purpose": "连接EN利用E在折痕上建立EA与EN等长。"
+    },
+    "8b-role-ccab18aaa4392bb3f696": {
+      "purpose": "由BA′与BC等长确定等腰关系。"
+    },
+    "8b-enhanced-pdf37-q13": {
+      "purpose": "同时运用A和E处等距恢复折痕长度。"
+    },
+    "8b-role-30ec2d5b10138ea3f716": {
+      "purpose": "用AP的线段范围限制三支方程。"
+    },
+    "8b-role-45a675a47d6eca3447a9": {
+      "purpose": "从AQ固定与AP变化比较三对边。"
+    },
+    "8b-enhanced-pdf26-q11": {
+      "purpose": "用CQ参数逐对检验相等关系并核端点。"
+    },
+    "8b-enhanced-pdf28-q21-s2": {
+      "purpose": "从正方形16扣除三个角落三角形。"
+    },
+    "8b-role-7849c410d7df1386d9ca": {
+      "purpose": "过E作垂线恢复45°旋转后的高度。"
+    },
+    "8b-role-c140571b9a1167624c1d": {
+      "purpose": "用重心反射拼出的等面积关系求新面积。"
+    },
+    "8b-enhanced-pdf27-q17": {
+      "purpose": "由30°旋转前后投影差求CC′。"
+    },
+    "8b-enhanced-pdf30-q24-s2": {
+      "purpose": "用45°方向分解求三角形垂高。"
+    },
+    "8b-role-83efc28bf85273cbde6e": {
+      "purpose": "在两个矩形中用旋转等长和夹角判全等。"
+    },
+    "8b-enhanced-pdf36-q4": {
+      "purpose": "借F的像把DF转到CB延长线。"
+    },
+    "8b-role-c387e61b4c620dcf5299": {
+      "purpose": "逐端核准BG到EC的顺时针映射。"
+    },
+    "8b-role-8a6a243f5636895958d3": {
+      "purpose": "由A到B和C到D推断两对角线关系。"
+    },
+    "8b-enhanced-pdf29-q22-s3": {
+      "purpose": "从30°边比定运动路径长度。"
+    },
+    "8b-role-dd57bef73645949fa097": {
+      "purpose": "以Q到达B为界设共同运动范围。"
+    },
+    "8b-role-ed0d6641641a8946f97c": {
+      "purpose": "分别按直角边对应和矩形对边筛时刻。"
+    },
+    "8b-enhanced-pdf29-q23-s2": {
+      "purpose": "取两对角线所在直线交点建立四个直角关系。"
+    },
+    "8b-23-adapt-enhanced-orthodiagonal-side-squares-test-9c61b798": {
+      "purpose": "从四个平方项的重排推出对边平方和等式。"
+    },
+    "8b-23-adapt-enhanced-orthodiagonal-side-squares-initialCheck-1b4f842e": {
+      "purpose": "以两对角线为坐标轴验证平方和不变量。"
+    },
+    "8b-role-38896a6662c5fc545af7": {
+      "purpose": "由中央小正方形和拼接总长确定小片尺寸。"
+    },
+    "8b-role-f1147dd0712dc0467370": {
+      "purpose": "把x加两倍y的限制与余片面积联立验根。"
+    },
+    "8b-role-abc1d19301407dc3dbf5": {
+      "purpose": "从周长差恢复边差再用乘积求原面积。"
+    },
+    "8b-23-adapt-enhanced-square-grid-shear-area-teach-832f0db2": {
+      "purpose": "沿两种格线分别累计水平和竖直增量。"
+    },
+    "8b-23-adapt-enhanced-square-grid-shear-area-test-fdb138df": {
+      "purpose": "以AB与AF的分量求形变前后面积比。"
+    },
+    "8b-23-adapt-enhanced-square-grid-shear-area-initialCheck-5867b297": {
+      "purpose": "用两组坐标差复核面积缩放因子。"
+    },
+    "8b-role-a586c72664b0e24efe76": {
+      "purpose": "由旋转投影差还原正距离。"
+    },
+    "8b-role-6d1fa0eaea4a8e2b10d4": {
+      "purpose": "将CE等于4拆成E的两种位置并求DG。"
+    },
+    "8b-role-ca9ae2a707f626f7815e": {
+      "purpose": "在等距方程中排除未移动的原位置C。"
+    },
+    "8b-enhanced-pdf32-q7": {
+      "purpose": "由3、4、5三条中位线恢复原周长。"
+    },
+    "8b-enhanced-pdf31-q2": {
+      "purpose": "跨不同三角形分别求四条中位线。"
+    },
+    "8b-enhanced-pdf31-q6": {
+      "purpose": "由全等先证F为中点再把EF换成GC一半。"
+    },
+    "8b-enhanced-pdf36-q1": {
+      "purpose": "辨别原图只给等对角线时可保证的形状。"
+    },
+    "8b-enhanced-pdf33-q18": {
+      "purpose": "用四角面积合计证明逐次减半并校正首项。"
+    },
+    "8b-enhanced-pdf35-q25-s2": {
+      "purpose": "从旋转导出两条对角线既等长又垂直。"
+    },
+    "8b-enhanced-pdf37-q7": {
+      "purpose": "把内外角总和之比转为内角和再求n。"
+    },
+    "8b-role-7f3f722ef4cd538e9ca8": {
+      "purpose": "从三角形底角还原多边形外角。"
+    },
+    "8b-role-32b7a48e113f7e6a34ce": {
+      "purpose": "将内外角四倍关系与平角联立。"
+    }
+  }
+}
