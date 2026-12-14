@@ -36,3 +36,28 @@ class BankTests(unittest.TestCase):
                 checked(root, '02.json', '0' * 64)
             with self.assertRaises(ValueError):
                 checked(root, '../', '0' * 64)
+
+
+class EditorialTests(unittest.TestCase):
+    def test_only_fill_missing_teacher_text(self):
+        from editorial import apply_notes
+        guide = {'boundary': '原范围'}
+        q = {'id': 'q', 'enabled': False, 'difficultyReason': None}
+        term = {'id': '7b', 'methods': [{'id': 'm', 'guide': guide}], 'questions': [q]}
+        apply_notes(term, {'methods': {'m': {'guide': {'pitfalls': ['不能把非负写成正数']}}},
+                           'questions': {'q': {'difficultyReason': '需辨别端点是否包含零'}}})
+        self.assertEqual(guide['boundary'], '原范围')
+        self.assertEqual(q['difficultyReason'], '需辨别端点是否包含零')
+        self.assertFalse(q['enabled'])
+        for notes in [{'enabled': True}, {'level': 2}, {'purpose': '改用途'}, {'difficultyReason': '覆盖'}]:
+            with self.assertRaises(ValueError):
+                apply_notes(term, {'questions': {'q': notes}, 'methods': {}})
+        for notes in [{'boundary': '覆盖'}, {'steps': ['改步骤']}, {'pitfalls': []}]:
+            with self.assertRaises(ValueError):
+                apply_notes(term, {'methods': {'m': {'guide': notes}}, 'questions': {}})
+
+    def test_no_duplicate_keys(self):
+        import json
+        from editorial import unique
+        with self.assertRaises(ValueError):
+            json.loads('{"q":1,"q":2}', object_pairs_hook=unique)

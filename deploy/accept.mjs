@@ -6,6 +6,7 @@ import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import assert from 'node:assert/strict';
 const root = resolve(process.argv[2] || 'app');
+const baseline = process.argv[3] === '--baseline';
 const manifest = JSON.parse(readFileSync(join(root, 'release-manifest.json')));
 const { createApp } = await import(pathToFileURL(join(root, 'server.mjs')));
 const dir = mkdtempSync(join(tmpdir(), 'momo-accept-'));
@@ -18,13 +19,13 @@ try {
   assert.equal(health.version, manifest.version);
   assert.equal(health.manifestVersion, manifest.version);
   assert.equal(health.sourceSha256, manifest.sourceSha256);
-  const lock = JSON.parse(readFileSync(new URL('../content/bank.lock.json', import.meta.url)));
+  const lock = JSON.parse(readFileSync(new URL(baseline ? '../content/baseline.lock.json' : '../content/bank.lock.json', import.meta.url)));
   assert.equal(health.flow.version, lock.version);
   assert.deepEqual(
     Object.fromEntries(Object.entries(health.flow.terms).map(([k, v]) => [k, [v.methods, v.questions]])),
     lock.counts,
   );
-  const lines = readFileSync(new URL('catalog.sha256', import.meta.url), 'utf8')
+  const lines = readFileSync(new URL(baseline ? 'baseline.sha256' : 'catalog.sha256', import.meta.url), 'utf8')
     .trim()
     .split('\n');
   assert.equal(lines.length, 12);

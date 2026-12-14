@@ -9,6 +9,8 @@ import subprocess
 import sys
 import tempfile
 
+from editorial import amend
+
 ROOT = Path(__file__).resolve().parents[1]
 JOINT = Path('七八年级全册可用/联合')
 RECEIPT = JOINT / '证据/联合候选/输入.json'
@@ -153,7 +155,10 @@ def build(source, base, packages, lock, destination):
         app = candidate / 'app'
         checked(app, 'flow-content.json', lock['jointAppSha256'])
         checked(candidate, 'preview/content.json', lock['jointPreviewSha256'])
-        split(app, lock)
+        split(app, read(Path(__file__).with_name('baseline.lock.json')))
+        if 'patches' in lock:
+            amend(app, lock, read, write, checked)
+            verify(app, lock)
         if destination:
             destination.mkdir(exist_ok=False)
             for name in FILES:
@@ -166,6 +171,7 @@ def build(source, base, packages, lock, destination):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=['verify', 'check', 'build'])
+    parser.add_argument('--baseline', action='store_true', help='Use the original December content lock')
     parser.add_argument('--archive', type=Path, default=ROOT / 'output')
     parser.add_argument('--app', type=Path, default=ROOT / 'app')
     parser.add_argument('--out', type=Path, help='New external directory for rebuilt content only')
@@ -174,7 +180,7 @@ def main():
     if args.out and (args.action != 'build' or args.out.exists() or
                      any(args.out.resolve().is_relative_to(p) for p in [ROOT, archive])):
         parser.error('--out requires build and a new directory outside the repository and archive')
-    lock = read(Path(__file__).with_name('bank.lock.json'))
+    lock = read(Path(__file__).with_name('baseline.lock.json' if args.baseline else 'bank.lock.json'))
     if args.action == 'verify':
         verify(args.app.resolve(), lock)
     else:

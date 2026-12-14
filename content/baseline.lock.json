@@ -1,0 +1,40 @@
+{
+  "version": "grade7-local-reviewed-2026-11-30+four-books-85cb742a277816a1-4a85173b69da-skip-7b17-r1",
+  "counts": {
+    "6a": [
+      62,
+      133
+    ],
+    "6b": [
+      91,
+      211
+    ],
+    "7a": [
+      167,
+      2243
+    ],
+    "7b": [
+      270,
+      2213
+    ],
+    "8a": [
+      295,
+      2320
+    ],
+    "8b": [
+      487,
+      2558
+    ]
+  },
+  "runtime": {
+    "count": 4575,
+    "sha256": "4bf85f1ddff3410e7b1f09440f51c3c9bf49ec915577b001a769ab09f853c329"
+  },
+  "source": {
+    "count": 1099,
+    "sha256": "8ccb458a12278b17d22482622108980c728cb5ba5d2cb5bfec60e7b1b90739fd"
+  },
+  "receiptSha256": "3622c6ea2d4b70b1a47a93cb260719b31542f39454f7105be318786bd7b3274e",
+  "jointAppSha256": "95e33710efb552cdb33705969a426b01040592dc66012bb6192ae0b0fb816113",
+  "jointPreviewSha256": "24aa0f85f08e4a28dcf6c7573a2bfa6d7f9a217a0a888867afb33a9d33d71261"
+}

@@ -70,8 +70,9 @@ def release(work, baseline, out):
     report = dict(commit=commit, **verify_archive(archive, source, dest))
     if baseline:
         require(report['sourceSha256'] == BASELINE and report['files'] == 4657, 'Incorrect baseline')
-    run(sys.executable, '-B', 'content/bank.py', 'verify', '--app', dest)
-    run('node', 'deploy/accept.mjs', dest)
+    mode = ['--baseline'] if baseline else []
+    run(sys.executable, '-B', 'content/bank.py', 'verify', '--app', dest, *mode)
+    run('node', 'deploy/accept.mjs', dest, *mode)
     if not baseline:
         run('npm', 'run', 'check', cwd=dest)
         run('npm', 'test', cwd=dest)
