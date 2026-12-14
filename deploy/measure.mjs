@@ -52,7 +52,7 @@ try {
   p.papers = Array.from({ length: 400 }, (_, i) => ({
     id: 'F-' + String(i).padStart(16, '0'),
     options: { year: '2026', term: '6b' },
-    items: book.questions.slice(0, 12),
+    items: book.questions.slice(0, process.argv.includes('--large') ? 100 : 12),
   }));
   fs.writeFileSync(file, JSON.stringify(p));
   stats.profileBytes = fs.statSync(file).size;
