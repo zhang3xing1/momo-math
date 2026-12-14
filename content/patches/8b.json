@@ -178,7 +178,7 @@
     "normal-inverse-proportion-monotonicity": {
       "guide": {
         "pitfalls": [
-          "跨过零点不能沿用同一支上的单调关系。"
+          "跨过x=0不能沿用同一支上的单调关系。"
         ]
       }
     },
@@ -290,7 +290,7 @@
     "normal-isosceles-height-area": {
       "guide": {
         "pitfalls": [
-          "只有顶角所对底边被顶角的高平分，不能平分任一腰。"
+          "顶角的高平分底边，不可据此断定腰上的高也平分腰。"
         ]
       }
     },
@@ -661,7 +661,7 @@
     "normal-coordinate-angle-bisector": {
       "guide": {
         "pitfalls": [
-          "必须借平行线转出第二个等角，平分本身不保证等腰。"
+          "判等腰还需用平行等条件找第二个等角；比较到角两边的距离须取垂距。"
         ]
       }
     },
@@ -976,7 +976,7 @@
     "normal-line-inverse-inequality": {
       "guide": {
         "pitfalls": [
-          "跨过零点时分母变号，不能只按两交点划区。"
+          "跨过x=0时分母变号，不能只按两交点划区。"
         ]
       }
     },
@@ -1018,7 +1018,7 @@
     "normal-inverse-parameter-quadratic": {
       "guide": {
         "pitfalls": [
-          "二次根须满足原图增减要求并避开横坐标零点。"
+          "二次根须满足原图增减要求并避开横坐标x=0。"
         ]
       }
     },
@@ -1088,7 +1088,7 @@
     "normal-inverse-proportion-cross-branches": {
       "guide": {
         "pitfalls": [
-          "先按零点拆开，同支才按递增或递减排序。"
+          "先按x=0拆开，同支才按递增或递减排序。"
         ]
       }
     },
@@ -2775,7 +2775,7 @@
     "enhanced-direct-square-root-transfer": {
       "guide": {
         "pitfalls": [
-          "开平方产生两种符号，舍去某一支必须指明原条件。"
+          "平方等于正数时有正负两解，等于零时仅一解；舍根须有依据。"
         ]
       }
     },
@@ -4882,7 +4882,7 @@
       "purpose": "解释平方根与绝对值同时为零。"
     },
     "8b-role-e2989c59a64f8ce668fc": {
-      "purpose": "分别令两项为零求参数。"
+      "purpose": "由两项非负分别求出坐标，再保持横坐标、反转纵坐标求关于x轴的像点。"
     },
     "8b-role-4eaf85b844453bfd797a": {
       "purpose": "把三项零条件与c的下界合并。"
@@ -6601,7 +6601,7 @@
       "purpose": "由根式与平方同时为零解两参数。"
     },
     "8b-enhanced-pdf44-q25-s1": {
-      "purpose": "用所得参数恢复点的符号。"
+      "purpose": "由非负和求a、b，夹定√10的整数部分，再定垂足坐标。"
     },
     "8b-role-d67938bc7a03fac9e0b1": {
       "purpose": "将两项分别归零再代回坐标。"
@@ -6688,7 +6688,7 @@
       "purpose": "把一次唯一根和二次重根分别计入。"
     },
     "8b-enhanced-pdf94-q1": {
-      "purpose": "辨别能化为常数除以x的表达式。"
+      "purpose": "辨别能否保证xy为非零常数，核查k=0的例外。"
     },
     "8b-enhanced-pdf95-q12": {
       "purpose": "把指数负一与系数非零联立。"
@@ -6862,7 +6862,7 @@
       "purpose": "从负横坐标交点确定乘积并分区。"
     },
     "8b-role-955dd8a23b283f82f55e": {
-      "purpose": "用两交点的横坐标和零点作分界。"
+      "purpose": "用两交点的横坐标和x=0作分界。"
     },
     "8b-role-2f99ae6c3d1e12da663d": {
       "purpose": "还原两个交点后按同横坐标比较。"
@@ -7492,7 +7492,7 @@
       "purpose": "以剩余PD匹配BQ并核非退化时间。"
     },
     "8b-role-c20794ca48fbc27cbb72": {
-      "purpose": "分去程返程寻找相同正位置。"
+      "purpose": "分P的去返两段求AP=BQ>0的时刻，再与AB比长。"
     },
     "8b-role-6410dfd1b00b156767cc": {
       "purpose": "按上轨折返时刻与下轨位置比较。"
