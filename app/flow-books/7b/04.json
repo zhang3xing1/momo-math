@@ -33,7 +33,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "A在CE、D在BF的线段内部位置按源图保留；两个条件的先后排列不另算命题，三组而非六组。",
     "geometricConditions": "A在CE、D在BF的线段内部位置按源图保留；两个条件的先后排列不另算命题，三组而非六组。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：三种条件组合都需验证，不能因原命题真就接受逆推。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -667,7 +667,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "0的相反数仍是0，已包含而不必排除；条件不是互为倒数。",
     "geometricConditions": "0的相反数仍是0，已包含而不必排除；条件不是互为倒数。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先辨出互为相反数的前提，再用a与−a说明和为零的推理方向。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -917,7 +917,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "用一对相反数还原条件与结论，并解释和为零的依据。"
   },
   {
     "id": "7b-normal-pdf56-q11(2)",
@@ -952,7 +953,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "反例必须保同旁内角位置，不能随意画两个不相关角；没有给定平行这一前提，不补入原命题。",
     "geometricConditions": "反例必须保同旁内角位置，不能随意画两个不相关角；没有给定平行这一前提，不补入原命题。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：既要保持同旁内角的位置，又要让角和偏离平角，需主动构造不平行的两线。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -1195,7 +1196,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "构造一对确为同旁内角而和不为180°的角。"
   },
   {
     "id": "7b-normal-pdf56-q11(3)",
@@ -1228,7 +1230,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "“它们的余角”意味着相应余角存在；通常在两个原角均为锐角的语境，不能将大于90°的角硬求成负角。",
     "geometricConditions": "“它们的余角”意味着相应余角存在；通常在两个原角均为锐角的语境，不能将大于90°的角硬求成负角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：把两个余角都表示为90°减同一角度才能说明恒等。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -1521,7 +1523,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两平分线均为内角平分，∠1在B、∠2在D；图中的E不是两被截平行线的交点。",
     "geometricConditions": "两平分线均为内角平分，∠1在B、∠2在D；图中的E不是两被截平行线的交点。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要先借BD得到整角互补，再检验两个半角之和。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -2260,7 +2262,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "与(1)同父题且共享条件，不能另计独立检测；此处给全称推导，不以图上量角代替证明。",
     "geometricConditions": "与(1)同父题且共享条件，不能另计独立检测；此处给全称推导，不以图上量角代替证明。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：证明需把平行所得的180°按两条平分线分别折半。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -3000,7 +3002,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原图AE位于BAC内部，D在AB、E在AF；证明角平分线要保内部位置。题目只需任选一组，全组核对仅教师证据，不多造三个源小问。",
     "geometricConditions": "原图AE位于BAC内部，D在AB、E在AF；证明角平分线要保内部位置。题目只需任选一组，全组核对仅教师证据，不多造三个源小问。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先选可传角的平行条件，再用同一截线将得到的角与另一条件接上。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -3258,7 +3260,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "cd93d731f383b172baf7b1aeb3cb0e11494ddcc5171ccfb6e8f84b8d3206dd2d.png"
+    "studentDiagramAsset": "cd93d731f383b172baf7b1aeb3cb0e11494ddcc5171ccfb6e8f84b8d3206dd2d.png",
+    "purpose": "写清选定的两个条件分别支持哪一步推理。"
   },
   {
     "id": "7b-normal-pdf57-q14(1)",
@@ -3292,7 +3295,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图①的两对对应射线分别同向；如果只保留两直线平行而删除射线方向，就不能只保留相等这一分支。",
     "geometricConditions": "图①的两对对应射线分别同向；如果只保留两直线平行而删除射线方向，就不能只保留相等这一分支。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：设交点X作中介，需先后运用两组平行传角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -3803,7 +3806,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图②相对图①只把ED射线方向反过来，一对同向一对反向，因此互补；保留两图差异，不合并掉箭头方向。",
     "geometricConditions": "图②相对图①只把ED射线方向反过来，一对同向一对反向，因此互补；保留两图差异，不合并掉箭头方向。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：交点X仍可传角，但要识别射线反向导致结论变为互补。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -4376,7 +4379,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "对象为普通角，范围0°到180°；不能把只有一对边平行也概括成此结论。本父题已给两个实例引导，结论为归纳总结，不作为完全无提示证明。",
     "geometricConditions": "对象为普通角，范围0°到180°；不能把只有一对边平行也概括成此结论。本父题已给两个实例引导，结论为归纳总结，不作为完全无提示证明。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：沿用两图结论时须同时保留相等和互补两种可能。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -4889,7 +4892,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "⑥按所有实数c讨论，不能继承未写出的正数假设；⑤名称“距离”不等同于线段对象。",
     "geometricConditions": "⑥按所有实数c讨论，不能继承未写出的正数假设；⑤名称“距离”不等同于线段对象。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：跨越平行判据、距离定义和乘法变号，需逐项限定条件。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -5464,7 +5467,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本题考同义改写，不能仅因D作为另一命题也可能真就选择D。",
     "geometricConditions": "本题考同义改写，不能仅因D作为另一命题也可能真就选择D。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：从互余定义直接拆出条件与直角结论。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -5714,7 +5717,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "每条先交换原条件结论再判真假；原②④为假不妨碍逆命题为真。a,b按实数，绝对值无分母禁值。",
     "geometricConditions": "每条先交换原条件结论再判真假；原②④为假不妨碍逆命题为真。a,b按实数，绝对值无分母禁值。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要逐句交换完整前提和结论，再分别检查逆向所需的附加条件。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -5979,7 +5982,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "逐句写出逆命题，标明仍需保留的对象和条件。"
   },
   {
     "id": "7b-normal-pdf58-q4",
@@ -6013,7 +6017,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "不能只选角度看着不等而位置不满足的图；本题源图就是反例构造的一部分，保留四选项。",
     "geometricConditions": "不能只选角度看着不等而位置不满足的图；本题源图就是反例构造的一部分，保留四选项。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：一个可用反例须同时满足同位角位置和角度不同，缺一不可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -6239,7 +6243,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "1c9c5adcd36fed2044d61b29110d9a4053ed53a5fd3cc5b76ef0da86ab878084.png"
+    "studentDiagramAsset": "1c9c5adcd36fed2044d61b29110d9a4053ed53a5fd3cc5b76ef0da86ab878084.png",
+    "purpose": "逐图说明反例是否满足前提且否定结论。"
   },
   {
     "id": "7b-normal-pdf58-q5",
@@ -6272,7 +6277,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "普通角0°<x<180°，补角180°−x合法；严格大于不包含90°等号。",
     "geometricConditions": "普通角0°<x<180°，补角180°−x合法；严格大于不包含90°等号。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需主动选钝角，使补角成为较小的锐角来反驳全称判断。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -6566,7 +6571,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "②自己的“同一平面”只限定该项，不自动扩展到⑥；角平分线指内角平分线。",
     "geometricConditions": "②自己的“同一平面”只限定该项，不自动扩展到⑥；角平分线指内角平分线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：六项陈述要逐条查线外点与同平面等隐含前提。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -7264,7 +7269,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "反例两角都必须是锐角；它们和等于90°也能反驳“锐角”，但本例取110°便于区分。",
     "geometricConditions": "反例两角都必须是锐角；它们和等于90°也能反驳“锐角”，但本例取110°便于区分。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：选两个锐角使和超过90°即可给出反例。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -7538,7 +7543,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图中角1/2沿AC，不能误配AB/CD；本题各小问条件独立，不叠加其他小问。",
     "geometricConditions": "图中角1/2沿AC，不能误配AB/CD；本题各小问条件独立，不叠加其他小问。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：AC为共同截线，等内错角可直接判平行。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -8051,7 +8056,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本问只用3=4，不继承(1)的AD∥BC。",
     "geometricConditions": "本问只用3=4，不继承(1)的AD∥BC。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：以DB为截线，直接识别相等的内错角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -8564,7 +8569,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "∠5含AB向B外的延长射线，不能把5当成内部ABC。",
     "geometricConditions": "∠5含AB向B外的延长射线，不能把5当成内部ABC。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：沿AB追踪∠5与∠DAB的同位关系即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -9033,7 +9038,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "选择是ABC整个角，不是4或5。",
     "geometricConditions": "选择是ABC整个角，不是4或5。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：只需在AB另一端找与∠DAB同旁的内角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -9482,7 +9487,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两组都有效，空格只需填其中一组；不把两个不同截线的角随意拼在同一和式中。",
     "geometricConditions": "两组都有效，空格只需填其中一组；不把两个不同截线的角随意拼在同一和式中。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：任选AD等截线，写出一对同旁内角互补即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -9933,7 +9938,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两个直角顶点均为A，保留原三角板类型和叠放顺序；不是E直角。各条件单独判断，不能将2同时设30和45。",
     "geometricConditions": "两个直角顶点均为A，保留原三角板类型和叠放顺序；不是E直角。各条件单独判断，不能将2同时设30和45。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要用A处两个直角拆角，并分别核对四个结论。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -10456,7 +10461,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "点P未被指定在垂线哪一侧，源图也没有P；必须保留两角值，不能从默认画法只选一个。",
     "geometricConditions": "点P未被指定在垂线哪一侧，源图也没有P；必须保留两角值，不能从默认画法只选一个。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先由等同位角推出平行，再按射线位置选择转角关系。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -10717,7 +10722,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "500630953d3f9233f4f3626ff127c7f95d70acc06769cdc454d0ff555a6a5bda.png"
+    "studentDiagramAsset": "500630953d3f9233f4f3626ff127c7f95d70acc06769cdc454d0ff555a6a5bda.png",
+    "purpose": "先说明AB与CD平行的依据，再按图中射线定位目标角。"
   },
   {
     "id": "7b-normal-pdf59-q11(1)",
@@ -10751,7 +10757,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "线段长非负，原图四点不同且依序共线；若交换点序不能仍沿用这两个线段分解。",
     "geometricConditions": "线段长非负，原图四点不同且依序共线；若交换点序不能仍沿用这两个线段分解。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：从倍长相等还原两段相等，按点序分解后才可扣除公共部分。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -10979,7 +10985,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "2e3ee483cea3ed9223dd79c26dae9c5a484c9412c6d1c61ea49e5473dd5bf510.png"
+    "studentDiagramAsset": "2e3ee483cea3ed9223dd79c26dae9c5a484c9412c6d1c61ea49e5473dd5bf510.png",
+    "purpose": "把AC、BD分别拆段，指出能在等式两侧消去的部分。"
   },
   {
     "id": "7b-normal-pdf59-q11(2)",
@@ -11013,7 +11020,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "m,n,p均实数，p=0和负数都不能被忽略；不把一个反例误作仅有的失败参数。",
     "geometricConditions": "m,n,p均实数，p=0和负数都不能被忽略；不把一个反例误作仅有的失败参数。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需分乘数正、负、零三类，反例不只来自负数。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -11328,7 +11335,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原题未给图，学生需自主画示意图或写清对应对象；出版社证明图只教师使用。内角平分线相交由两线夹角和90°可知不平行，构图非退化。",
     "geometricConditions": "原题未给图，学生需自主画示意图或写清对应对象；出版社证明图只教师使用。内角平分线相交由两线夹角和90°可知不平行，构图非退化。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要从任意平行线构造中抽取同旁内角互补，再说明两半角为何正好组成直角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -11568,7 +11575,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "把同旁内角的和改写成两半角之和，说明垂直依据。"
   },
   {
     "id": "7b-normal-pdf60-q13",
@@ -11603,7 +11611,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "点A在CE、D在BF的图位保留，不能把EF看成垂线。与55第10同三个逻辑论断，那里问有效命题个数，这里要求任选并逐步写理由；保留两源题但不用于相互独立检测。",
     "geometricConditions": "点A在CE、D在BF的图位保留，不能把EF看成垂线。与55第10同三个逻辑论断，那里问有效命题个数，这里要求任选并逐步写理由；保留两源题但不用于相互独立检测。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：自选条件后要借平行把∠C转移到E处衔接另一等角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -12182,7 +12190,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原题完整证明框架和全部理由保留，只填两个相同角名；此脚手架不能当成无提示独立证明题。",
     "geometricConditions": "原题完整证明框架和全部理由保留，只填两个相同角名；此脚手架不能当成无提示独立证明题。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两空都用∠BAM作中介，但平分与平行给出的理由不同。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -12727,7 +12735,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E在射线AB，F在线段CM；与(1)同父题且前面有完整证明框架，应保留上下文并仅教师，不将原阅读提示删掉再当独立检测。",
     "geometricConditions": "E在射线AB，F在线段CM；与(1)同父题且前面有完整证明框架，应保留上下文并仅教师，不将原阅读提示删掉再当独立检测。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先借平分得到一对内错角相等，还需连接∠AEF与∠C。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -13311,7 +13319,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "F从M一侧延长至C、M、F、D的顺序，不能继续用图②的F在C/M之间。链式等式意为CAM=57且MEF=19，不是MEF=57。原题已给辅助平行线提示，且共享前文框架，教师专用。",
     "geometricConditions": "F从M一侧延长至C、M、F、D的顺序，不能继续用图②的F在C/M之间。链式等式意为CAM=57且MEF=19，不是MEF=57。原题已给辅助平行线提示，且共享前文框架，教师专用。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：F改在延长线上，需先把57°按三倍关系还原再重新拼角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -14201,7 +14209,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "同一平面条件覆盖本题全部四项，不套用未限定平面的其他源题；B的对应边可为反向射线。",
     "geometricConditions": "同一平面条件覆盖本题全部四项，不套用未限定平面的其他源题；B的对应边可为反向射线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需分清同旁角相等与互补同时成立才迫使两角为直角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -14777,7 +14785,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "每个先交换条件与结论，不能按原命题真假计数；a,b实数，偶数/倍数在整数范围。",
     "geometricConditions": "每个先交换条件与结论，不能按原命题真假计数；a,b实数，偶数/倍数在整数范围。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：四个命题都要先交换条件结论再判真伪，不能照抄原判断。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -15243,7 +15251,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "完整保留B选项中错误的“即”结论，不把待辨错选项偷偷纠正。0°<原角<90°保证余角存在，反例须前提真且结论假。",
     "geometricConditions": "完整保留B选项中错误的“即”结论，不把待辨错选项偷偷纠正。0°<原角<90°保证余角存在，反例须前提真且结论假。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：选的是不能反驳的例子，30°的余角确实更大。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -15535,7 +15543,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "实数包括0，0与自身互为相反数；不交换为逆命题。",
     "geometricConditions": "实数包括0，0与自身互为相反数；不交换为逆命题。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：把相反数放入假设、和为零放入结论即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -15782,7 +15790,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原命题为假（1与−1），不影响逆命题为真；实数条件仍完整保留。",
     "geometricConditions": "原命题为假（1与−1），不影响逆命题为真；实数条件仍完整保留。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：只交换绝对值相等与两数相等的位置。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -16069,7 +16077,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "a,b,c为实数，c=0合法且严格大于不含等号；出版社示例也是5、1、0，但答案不唯一。",
     "geometricConditions": "a,b,c为实数，c=0合法且严格大于不含等号；出版社示例也是5、1、0，但答案不唯一。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：构造反例时既要满足a>b又要破坏严格大于，零乘数容易遗漏。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -16354,7 +16362,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D/E/F为图示各边内部点，三角形非退化；只需一个充分条件，不要求列全，也不把待证平行再直接作为已知。",
     "geometricConditions": "D/E/F为图示各边内部点，三角形非退化；只需一个充分条件，不要求列全，也不把待证平行再直接作为已知。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由目标平行反找等角条件，还要把EF与AB的平行用上。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -16915,7 +16923,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "父题题干在61页、四结论与图在62页，全部保留。角1在H，角2在M，D/E/H共线，F/G/M共线；不得把图上锐角的大小当测量条件。",
     "geometricConditions": "父题题干在61页、四结论与图在62页，全部保留。角1在H，角2在M，D/E/H共线，F/G/M共线；不得把图上锐角的大小当测量条件。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先由同位角判GH的方向，再将垂直和编号等角传到同一图形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -17596,7 +17604,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "保留逆时针、0°<α<90°和原图向右下两板的位置；直线平行按模180°，此指定区间只一个解。",
     "geometricConditions": "保留逆时针、0°<α<90°和原图向右下两板的位置；直线平行按模180°，此指定区间只一个解。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要把光线与水平、竖直的夹角统一，并按逆时针确定转量。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -18170,7 +18178,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "保留同一平面与两条不同直线的通常几何约定；需自主作图写已知求证。原题无底图，出版社完成示意只在教师字段，不在学生题面。",
     "geometricConditions": "保留同一平面与两条不同直线的通常几何约定；需自主作图写已知求证。原题无底图，出版社完成示意只在教师字段，不在学生题面。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：三条平行线需引入公共截线，才能用同位角传递完成证明。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -18694,7 +18702,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原题的同一平面条件保留；反例不借助三维空间。坐标是教师验证构造，不要求学生掌握坐标法；完成反例图只供教师。",
     "geometricConditions": "原题的同一平面条件保留；反例不借助三维空间。坐标是教师验证构造，不要求学生掌握坐标法；完成反例图只供教师。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要在不同垂足作两条垂线，使条件成立而结论明显不成立。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -19247,7 +19255,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "题目仅要求选择一组并证明，不拆成三条新题。与前面某些三条件题不同，此题不是三组合全真；②是两条平分线条件的合取，不可只保留一半。",
     "geometricConditions": "题目仅要求选择一组并证明，不拆成三条新题。与前面某些三条件题不同，此题不是三组合全真；②是两条平分线条件的合取，不可只保留一半。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：共线先给出互补关系，再选能把它转成目标角关系的条件组合。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -19521,7 +19529,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "6ac1db471e1872ae8e4f7f2bbef0681484440630033f0d9dabaf90431e74f518.png"
+    "studentDiagramAsset": "6ac1db471e1872ae8e4f7f2bbef0681484440630033f0d9dabaf90431e74f518.png",
+    "purpose": "用共线与平分条件建立等角，再说明哪组条件不足以倒推。"
   },
   {
     "id": "7b-normal-pdf63-q13(1)",
@@ -19556,7 +19565,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本问增加垂直和B55°，两角相等原条件保留。三角形角和是必要先修，不能省掉。",
     "geometricConditions": "本问增加垂直和B55°，两角相等原条件保留。三角形角和是必要先修，不能省掉。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需先把直角传给编号角，才能和55°配合取余。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -20091,7 +20100,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本问不继承(1)的CD⊥AE及B55°；保留F在AE与CD交点、E在BC向C外延长线及原角标位置。",
     "geometricConditions": "本问不继承(1)的CD⊥AE及B55°；保留F在AE与CD交点、E在BC向C外延长线及原角标位置。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要选AE为截线转移角度，再用题给等角换成目标直线的判据。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -20645,7 +20654,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E在D右侧、G在原图C右侧，DF是内角平分线。不能只因两条源图看似水平就直接断言平行。",
     "geometricConditions": "E在D右侧、G在原图C右侧，DF是内角平分线。不能只因两条源图看似水平就直接断言平行。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：角平分线先产生等角，利用同向共线射线换角名后才可使用平行判据。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -20888,7 +20897,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "ef3656b5c6ba0d461d9733cb7de40dfbea25be664d47303b61cb7bc8db9a196d.png"
+    "studentDiagramAsset": "ef3656b5c6ba0d461d9733cb7de40dfbea25be664d47303b61cb7bc8db9a196d.png",
+    "purpose": "利用D、C、A的点序把平分角改写成可判平行的角。"
   },
   {
     "id": "7b-normal-pdf63-q14(2①)",
@@ -20924,7 +20934,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "H在CD内部，G/H/M依序共线，故GM在GC/GD夹角内；这些位置来自源条件和图，不把差式用于反向射线。",
     "geometricConditions": "H在CD内部，G/H/M依序共线，故GM在GC/GD夹角内；这些位置来自源条件和图，不把差式用于反向射线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先将70°折半，还要辨清15°在三角形外角关系中的位置。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -21511,7 +21521,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "保留原题明确分两支的提示和待补N/CN；学生仅原始未完成图及备用图，教师两完成图独立字段。与(2①)同父题，不作为独立隔次源。",
     "geometricConditions": "保留原题明确分两支的提示和待补N/CN；学生仅原始未完成图及备用图，教师两完成图独立字段。与(2①)同父题，不作为独立隔次源。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：N的位置改变角的拼法，需分支核对90°和130°。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -22130,7 +22140,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "各项各自保留平面限定，不把④的平面条件误丢；点不限线上线外，所以③仍假。",
     "geometricConditions": "各项各自保留平面限定，不把④的平面条件误丢；点不限线上线外，所以③仍假。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要区分平行的判定与性质，还须核对垂直和距离断言的适用范围。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -22659,7 +22669,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "认定角类先找共同截线，不能只看两角向左/向右或大小；四个标号按原图保留。",
     "geometricConditions": "认定角类先找共同截线，不能只看两角向左/向右或大小；四个标号按原图保留。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：各图的公共截线不同，须以角的两边反查位置关系。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -23600,7 +23610,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图上l₁/l₂看似水平不能当作平行已知；保留三直线和两射线的身份，不从示意图量角。",
     "geometricConditions": "图上l₁/l₂看似水平不能当作平行已知；保留三直线和两射线的身份，不从示意图量角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：已知平行只约束一组方向，须发现另一个角仍有自由度。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -23916,7 +23926,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "垂足必须落在被指定的直线上，不能只见直角符号就认可；P/Q所属两边不可交换。",
     "geometricConditions": "垂足必须落在被指定的直线上，不能只见直角符号就认可；P/Q所属两边不可交换。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：图中需同时核对两个出发点、两条目标边与各自的垂足。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -24341,7 +24351,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "按向上抬杆至竖直的实际范围及CD向右的源图顺序，端点也满足270°；不将转过竖直后的反向机构位置默加到原运行过程。",
     "geometricConditions": "按向上抬杆至竖直的实际范围及CD向右的源图顺序，端点也满足270°；不将转过竖直后的反向机构位置默加到原运行过程。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：过B补水平线后才能把活动角消去，保留不变的角和。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -24933,7 +24943,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "每组必须共享∠1的一条边所在直线作截线；不把与∠1同顶点的对顶角计入三线八角关系。",
     "geometricConditions": "每组必须共享∠1的一条边所在直线作截线；不把与∠1同顶点的对顶角计入三线八角关系。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：同一角的两边都可能作截线，须换截线重新配对再去重。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -25159,7 +25169,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "9fdc2119904fee55bcb8142c9bbb765794f6eec7b866147fbbfb7315b7d6ef6c.png"
+    "studentDiagramAsset": "9fdc2119904fee55bcb8142c9bbb765794f6eec7b866147fbbfb7315b7d6ef6c.png",
+    "purpose": "分别把∠1两边当截线，说明如何查全符合条件的角。"
   },
   {
     "id": "7b-normal-pdf65-q8",
@@ -25194,7 +25205,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "OE是BOD内角平分线，C与D相反射线。保留题中OF条件，不为凑用所有条件增加额外假设。",
     "geometricConditions": "OE是BOD内角平分线，C与D相反射线。保留题中OF条件，不为凑用所有条件增加额外假设。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：60°先经对顶和平分变成30°，还需根据垂线方向选角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -25671,7 +25682,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "题面没有指定对应射线方向，必须保留相等和互补两支，不从常见画法仅给55°。",
     "geometricConditions": "题面没有指定对应射线方向，必须保留相等和互补两支，不从常见画法仅给55°。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两组平行边的方向可独立改变，须分别计算相等与互补两种情形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -25868,7 +25879,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "画出只有一组对应射线反向时产生的角关系。"
   },
   {
     "id": "7b-normal-pdf65-q10",
@@ -25904,7 +25916,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "比例右项是整个∠ABD，非ADB；DA为D处的内角平分线。图中A/B/C/D次序和AD对角线保留。",
     "geometricConditions": "比例右项是整个∠ABD，非ADB；DA为D处的内角平分线。图中A/B/C/D次序和AD对角线保留。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：将1比3设成份数后还要纳入角平分带来的倍数。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -26475,7 +26487,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "辅助平行线和u/v/w/z只在解答引入；源图标号1—5及交替转折顺序保留，不将折线方向任意改变后沿用同一加减式。",
     "geometricConditions": "辅助平行线和u/v/w/z只在解答引入；源图标号1—5及交替转折顺序保留，不将折线方向任意改变后沿用同一加减式。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：四段斜向的角在交替和中逐项抵消，辅助线与符号较多，原1级待核。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -27037,7 +27049,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原图E/F在两平行线之间、F在E左侧。与49第9同几何配置，仅从求一般数量关系改为100°求数值；保留源身份但不互作独立检测。",
     "geometricConditions": "原图E/F在两平行线之间、F在E左侧。与49第9同几何配置，仅从求一般数量关系改为100°求数值；保留源身份但不互作独立检测。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要过折点作平行线，把两边的小角和与两个半角联系起来。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -27745,7 +27757,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E在上平行线，G/F在下平行线且G在F右侧，EG为内角平分线；72°是F处角。",
     "geometricConditions": "E在上平行线，G/F在下平行线且G在F右侧，EG为内角平分线；72°是F处角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先由平行求72°的补角，再借平分和传角求目标。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -28335,7 +28347,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两条直线按不同直线理解；改写保持原命题内容，不能将原题变成垂直传递。",
     "geometricConditions": "两条直线按不同直线理解；改写保持原命题内容，不能将原题变成垂直传递。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：共同平行对象要完整留在条件中，不能只说两条线分别平行。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -28528,7 +28540,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "保留两条线共同平行于第三条线这一完整前提。"
   },
   {
     "id": "7b-normal-pdf65-q15",
@@ -28562,7 +28575,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "只任选一条件而非任选两个；不把题中四个候选条件全部当已知。",
     "geometricConditions": "只任选一条件而非任选两个；不把题中四个候选条件全部当已知。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需从四个论断中配对充分条件和结论，截线必须一致。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -29163,7 +29176,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "完整依据射线方向区分DEB的补角关系。x在0°与90°之间，原图角平分线DB在BE/BF内部。②可通过移动A（仍在AF）保持其余条件而破坏AC∥BE。",
     "geometricConditions": "完整依据射线方向区分DEB的补角关系。x在0°与90°之间，原图角平分线DB在BE/BF内部。②可通过移动A（仍在AF）保持其余条件而破坏AC∥BE。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：平分、反向边和直角同时出现，需分别转成等角、邻补与互余关系再逐项验证。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -29440,7 +29453,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "e428cfca7995eb122b828d5f7f4a5cc36123154f891a98b3f3a900d775977ca6.png"
+    "studentDiagramAsset": "e428cfca7995eb122b828d5f7f4a5cc36123154f891a98b3f3a900d775977ca6.png",
+    "purpose": "分别标出平分、反向射线和垂直所给的角度关系。"
   },
   {
     "id": "7b-normal-pdf65-q17",
@@ -29478,7 +29492,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "题干/图在65页、四结论在66页，双页继承。两块三角板的直角位置来自源图与“一副直角三角板”，不得把A当直角。",
     "geometricConditions": "题干/图在65页、四结论在66页，双页继承。两块三角板的直角位置来自源图与“一副直角三角板”，不得把A当直角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要结合B、D两个直角与共线次序，分别验证各个结论。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -30068,7 +30082,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "“∠1=2∠2”右侧2是角的倍数，不能误读两标号相等。保持A′/D′是反射像及原纸带方向，x在0°与90°之间，解72°合法。",
     "geometricConditions": "“∠1=2∠2”右侧2是角的倍数，不能误读两标号相等。保持A′/D′是反射像及原纸带方向，x在0°与90°之间，解72°合法。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：同一个未知角既来自平行转角又出现在折叠等角中，须合并求解。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -30343,7 +30357,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "eaa07a0e0e208274474c59f082125b54b26a694d5a1088b5f0407bb224ee413b.png"
+    "studentDiagramAsset": "eaa07a0e0e208274474c59f082125b54b26a694d5a1088b5f0407bb224ee413b.png",
+    "purpose": "将∠AEF同时放进平行角关系与折叠关系核查。"
   },
   {
     "id": "7b-normal-pdf66-q19",
@@ -30378,7 +30393,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "CD一周需360/6=60秒，两个端点都不平行；顺时针速度都取负，同向和反向的两条射线均可平行，不能只找同向时刻。",
     "geometricConditions": "CD一周需360/6=60秒，两个端点都不平行；顺时针速度都取负，同向和反向的两条射线均可平行，不能只找同向时刻。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先统一图上的初始方向和正负转向，再寻找两方向相差半周整数倍的时刻。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -30612,7 +30627,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "b3e55e88388a65aaf27514de65da649115577ecd3dc5d654063191c8971898f6.png"
+    "studentDiagramAsset": "b3e55e88388a65aaf27514de65da649115577ecd3dc5d654063191c8971898f6.png",
+    "purpose": "标明初始方向与两种转向的正负号，再检验平行位置。"
   },
   {
     "id": "7b-normal-pdf66-q20",
@@ -30648,7 +30664,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "n为正整数，原图有限非退化交点的普通角满足0°<BEC<180°。结合给定2°，实际可实现n=1,…,6；n≥7要求原角≥256°而不可实现。表达式是对满足条件的配置成立，不宣称任意大的n都存在此图。",
     "geometricConditions": "n为正整数，原图有限非退化交点的普通角满足0°<BEC<180°。结合给定2°，实际可实现n=1,…,6；n≥7要求原角≥256°而不可实现。表达式是对满足条件的配置成立，不宣称任意大的n都存在此图。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两端同时平分要先证整个折角的变化比例，才能重复应用到指定次数。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -30884,7 +30900,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "22350f16ca51ef50586bd4dc816a38ec301cbadb1ab4ac6d86e5c13e9958fc2e.png"
+    "studentDiagramAsset": "22350f16ca51ef50586bd4dc816a38ec301cbadb1ab4ac6d86e5c13e9958fc2e.png",
+    "purpose": "先证明相邻两轮的角度比，再核对所求轮次。"
   },
   {
     "id": "7b-normal-pdf66-q21",
@@ -30918,7 +30935,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "连接BE是解答的辅助线，源学生图不补出。出版社只给结论和“连接BE”提示，完整角差证明由本轮独立完成。",
     "geometricConditions": "连接BE是解答的辅助线，源学生图不补出。出版社只给结论和“连接BE”提示，完整角差证明由本轮独立完成。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：连接BE后须从相等的大角中扣掉平行给出的等角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified-original",
@@ -31479,7 +31496,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两条件无序计组合，不计成六个；F在D/C之间、D/E在三角形两边的源图位置用于同旁/内错角判定。与62q12不同，本题三组合均真，不能套用上一题的两组结论。",
     "geometricConditions": "两条件无序计组合，不计成六个；F在D/C之间、D/E在三角形两边的源图位置用于同旁/内错角判定。与62q12不同，本题三组合均真，不能套用上一题的两组结论。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：三种推向都需利用F处邻补，交换条件后理由也要改变。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -32082,7 +32099,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "(1)只是前置任务而非已经提供答案的证明骨架；本记录保留全部三个候选条件和前问任务背景。与(1)同父题，不互相充作讲练三角色。",
     "geometricConditions": "(1)只是前置任务而非已经提供答案的证明骨架；本记录保留全部三个候选条件和前问任务背景。与(1)同父题，不互相充作讲练三角色。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要从平角推出互补，选择其余条件时还要避免把结论当依据。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -32355,7 +32372,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "ce2cc893166a0be8f8b018eb76b25b7d719d045c3f34689b21b868437a7c7416.png"
+    "studentDiagramAsset": "ce2cc893166a0be8f8b018eb76b25b7d719d045c3f34689b21b868437a7c7416.png",
+    "purpose": "标明每个推理依据，检查是否借用了尚待证明的结论。"
   },
   {
     "id": "7b-normal-pdf67-q23",
@@ -32391,7 +32409,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "源图C/A/D共线且A在C/D间，F在线段AB上，CF位于ACB内部。不得误将AE当BAC的内角平分线。",
     "geometricConditions": "源图C/A/D共线且A在C/D间，F在线段AB上，CF位于ACB内部。不得误将AE当BAC的内角平分线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先算三角形第三角，再通过平分和CF平行转移半角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -32952,7 +32970,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原图1是AEC′，2是BDC′，C′在原三角形内部且位于相应平角内。折叠像不是新增随意点；65°/75°不交换。",
     "geometricConditions": "原图1是AEC′，2是BDC′，C′在原三角形内部且位于相应平角内。折叠像不是新增随意点；65°/75°不交换。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：折叠前须先从平行得到两底角，折后再分清重叠部分。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -33558,7 +33576,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "M在直线EF这一文字条件本身不限定侧别，所用关系依赖“如图所示”的M在F向E一侧；明确保留该源图条件，不推广到M在F反向侧。P≠F且M≠F保证三角形非退化。",
     "geometricConditions": "M在直线EF这一文字条件本身不限定侧别，所用关系依赖“如图所示”的M在F向E一侧；明确保留该源图条件，不推广到M在F反向侧。P≠F且M≠F保证三角形非退化。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：P在FC时要按M、F、E的方向把两内角和换成外角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -34130,7 +34148,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "只移动题设指定的P，不把M也移过F；P≠F。原图是(1)位置，(2)明确要求重画，此为学生待作内容，不将教师重画混入原底图。",
     "geometricConditions": "只移动题设指定的P，不把M也移过F；P≠F。原图是(1)位置，(2)明确要求重画，此为学生待作内容，不将教师重画混入原底图。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：P换到FD后要重新画射线，不能沿用FC一侧的内外角关系。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -34711,7 +34729,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图③E/B/F共线、F/C/G共线，源图为两次反射。非退化入射/反射需0°<α<75°；两个端点会使三角形角为0，不许可。",
     "geometricConditions": "图③E/B/F共线、F/C/G共线，源图为两次反射。非退化入射/反射需0°<α<75°；两个端点会使三角形角为0，不许可。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：反射把入射角转成三角形中的一个角，再用角和消去未知角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -34942,7 +34960,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "50339ef75841fb4b0bb3603c99b7213a735433bc8df346cc72defb692540783b.png"
+    "studentDiagramAsset": "50339ef75841fb4b0bb3603c99b7213a735433bc8df346cc72defb692540783b.png",
+    "purpose": "标明由反射得到的∠CBF和它在三角形角和中的作用。"
   },
   {
     "id": "7b-normal-pdf68-q26(1②)",
@@ -34977,7 +34996,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本小问重新给AB∥CD，不继承①的BFC=105°；两条件若同时使用会矛盾。图③提供反射路径与共线点序，各内角非退化。",
     "geometricConditions": "本小问重新给AB∥CD，不继承①的BFC=105°；两条件若同时使用会矛盾。图③提供反射路径与共线点序，各内角非退化。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要把两处反射角成对表示，借平行得到半角互余。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -35552,7 +35571,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本问按图⑤D高于C、CD向右上，不能把15°改成向右下而得另一分支；不继承(1)的AB∥CD或105°。教师完成图的M/CM辅助延长只在teacherDiagram，学生用原五图。",
     "geometricConditions": "本问按图⑤D高于C、CD向右上，不能把15°改成向右下而得另一分支；不继承(1)的AB∥CD或105°。教师完成图的M/CM辅助延长只在teacherDiagram，学生用原五图。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：延长BC引入交点M后还要处理15°与半角的组合。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -36146,7 +36165,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "长度都为正；等于最长边也只能共线退化，不能组成非退化三角形。此题A是小于，不能把其他组按数值顺序误认最长边。",
     "geometricConditions": "长度都为正；等于最长边也只能共线退化，不能组成非退化三角形。此题A是小于，不能把其他组按数值顺序误认最长边。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：各组只比较两短边和与最长边，等号也不能成形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -36419,7 +36438,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "严格端点11/15都使两边和等于第三边，排除；x=13允许等腰，题目没有三边互异要求。",
     "geometricConditions": "严格端点11/15都使两边和等于第三边，排除；x=13允许等腰，题目没有三边互异要求。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由两边和差直接给出开区间，再数严格位于其内的整数。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -36620,7 +36639,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "列出11与15之间的可取整数，说明两端为何不算。"
   },
   {
     "id": "7b-normal-pdf69-q3",
@@ -36655,7 +36675,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "高的垂足可以在对边的延长线上，不能因此排除BE；先固定△ABC和对边，再看从对顶点出发的垂线段。",
     "geometricConditions": "高的垂足可以在对边的延长线上，不能因此排除BE；先固定△ABC和对边，再看从对顶点出发的垂线段。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：垂足在边的延长线上，须区分底边线段与底边所在直线。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -36889,7 +36909,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "f99455cb95baf0268426773b38038de9f7f2187888c5b1b8b8269faff4e56dbc.png"
+    "studentDiagramAsset": "f99455cb95baf0268426773b38038de9f7f2187888c5b1b8b8269faff4e56dbc.png",
+    "purpose": "指出E在延长线上时BE仍能否作为对应的高。"
   },
   {
     "id": "7b-normal-pdf69-q4",
@@ -36924,7 +36945,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "明确本节“三角形的中线/角平分线/高”为到对边或对边所在直线的线段，不能把同一直线上的任意长短线段混称；各选项三角形不同，G/H/E的身份完整保留。",
     "geometricConditions": "明确本节“三角形的中线/角平分线/高”为到对边或对边所在直线的线段，不能把同一直线上的任意长短线段混称；各选项三角形不同，G/H/E的身份完整保留。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：同一线段在不同三角形中身份不同，必须核对顶点和对边。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -37428,7 +37449,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "“偶数”指以cm计的正偶整数；端点不能取，不能漏掉x=6这一支。",
     "geometricConditions": "“偶数”指以cm计的正偶整数；端点不能取，不能漏掉x=6这一支。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：限定第三边在3和7之间，再枚举偶数即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -37701,7 +37722,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "从四条中取三条不重复、不计排列；同一边长组合换顺序不再计一个。",
     "geometricConditions": "从四条中取三条不重复、不计排列；同一边长组合换顺序不再计一个。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：列四种无序取法，各验两短边之和即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -38034,7 +38055,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原图两路线和三城镇位置保留；用三角形严格不等式需C不在AB线段上，源图确为三角形折线，不把共线等长情形混入。",
     "geometricConditions": "原图两路线和三城镇位置保留；用三角形严格不等式需C不在AB线段上，源图确为三角形折线，不把共线等长情形混入。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要将实际路径抽象为不共线三点，明确比较的是一边和另两边之和。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -38363,7 +38384,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "必须同时满足等角和终点在对应三角形对边；H虽在AE上，却不能把AH当△ADC的完整角平分线。",
     "geometricConditions": "必须同时满足等角和终点在对应三角形对边；H虽在AE上，却不能把AH当△ADC的完整角平分线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：平分关系已给，关键是按所问三角形找到平分线在对边上的端点。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -38586,7 +38607,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "2b285b349bb9e1bf00ce094bd0910886f5ef2deafc9c0177c212cbbaee0d434d.png"
+    "studentDiagramAsset": "2b285b349bb9e1bf00ce094bd0910886f5ef2deafc9c0177c212cbbaee0d434d.png",
+    "purpose": "按所问三角形确认平分线与对边交点的名称。"
   },
   {
     "id": "7b-normal-pdf69-q8(2)",
@@ -38620,7 +38642,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "AF=FC只给AC中点F，不把AD或AE误当中线；一条中线必须连接顶点与对边中点。",
     "geometricConditions": "AF=FC只给AC中点F，不把AD或AE误当中线；一条中线必须连接顶点与对边中点。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由两段相等且点在对边上直接认中点，再连接对顶点。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -38843,7 +38865,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "2b285b349bb9e1bf00ce094bd0910886f5ef2deafc9c0177c212cbbaee0d434d.png"
+    "studentDiagramAsset": "2b285b349bb9e1bf00ce094bd0910886f5ef2deafc9c0177c212cbbaee0d434d.png",
+    "purpose": "从AF与FC相等推出中点，再确认应连接的顶点。"
   },
   {
     "id": "7b-normal-pdf69-q8(3)",
@@ -38877,7 +38900,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "高的垂足D可以在选定底边上、端点处或延长线上，故不能只数底边跨D的三角形；共线三点本身不能组成三角形，不把G/H/F列为BC上的底点。",
     "geometricConditions": "高的垂足D可以在选定底边上、端点处或延长线上，故不能只数底边跨D的三角形；共线三点本身不能组成三角形，不把G/H/F列为BC上的底点。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：一条高对应同一直线上的多个底，须按两个不同底端点逐一组合。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -39104,7 +39127,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "2b285b349bb9e1bf00ce094bd0910886f5ef2deafc9c0177c212cbbaee0d434d.png"
+    "studentDiagramAsset": "2b285b349bb9e1bf00ce094bd0910886f5ef2deafc9c0177c212cbbaee0d434d.png",
+    "purpose": "固定AD后列出BC所在直线上的不同底边组合。"
   },
   {
     "id": "7b-normal-pdf70-q9",
@@ -39140,7 +39164,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两条中线所属三角形不同；BE给E为AD中点，不能误给AC中点。原题未注明长度单位，答案不擅加cm。",
     "geometricConditions": "两条中线所属三角形不同；BE给E为AD中点，不能误给AC中点。原题未注明长度单位，答案不擅加cm。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由中线得到半底与半面积，再在子三角形中转用另一组底高。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -39399,7 +39423,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "8d68728159b12632fb9555d23d43000ed9a2036073abc9b7fd91dfaee5221781.png"
+    "studentDiagramAsset": "8d68728159b12632fb9555d23d43000ed9a2036073abc9b7fd91dfaee5221781.png",
+    "purpose": "说明两次面积减半分别对应哪条中线，再选择EF对应的底。"
   },
   {
     "id": "7b-normal-pdf70-q10",
@@ -39435,7 +39460,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "保留交点O条件，但求这两个面积无需O的特殊性质。D在BC内部，比例为正；E中点对应AC而非BC。",
     "geometricConditions": "保留交点O条件，但求这两个面积无需O的特殊性质。D在BC内部，比例为正；E中点对应AC而非BC。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：等底同高先建立局部等面积，再在不同小三角形之间转移面积关系。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -39689,7 +39714,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "a003f2e0bfc5d6fef3d81d096da5ae8d2664e07c1da35bab69dd3725ee9520df.png"
+    "studentDiagramAsset": "a003f2e0bfc5d6fef3d81d096da5ae8d2664e07c1da35bab69dd3725ee9520df.png",
+    "purpose": "标出AE、EC对应的共同高，再转移等面积关系。"
   },
   {
     "id": "7b-normal-pdf70-q11",
@@ -39725,7 +39751,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "第三边正性已被5<2a−1覆盖；a=3/8退化均排除，不把绝对值按未核符号直接去掉。",
     "geometricConditions": "第三边正性已被5<2a−1覆盖；a=3/8退化均排除，不把绝对值按未核符号直接去掉。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：第三边本身是代数式，先反求a的区间，再据此判两个绝对值内部的符号。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -39950,7 +39976,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "先把第三边范围换成a的范围，再为两项分别标正负。"
   },
   {
     "id": "7b-normal-pdf70-q12",
@@ -39986,7 +40013,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "周长“ADC比ABD多”决定AC−AB正5，不能反号。AD是公共边，BD/CD相等并消去；只解题目要求的AC，不臆造BC长度。",
     "geometricConditions": "周长“ADC比ABD多”决定AC−AB正5，不能反号。AD是公共边，BD/CD相等并消去；只解题目要求的AC，不臆造BC长度。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：中线两侧周长的差中既有同一线段又有两段等长的半底，须分别消去。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -40236,7 +40263,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "3995167fda349e3bdd96f4ee469952b41ebe5187fc26acc59ea6498fe6a4bec4.png"
+    "studentDiagramAsset": "3995167fda349e3bdd96f4ee469952b41ebe5187fc26acc59ea6498fe6a4bec4.png",
+    "purpose": "说明周长差中AD和两段半底如何分别抵消。"
   },
   {
     "id": "7b-normal-pdf70-q13",
@@ -40271,7 +40299,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "区分中线AD和高AE，源图两线不同；面积单位cm²与长度单位cm正确对应，不能用AD作为未知高代入。",
     "geometricConditions": "区分中线AD和高AE，源图两线不同；面积单位cm²与长度单位cm正确对应，不能用AD作为未知高代入。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先用高和面积反推BD，再借中点把半底还原为整底。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -40798,7 +40826,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "必须先保证三角形并按a>b>c排序，不能照原列13/18/9直接做差。定义是严格大于，差相等也不合格。",
     "geometricConditions": "必须先保证三角形并按a>b>c排序，不能照原列13/18/9直接做差。定义是严格大于，差相等也不合格。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先验证给定三边能否成形，再按长短重新排序应用边差定义。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -41004,7 +41032,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "用同一长度排序同时检验能否成形和题定的相邻边差。"
   },
   {
     "id": "7b-normal-pdf70-q14(2)",
@@ -41040,7 +41069,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "x=5或8导致等边长度，违背a>b>c，不能漏作边界检查；x=3或13是退化端点。原题完整定义和示例保留，(1)与(2)同父题，不能当独立三角色。",
     "geometricConditions": "x=5或8导致等边长度，违背a>b>c，不能漏作边界检查；x=3或13是退化端点。原题完整定义和示例保留，(1)与(2)同父题，不能当独立三角色。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：严格范围只给候选整数，仍需分2x在三边中的排序讨论。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -41528,7 +41557,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "被木板遮住的底边不是板的水平边，不能擅自把水平遮挡边当成三角形实际底边或测量其角。",
     "geometricConditions": "被木板遮住的底边不是板的水平边，不能擅自把水平遮挡边当成三角形实际底边或测量其角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：一个锐角不能限制其余两角，直接排除唯一分类。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -42066,7 +42095,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "条件要求三条高共交于一个顶点，不能只因某一高经过自身起点就满足。结论为角类型，等腰直角只是其中一部分。",
     "geometricConditions": "条件要求三条高共交于一个顶点，不能只因某一高经过自身起点就满足。结论为角类型，等腰直角只是其中一部分。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需从垂心与顶点重合反推两条边本身就是高。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -42606,7 +42635,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "等腰按“至少两边相等”包含等边，不能人为排除等边；按边与按角是两种不同分类，不互相替代。",
     "geometricConditions": "等腰按“至少两边相等”包含等边，不能人为排除等边；按边与按角是两种不同分类，不互相替代。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：分类可能互相包含，要区分至少两边相等与恰有两边相等。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -42803,7 +42832,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "给出等腰却不等边的例子，说明按角分类的依据。"
   },
   {
     "id": "7b-normal-pdf71-q4",
@@ -42840,7 +42870,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "A/B为两个不同定点，m/n为不同平行线，h>0。给出的两坐标配置只用于独立反例验证，不增加源题数据；不把“有些对称位置值相同”当作始终不变。",
     "geometricConditions": "A/B为两个不同定点，m/n为不同平行线，h>0。给出的两坐标配置只用于独立反例验证，不增加源题数据；不把“有些对称位置值相同”当作始终不变。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：动点改变斜边长度却不改变两平行线的垂距，须分辨哪些量真正恒定。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -43098,7 +43128,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "be0b53a2364ffd3edbaab3dd09984b331f823e319dd7f162c94bafea93720c69.png"
+    "studentDiagramAsset": "be0b53a2364ffd3edbaab3dd09984b331f823e319dd7f162c94bafea93720c69.png",
+    "purpose": "说明顶点沿平行线变化时哪些长度可变、哪一个高固定。"
   },
   {
     "id": "7b-normal-pdf71-q5",
@@ -43132,7 +43163,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "不能仅从“两边长5和8”默认5是底或腰；相等的第三边必须为5或8，所有角色分配均回检。",
     "geometricConditions": "不能仅从“两边长5和8”默认5是底或腰；相等的第三边必须为5或8，所有角色分配均回检。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两种边长都可能重复，须分别尝试作为腰并剔除退化情形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -43329,7 +43360,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "分别把两种边长当腰，检验能否实际围成三角形。"
   },
   {
     "id": "7b-normal-pdf71-q6",
@@ -43363,7 +43395,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "a=4会给退化三角形，必须删除，不能把周长24也当答案。与71q5同为两不同长度判第三重复边的模板，本题主要补退化边界，不用两题互作独立三角色。",
     "geometricConditions": "a=4会给退化三角形，必须删除，不能把周长24也当答案。与71q5同为两不同长度判第三重复边的模板，本题主要补退化边界，不用两题互作独立三角色。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两种等腰配对都要尝试，再用严格三边关系排除退化情形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -43853,7 +43885,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "一条已知边可作腰也可作底，不能只解其中一支；周长用于求未知长度后仍须三角形检查。",
     "geometricConditions": "一条已知边可作腰也可作底，不能只解其中一支；周长用于求未知长度后仍须三角形检查。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：给出的6可能是腰也可能是底，须按周长分别求解并验边。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -44342,7 +44374,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "底边必须是正整数，且等号退化排除；x=1所得1、1、3不构成三角形。",
     "geometricConditions": "底边必须是正整数，且等号退化排除；x=1所得1、1、3不构成三角形。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：以腰为未知量表示底，再把正性和三角不等式与整数条件合并。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -44830,7 +44862,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "一对是两个不同三角形的无序组合，不因前后次序再计一对；D虽在BE上仍不在BC上，DBC有效。只数源图中实际画出的边，不补画AD。",
     "geometricConditions": "一对是两个不同三角形的无序组合，不因前后次序再计一对；D虽在BE上仍不在BC上，DBC有效。只数源图中实际画出的边，不补画AD。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：固定同一底边列出顶点，交换两个三角形不能算新的一对。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -45052,7 +45084,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "77014ff9a0ff6525fb8047c0620cb170ff018ac3f0a64d57eae6ac3dd4a6c354.png"
+    "studentDiagramAsset": "77014ff9a0ff6525fb8047c0620cb170ff018ac3f0a64d57eae6ac3dd4a6c354.png",
+    "purpose": "从共底三角形中无序选两项，说明如何避免重复。"
   },
   {
     "id": "7b-normal-pdf71-q10",
@@ -45591,7 +45624,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两条边同时含参数，不能把其中一边视为固定常数套单边范围而漏条件；1/7端点都为退化，严格排除。",
     "geometricConditions": "两条边同时含参数，不能把其中一边视为固定常数套单边范围而漏条件；1/7端点都为退化，严格排除。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：含x的两边要先保正，再用边差和边和同时约束7。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -46033,7 +46066,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "三个等腰配对都要检查，不能因为两参数边同含x就先假定它们相等；继承父题各边及非退化要求，分数精确保留。",
     "geometricConditions": "三个等腰配对都要检查，不能因为两参数边同含x就先假定它们相等；继承父题各边及非退化要求，分数精确保留。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：三个含未知数的边长要逐对设相等，解出候选后仍须检验能否成形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -46272,7 +46305,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "将三组边相等的候选x分别代回检验正性与成形条件。"
   },
   {
     "id": "7b-normal-pdf72-q12",
@@ -46309,7 +46343,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "“把周长分成两部分”指原三角形外边界两段，不含中线自身；不是两个小三角形各自的周长。12/21对应哪一边界未知，要两种分配再排不合法。",
     "geometricConditions": "“把周长分成两部分”指原三角形外边界两段，不含中线自身；不是两个小三角形各自的周长。12/21对应哪一边界未知，要两种分配再排不合法。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：中线落在腰上，原周长被分成的两段各含半腰，长短归属还要分类。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -46542,7 +46576,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "把腰上的中点标出，写清两段原周长各由哪两部分组成。"
   },
   {
     "id": "7b-normal-pdf72-q13(1)",
@@ -46577,7 +46612,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "AD是到斜边BC的高，不能把中线AE替代。6²+8²=10²，源题直角与三边数据一致；小数4.8为精确值而非近似。",
     "geometricConditions": "AD是到斜边BC的高，不能把中线AE替代。6²+8²=10²，源题直角与三边数据一致；小数4.8为精确值而非近似。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先借两条直角边求面积，再以斜边为底反求相应的高。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -46812,7 +46847,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "f66622024f5a6e03b125984e60ae97fe4cf0dd7648459454e86949bd1034eede.png"
+    "studentDiagramAsset": "f66622024f5a6e03b125984e60ae97fe4cf0dd7648459454e86949bd1034eede.png",
+    "purpose": "验证以直角边和斜边作底时两组底高乘积相等。"
   },
   {
     "id": "7b-normal-pdf72-q13(2)",
@@ -46846,7 +46882,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "保留AE为中线、AD为高的不同身份，面积单位平方厘米；不以AE当高计算。",
     "geometricConditions": "保留AE为中线、AD为高的不同身份，面积单位平方厘米；不以AE当高计算。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先用中线定位半底，再选与这段底对应的高。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -47338,7 +47374,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "相减顺序按ACE减ABE，正2；本问无需先求AE长度。三小问同父题，只作相互关联变式，不拆成独立三角色。",
     "geometricConditions": "相减顺序按ACE减ABE，正2；本问无需先求AE长度。三小问同父题，只作相互关联变式，不拆成独立三角色。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两小三角形共用AE，另两段是否能抵消还要用中点条件核实。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -47585,7 +47621,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "f66622024f5a6e03b125984e60ae97fe4cf0dd7648459454e86949bd1034eede.png"
+    "studentDiagramAsset": "f66622024f5a6e03b125984e60ae97fe4cf0dd7648459454e86949bd1034eede.png",
+    "purpose": "除AE外，指出还需哪一对相等线段才能简化周长差。"
   },
   {
     "id": "7b-normal-pdf73-q1",
@@ -47619,7 +47656,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "先求出第三角再按最大角分类，不能只因两个已知角锐就直接判定。",
     "geometricConditions": "先求出第三角再按最大角分类，不能只因两个已知角锐就直接判定。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：算出第三角后还要核对最大角，不能只凭两个已知锐角分类。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -48134,7 +48171,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "重心向量表达只作教师审查存在性的证据，学生识别可用课内中线性质；不把高、角平分线和中线交点混成同一个点。",
     "geometricConditions": "重心向量表达只作教师审查存在性的证据，学生识别可用课内中线性质；不把高、角平分线和中线交点混成同一个点。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：中线交点的位置是确定性质，其他断言则需分别用角和或具体构形检验。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -48363,7 +48400,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "指出重心在何处，并用具体三角形检验其他位置断言。"
   },
   {
     "id": "7b-normal-pdf73-q3",
@@ -48399,7 +48437,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "所有给定条件和图位与45第4相同，是原题跨章重现；保持两个稳定来源身份并建立同源关系，不当独立配对。",
     "geometricConditions": "所有给定条件和图位与45第4相同，是原题跨章重现；保持两个稳定来源身份并建立同源关系，不当独立配对。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：图中EP在角内决定加90°，再用平行与角平分换到所求角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -48997,7 +49035,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "折叠后B′保留撇号，不与原B混同；必须依据原射线次序用117减63，不能把两个117°作为普通角直接相加。",
     "geometricConditions": "折叠后B′保留撇号，不与原B混同；必须依据原射线次序用117减63，不能把两个117°作为普通角直接相加。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需先由三角形求M处角，再处理折后射线与原边的夹角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -49603,7 +49641,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "直角为90°由题设给出，75°为另一个锐角；三角形非退化。",
     "geometricConditions": "直角为90°由题设给出，75°为另一个锐角；三角形非退化。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：直角三角形的两个锐角互余，从90°减去已知角即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -49804,7 +49842,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "用锐角和复核给定75°与所求角能否互余。"
   },
   {
     "id": "7b-normal-pdf73-q6",
@@ -49840,7 +49879,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "比值对应顺序A/B/C不能换位；角允许等于90°，不额外要求锐角三角形。",
     "geometricConditions": "比值对应顺序A/B/C不能换位；角允许等于90°，不额外要求锐角三角形。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：把三个角换成同一份数单位，再由总份数回算指定角而非单位角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -50064,7 +50103,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "按2、3、5的份数找出∠B对应的份数并复核总角度。"
   },
   {
     "id": "7b-normal-pdf73-q7",
@@ -50098,7 +50138,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "链式等式是A与B各为C的4倍，不是A+B=4C。与前题同为比例代内角和的直接变式，不互作独立检测。",
     "geometricConditions": "链式等式是A与B各为C的4倍，不是A+B=4C。与前题同为比例代内角和的直接变式，不互作独立检测。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：把两次四倍都计入内角和，避免把总份数误算成五。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -50642,7 +50682,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "题目问直线夹角，取不超过90°的较小角；不能把内部交点两顶点射线的135°直接填入。D/E分别在对边，平分线均为内角平分线。",
     "geometricConditions": "题目问直线夹角，取不超过90°的较小角；不能把内部交点两顶点射线的135°直接填入。D/E分别在对边，平分线均为内角平分线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两个半角先决定交点的钝角，问直线夹角时还要取较小的补角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -50875,7 +50915,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "在交点处同时标注两射线夹角和两直线的较小夹角。"
   },
   {
     "id": "7b-normal-pdf73-q9",
@@ -50910,7 +50951,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "全部三内角须严格正；60°为小角导致0°的分支不能保留。两个结果按配对列出，不把30/80等交叉组合误当可行。",
     "geometricConditions": "全部三内角须严格正；60°为小角导致0°的分支不能保留。两个结果按配对列出，不把30/80等交叉组合误当可行。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：60°可能是倍角、被倍角或剩下的角，须按角色试算并剔除零角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -51119,7 +51160,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "为60°列出三种可能身份并逐项检验是否退化。"
   },
   {
     "id": "7b-normal-pdf73-q10",
@@ -51154,7 +51196,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E处折痕ED平分的是EA到EF经过ED的反角，而非较小160°角；不能把AED误取80°。按源图保留EC在ED/EF之间及20°角位置，避免机械用较小角平分。",
     "geometricConditions": "E处折痕ED平分的是EA到EF经过ED的反角，而非较小160°角；不能把AED误取80°。按源图保留EC在ED/EF之间及20°角位置，避免机械用较小角平分。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先把60°沿平行边转移，再用折叠保持角度重建角关系。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -51773,7 +51815,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D/E均在BC且D在E左侧；AD是高、AE是平分线，不能交换。一般两线锐夹角为|B−C|/2，此处是16°/2。",
     "geometricConditions": "D/E均在BC且D在E左侧；AD是高、AE是平分线，不能交换。一般两线锐夹角为|B−C|/2，此处是16°/2。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由内角和求出整角，再分别算平分线和高相对同一边的角度。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -52035,7 +52077,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "dca0a9b3f4e918f5ece9e60a16bf94c20b17e955905508d3aa24ff9562bcabce.png"
+    "studentDiagramAsset": "dca0a9b3f4e918f5ece9e60a16bf94c20b17e955905508d3aa24ff9562bcabce.png",
+    "purpose": "以同一条边为基准比较高和平分线各自形成的角。"
   },
   {
     "id": "7b-normal-pdf74-q12",
@@ -52072,7 +52115,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "角1是AEB，角2是CED；E位于A/C之间，BE与DE是不同三角形在E的两边，垂直条件连接两个三角形，不从图形外观猜等边。",
     "geometricConditions": "角1是AEB，角2是CED；E位于A/C之间，BE与DE是不同三角形在E的两边，垂直条件连接两个三角形，不从图形外观猜等边。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先由一组等角分配三角形剩余角度，再将所得小角用于另一三角形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -52363,7 +52406,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "9d77b2e922d50629949ea55b9dcd23e8a05df96da7bbc4c5055a73b255035437.png"
+    "studentDiagramAsset": "9d77b2e922d50629949ea55b9dcd23e8a05df96da7bbc4c5055a73b255035437.png",
+    "purpose": "指出120°以外的两个角为何能均分剩余角度。"
   },
   {
     "id": "7b-normal-pdf74-q13(1)",
@@ -52398,7 +52442,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原图E在AB、G在AC、D/F在BC且D在F左侧；比较的BAC与BED不是在同一顶点的角。两次平行判断均给对应截线，不能只写等角推出平行。",
     "geometricConditions": "原图E在AB、G在AC、D/F在BC且D在F左侧；比较的BAC与BED不是在同一顶点的角。两次平行判断均给对应截线，不能只写等角推出平行。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要由第一组同位角相等判平行，再让第二组等角接入目标。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -52955,7 +52999,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "本问继承父题两个等角条件，并增加平分/100°/55°；出版社本问证明跨187—188两页，引用双页而不丢后半角度运算。",
     "geometricConditions": "本问继承父题两个等角条件，并增加平分/100°/55°；出版社本问证明跨187—188两页，引用双页而不丢后半角度运算。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：E在AB上，100°要先转成补角，再结合55°和平分线推角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -53566,7 +53610,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "AD是平分线、AE是高，与上一题11的字母角色相反；原图D在E左侧，须按源条件重新配角，不直接套旧字母。",
     "geometricConditions": "AD是平分线、AE是高，与上一题11的字母角色相反；原图D在E左侧，须按源条件重新配角，不直接套旧字母。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：平分线与高分别给出一半顶角和直角三角形锐角，须作差。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -54167,7 +54211,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "替换后不再把AE⊥BC当已知，垂足E属于F而非A；F确在D→A→F方向，不能取AD向D外延长。",
     "geometricConditions": "替换后不再把AE⊥BC当已知，垂足E属于F而非A；F确在D→A→F方向，不能取AD向D外延长。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：F在延长线上，要把垂线与平分线的夹角转移到F处。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -54766,7 +54810,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "四边形原图顺序A/B/E/C，B与C角分别为ABE=40°、ACE=70°；AD仍平分BAC，D在BE上，AE位于DAC内。不继承三角形ABC的底边共线或垂直条件，重绘图③本来就是源图。",
     "geometricConditions": "四边形原图顺序A/B/E/C，B与C角分别为ABE=40°、ACE=70°；AD仍平分BAC，D在BE上，AE位于DAC内。不继承三角形ABC的底边共线或垂直条件，重绘图③本来就是源图。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两个平分条件分属不同顶点，需要在相邻三角形的角和式中消去共同部分。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -55017,7 +55061,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "a3583e277cb24a58cc06ccd869e8a9d9039eec7cdcc4081dd8303ba1c1aca813.png"
+    "studentDiagramAsset": "a3583e277cb24a58cc06ccd869e8a9d9039eec7cdcc4081dd8303ba1c1aca813.png",
+    "purpose": "在相邻三角形角和式中标明可消去的共同半角。"
   },
   {
     "id": "7b-normal-pdf75-q1",
@@ -55052,7 +55097,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "外角必须由一边与邻边延长线构成，与所说内角是同一顶点的邻补角。",
     "geometricConditions": "外角必须由一边与邻边延长线构成，与所说内角是同一顶点的邻补角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：从相邻内外角相等且互补推出直角，再给三角形分类。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -55580,7 +55625,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "三角形非退化，第三角严格大于0°；最多一个钝角不能改成一定一个钝角。",
     "geometricConditions": "三角形非退化，第三角严格大于0°；最多一个钝角不能改成一定一个钝角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：四个数量判断都受内角和约束，需区分至多一个钝角和至少两个锐角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -56093,7 +56138,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "CD平分的是AC与CE所夹外角；不能当ACB内角平分线。交点D在BC上方且C外侧，源图延长点E保留。",
     "geometricConditions": "CD平分的是AC与CE所夹外角；不能当ACB内角平分线。交点D在BC上方且C外侧，源图延长点E保留。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：一处平分内角、一处平分外角，必须先按共线方向认出补角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -56343,7 +56388,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "3e419d29b9487a3567ef4b969ed805ad2f4d1efa3434c32113636283efbfe251.png"
+    "studentDiagramAsset": "3e419d29b9487a3567ef4b969ed805ad2f4d1efa3434c32113636283efbfe251.png",
+    "purpose": "在∠DCE的两种表示中指出哪一个半角被消去。"
   },
   {
     "id": "7b-normal-pdf75-q4",
@@ -56379,7 +56425,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "P/Q仅是证明中的临时名称，学生原图没有这些字母；∠1为APD，∠2为DQC。Q处折痕平分反角，不能误写2=180−2v导致错误。",
     "geometricConditions": "P/Q仅是证明中的临时名称，学生原图没有这些字母；∠1为APD，∠2为DQC。Q处折痕平分反角，不能误写2=180−2v导致错误。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需设折痕两端的角，分清原边和像边的位置后再用角和消元。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -56637,7 +56683,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "946947ffb16d909145d95ee12f0ce1cde0b8ec97fdd95233a3a3d1d4d5559bc4.png"
+    "studentDiagramAsset": "946947ffb16d909145d95ee12f0ce1cde0b8ec97fdd95233a3a3d1d4d5559bc4.png",
+    "purpose": "标明折痕两端原边与像边的对应，核查取和还是取差。"
   },
   {
     "id": "7b-normal-pdf75-q5",
@@ -56672,7 +56719,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "不能把任何一个内角偷换成任何一个不相邻内角；反例三角形角和180°且各角正。",
     "geometricConditions": "不能把任何一个内角偷换成任何一个不相邻内角；反例三角形角和180°且各角正。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：外角定理只保证大于两个不相邻内角，须辨别命题是否越过适用范围。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -56881,7 +56928,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "选一个钝角检验相邻外角能否保证比它大。"
   },
   {
     "id": "7b-normal-pdf75-q6",
@@ -56915,7 +56963,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "CE是BC向C外延长，不能把DCE与ACD混同。",
     "geometricConditions": "CE是BC向C外延长，不能把DCE与ACD混同。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：须先在△ABC补出∠B，再沿平行线转到∠DCE。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -57445,7 +57493,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D在BC内部、E在AC内部，DE位于ADC内部；两个等角条件分别属于ABC和ADE，不把它们误合为同一组三角形的等角。",
     "geometricConditions": "D在BC内部、E在AC内部，DE位于ADC内部；两个等角条件分别属于ABC和ADE，不把它们误合为同一组三角形的等角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两对等角分处两个三角形，需联用内角和消去重复角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -58060,7 +58108,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "题干称垂线ED，实际垂足是O，不把D当垂足；∠E为DEB，等于OEC。C在B/E之间，∠ECO与ACB互补。",
     "geometricConditions": "题干称垂线ED，实际垂足是O，不把D当垂足；∠E为DEB，等于OEC。C在B/E之间，∠ECO与ACB互补。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：交点O同时落在两条已知直线上，要把垂直给出的角转入目标三角形。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -58606,7 +58654,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "B/A/D共线、B/C/F共线，两处都是外角平分，E在源图所示外部；不能使用两内角平分线的90°+B/2公式。",
     "geometricConditions": "B/A/D共线、B/C/F共线，两处都是外角平分，E在源图所示外部；不能使用两内角平分线的90°+B/2公式。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先求两个原内角之和，再换成外角的半角和求交点角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -58856,7 +58904,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "62577e66b15c4c90dd4a8481bbca11faddddc281d5fab1ccedff464d13b2fe85.png"
+    "studentDiagramAsset": "62577e66b15c4c90dd4a8481bbca11faddddc281d5fab1ccedff464d13b2fe85.png",
+    "purpose": "用原内角和还原两外角的半角和，再确定所求交角。"
   },
   {
     "id": "7b-normal-pdf76-q10",
@@ -58893,7 +58942,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E在BA向A外延长，F在BC向C外延长；D是三条指定内/外平分线交点。0<β<90°，所有角合法；不把AD解释为BAC内角平分线。",
     "geometricConditions": "E在BA向A外延长，F在BC向C外延长；D是三条指定内/外平分线交点。0<β<90°，所有角合法；不把AD解释为BAC内角平分线。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：用底角相等减少变量，再处理顶角、外角及其半角之间的依赖。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -59168,7 +59217,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "9af4cf9e6fa629d653d64ee1250649167a8993e882edecc511fff0e1d60df29e.png"
+    "studentDiagramAsset": "9af4cf9e6fa629d653d64ee1250649167a8993e882edecc511fff0e1d60df29e.png",
+    "purpose": "用同一个底角表示顶角和外角，逐项验证所列等式。"
   },
   {
     "id": "7b-normal-pdf76-q11",
@@ -59203,7 +59253,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "A/B/C共线且B在A/C之间；A/E/F共线；F/G/B共线、E/G/C共线。所求FBC为钝外角，不能误取内角ABF70°。",
     "geometricConditions": "A/B/C共线且B在A/C之间；A/E/F共线；F/G/B共线、E/G/C共线。所求FBC为钝外角，不能误取内角ABF70°。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由直角和20°先求锐角，再与40°按射线位置合成钝角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -59782,7 +59832,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "角1=BAD、角2=ABD、角3=ADC、角4=ACD；D在BC中间，角3不是ADB。求DAC，不是BAD。",
     "geometricConditions": "角1=BAD、角2=ABD、角3=ADC、角4=ACD；D在BC中间，角3不是ADB。求DAC，不是BAD。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：把∠3看作外角才能把两组等角和63°放进一个方程。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -60372,7 +60422,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "高的垂足D在三角形外，不能因题称边BC上的高而把D放在BC线段内；本问无需用CE。",
     "geometricConditions": "高的垂足D在三角形外，不能因题称边BC上的高而把D放在BC线段内；本问无需用CE。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：明确延长方向后，直接用两个不相邻内角相加。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -60603,7 +60653,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "fd3d275f52bfca94ed7e742886aab1abf027b9630fd69ba7fe65f03e292b3693.png"
+    "studentDiagramAsset": "fd3d275f52bfca94ed7e742886aab1abf027b9630fd69ba7fe65f03e292b3693.png",
+    "purpose": "指出∠ACD对应哪两个不相邻内角。"
   },
   {
     "id": "7b-normal-pdf76-q13(2)",
@@ -60640,7 +60691,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "不能把直角三角形内角CED62°当所求AEC；所求射线EA与ED反向。",
     "geometricConditions": "不能把直角三角形内角CED62°当所求AEC；所求射线EA与ED反向。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先用外角相加得56°，再将半角与垂直条件结合。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -61243,7 +61294,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图①O在三角形内部，题目问射线OB/OC夹角而非两直线较小夹角；此处为钝角115°。",
     "geometricConditions": "图①O在三角形内部，题目问射线OB/OC夹角而非两直线较小夹角；此处为钝角115°。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需从两个内半角之和消去B、C，才能由数值推广到任意顶角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -61821,7 +61872,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "B/C/E共线，O在C外侧且BC上方；CO是ACE外角平分线，不与(1)内角平分条件混用。",
     "geometricConditions": "B/C/E共线，O在C外侧且BC上方；CO是ACE外角平分线，不与(1)内角平分条件混用。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：内外平分混用，外角含∠B，取半再相减才会消去∠B。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -62411,7 +62462,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图③A/B/E共线、A/C/F共线，O在BC异于A的一侧。与(2)延长BC的外角配置不同，不能沿用25°。本问要求直接写关系，独立证明仍供教师审核。",
     "geometricConditions": "图③A/B/E共线、A/C/F共线，O在BC异于A的一侧。与(2)延长BC的外角配置不同，不能沿用25°。本问要求直接写关系，独立证明仍供教师审核。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两个外角都需先取补再取半，不能沿用内心的角公式。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified-original",
@@ -63001,7 +63052,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "每个外角都比其两个不相邻内角大；EBD和DAC均为正。角1是AEB，角2是BDA，不是图右侧相邻内角。",
     "geometricConditions": "每个外角都比其两个不相邻内角大；EBD和DAC均为正。角1是AEB，角2是BDA，不是图右侧相邻内角。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需先找准两次外角各自所属的三角形，再把两次比较串成大小次序。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -63235,7 +63286,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "281c6ceacc7ea1aba7cc99ce30fa2fd08b1d0b635a936c64c4b9fe432caf80d3.png"
+    "studentDiagramAsset": "281c6ceacc7ea1aba7cc99ce30fa2fd08b1d0b635a936c64c4b9fe432caf80d3.png",
+    "purpose": "按先后次序指出两次使用外角大于不相邻内角时的三角形。"
   },
   {
     "id": "7b-normal-pdf78-q2",
@@ -63270,7 +63322,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "链式等号意味着A是B一半且是C三分之一；不能写成A/B/C比例1/2/⅓。",
     "geometricConditions": "链式等号意味着A是B一半且是C三分之一；不能写成A/B/C比例1/2/⅓。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：连等式须反解为一、二、三份，再由最大份判断类型。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -63826,7 +63878,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "α=ABC、β=ADC、γ=ACE；B/D/C/E依次共线；角平分线位于顶角内。",
     "geometricConditions": "α=ABC、β=ADC、γ=ACE；B/D/C/E依次共线；角平分线位于顶角内。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需用∠ADC的外角身份把半角关系改写成含三个符号的等式。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -64396,7 +64448,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E在AC、D在AB、F在CD/BE上，G位于E右侧且CG垂直底边；④不能因示意图看似等分就当条件。",
     "geometricConditions": "E在AC、D在AB、F在CD/BE上，G位于E右侧且CG垂直底边；④不能因示意图看似等分就当条件。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：两个半角和一条平行线交织，要利用两锐角互余逐个验式。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -65059,7 +65111,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两个已知角的和95°，必须从180°减，不是90°。",
     "geometricConditions": "两个已知角的和95°，必须从180°减，不是90°。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：从180°直接减去64°和31°即可。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -65555,7 +65607,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D在AC内部，目标BDC属于右侧直角小三角形；与ADB125°区别。",
     "geometricConditions": "D在AC内部，目标BDC属于右侧直角小三角形；与ADB125°区别。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先用直角定出∠B，取半后还需在小三角形求角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -66111,7 +66163,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "直角顶点未指定，必须分别在D与C；D不取A/B使图形退化，且原B20°不支持D=B。不能擅画一张垂足图只答70°。",
     "geometricConditions": "直角顶点未指定，必须分别在D与C；D不取A/B使图形退化，且原B20°不支持D=B。不能擅画一张垂足图只答70°。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先由固定三角形求钝角，再按直角可能位置排查垂足是否在指定范围内。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -66311,7 +66363,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "以120°的固定角排查可能的直角顶点与垂足范围。"
   },
   {
     "id": "7b-normal-pdf78-q8",
@@ -66349,7 +66402,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "完整题文跨PDF78底行及79首行；原图E在D左侧，正好与74q11的高/平分线射线次序相反。取差绝对值，不沿用旧图的相减方向。",
     "geometricConditions": "完整题文跨PDF78底行及79首行；原图E在D左侧，正好与74q11的高/平分线射线次序相反。取差绝对值，不沿用旧图的相减方向。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：高和角平分线分别确定40°与30°，所问是两者之差。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -66985,7 +67038,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "50°是EAB，60°是DBA，原D20°是CDF，E30°是CEF。H只作教师证明辅助点，不加到学生原图。题问调整量，不直接填新的D30°。",
     "geometricConditions": "50°是EAB，60°是DBA，原D20°是CDF，E30°是CEF。H只作教师证明辅助点，不加到学生原图。题问调整量，不直接填新的D30°。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：固定两角先决定交点角，再用辅助延长线把目标角的变化传到可调角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -67238,7 +67291,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "b842d1e3a5aaff3bff9c8e02811420422f33fc8dabd5a52eab27ec6cb538b518.png"
+    "studentDiagramAsset": "b842d1e3a5aaff3bff9c8e02811420422f33fc8dabd5a52eab27ec6cb538b518.png",
+    "purpose": "标出装置中的固定交点角，再由目标角变化反推调节方向。"
   },
   {
     "id": "7b-normal-pdf79-q10",
@@ -67272,7 +67326,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D在BC向C外延长；从A到A₁计第一次，不能错把A₅当第四次。每次是新三角形的外角，不固定一直使用最初ACD。",
     "geometricConditions": "D在BC向C外延长；从A到A₁计第一次，不能错把A₅当第四次。每次是新三角形的外角，不固定一直使用最初ACD。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：每次重取新三角形的一内一外角，须先明确减半的是哪一个角再推到第五次。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -67510,7 +67564,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "eeffb620b5c72037797cc428fd258f73ba3e28978f66560b78c169adcfd94e20.png"
+    "studentDiagramAsset": "eeffb620b5c72037797cc428fd258f73ba3e28978f66560b78c169adcfd94e20.png",
+    "purpose": "写出相邻两轮新顶角的关系并追踪到第五轮。"
   },
   {
     "id": "7b-normal-pdf79-q11",
@@ -67545,7 +67600,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D在BC向C外延长，BE为内角平分线、CE为外角平分线；A虽为钝角，仍适用一内一外交角A/2。",
     "geometricConditions": "D在BC向C外延长，BE为内角平分线、CE为外角平分线；A虽为钝角，仍适用一内一外交角A/2。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：须用外角和表示C处半角，才可与B处半角相消。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -68149,7 +68204,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "D比E更靠近A；两个顶点各有两条三等分线，题目只取同序相交的D/E，不能把交叉配对的另外交点混入。",
     "geometricConditions": "D比E更靠近A；两个顶点各有两条三等分线，题目只取同序相交的D/E，不能把交叉配对的另外交点混入。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：同一组底角的三等分线在两个交点所占份数不同，须分别列半平面内的角和。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -68375,7 +68430,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "82c7861f2614b0c4f1e17fa4663736dde7d8b68e1dc08bfee95bd504f2191a28.png"
+    "studentDiagramAsset": "82c7861f2614b0c4f1e17fa4663736dde7d8b68e1dc08bfee95bd504f2191a28.png",
+    "purpose": "区分从BC与CB起量的一份角和两份角分别对应哪个交点。"
   },
   {
     "id": "7b-normal-pdf80-q13(1)",
@@ -68409,7 +68465,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "两块三角板各自直角顶点为A与D；原图①共同边方向E/A/C/F以及B/D/C共线必须保留，不能将两板完全独立摆放。",
     "geometricConditions": "两块三角板各自直角顶点为A与D；原图①共同边方向E/A/C/F以及B/D/C共线必须保留，不能将两板完全独立摆放。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：三角板的固定角要通过拼接后的共线射线转移，不能直接相加。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -68639,7 +68695,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "bdf6ef5fd87a7622beb4a090ee23b828e35f5c7b0c02e0e662ecd752af745c67.png"
+    "studentDiagramAsset": "bdf6ef5fd87a7622beb4a090ee23b828e35f5c7b0c02e0e662ecd752af745c67.png",
+    "purpose": "在拼合图上指出45°和共线条件各自的作用。"
   },
   {
     "id": "7b-normal-pdf80-q13(2)",
@@ -68673,7 +68730,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "B和D同一点，E/A/F依次共线；M是AC与BF交点，本结论不必额外假定M中点或垂直。两图的已知配置分别使用，不把图①D在BC内部条件带来。",
     "geometricConditions": "B和D同一点，E/A/F依次共线；M是AC与BF交点，本结论不必额外假定M中点或垂直。两图的已知配置分别使用，不把图①D在BC内部条件带来。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：B与D重合后要重新辨认内射线，拼出判平行的角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -69244,7 +69301,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "倍角关系不指定顶点，必须穷尽已知角三种角色并排除不构成三角形的分支；定义的80/40只是说明例，不是本问附加条件。",
     "geometricConditions": "倍角关系不指定顶点，必须穷尽已知角三种角色并排除不构成三角形的分支；定义的80/40只是说明例，不是本问附加条件。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先排除132°参与倍角的两种情形，才能分配剩余48°。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -69854,7 +69911,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "B/C交换不产生新最大值；两个可行三角形的最大角分别给出，不能只按已知66°的某一个角色求解。",
     "geometricConditions": "B/C交换不产生新最大值；两个可行三角形的最大角分别给出，不能只按已知66°的某一个角色求解。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：66°可能是倍角中的大角或第三角，各支还要比较最大角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -70466,7 +70523,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "F在AC向C外延长，不在BC延长线上；P在BA向A外、DC向C外延长的交点。题设如意角是半角BAE与B，不是原三角形的A/B；不得偷换成A=2B。",
     "geometricConditions": "F在AC向C外延长，不在BC延长线上；P在BA向A外、DC向C外延长的交点。题设如意角是半角BAE与B，不是原三角形的A/B；不得偷换成A=2B。",
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：顶角平分关系可减少一个未知量，但指定两角谁是较大者仍要分支检验。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "verified",
@@ -70741,7 +70798,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "490efd1611b6e75e921cb670dd8b2d0dafbc70e57508c7faec5ae15213e89216.png"
+    "studentDiagramAsset": "490efd1611b6e75e921cb670dd8b2d0dafbc70e57508c7faec5ae15213e89216.png",
+    "purpose": "分别核验两种倍角方向对应的角度是否能构成原图。"
   },
   {
     "id": "7b-enhanced-pdf116-q1",
@@ -70775,7 +70833,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "a、b为实数，且a>b。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：四式运算相近，须根据乘除数的符号分别决定方向。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -71078,7 +71136,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "只判角的位置关系，不假定被截的两条直线平行。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：要对每一对角重定位截线，尤其要排除两角都在外侧的误判。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -71451,7 +71509,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "非退化平面三角形；对顶角还要求共同顶点和两边互为反向延长，不能只核角度。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需辨别等角能否反推对顶，及同位角相等是否有平行前提。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -72089,7 +72147,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "x、m为实数；定义中的第二个位置是m，不可交换两输入。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先展开自定义运算，再由解集端点倒推参数，负号易漏。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -72658,7 +72716,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "原图点序F—A—E—B、G—C—D；∠1=∠CEB，∠2=∠EBC，∠3=∠ECB，∠4=∠GCF。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：由平行得到一对补角后需分别取半并逐项核对。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -73304,7 +73362,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "0°<β<90°；D∈AB、E∈AC，F为两条内角平分线交点。求的是射线FC、FB夹角135°，不是两直线较小夹角45°。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：用β和余角追踪平行角，还要识别只在特殊β下成立的式子。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -73979,7 +74037,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "x为实数；不大于不能写成严格小于。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：需同时译准差的次序和“不大于”包含等号。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -74269,7 +74327,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "a为实参数；必须单列一次项系数为0的a=1，不可直接除以1−a。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：必须分1−a正负与零三支，除法前不能跳过零系数。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -74756,7 +74814,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "以实际组成角的两边识别共同截线，不根据角大小或线段长短判定。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：干扰线多，需固定左斜边为截线再认顶角的相对位置。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -75087,7 +75145,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "起跳线视为直线，取离线最近的落地点的垂直距离；单位米。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：同次两脚印要选最近脚跟的垂距，不能按最远点读数。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -75536,7 +75594,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "A、O、B共线且O在A、B之间，C、O、D同理；直线夹角采用较小角。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先算出已知角的补角，再用相交直线的角对关系确定所求角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -75771,7 +75829,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "用140°的邻补角核对交点周围四个角的关系。"
   },
   {
     "id": "7b-enhanced-pdf117-q12",
@@ -75805,7 +75864,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "图中OD在∠EOB内部，∠2=∠EOD；保留射线次序。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：直角扣去74°后所得角还要经对顶关系转移。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -76307,7 +76366,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "x为实数；C严格位于A、B之间，两端均开。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：先读数轴开端点，再对含负系数的连不等式同时反向。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -76791,7 +76850,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "m、x为实数；分母2、3为非零常数；“有解”指至少一个实数公共解。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：去分母得固定上界后，须用开区间非空条件限制移动下界。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -77268,7 +77327,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "保留工程车图中∠3标示的钝角及两臂点序，不把150°误读成上臂倾角。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：过折点补平行线，还需把150°换成与折线同侧的锐角。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -77874,7 +77933,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "非退化三角形；比2为大角比小角，t>0；不能把给定α自动当作最大角。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：60°先从总量扣除，余下两角才按一比二分配。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",
@@ -78471,7 +78530,7 @@
     "methodClassificationStatus": "reviewed-with-independent-derivation",
     "domainRestrictions": "E在AB上，D、E、C依次共线；DF∥EB，保留图示射线方向。",
     "geometricConditions": null,
-    "difficultyReason": null,
+    "difficultyReason": "编写判断（未实测）：平行传角依赖D、E、C点序，延长方向易误读。",
     "sourceQualityGaps": [],
     "verification": {
       "status": "source-math-publisher-matched",

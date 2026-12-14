@@ -1268,7 +1268,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用同一m表示三个纵坐标。"
   },
   {
     "id": "8b-normal-pdf88-q13-s1",
@@ -1721,7 +1722,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "04a4e304cd853512b9c4709cd9f80273c369756c4722f3f0571defd387739153.png"
+    "studentDiagramAsset": "04a4e304cd853512b9c4709cd9f80273c369756c4722f3f0571defd387739153.png",
+    "purpose": "用四小时的行程定速度。"
   },
   {
     "id": "8b-normal-pdf88-q13-s3",
@@ -2866,7 +2868,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ce9cca28c82062f056521dc88528b03338dc0cbf10ebd0814770145ee1bd3f54.png"
+    "studentDiagramAsset": "ce9cca28c82062f056521dc88528b03338dc0cbf10ebd0814770145ee1bd3f54.png",
+    "purpose": "由增减与乘积符号联合筛图。"
   },
   {
     "id": "8b-normal-pdf89-q9",
@@ -3171,7 +3174,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "63d03faea562e4c187f2f1ad77e62595bbebf2146b74e3a826919c31f74316f9.png"
+    "studentDiagramAsset": "63d03faea562e4c187f2f1ad77e62595bbebf2146b74e3a826919c31f74316f9.png",
+    "purpose": "由底边在横轴上固定上边高度。"
   },
   {
     "id": "8b-normal-pdf89-q10",
@@ -3611,7 +3615,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1765d408da1544c7b8e861c349482407ef526aa1dce9cf8f09ed9aac137b3baa.png"
+    "studentDiagramAsset": "1765d408da1544c7b8e861c349482407ef526aa1dce9cf8f09ed9aac137b3baa.png",
+    "purpose": "用图示上半平面确定纵坐标的符号。"
   },
   {
     "id": "8b-normal-pdf90-q11-s1",
@@ -6143,7 +6148,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "检验零根给出的两组m。"
   },
   {
     "id": "8b-normal-pdf91-q4",
@@ -6826,7 +6832,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c0649ff24c9d38f9e5b6bb4f0f30c4fe8cd37c7aea14aaf293999bf4fb026162.png"
+    "studentDiagramAsset": "c0649ff24c9d38f9e5b6bb4f0f30c4fe8cd37c7aea14aaf293999bf4fb026162.png",
+    "purpose": "由水平线求交后核横坐标。"
   },
   {
     "id": "8b-normal-pdf91-q7",
@@ -8040,7 +8047,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7f641d0e7c22349c421b7bc9ef6c259153b1f74c9ab16c8c9fa60b9286b9e23e.png"
+    "studentDiagramAsset": "7f641d0e7c22349c421b7bc9ef6c259153b1f74c9ab16c8c9fa60b9286b9e23e.png",
+    "purpose": "交换横纵坐标作斜轴镜像。"
   },
   {
     "id": "8b-normal-pdf92-q11-s1",
@@ -8734,7 +8742,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "保留第二分量的常数项。"
   },
   {
     "id": "8b-normal-pdf92-q13-s1",
@@ -9556,7 +9565,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "670f57fcfa0168bb5c462605d867309373aa18d33e112b74870c53d3d37c5309.png"
+    "studentDiagramAsset": "670f57fcfa0168bb5c462605d867309373aa18d33e112b74870c53d3d37c5309.png",
+    "purpose": "分别读出上升方向和负截距。"
   },
   {
     "id": "8b-normal-pdf95-q2",
@@ -10224,7 +10234,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "269be4d89d75f1800206ab9c47ed7ebe06990ab2ef3267245693deba203f8c85.png"
+    "studentDiagramAsset": "269be4d89d75f1800206ab9c47ed7ebe06990ab2ef3267245693deba203f8c85.png",
+    "purpose": "由两个截点确定一次式。"
   },
   {
     "id": "8b-normal-pdf95-q5",
@@ -10728,7 +10739,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从已知点求斜率再找两截距。"
   },
   {
     "id": "8b-normal-pdf95-q7",
@@ -11028,7 +11040,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由面积和纵截距反推横轴上原点左右的两个位置。"
   },
   {
     "id": "8b-normal-pdf95-q8",
@@ -11704,7 +11717,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d3cba79500699fb8e4274a368353e15232e4273909f49313b6b81c5272c001e5.png"
+    "studentDiagramAsset": "d3cba79500699fb8e4274a368353e15232e4273909f49313b6b81c5272c001e5.png",
+    "purpose": "由两截点建式逐项验算。"
   },
   {
     "id": "8b-normal-pdf96-q10",
@@ -12074,7 +12088,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "852875ab5d8fbb2ea22106c1d321328d7a7a9b1af65a439b4edbf6073c4b8cba.png"
+    "studentDiagramAsset": "852875ab5d8fbb2ea22106c1d321328d7a7a9b1af65a439b4edbf6073c4b8cba.png",
+    "purpose": "利用折叠保长限制像点。"
   },
   {
     "id": "8b-normal-pdf96-q11-s1",
@@ -12724,7 +12739,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先由两点定直线再求零点。"
   },
   {
     "id": "8b-normal-pdf97-q12-s1",
@@ -13235,7 +13251,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "cf45574e33b7c11c1a23c7ccd0b4bd379e1f27109a5a7e605722a32dcb67ad6c.png"
+    "studentDiagramAsset": "cf45574e33b7c11c1a23c7ccd0b4bd379e1f27109a5a7e605722a32dcb67ad6c.png",
+    "purpose": "读图定线后反求指定面积点。"
   },
   {
     "id": "8b-normal-pdf97-q13-s1",
@@ -13544,7 +13561,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用纵坐标绝对值表示到OA的高。"
   },
   {
     "id": "8b-normal-pdf97-q13-s2",
@@ -14283,7 +14301,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "轮换D的对角点。"
   },
   {
     "id": "8b-normal-pdf97-q14-s2",
@@ -14987,7 +15006,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "8f290491b4da0ce10b92969ef0855490e9080100c4a70150c3becb8dc1fd3d08.png"
+    "studentDiagramAsset": "8f290491b4da0ce10b92969ef0855490e9080100c4a70150c3becb8dc1fd3d08.png",
+    "purpose": "从所过三个象限反推两系数。"
   },
   {
     "id": "8b-normal-pdf98-q3",
@@ -15317,7 +15337,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从负截距保留正负候选。"
   },
   {
     "id": "8b-normal-pdf98-q4",
@@ -15577,7 +15598,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "消去共同参数比较纵坐标。"
   },
   {
     "id": "8b-normal-pdf98-q5",
@@ -15839,7 +15861,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "构造过指定点的递减直线。"
   },
   {
     "id": "8b-normal-pdf98-q6",
@@ -16111,7 +16134,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "观察负向远端排除负斜率。"
   },
   {
     "id": "8b-normal-pdf98-q7",
@@ -16348,7 +16372,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用斜率与截距共同核验象限断言。"
   },
   {
     "id": "8b-normal-pdf98-q8",
@@ -16699,7 +16724,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由两个截点写BA的相对位移。"
   },
   {
     "id": "8b-normal-pdf98-q9",
@@ -16992,7 +17018,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把循环三式化为同一总和。"
   },
   {
     "id": "8b-normal-pdf98-q10",
@@ -17404,7 +17431,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "fab8f831c24f99988d925304fa49558c373bb07f94df55f1987d32c15d90b54f.png"
+    "studentDiagramAsset": "fab8f831c24f99988d925304fa49558c373bb07f94df55f1987d32c15d90b54f.png",
+    "purpose": "把F的像代入以A为心的距离式。"
   },
   {
     "id": "8b-normal-pdf99-q11-s1",
@@ -17877,7 +17905,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c1efd56cf7650c18447dbb10f7c9585d3cea54e16f19556f97fcc25ab09aa231.png"
+    "studentDiagramAsset": "c1efd56cf7650c18447dbb10f7c9585d3cea54e16f19556f97fcc25ab09aa231.png",
+    "purpose": "先定两条直线再联立。"
   },
   {
     "id": "8b-normal-pdf99-q11-s2-2",
@@ -18624,7 +18653,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d9120467b367cfa2a734f4d36cdf2083c82618f205a8691c565e1619e492c748.png"
+    "studentDiagramAsset": "d9120467b367cfa2a734f4d36cdf2083c82618f205a8691c565e1619e492c748.png",
+    "purpose": "把线段上的P写成单变量坐标。"
   },
   {
     "id": "8b-normal-pdf100-q13-s1",
@@ -19013,7 +19043,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "62e17165eec03f3e0b380324e9fdf57a78144a2d692790974e8964831f2502b9.png"
+    "studentDiagramAsset": "62e17165eec03f3e0b380324e9fdf57a78144a2d692790974e8964831f2502b9.png",
+    "purpose": "用截点坐标计算边的位移。"
   },
   {
     "id": "8b-normal-pdf100-q13-s2",
@@ -19670,7 +19701,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "62e17165eec03f3e0b380324e9fdf57a78144a2d692790974e8964831f2502b9.png"
+    "studentDiagramAsset": "62e17165eec03f3e0b380324e9fdf57a78144a2d692790974e8964831f2502b9.png",
+    "purpose": "按正方形方位恢复其余顶点。"
   },
   {
     "id": "8b-normal-pdf101-q1",
@@ -19939,7 +19971,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "78207db63e3e3473103fd246554b5ffa287f282f4fb167bfafbc2b82c9249aa7.png"
+    "studentDiagramAsset": "78207db63e3e3473103fd246554b5ffa287f282f4fb167bfafbc2b82c9249aa7.png",
+    "purpose": "解释零点和横截距的对应。"
   },
   {
     "id": "8b-normal-pdf101-q2",
@@ -20206,7 +20239,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f7fd25dd228c4a3d44635a03debec3c7f9bcbd29b36c12cc44a11d21ce81f28f.png"
+    "studentDiagramAsset": "f7fd25dd228c4a3d44635a03debec3c7f9bcbd29b36c12cc44a11d21ce81f28f.png",
+    "purpose": "将代数边界对应到图上纵截点。"
   },
   {
     "id": "8b-normal-pdf101-q3",
@@ -20475,7 +20509,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4409d706b208c7fcddad2ee12d45185d7a3eebc671055063365ba9dacb86112a.png"
+    "studentDiagramAsset": "4409d706b208c7fcddad2ee12d45185d7a3eebc671055063365ba9dacb86112a.png",
+    "purpose": "用交点3分左右判断上下。"
   },
   {
     "id": "8b-normal-pdf101-q4",
@@ -20737,7 +20772,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由交点纵坐标反求方程根。"
   },
   {
     "id": "8b-normal-pdf101-q5",
@@ -21210,7 +21246,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f3b376e477392c044b8deccec15d970e7ff6e76644a586cb4ac1d48ed99b33bb.png"
+    "studentDiagramAsset": "f3b376e477392c044b8deccec15d970e7ff6e76644a586cb4ac1d48ed99b33bb.png",
+    "purpose": "用正纵截距与下降趋势选区间。"
   },
   {
     "id": "8b-normal-pdf102-q8",
@@ -21510,7 +21547,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "33ffad2cdae0592dd6574032a12971682a1d0a6a302c30d0cd4548cf241c6053.png"
+    "studentDiagramAsset": "33ffad2cdae0592dd6574032a12971682a1d0a6a302c30d0cd4548cf241c6053.png",
+    "purpose": "从斜率与纵截距核符号判断。"
   },
   {
     "id": "8b-normal-pdf102-q9",
@@ -21774,7 +21812,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "比较含等号上界与严格上界1。"
   },
   {
     "id": "8b-normal-pdf102-q10",
@@ -22053,7 +22092,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5c481c91894ba665cb1b27a81e3d13aa218a2bb1a6ba57e106bc5fe76e1e5ba2.png"
+    "studentDiagramAsset": "5c481c91894ba665cb1b27a81e3d13aa218a2bb1a6ba57e106bc5fe76e1e5ba2.png",
+    "purpose": "先求递减直线非负的范围。"
   },
   {
     "id": "8b-normal-pdf102-q11-s1",
@@ -23150,7 +23190,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把m−n中的n整体替换。"
   },
   {
     "id": "8b-normal-pdf103-q12-s3",
@@ -23413,7 +23454,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由负斜率和已知点找严格解集。"
   },
   {
     "id": "8b-normal-pdf103-q13-s1",
@@ -23925,7 +23967,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ee828d7f4f27f17cddbefe9bcb85d144ead83c2241ff55c79bd5c849ebe8b100.png"
+    "studentDiagramAsset": "ee828d7f4f27f17cddbefe9bcb85d144ead83c2241ff55c79bd5c849ebe8b100.png",
+    "purpose": "从已知点找截点并定位底高。"
   },
   {
     "id": "8b-normal-pdf103-q13-s3",
@@ -24136,7 +24179,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ee828d7f4f27f17cddbefe9bcb85d144ead83c2241ff55c79bd5c849ebe8b100.png"
+    "studentDiagramAsset": "ee828d7f4f27f17cddbefe9bcb85d144ead83c2241ff55c79bd5c849ebe8b100.png",
+    "purpose": "用两线交点和截距分别定界。"
   },
   {
     "id": "8b-normal-pdf104-q1",
@@ -24938,7 +24982,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9f6ded9a33709c9f3143536bc740dec0b1835d95fbe19a5dc43510b5c7fecdeb.png"
+    "studentDiagramAsset": "9f6ded9a33709c9f3143536bc740dec0b1835d95fbe19a5dc43510b5c7fecdeb.png",
+    "purpose": "从截点恢复斜边长再定位M。"
   },
   {
     "id": "8b-normal-pdf104-q4",
@@ -25852,7 +25897,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "278e11575453898b220bf71b1a7a6eb5fd085cee3c9618e05d82b475c02462cd.png"
+    "studentDiagramAsset": "278e11575453898b220bf71b1a7a6eb5fd085cee3c9618e05d82b475c02462cd.png",
+    "purpose": "用第一象限条件直接令两坐标相等。"
   },
   {
     "id": "8b-normal-pdf105-q8",
@@ -26145,7 +26191,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "排除2再由整式根限制参数。"
   },
   {
     "id": "8b-normal-pdf105-q9",
@@ -26558,7 +26605,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "156ca0e9a6713beaf787f5a15652f6cb3b987661b8eab3dd6ac6e2bd1df2e8b2.png"
+    "studentDiagramAsset": "156ca0e9a6713beaf787f5a15652f6cb3b987661b8eab3dd6ac6e2bd1df2e8b2.png",
+    "purpose": "借横截点作垂线建立直角结构。"
   },
   {
     "id": "8b-normal-pdf105-q10",
@@ -27699,7 +27747,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从避开第三象限限制斜率。"
   },
   {
     "id": "8b-normal-pdf106-q12-s2",
@@ -28201,7 +28250,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "代入参数后反向解双重不等式。"
   },
   {
     "id": "8b-normal-pdf106-q13-s1",
@@ -29151,7 +29201,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "检验横坐标差非零再列斜率。"
   },
   {
     "id": "8b-normal-pdf107-q14-s3",
@@ -29400,7 +29451,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "按同一基点比较两个斜率。"
   },
   {
     "id": "8b-normal-pdf108-q1",
@@ -29671,7 +29723,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5afa38077ba951f1cd32a54f37553690986fa2bfca73850db02cbb95a4c91664.png"
+    "studentDiagramAsset": "5afa38077ba951f1cd32a54f37553690986fa2bfca73850db02cbb95a4c91664.png",
+    "purpose": "扣除兔子晚出发的时差。"
   },
   {
     "id": "8b-normal-pdf108-q2",
@@ -29940,7 +29993,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "66dd1cf910c5b8e44aadd0143cc2cd6cd67e18f69ed42ae8204518023d868c7d.png"
+    "studentDiagramAsset": "66dd1cf910c5b8e44aadd0143cc2cd6cd67e18f69ed42ae8204518023d868c7d.png",
+    "purpose": "从两个温度点求每千米温差。"
   },
   {
     "id": "8b-normal-pdf108-q3",
@@ -30201,7 +30255,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "031651e2d02e6b992830c12ab12d7f40f62393f528fa4adb29049c4ae7cefb97.png"
+    "studentDiagramAsset": "031651e2d02e6b992830c12ab12d7f40f62393f528fa4adb29049c4ae7cefb97.png",
+    "purpose": "用前后两段分别求行进速度。"
   },
   {
     "id": "8b-normal-pdf108-q4",
@@ -30455,7 +30510,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "扣去首千克后列式。"
   },
   {
     "id": "8b-normal-pdf108-q5",
@@ -30733,7 +30789,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0fef7b8b2ec35354695c313e78dfcaf746039df36c435eb7c98929cfb91f0ebb.png"
+    "studentDiagramAsset": "0fef7b8b2ec35354695c313e78dfcaf746039df36c435eb7c98929cfb91f0ebb.png",
+    "purpose": "把A反射至横轴下方后定直线。"
   },
   {
     "id": "8b-normal-pdf108-q6",
@@ -30994,7 +31051,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4e3bd7d7f42cd904eb8a0bb5e425643c0e553f1c89a7458a02dc49cc65d5a89b.png"
+    "studentDiagramAsset": "4e3bd7d7f42cd904eb8a0bb5e425643c0e553f1c89a7458a02dc49cc65d5a89b.png",
+    "purpose": "从折点区分两种销售单价。"
   },
   {
     "id": "8b-normal-pdf109-q7",
@@ -31323,7 +31381,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "791ad8b57be8c1cde851828db9cf03c53c92a8077ced1074e52188da6e12a213.png"
+    "studentDiagramAsset": "791ad8b57be8c1cde851828db9cf03c53c92a8077ced1074e52188da6e12a213.png",
+    "purpose": "用剩余路程变化写位置关系。"
   },
   {
     "id": "8b-normal-pdf109-q8",
@@ -31584,7 +31643,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ff610b4d488708944f85a36a70960298a73b8834220fbb4c40153ca05331387e.png"
+    "studentDiagramAsset": "ff610b4d488708944f85a36a70960298a73b8834220fbb4c40153ca05331387e.png",
+    "purpose": "由超过10千克的两点求续重单价。"
   },
   {
     "id": "8b-normal-pdf109-q9",
@@ -31845,7 +31905,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ce9f8abab1c12205a312efce1832a1c4ba1cea25b4dcb112c75b111a6b6686a7.png"
+    "studentDiagramAsset": "ce9f8abab1c12205a312efce1832a1c4ba1cea25b4dcb112c75b111a6b6686a7.png",
+    "purpose": "在含固定费时用交点约束单价差。"
   },
   {
     "id": "8b-normal-pdf109-q10",
@@ -32211,7 +32272,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "072516bb8009b330c709ad2268823c37e207c40d6bb603d952d1912a02f7a1fe.png"
+    "studentDiagramAsset": "072516bb8009b330c709ad2268823c37e207c40d6bb603d952d1912a02f7a1fe.png",
+    "purpose": "扣除停留后恢复去程用时。"
   },
   {
     "id": "8b-normal-pdf109-q11-s1",
@@ -32917,7 +32979,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "e08094d60a7d763279850d98478ef4e634440ef341ba8f87ba2ef658b82c9078.png"
+    "studentDiagramAsset": "e08094d60a7d763279850d98478ef4e634440ef341ba8f87ba2ef658b82c9078.png",
+    "purpose": "在乙在途时比较同一时刻位置。"
   },
   {
     "id": "8b-normal-pdf110-q12-s1",
@@ -33172,7 +33235,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "按两次采购量对应列式。"
   },
   {
     "id": "8b-normal-pdf110-q12-s2",
@@ -33435,7 +33499,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "先定单价再消去一类件数。"
   },
   {
     "id": "8b-normal-pdf110-q12-s3",
@@ -33698,7 +33763,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把预算换成件数关系后求可行范围。"
   },
   {
     "id": "8b-normal-pdf110-q13-s1",
@@ -34403,7 +34469,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bd0c969599de9e10d3c03791c59cd20cc9f44e7b38bef54e17100ee34e17e74d.png"
+    "studentDiagramAsset": "bd0c969599de9e10d3c03791c59cd20cc9f44e7b38bef54e17100ee34e17e74d.png",
+    "purpose": "由工资图确定提成率。"
   },
   {
     "id": "8b-normal-pdf111-q14-s1",
@@ -34727,7 +34794,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把价差和件数关系分别入式。"
   },
   {
     "id": "8b-normal-pdf111-q14-s2",
@@ -35033,7 +35101,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从进价与售价提取两种单件利润。"
   },
   {
     "id": "8b-normal-pdf112-q1",
@@ -35449,7 +35518,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "78427e06a9e2a7c7601b13c5466ae78d9bf26c2a6417661467b6bc63f1347a6e.png"
+    "studentDiagramAsset": "78427e06a9e2a7c7601b13c5466ae78d9bf26c2a6417661467b6bc63f1347a6e.png",
+    "purpose": "核对初末水位与斜率方向。"
   },
   {
     "id": "8b-normal-pdf112-q3",
@@ -35953,7 +36023,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把海拔米换成千米再代温度。"
   },
   {
     "id": "8b-normal-pdf112-q5",
@@ -36373,7 +36444,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b3451739d7359aec552e58a3a9d370947ee680f94ee18eff7a128d1fbbb04f91.png"
+    "studentDiagramAsset": "b3451739d7359aec552e58a3a9d370947ee680f94ee18eff7a128d1fbbb04f91.png",
+    "purpose": "由旧价格线恢复单位费用。"
   },
   {
     "id": "8b-normal-pdf113-q7",
@@ -36954,7 +37026,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f3a2ceecf7d7a7fa5c3db7f396b1fc1f6ff924fb114ebd58312ad368ef47f2ed.png"
+    "studentDiagramAsset": "f3a2ceecf7d7a7fa5c3db7f396b1fc1f6ff924fb114ebd58312ad368ef47f2ed.png",
+    "purpose": "把下滑后的顶高与地面高度平均。"
   },
   {
     "id": "8b-normal-pdf113-q10-s1",
@@ -37425,7 +37498,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6fb753a5fe68b302deeb7d125d1ba3bd211ac43668f8400dd150f953df29d85d.png"
+    "studentDiagramAsset": "6fb753a5fe68b302deeb7d125d1ba3bd211ac43668f8400dd150f953df29d85d.png",
+    "purpose": "从图读价格关系并传递给下一变量。"
   },
   {
     "id": "8b-normal-pdf114-q11-s1",
@@ -38404,7 +38478,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由表定销量再建利润方程。"
   },
   {
     "id": "8b-normal-pdf115-q1",
@@ -39019,7 +39094,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "以共同交点逐项检验断言。"
   },
   {
     "id": "8b-normal-pdf115-q3",
@@ -39538,7 +39614,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "根据单位增量定式再求阈值。"
   },
   {
     "id": "8b-normal-pdf115-q5",
@@ -39742,7 +39819,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "67c8bdb368a9546b5a094d9f775a9379b384cf3a890aaf7701df187b31698ee8.png"
+    "studentDiagramAsset": "67c8bdb368a9546b5a094d9f775a9379b384cf3a890aaf7701df187b31698ee8.png",
+    "purpose": "由钟面差换算每分钟路程。"
   },
   {
     "id": "8b-normal-pdf116-q6",
@@ -40021,7 +40099,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "8bcc04b36f04db312309fe8af8692d73b5b85cc993d0a397a6dc98206d314faa.png"
+    "studentDiagramAsset": "8bcc04b36f04db312309fe8af8692d73b5b85cc993d0a397a6dc98206d314faa.png",
+    "purpose": "从总宽还原每级台阶坐标。"
   },
   {
     "id": "8b-normal-pdf116-q7",
@@ -40283,7 +40362,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把两边偏移同时纳入比例式。"
   },
   {
     "id": "8b-normal-pdf116-q8",
@@ -40746,7 +40826,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "构造正斜率负截距的实例。"
   },
   {
     "id": "8b-normal-pdf116-q10",
@@ -41816,7 +41897,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将递减条件与纵截点位置取交。"
   },
   {
     "id": "8b-normal-pdf116-q15",
@@ -42688,7 +42770,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "247cbf30e99b06facd0df7924262530131e953c64e95cf898fa056e8ae2ceadd.png"
+    "studentDiagramAsset": "247cbf30e99b06facd0df7924262530131e953c64e95cf898fa056e8ae2ceadd.png",
+    "purpose": "从两截距求中心点坐标。"
   },
   {
     "id": "8b-normal-pdf117-q18",
@@ -43065,7 +43148,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0942e33ec6419c973e91a82c271b80410ed6a772753ca2557b27932b6ede26f3.png"
+    "studentDiagramAsset": "0942e33ec6419c973e91a82c271b80410ed6a772753ca2557b27932b6ede26f3.png",
+    "purpose": "借边中点分半总面积。"
   },
   {
     "id": "8b-normal-pdf117-q19-s1",
@@ -44464,7 +44548,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "168dcd84861207981bea14c13b1f6aa3367d2de4b8b07d33dbcddd6bedbee7d3.png"
+    "studentDiagramAsset": "168dcd84861207981bea14c13b1f6aa3367d2de4b8b07d33dbcddd6bedbee7d3.png",
+    "purpose": "用递减直线反推横坐标限制。"
   },
   {
     "id": "8b-normal-pdf118-q21-s3",
@@ -44761,7 +44846,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "168dcd84861207981bea14c13b1f6aa3367d2de4b8b07d33dbcddd6bedbee7d3.png"
+    "studentDiagramAsset": "168dcd84861207981bea14c13b1f6aa3367d2de4b8b07d33dbcddd6bedbee7d3.png",
+    "purpose": "由面积比求目标高再找Q。"
   },
   {
     "id": "8b-normal-pdf118-q22-s1",

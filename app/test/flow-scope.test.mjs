@@ -37,7 +37,7 @@ test('quality cannot become complete simply by having questions or setting revie
  assert.equal(methodQuality({fullBookReviewed:true},[q,{...q,role:'practice'}]).ready,false);
 });
 test('content quality is based on guides, conditions and paired verified examples, not paper use',context=>{
- const gaps=JSON.parse(fs.readFileSync(new URL('./fixtures/content-gaps-226cd5681a34.json',import.meta.url)));
+ const gaps=JSON.parse(fs.readFileSync(new URL('./fixtures/content-gaps-notes-r1.json',import.meta.url)));
  const identities=independentQuestionKeys(Object.values(content.terms).flatMap(t=>t.questions));
  const confirmed=taughtProfile(content.terms);
  for(const t of Object.values(content.terms)){

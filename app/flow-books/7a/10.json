@@ -6795,7 +6795,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "9baacc7014cd17e197895462fd561d39e0ca237a1e5b9f697476f14d38415d6a.png"
+    "studentDiagramAsset": "9baacc7014cd17e197895462fd561d39e0ca237a1e5b9f697476f14d38415d6a.png",
+    "difficultyReason": "编写判断（未实测）：半周重合要连同内凹弧与阴影检查，不能只看外边界。"
   },
   {
     "id": "7a-normal-pdf130-q2",
@@ -7062,7 +7063,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "582a4c6ca4d542e6429b55c2b5587ed309a26b2f16bb37eca85f335aa0e40c88.png"
+    "studentDiagramAsset": "582a4c6ca4d542e6429b55c2b5587ed309a26b2f16bb37eca85f335aa0e40c88.png",
+    "difficultyReason": "编写判断（未实测）：求中心要先配对跨图顶点，原图任意一边的中点并不一定合适。"
   },
   {
     "id": "7a-normal-pdf130-q3",
@@ -7345,7 +7347,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "4cd2effaaa4a3abcbca89665c0887a91d9f401f8abf86a6874205566dee82534.png"
+    "studentDiagramAsset": "4cd2effaaa4a3abcbca89665c0887a91d9f401f8abf86a6874205566dee82534.png",
+    "difficultyReason": "编写判断（未实测）：已知顶点的半周对应还要延伸到过中心直线与边的交点，才能逐句判定。"
   },
   {
     "id": "7a-normal-pdf130-q4",
@@ -7591,7 +7594,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：线段和圆都要纳入判断，三角形有轴也不代表半周能重合。"
   },
   {
     "id": "7a-normal-pdf130-q5",
@@ -7855,7 +7859,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "26af0d96f4078670b66efe2f7eced35cc046ce7eb98ec98328f01e291d86a08f.png"
+    "studentDiagramAsset": "26af0d96f4078670b66efe2f7eced35cc046ce7eb98ec98328f01e291d86a08f.png",
+    "difficultyReason": "编写判断（未实测）：两问采用不同中心，先后要把C和B分别当作对应点连线的中点。"
   },
   {
     "id": "7a-normal-pdf130-q6",
@@ -8149,7 +8154,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "afdbd134ad9bd813183df886c2057a4f38a1e5c69fc7d5d5affc73b324d47799.png"
+    "studentDiagramAsset": "afdbd134ad9bd813183df886c2057a4f38a1e5c69fc7d5d5affc73b324d47799.png",
+    "difficultyReason": "编写判断（未实测）：除了包含中心的小三角形还要检查大三角形，互换顺序不另计一对。"
   },
   {
     "id": "7a-normal-pdf131-q7",
@@ -8451,7 +8457,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "c5087712ce3ffff2380efadad3988ad666e00e91cc0813ef3164672dddac05cf.png"
+    "studentDiagramAsset": "c5087712ce3ffff2380efadad3988ad666e00e91cc0813ef3164672dddac05cf.png",
+    "difficultyReason": "编写判断（未实测）：每删一格都可能改变对称中心，须重新检验其余四格能否绕同一点配对。"
   },
   {
     "id": "7a-normal-pdf131-q8",
@@ -8822,7 +8829,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "0168f73a27406bac334444f7949c3b0a8a2edc9855d1f66bc1ef7daec0aa102c.png"
+    "studentDiagramAsset": "0168f73a27406bac334444f7949c3b0a8a2edc9855d1f66bc1ef7daec0aa102c.png",
+    "difficultyReason": "编写判断（未实测）：先由中心对称转移面积和底长，再用面积公式反求像三角形的高。"
   },
   {
     "id": "7a-normal-pdf131-q9",
@@ -9143,7 +9151,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "22c0edbc036e5d6ad313517bc3af73230e310090b16c974428f8328dc1dd25fa.png"
+    "studentDiagramAsset": "22c0edbc036e5d6ad313517bc3af73230e310090b16c974428f8328dc1dd25fa.png",
+    "difficultyReason": "编写判断（未实测）：曲线本身难量，需连AB并借半周对称将两侧弓形面积相抵。"
   },
   {
     "id": "7a-normal-pdf131-q10",
@@ -9447,7 +9456,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "3fba5242d96efbd40526f3a2243b9213ab2506966fb7a3daca797c215644e6a1.png"
+    "studentDiagramAsset": "3fba5242d96efbd40526f3a2243b9213ab2506966fb7a3daca797c215644e6a1.png",
+    "difficultyReason": "编写判断（未实测）：补一格后要使六格分成三对，每一对的中点必须相同。"
   },
   {
     "id": "7a-normal-pdf131-q11-s1-fig1",
@@ -9762,7 +9772,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "5dc69daef90563de90cd00439603d2bdf973c941b1f9adf9430fb667dce55a42.png"
+    "studentDiagramAsset": "5dc69daef90563de90cd00439603d2bdf973c941b1f9adf9430fb667dce55a42.png",
+    "difficultyReason": "编写判断（未实测）：图①不能任连两点取中点，先看边的连接关系辨认对应位置。"
   },
   {
     "id": "7a-normal-pdf131-q11-s1-fig2",
@@ -10080,7 +10091,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7d6174119a7b33650daec59e75775472297da52a446a5c628945222f8f03de0a.png"
+    "studentDiagramAsset": "7d6174119a7b33650daec59e75775472297da52a446a5c628945222f8f03de0a.png",
+    "difficultyReason": "编写判断（未实测）：图②需在多个候选连线中核查共同中点，单组等距无法保证全图重合。"
   },
   {
     "id": "7a-normal-pdf131-q11-s2-fig3",
@@ -10395,7 +10407,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "1160ee68d67b80f0752d8c355556138f6b1944ad370002fc1766aab8ab5c02b7.png"
+    "studentDiagramAsset": "1160ee68d67b80f0752d8c355556138f6b1944ad370002fc1766aab8ab5c02b7.png",
+    "difficultyReason": "编写判断（未实测）：D兼作顶点与中心，只有其余三点需越过D延长等距并保持连接顺序。"
   },
   {
     "id": "7a-normal-pdf131-q11-s2-fig4",
@@ -10710,7 +10723,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2884de7c1b2a6803992a23330a83ef780a69f9c8b868e752d4cad9a32282e3a0.png"
+    "studentDiagramAsset": "2884de7c1b2a6803992a23330a83ef780a69f9c8b868e752d4cad9a32282e3a0.png",
+    "difficultyReason": "编写判断（未实测）：中心落在四边形外，四条射线都要穿过O取像，不能就近连成错误边界。"
   },
   {
     "id": "7a-normal-pdf132-q12",
@@ -11015,7 +11029,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "5b96710f5e20e08060adfa94e716f6170e8a293779fbc08fb9a2e3357ffa08f0.png"
+    "studentDiagramAsset": "5b96710f5e20e08060adfa94e716f6170e8a293779fbc08fb9a2e3357ffa08f0.png",
+    "difficultyReason": "编写判断（未实测）：两图各缺一部分，先用共同给出的B和B₁定中心，再分两个方向补点。"
   },
   {
     "id": "7a-normal-pdf132-q13-s1",
@@ -11307,7 +11322,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7293ea70269d49ed38fde9e5cc37379b3a8a805c9d61f6cd9128e23e5149e6bc.png"
+    "studentDiagramAsset": "7293ea70269d49ed38fde9e5cc37379b3a8a805c9d61f6cd9128e23e5149e6bc.png",
+    "difficultyReason": "编写判断（未实测）：任意过中心直线未必是反射轴，要用半周旋转交换两个半平面解释全等。"
   },
   {
     "id": "7a-normal-pdf132-q13-s2",
@@ -11614,7 +11630,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "3798c6688d160503f4a73a6f65ca65b87a39a7705e36a14beba68d8fa3d733f4.png"
+    "studentDiagramAsset": "3798c6688d160503f4a73a6f65ca65b87a39a7705e36a14beba68d8fa3d733f4.png",
+    "difficultyReason": "编写判断（未实测）：L形没有现成共同中心，须先拆成两个矩形并让分割线同时通过两中心。"
   },
   {
     "id": "7a-normal-pdf132-q13-s3",
@@ -11924,7 +11941,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "48bebc378e5e739ded38c64bce7de70d549ccc9e01848fe980fb329eb1674705.png"
+    "studentDiagramAsset": "48bebc378e5e739ded38c64bce7de70d549ccc9e01848fe980fb329eb1674705.png",
+    "difficultyReason": "编写判断（未实测）：补成矩形后还须平分补入的缺角，才能由两份面积之差保证平分原图。"
   },
   {
     "id": "7a-enhanced-pdf92-q1",
@@ -31671,7 +31689,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2fbf8705d5284d74330244240d4f5b0a033c2d5c9fadc1271842497bd2628751.png"
+    "studentDiagramAsset": "2fbf8705d5284d74330244240d4f5b0a033c2d5c9fadc1271842497bd2628751.png",
+    "difficultyReason": "编写判断（未实测）：转过半周的牌面可能看不出变化，须同时检查点阵与角标。"
   },
   {
     "id": "7a-normal-pdf133-q2",
@@ -32037,7 +32056,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "cf698cabc8a21a457420e0f8a9a8a69be828081950191408858a24e9ddf38cc1.png"
+    "studentDiagramAsset": "cf698cabc8a21a457420e0f8a9a8a69be828081950191408858a24e9ddf38cc1.png",
+    "difficultyReason": "编写判断（未实测）：外框能对折，内部直角三角形却可能只满足半周重合，两个性质须分开判断。"
   },
   {
     "id": "7a-normal-pdf133-q3",
@@ -32691,7 +32711,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "1a1ba4c1cbbb7505bd7f933937df267ff2968872390df3f56757bbc967ca6a9d.png"
+    "studentDiagramAsset": "1a1ba4c1cbbb7505bd7f933937df267ff2968872390df3f56757bbc967ca6a9d.png",
+    "difficultyReason": "编写判断（未实测）：两个等边三角形共用B，要逐端点核对同向60°转动而非误用半周转动。"
   },
   {
     "id": "7a-normal-pdf133-q4",
@@ -33134,7 +33155,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "f5ddec69f1e11975795b113ac06320da68e2d09ce3090aaad56b7bbd05184cb5.png"
+    "studentDiagramAsset": "f5ddec69f1e11975795b113ac06320da68e2d09ce3090aaad56b7bbd05184cb5.png",
+    "difficultyReason": "编写判断（未实测）：折痕复制了一个角，平角扣除58°后还要分成两份。"
   },
   {
     "id": "7a-normal-pdf133-q5",
@@ -33412,7 +33434,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ce955d122c92265c314e1168a95e52f47dcafe74023cf90be04502370f571ce8.png"
+    "studentDiagramAsset": "ce955d122c92265c314e1168a95e52f47dcafe74023cf90be04502370f571ce8.png",
+    "difficultyReason": "编写判断（未实测）：给出的35°以台边为参照，等角反射前须换算为与法线的夹角。"
   },
   {
     "id": "7a-normal-pdf133-q6",
@@ -33723,7 +33746,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7edeb4065f3b99d40642031d777ee898c450f831f2fa43189e82956f2a8022a1.png"
+    "studentDiagramAsset": "7edeb4065f3b99d40642031d777ee898c450f831f2fa43189e82956f2a8022a1.png",
+    "difficultyReason": "编写判断（未实测）：对应角先由反射得到，目标角还跨过中间15°的扇区。"
   },
   {
     "id": "7a-normal-pdf134-q7",
@@ -34002,7 +34026,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "9da1fd91fd6361ae72b5dfb475d2f4e87d82ee8967879bf7d76dc8b31f27bb4b.png"
+    "studentDiagramAsset": "9da1fd91fd6361ae72b5dfb475d2f4e87d82ee8967879bf7d76dc8b31f27bb4b.png",
+    "difficultyReason": "编写判断（未实测）：除转移AD的长度外，还要用垂直平分关系将OC恢复为整条CD。"
   },
   {
     "id": "7a-normal-pdf134-q8",
@@ -34325,7 +34350,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7b8ef7e4709985562ef3b888fc653835ac48a8da94c7fa82a8008719e0a920b2.png"
+    "studentDiagramAsset": "7b8ef7e4709985562ef3b888fc653835ac48a8da94c7fa82a8008719e0a920b2.png",
+    "difficultyReason": "编写判断（未实测）：只能补一个空格，须检验五个原格对每条候选轴共有几个未配对位置。"
   },
   {
     "id": "7a-normal-pdf134-q9",
@@ -34626,7 +34652,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "58386ed0ab995b0d0b62a25334c4e004dac8acc2e8071958356c70ece913cd90.png"
+    "studentDiagramAsset": "58386ed0ab995b0d0b62a25334c4e004dac8acc2e8071958356c70ece913cd90.png",
+    "difficultyReason": "编写判断（未实测）：把一侧阴影绕O转到另一侧，需先确定垂足的对应位置才能拼成可算区域。"
   },
   {
     "id": "7a-normal-pdf134-q10",
@@ -35141,7 +35168,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7a9580db62e044c706304d69f8aaf66122faee069205b4681ef2b0ea52701057.png"
+    "studentDiagramAsset": "7a9580db62e044c706304d69f8aaf66122faee069205b4681ef2b0ea52701057.png",
+    "difficultyReason": "编写判断（未实测）：旋转给出一组等长，反射另给一组，先凑出两段之和才能合并面积。"
   },
   {
     "id": "7a-normal-pdf134-q11",
@@ -35436,7 +35464,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "de23c6b56ca7e09c6ad42469411c19b4007b6e7879b9dcd49bcfe61f10fed6d7.png"
+    "studentDiagramAsset": "de23c6b56ca7e09c6ad42469411c19b4007b6e7879b9dcd49bcfe61f10fed6d7.png",
+    "difficultyReason": "编写判断（未实测）：须由两对像点复核共同中点，再沿第三条过中心的直线补全三角形。"
   },
   {
     "id": "7a-normal-pdf134-q12-sfig1",
@@ -36102,7 +36131,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "564dc0033f7167a055e2207923834e8c76b5d250f1f38494187d38f405d72419.png"
+    "studentDiagramAsset": "564dc0033f7167a055e2207923834e8c76b5d250f1f38494187d38f405d72419.png",
+    "difficultyReason": "编写判断（未实测）：图1的A与D重合，不能直接作它们连线的中垂线，应另选分离的像点。"
   },
   {
     "id": "7a-normal-pdf134-q12-sfig2",
@@ -36768,7 +36798,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b6d5461c7d3d348437af92f240376bd4b1e8e5ddd77e1745ae565fb4705275c8.png"
+    "studentDiagramAsset": "b6d5461c7d3d348437af92f240376bd4b1e8e5ddd77e1745ae565fb4705275c8.png",
+    "difficultyReason": "编写判断（未实测）：图2的B与E重合于同一固定点，需借C与F定轴再核查该轴是否经过固定点。"
   },
   {
     "id": "7a-normal-pdf135-q13-s1",
@@ -37056,7 +37087,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "37654743b786c7948720402b315958f30a5dcb0f4b2f645af9a30ed7230601d8.png"
+    "studentDiagramAsset": "37654743b786c7948720402b315958f30a5dcb0f4b2f645af9a30ed7230601d8.png",
+    "difficultyReason": "编写判断（未实测）：同心圆与三辐图的反射性质相近，半周转动却不同，须分别检验两类对称。"
   },
   {
     "id": "7a-normal-pdf135-q13-s2",
@@ -37616,7 +37648,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "37654743b786c7948720402b315958f30a5dcb0f4b2f645af9a30ed7230601d8.png"
+    "studentDiagramAsset": "37654743b786c7948720402b315958f30a5dcb0f4b2f645af9a30ed7230601d8.png",
+    "difficultyReason": "编写判断（未实测）：要设计两种性质组合，内部图案除保留轴外，还要分别破坏和保留半周对称。"
   },
   {
     "id": "7a-normal-pdf135-q14-s1",
@@ -38292,7 +38325,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "24a3b9b71bd67c96663e56ef8533e400b26b0adf1ff9692034e2531ac7c3104d.png"
+    "studentDiagramAsset": "24a3b9b71bd67c96663e56ef8533e400b26b0adf1ff9692034e2531ac7c3104d.png",
+    "difficultyReason": "编写判断（未实测）：先由A折到C确定垂直平分线，再以所得折痕为轴求另一个点的像。"
   },
   {
     "id": "7a-normal-pdf135-q14-s2",
@@ -38753,7 +38787,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "24a3b9b71bd67c96663e56ef8533e400b26b0adf1ff9692034e2531ac7c3104d.png"
+    "studentDiagramAsset": "24a3b9b71bd67c96663e56ef8533e400b26b0adf1ff9692034e2531ac7c3104d.png",
+    "difficultyReason": "编写判断（未实测）：折痕两侧角相等，但48°只占其中一部分，还须结合共线平角建立关系。"
   },
   {
     "id": "7a-normal-pdf135-q14-s3",
@@ -39114,7 +39149,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "24a3b9b71bd67c96663e56ef8533e400b26b0adf1ff9692034e2531ac7c3104d.png"
+    "studentDiagramAsset": "24a3b9b71bd67c96663e56ef8533e400b26b0adf1ff9692034e2531ac7c3104d.png",
+    "difficultyReason": "编写判断（未实测）：反射只能先转移一块面积，再用同高底比和中点关系恢复整个三角形。"
   },
   {
     "id": "7a-normal-pdf136-q1",
@@ -39380,7 +39416,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4e0a90a291cb276ef3f68cd965b113f204c13a1773cdc760a78efdd027eebec4.png"
+    "studentDiagramAsset": "4e0a90a291cb276ef3f68cd965b113f204c13a1773cdc760a78efdd027eebec4.png",
+    "difficultyReason": "编写判断（未实测）：须把同心圆过共同圆心的任意直线与其他图案有限条轴比较。"
   },
   {
     "id": "7a-normal-pdf136-q2",
@@ -39657,7 +39694,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "9f87a31b0614539b849aba462e13b06fdfb8ca6a6c9bcfc6921ced0ca01a8b82.png"
+    "studentDiagramAsset": "9f87a31b0614539b849aba462e13b06fdfb8ca6a6c9bcfc6921ced0ca01a8b82.png",
+    "difficultyReason": "编写判断（未实测）：两圆半径相等仍不够，指定直线还要垂直平分圆心连线。"
   },
   {
     "id": "7a-normal-pdf136-q3",
@@ -39974,7 +40012,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b5049e07747150c2bc191f8f8fc16bc06aed71959a4afde141781b0acb2fea78.png"
+    "studentDiagramAsset": "b5049e07747150c2bc191f8f8fc16bc06aed71959a4afde141781b0acb2fea78.png",
+    "difficultyReason": "编写判断（未实测）：凹形图案容易数错格，须选同一凹顶点作参照再核查第二点。"
   },
   {
     "id": "7a-normal-pdf136-q4",
@@ -40310,7 +40349,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "9ef0261ee21734c88f9d5339c80605b2b4574be7e0229c3d0b2d931d35b5a5e8.png"
+    "studentDiagramAsset": "9ef0261ee21734c88f9d5339c80605b2b4574be7e0229c3d0b2d931d35b5a5e8.png",
+    "difficultyReason": "编写判断（未实测）：补完为奇数个格，须找到中心自配格并核对另外两对的中点。"
   },
   {
     "id": "7a-normal-pdf136-q5",
@@ -41007,7 +41047,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "e210fc70bd4640d7bb0f6d6e844177579e55defd414a3a938cce4ee9bd08b9d7.png"
+    "studentDiagramAsset": "e210fc70bd4640d7bb0f6d6e844177579e55defd414a3a938cce4ee9bd08b9d7.png",
+    "difficultyReason": "编写判断（未实测）：多次碰边后应只反转垂直于桌边的方向分量，还须检查途中先遇到哪个球洞。"
   },
   {
     "id": "7a-normal-pdf137-q7",
@@ -41272,7 +41313,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85a41bb046b6526666f94a1fdabbdc2e876f78cd8a4efe2a9f329e685130c7be.png"
+    "studentDiagramAsset": "85a41bb046b6526666f94a1fdabbdc2e876f78cd8a4efe2a9f329e685130c7be.png",
+    "difficultyReason": "编写判断（未实测）：四个标志外框相同，区别在于内部图样是否也保留竖直对称轴。"
   },
   {
     "id": "7a-normal-pdf137-q8",
@@ -41538,7 +41580,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "eb8be3f5f2a1683b0b37461f2fb9f74877be573294194797ec3432540283a334.png"
+    "studentDiagramAsset": "eb8be3f5f2a1683b0b37461f2fb9f74877be573294194797ec3432540283a334.png",
+    "difficultyReason": "编写判断（未实测）：两个相邻正方形共用一边，半周旋转时共边端点要互换而非各自固定。"
   },
   {
     "id": "7a-normal-pdf137-q9",
@@ -41849,7 +41892,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "58fdd29a822b54f75eec298e194a3cd3c75998be20a371d2d73dc751722991e7.png"
+    "studentDiagramAsset": "58fdd29a822b54f75eec298e194a3cd3c75998be20a371d2d73dc751722991e7.png",
+    "difficultyReason": "编写判断（未实测）：全段BE和重合段FC分别是底边与位移的和与差，需联立求位移。"
   },
   {
     "id": "7a-normal-pdf137-q10",
@@ -42455,7 +42499,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "d86b0ec175fa87229c71fa5bc5cf9f6ec8bcabb943466f695fa2f24becd5c1b3.png"
+    "studentDiagramAsset": "d86b0ec175fa87229c71fa5bc5cf9f6ec8bcabb943466f695fa2f24becd5c1b3.png",
+    "difficultyReason": "编写判断（未实测）：先在像图借垂线与55°转角求锐角，再按对应关系换回原角。"
   },
   {
     "id": "7a-normal-pdf137-q11",
@@ -42848,7 +42893,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "fe21309114e43a59d4d3063ffbc8524670647fbf67ebeca090969adbfa1f6a6d.png"
+    "studentDiagramAsset": "fe21309114e43a59d4d3063ffbc8524670647fbf67ebeca090969adbfa1f6a6d.png",
+    "difficultyReason": "编写判断（未实测）：候选格点需对三对顶点给出相等半径和统一转角，不能只查最近的点。"
   },
   {
     "id": "7a-normal-pdf137-q12",
@@ -43295,7 +43341,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "100ee3103ef3a53f5b381908e62b323f5f5c27872493871e7df73c4f871c0918.png"
+    "studentDiagramAsset": "100ee3103ef3a53f5b381908e62b323f5f5c27872493871e7df73c4f871c0918.png",
+    "difficultyReason": "编写判断（未实测）：两幅间先读平移分量，下一步又要改用不动点与顺时针转角描述。"
   },
   {
     "id": "7a-normal-pdf137-q13",
@@ -43678,7 +43725,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "061d9251b2d97ab6c9784a35dff383813a15f60385ee8b5c77953d65a3ca39b5.png"
+    "studentDiagramAsset": "061d9251b2d97ab6c9784a35dff383813a15f60385ee8b5c77953d65a3ca39b5.png",
+    "difficultyReason": "编写判断（未实测）：量角器两条射线均不从零起读，须先求刻度差再由角平分线加倍。"
   },
   {
     "id": "7a-normal-pdf138-q14",
@@ -44011,7 +44059,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "06b3395169987a637e3f6bcb1afcc90449d27c5c442cbf2f9e3e5932e1b3c4de.png"
+    "studentDiagramAsset": "06b3395169987a637e3f6bcb1afcc90449d27c5c442cbf2f9e3e5932e1b3c4de.png",
+    "difficultyReason": "编写判断（未实测）：最长半径的扇形没有覆盖全部扫过区域，还需找出边界外的一块直角三角形。"
   },
   {
     "id": "7a-normal-pdf138-q15",
@@ -44294,7 +44343,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2150325b06b467eada4e51d9c1e2c500ad0156ddc6ea587a3e019a4a31925c0b.png"
+    "studentDiagramAsset": "2150325b06b467eada4e51d9c1e2c500ad0156ddc6ea587a3e019a4a31925c0b.png",
+    "difficultyReason": "编写判断（未实测）：斜边方向改变后仍须按顶点对应确认AE与CF来自同一条边。"
   },
   {
     "id": "7a-normal-pdf138-q16",
@@ -44620,7 +44670,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "a49636d61b38ea7cb5ac8eeaf87595d3fcf9ce61bc43701adbd42c089b4512af.png"
+    "studentDiagramAsset": "a49636d61b38ea7cb5ac8eeaf87595d3fcf9ce61bc43701adbd42c089b4512af.png",
+    "difficultyReason": "编写判断（未实测）：三块阴影分散在不同位置，须将两三角板未着色区域拼接后再作面积差。"
   },
   {
     "id": "7a-normal-pdf138-q17",
@@ -44901,7 +44952,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "852513a52d4778544660864ca3360befe1f983944d8354f07aa8c3527f11ddee.png"
+    "studentDiagramAsset": "852513a52d4778544660864ca3360befe1f983944d8354f07aa8c3527f11ddee.png",
+    "difficultyReason": "编写判断（未实测）：三次反射的轴不同，需把三个外角分别转回P周围才能凑成周角。"
   },
   {
     "id": "7a-normal-pdf138-q18",
@@ -45457,7 +45509,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ffb7ed6ac90b2ba4051651ff7f6cfc7d980e07df413a27026cc7b019b4366a5d.png"
+    "studentDiagramAsset": "ffb7ed6ac90b2ba4051651ff7f6cfc7d980e07df413a27026cc7b019b4366a5d.png",
+    "difficultyReason": "编写判断（未实测）：两次折叠产生不同的等长关系，需沿指定射线排列各段再利用三倍条件。"
   },
   {
     "id": "7a-normal-pdf138-q19",
@@ -45934,7 +45987,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85086d94eb2aca360081dbc5d045b6e91d59f80f9f8b3802218fe309409c198f.png"
+    "studentDiagramAsset": "85086d94eb2aca360081dbc5d045b6e91d59f80f9f8b3802218fe309409c198f.png",
+    "difficultyReason": "编写判断（未实测）：三个离轴顶点要分别等距反射，而位于轴上的D必须留在原位。"
   },
   {
     "id": "7a-normal-pdf139-q20",
@@ -46225,7 +46279,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "da19953b9dba23ec3449da2c0472f837fd3ac5cbec003d27afdd03f580c4d813.png"
+    "studentDiagramAsset": "da19953b9dba23ec3449da2c0472f837fd3ac5cbec003d27afdd03f580c4d813.png",
+    "difficultyReason": "编写判断（未实测）：两圆未直接标出对称中心，先找圆心连线中点再作A的半周像。"
   },
   {
     "id": "7a-normal-pdf139-q21",
@@ -46516,7 +46571,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "840a1d75858d72d84fc03b553be4a89a69e65b0f10718ae504ef826e65004781.png"
+    "studentDiagramAsset": "840a1d75858d72d84fc03b553be4a89a69e65b0f10718ae504ef826e65004781.png",
+    "difficultyReason": "编写判断（未实测）：A与B既确定中心又互为像，余下两点须延长过中心取等距点。"
   },
   {
     "id": "7a-normal-pdf139-q22-s1",
@@ -46851,7 +46907,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4d4bebe64470fdadd00a8cbb28240b61e5efd123a26ec42c016efa5585233262.png"
+    "studentDiagramAsset": "4d4bebe64470fdadd00a8cbb28240b61e5efd123a26ec42c016efa5585233262.png",
+    "difficultyReason": "编写判断（未实测）：半径不变只确定圆，直线BC还给出两个交点，须排除未转动的位置。"
   },
   {
     "id": "7a-normal-pdf139-q22-s2",
@@ -47231,7 +47288,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4d4bebe64470fdadd00a8cbb28240b61e5efd123a26ec42c016efa5585233262.png"
+    "studentDiagramAsset": "4d4bebe64470fdadd00a8cbb28240b61e5efd123a26ec42c016efa5585233262.png",
+    "difficultyReason": "编写判断（未实测）：双圆定长会产生两个交点，还需用第一问的转动方向排除镜像。"
   },
   {
     "id": "7a-normal-pdf140-q23-s1",
@@ -47537,7 +47595,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png"
+    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png",
+    "difficultyReason": "编写判断（未实测）：三点的横坐标都增加6，不能把边长或顶点之间的距离当作位移。"
   },
   {
     "id": "7a-normal-pdf140-q23-s2",
@@ -47918,7 +47977,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png"
+    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png",
+    "difficultyReason": "编写判断（未实测）：本问以新顶点B₁为中心，须从平移后的图读出两个相对位移再转直角。"
   },
   {
     "id": "7a-normal-pdf140-q23-s3",
@@ -48412,7 +48472,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png"
+    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png",
+    "difficultyReason": "编写判断（未实测）：折痕BC倾斜，需同时改变横纵坐标并核查垂直平分，不能只翻转一个分量。"
   },
   {
     "id": "7a-normal-pdf140-q23-s4",
@@ -48907,7 +48968,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png"
+    "studentDiagramAsset": "ba5c05e16c3a802c72d09afd5e119b5204d73976c0dddf631cc9df87fed46f4a.png",
+    "difficultyReason": "编写判断（未实测）：从两次运动反求一次旋转，须确定复合变换的不动点并核对所有顶点。"
   },
   {
     "id": "7a-normal-pdf140-q24-s1",
@@ -49246,7 +49308,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85a04f0e3b28895113e9fe0224c451afd48bb446f37b1aad34567da73d34c16c.png"
+    "studentDiagramAsset": "85a04f0e3b28895113e9fe0224c451afd48bb446f37b1aad34567da73d34c16c.png",
+    "difficultyReason": "编写判断（未实测）：每段弧更换圆心，前一段的终点是下一段的起点，且有270°优弧。"
   },
   {
     "id": "7a-normal-pdf140-q24-s2",
@@ -49693,7 +49756,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85a04f0e3b28895113e9fe0224c451afd48bb446f37b1aad34567da73d34c16c.png"
+    "studentDiagramAsset": "85a04f0e3b28895113e9fe0224c451afd48bb446f37b1aad34567da73d34c16c.png",
+    "difficultyReason": "编写判断（未实测）：各段弧长可按总角度相加，面积却需区分凸出与凹入的扇形。"
   },
   {
     "id": "7a-normal-pdf141-q25-s1",
@@ -49988,7 +50052,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7d1a368759f3e909c0a32c1312df41c96347c6ade769a74e8b4cd51a85cec9fb.png"
+    "studentDiagramAsset": "7d1a368759f3e909c0a32c1312df41c96347c6ade769a74e8b4cd51a85cec9fb.png",
+    "difficultyReason": "编写判断（未实测）：竖轴在网格内部，像点横坐标要按离轴距离反向取得，纵坐标不变。"
   },
   {
     "id": "7a-normal-pdf141-q25-s2",
@@ -50407,7 +50472,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7d1a368759f3e909c0a32c1312df41c96347c6ade769a74e8b4cd51a85cec9fb.png"
+    "studentDiagramAsset": "7d1a368759f3e909c0a32c1312df41c96347c6ade769a74e8b4cd51a85cec9fb.png",
+    "difficultyReason": "编写判断（未实测）：可先借反射等积回到原图，再从外接矩形扣掉三块直角三角形。"
   },
   {
     "id": "7a-normal-pdf141-q25-s3-fig2",
@@ -50759,7 +50825,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b930e3d676dc6015607b6b2dab69e76abebe11e36524482e9a23b9fb1a405b67.png"
+    "studentDiagramAsset": "b930e3d676dc6015607b6b2dab69e76abebe11e36524482e9a23b9fb1a405b67.png",
+    "difficultyReason": "编写判断（未实测）：图2选轴上格点作半周中心时，三个像点都须留在给定边界内。"
   },
   {
     "id": "7a-normal-pdf141-q25-s3-fig3",
@@ -51111,7 +51178,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "8d3c7ad944b73eb44050dd0173417fde7bfbdf25ff66a230ce7acb7b730f4d40.png"
+    "studentDiagramAsset": "8d3c7ad944b73eb44050dd0173417fde7bfbdf25ff66a230ce7acb7b730f4d40.png",
+    "difficultyReason": "编写判断（未实测）：图3另选轴端格点作四分之一转，既要满足与前图不同又要检验全部坐标。"
   },
   {
     "id": "7a-normal-pdf141-q26-s1",
@@ -51617,7 +51685,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85ad2fdc79844c999224656758889b6ecb19fadf5bd19ec868b6c8f629c0db67.png"
+    "studentDiagramAsset": "85ad2fdc79844c999224656758889b6ecb19fadf5bd19ec868b6c8f629c0db67.png",
+    "difficultyReason": "编写判断（未实测）：斜向对应线段的中垂线须借网格定位，并用另外两对顶点验证。"
   },
   {
     "id": "7a-normal-pdf141-q26-s2",
@@ -51962,7 +52031,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85ad2fdc79844c999224656758889b6ecb19fadf5bd19ec868b6c8f629c0db67.png"
+    "studentDiagramAsset": "85ad2fdc79844c999224656758889b6ecb19fadf5bd19ec868b6c8f629c0db67.png",
+    "difficultyReason": "编写判断（未实测）：要把PA借反射换成PD，使折线拉直，还须核查交点落在线段DC上。"
   },
   {
     "id": "7a-normal-pdf141-q26-s3",
@@ -52289,7 +52359,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "85ad2fdc79844c999224656758889b6ecb19fadf5bd19ec868b6c8f629c0db67.png"
+    "studentDiagramAsset": "85ad2fdc79844c999224656758889b6ecb19fadf5bd19ec868b6c8f629c0db67.png",
+    "difficultyReason": "编写判断（未实测）：外框面积容易取得，但剩余三个角区底高各异，要分别扣减。"
   },
   {
     "id": "7a-normal-pdf142-q1",

@@ -585,7 +585,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两次平方差分解都会产生14，约去公共因子时需保留多出的一份。",
+    "purpose": "利用相邻偶数分解分子并反求非零分母。"
   },
   {
     "id": "7a-normal-pdf44-q10",
@@ -1057,7 +1059,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "31160b9f68dc33031672b9b88dc3c68b6b05f49f877fd18742eabbad820fd0c7.png"
+    "studentDiagramAsset": "31160b9f68dc33031672b9b88dc3c68b6b05f49f877fd18742eabbad820fd0c7.png",
+    "difficultyReason": "编写判断（未实测）：阴影分散在两块正方形内，先要确定跨两块的三角形底和高再扣除。",
+    "purpose": "按面积加减重组阴影并化简含a、b的式子。"
   },
   {
     "id": "7a-normal-pdf44-q11-s1",
@@ -1432,7 +1436,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：首个乘积可用平方差，后两项分别带减号，须防展开后漏变号。",
+    "purpose": "提取公因数2并比较两平方展开后的交叉项。"
   },
   {
     "id": "7a-normal-pdf44-q11-s2",
@@ -1814,7 +1820,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：先以100为中心配对，所得差还能与10009再配成平方差。",
+    "purpose": "连续两次选取简算所需的共同中心数。"
   },
   {
     "id": "7a-normal-pdf45-q12-s1",
@@ -2214,7 +2222,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：乘积展开后须把x与y项重新合成已知的和才能求积。",
+    "purpose": "把(x+2)(y+2)整理为含和与积的式子。"
   },
   {
     "id": "7a-normal-pdf45-q12-s2",
@@ -2638,7 +2648,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：除从条件恢复xy外，目标中6xy还要分出2xy才能凑平方。",
+    "purpose": "用和的平方与剩余交叉项求值。"
   },
   {
     "id": "7a-normal-pdf45-q13",
@@ -2896,7 +2908,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：平方差分解只给出两因子，还需用连续奇数的通式显出8的整数倍。"
   },
   {
     "id": "7a-normal-pdf45-q14-s1-i",
@@ -3265,7 +3278,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：从低次例子过渡到一般次幂时，要追踪混合项成对相消及首尾保留。"
   },
   {
     "id": "7a-normal-pdf45-q14-s1-ii",
@@ -3629,7 +3643,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：把立方差对应到有限幂和，先要识别隐含的底数1。"
   },
   {
     "id": "7a-normal-pdf45-q14-s1-iii",
@@ -3952,7 +3967,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：一般式中首项指数比项数少1，还须利用2−1消去外因子。"
   },
   {
     "id": "7a-normal-pdf45-q14-s2",
@@ -4290,7 +4306,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：项数较大，须由末项的指数确定差式的幂次，不能逐项累加。"
   },
   {
     "id": "7a-normal-pdf45-q14-s3",
@@ -4546,7 +4563,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：正负交替使常规作差失效，错位后应相加并检查两端符号。"
   },
   {
     "id": "7a-normal-pdf46-q1",
@@ -4768,7 +4786,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：平方差结构有时被项的顺序和负号遮住，须先找不变项与变号项。"
   },
   {
     "id": "7a-normal-pdf46-q2",
@@ -5183,7 +5202,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：常数项只给出b与a²的联系，还要先用一次项锁定a。",
+    "purpose": "从恒等式分两步比较一次项和常数项。"
   },
   {
     "id": "7a-normal-pdf46-q3",
@@ -5666,7 +5687,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "beec34b054b39bb83d7a51dbe019b9e66dae336462ce7871ad883475e6d9f7c3.png"
+    "studentDiagramAsset": "beec34b054b39bb83d7a51dbe019b9e66dae336462ce7871ad883475e6d9f7c3.png",
+    "difficultyReason": "编写判断（未实测）：剪拼前后边长单位发生变化，空白面积须从外框扣掉四块而非一块。",
+    "purpose": "由四块m×n矩形解释中央正方形的面积。"
   },
   {
     "id": "7a-normal-pdf46-q4",
@@ -6029,7 +6052,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两个负首项保持不变，平方后符号变正，不能误判成整体取负。",
+    "purpose": "把−2a视作平方差公式中的共同项。"
   },
   {
     "id": "7a-normal-pdf46-q5",
@@ -6391,7 +6416,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：中间项同时包含两系数、倍数2与减号，漏一项就会改变结果。",
+    "purpose": "完整写出2a与−4b的二倍积。"
   },
   {
     "id": "7a-normal-pdf46-q6",
@@ -6756,7 +6783,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两个带分数表面不对称，须把后者改写成30减去分数。",
+    "purpose": "围绕30配出和差再简算。"
   },
   {
     "id": "7a-normal-pdf46-q7",
@@ -7171,7 +7200,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：一次项的系数要先减半再平方，不能直接把3平方。",
+    "purpose": "从交叉项倒推缺少的常数项。"
   },
   {
     "id": "7a-normal-pdf46-q8",
@@ -7418,7 +7449,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：和的平方与差的平方需组合使用，尤其要分清作差得到的是4xy。"
   },
   {
     "id": "7a-normal-pdf46-q9",
@@ -7792,7 +7824,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：三个因式缺少最初的差因子，补乘后连续抵消还要除回。",
+    "purpose": "补出2²−1并追踪连续平方差的指数。"
   },
   {
     "id": "7a-normal-pdf46-q10",
@@ -8251,7 +8285,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：增加的面积是新旧平方之差，不能只把边长增量平方。",
+    "purpose": "以原边长为未知数建立面积增量等式。"
   },
   {
     "id": "7a-normal-pdf46-q11-s1",
@@ -8634,7 +8670,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两组乘积的共同项均不在同一位置，第二组还受外层减号影响。",
+    "purpose": "重排因式识别两组平方差并正确相减。"
   },
   {
     "id": "7a-normal-pdf46-q11-s2",
@@ -8868,7 +8906,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相邻整数的积与中间数平方只差1，关键是反向识别平方差。"
   },
   {
     "id": "7a-normal-pdf47-q12",
@@ -9133,7 +9172,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：展开后需发现二次项与一次项系数成比例，才能整体利用已知方程。"
   },
   {
     "id": "7a-normal-pdf47-q13-s1",
@@ -9530,7 +9570,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：展开乘积时一次项组合为y−x，乘积项却带负号。",
+    "purpose": "由已知差和乘积展开式解出xy。"
   },
   {
     "id": "7a-normal-pdf47-q13-s2",
@@ -9954,7 +9996,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：目标的两个平方均带负号，凑负的差平方后还余一部分交叉项。",
+    "purpose": "把目标改写为−(y−x)²与xy的组合。"
   },
   {
     "id": "7a-normal-pdf47-q14-s1",
@@ -10334,7 +10378,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：已知两数之和并非平方和，需扣除两份乘积。",
+    "purpose": "利用给出的和、积求两数平方和。"
   },
   {
     "id": "7a-normal-pdf47-q14-s2",
@@ -10717,7 +10763,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：二项式公式要递用两次，展开时须确保三对乘积各出现两次。",
+    "purpose": "从(a+b)+c分组推导三项和的平方。"
   },
   {
     "id": "7a-normal-pdf47-q14-s3",
@@ -11104,7 +11152,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：需先求两两乘积之和，再平方它并借和为零消去混合项，才能转回四次和。",
+    "purpose": "将四次和转成平方和的平方扣去两两平方积。"
   },
   {
     "id": "7a-normal-pdf48-q1",
@@ -11402,7 +11452,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两个已知因子已占去部分次数，待填的是幂而非指数。",
+    "purpose": "按恒等式补齐三因子乘积的缺失幂。"
   },
   {
     "id": "7a-normal-pdf48-q2",
@@ -11908,7 +11960,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：连续判错需兼顾负底数奇偶与非零数的零次幂。",
+    "purpose": "逐式核查商的指数差及符号。"
   },
   {
     "id": "7a-normal-pdf48-q3",
@@ -12168,7 +12222,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数里既有减法又有倍数，分母要用整个已知幂的平方。"
   },
   {
     "id": "7a-normal-pdf48-q5",
@@ -12463,7 +12518,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：题目要求恒等填式，单取a为零无法确定所缺因子。",
+    "purpose": "由目标次数与已有次数之差补出幂。"
   },
   {
     "id": "7a-normal-pdf48-q7",
@@ -12784,7 +12841,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：底数含系数2，作商保留的指数仍作用于系数。",
+    "purpose": "先把2a作为整体相除再展开乘方。"
   },
   {
     "id": "7a-normal-pdf48-q8",
@@ -13121,7 +13180,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先乘方再连续相除，最后的奇次幂会改变商的符号。",
+    "purpose": "按从左到右的顺序处理两个除数。"
   },
   {
     "id": "7a-normal-pdf48-q9",
@@ -13533,7 +13594,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：条件经移项才显出两指数相同，直接求x和y并无必要。",
+    "purpose": "依据指数相等判断两个正数幂的商。"
   },
   {
     "id": "7a-normal-pdf48-q10",
@@ -14086,7 +14149,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：所求的幂在拆分后位于分母，需从商与被除数反推。",
+    "purpose": "将2n−m写成平方幂与未知幂的商所对应的指数。"
   },
   {
     "id": "7a-normal-pdf48-q12-s1",
@@ -14602,7 +14667,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数含一减一加，只有减去的b对应分母因子。",
+    "purpose": "用三个已知幂表示3的a−b+c次幂。"
   },
   {
     "id": "7a-normal-pdf48-q12-s2",
@@ -15167,7 +15234,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：80中因子4重复两次，须转成指数中b的两倍。",
+    "purpose": "从5、4与80的乘法关系反推指数关系。"
   },
   {
     "id": "7a-normal-pdf48-q13",
@@ -15437,7 +15506,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两边指数都含n，化简后还要检查底数是否允许由幂相等推出指数相等。"
   },
   {
     "id": "7a-normal-pdf48-q14",
@@ -16005,7 +16075,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：先统一成底数2，目标所含的指数差却与求出的差方向相反。",
+    "purpose": "用3m−2n的值化简负底数上的指数。"
   },
   {
     "id": "7a-normal-pdf49-q1",
@@ -16334,7 +16406,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：逐项除法需同步处理系数、各字母指数及约尽的因子。",
+    "purpose": "核对单项式的商是否遗漏或多留字母。"
   },
   {
     "id": "7a-normal-pdf49-q2",
@@ -16648,7 +16722,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：由积反求因式时，两负系数相除且b恰好约尽。",
+    "purpose": "核对分数系数的商与剩余字母。"
   },
   {
     "id": "7a-normal-pdf49-q3",
@@ -17069,7 +17145,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：式中有两层乘方，面积除以底后还差一个倍数2。",
+    "purpose": "先展开积的乘方再由三角形面积反求高。"
   },
   {
     "id": "7a-normal-pdf49-q6",
@@ -17395,7 +17473,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：科学记数法的两部分用不同运算，系数作商而指数作差。",
+    "purpose": "分开处理数值系数与10的幂。"
   },
   {
     "id": "7a-normal-pdf49-q7",
@@ -17709,7 +17789,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：已知因子带负号且含全部b的幂，需同时处理变号和约尽。",
+    "purpose": "从单项式乘积还原缺少的M。"
   },
   {
     "id": "7a-normal-pdf49-q8",
@@ -18224,7 +18306,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：除数的指数是整个和的两倍，作差时容易漏减2n。",
+    "purpose": "展开分母指数后对带括号的指数作差。"
   },
   {
     "id": "7a-normal-pdf49-q9",
@@ -18558,7 +18642,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先平方再相除，化简后还要把剩余指数识别为已知指数的两倍。",
+    "purpose": "把所得x的幂整体换成已知数的平方。"
   },
   {
     "id": "7a-normal-pdf49-q10",
@@ -19139,7 +19225,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：右侧没有a意味着其指数为零，比较所得n非整数还需考虑底数范围。"
   },
   {
     "id": "7a-normal-pdf49-q12",
@@ -19471,7 +19558,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：连续两次除法都涉及x和y，最后只约尽其中一个字母。",
+    "purpose": "按次序记录两次作商后各字母的剩余指数。"
   },
   {
     "id": "7a-normal-pdf49-q13",
@@ -19802,7 +19891,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：立方和平方对负号影响不同，最后除分数又要取倒数。",
+    "purpose": "处理带符号的幂和分数除数。"
   },
   {
     "id": "7a-normal-pdf49-q14",
@@ -20382,7 +20473,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：恒等条件同时约束系数与两组指数，需逐项匹配后联立处理。",
+    "purpose": "利用任取非零变量均成立的条件比较系数和次数。"
   },
   {
     "id": "7a-normal-pdf50-q1",
@@ -20755,7 +20848,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：负除数作用于差的两项，第二项的符号要翻转。",
+    "purpose": "将多项式每项分别除以−5xy。"
   },
   {
     "id": "7a-normal-pdf50-q2",
@@ -20992,7 +21087,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：矩形的宽需由面积反求，末项2a除以长后仍要留下1。"
   },
   {
     "id": "7a-normal-pdf50-q3",
@@ -21371,7 +21467,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：同一除数能分配给被除式各项，但不能任意拆开除数。",
+    "purpose": "判断哪些拆分保留原商。"
   },
   {
     "id": "7a-normal-pdf50-q6",
@@ -21747,7 +21845,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两项都以差为底，直接展开会增加运算量，整体验算更简短。",
+    "purpose": "把x−y当作一个底数逐项约幂。"
   },
   {
     "id": "7a-normal-pdf50-q8",
@@ -22126,7 +22226,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：从积恢复整式涉及三项变号，还要保留只在一项出现的y。",
+    "purpose": "逐项逆算与−5x相乘的多项式。"
   },
   {
     "id": "7a-normal-pdf50-q9",
@@ -22376,7 +22478,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：除以负分数相当于乘负倒数，比较系数时中间项另有负号。"
   },
   {
     "id": "7a-normal-pdf50-q10",
@@ -22756,7 +22859,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：错误结果是商，须先逆推B才能回到题目所求的和。",
+    "purpose": "根据误做的除法恢复被除式再加A。"
   },
   {
     "id": "7a-normal-pdf50-q11",
@@ -23129,7 +23234,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：三项中a、b次数不同，第一项的c在除数中没有对应因子。",
+    "purpose": "逐项约去3ab并保留未参与相除的因子。"
   },
   {
     "id": "7a-normal-pdf51-q12",
@@ -23502,7 +23609,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：分数项需除以负系数，第三项则出现负负得正。",
+    "purpose": "核查三个商的分数系数与符号。"
   },
   {
     "id": "7a-normal-pdf51-q13",
@@ -24240,7 +24349,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：由乘积逆读商时须分清所除的是哪一个因式，并排除除数为零。"
   },
   {
     "id": "7a-normal-pdf52-q1",
@@ -24742,7 +24852,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：选项混入零次幂和积的乘方，不能只核指数差。",
+    "purpose": "依次检查非零底数、系数乘方和字母约分。"
   },
   {
     "id": "7a-normal-pdf52-q2",
@@ -25121,7 +25233,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：反乘得到的是带符号的整项，遮挡位置前已写有减号。",
+    "purpose": "从商中对应项反推被遮挡的单项式。"
   },
   {
     "id": "7a-normal-pdf52-q3",
@@ -25626,7 +25740,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：幂的乘方与除法各用一条指数规则，还须检查零次幂的底数。",
+    "purpose": "逐式检验幂的运算并辨认错误结论。"
   },
   {
     "id": "7a-normal-pdf52-q4",
@@ -25944,7 +26060,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：先辨清分母平方消去负号，再相减指数。",
+    "purpose": "判断偶次幂对负底数的影响。"
   },
   {
     "id": "7a-normal-pdf52-q5",
@@ -26253,7 +26371,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：x只剩一次而y恰好约尽，不能把零次幂写成零。",
+    "purpose": "按字母分别计算指数差。"
   },
   {
     "id": "7a-normal-pdf52-q6",
@@ -26626,7 +26746,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：除法要分到两项，首项的系数还须化成分数。",
+    "purpose": "约简二项式除以8x的商。"
   },
   {
     "id": "7a-normal-pdf52-q7",
@@ -27142,7 +27264,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数2m−n同时编码平方和除法，不能将给定值直接相减。",
+    "purpose": "由xᵐ与xⁿ求组合指数的幂。"
   },
   {
     "id": "7a-normal-pdf52-q8",
@@ -27657,7 +27781,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：换底后常数1也要乘2，遗漏它会少一个因子9。",
+    "purpose": "将9的幂拆为两个已知幂的商再乘常数。"
   },
   {
     "id": "7a-normal-pdf52-q10",
@@ -28083,7 +28209,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：新符号先要翻译成除法，负数平方后才是实际除数。",
+    "purpose": "按定义代入−y并逐项相除。"
   },
   {
     "id": "7a-normal-pdf53-q13",
@@ -28651,7 +28779,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：需先把三种底数统一求出m，再判断负平方的立方符号。",
+    "purpose": "从同底幂等式确定指数并化简商。"
   },
   {
     "id": "7a-normal-pdf53-q14",
@@ -29299,7 +29429,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：既要构造反例否定分拆除数，又要在两式非零时用倒数关系恢复正确的商。"
   },
   {
     "id": "7a-normal-pdf54-q1",
@@ -29601,7 +29732,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：多个选项中的指数可凑成7，但只有同底幂相乘才允许相加。",
+    "purpose": "辨别x⁷的等价乘积。"
   },
   {
     "id": "7a-normal-pdf54-q2",
@@ -29924,7 +30057,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：需在不同选项间切换同类项、负号平方和嵌套幂规则。",
+    "purpose": "用相应法则排查整式运算错误。"
   },
   {
     "id": "7a-normal-pdf54-q3",
@@ -30303,7 +30438,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：M也能成为最高次项，若只把它当一次项就会漏掉四次式。",
+    "purpose": "检验补项后能否构成不同次数的平方。"
   },
   {
     "id": "7a-normal-pdf54-q4",
@@ -30776,7 +30913,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "abeb8b90c4bb353111871f4e3056328ddf8d3697c24ed7ccb80c29e83c0f5fd3.png"
+    "studentDiagramAsset": "abeb8b90c4bb353111871f4e3056328ddf8d3697c24ed7ccb80c29e83c0f5fd3.png",
+    "difficultyReason": "编写判断（未实测）：图中既可分块又可看成整体，少计交叉面积会把和的平方误作平方和。",
+    "purpose": "比较各面积表达式与外正方形面积是否相等。"
   },
   {
     "id": "7a-normal-pdf54-q5",
@@ -31218,7 +31357,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：题面给出两个大数，关键是看出它们与2023相差相反数。",
+    "purpose": "围绕x−2023换元并消去一次项。"
   },
   {
     "id": "7a-normal-pdf54-q6",
@@ -31678,7 +31819,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "8e1a08fcfb79d210bbc78ec55a1e8de8d8520dc50e9b6254de4c7b4887110dbe.png"
+    "studentDiagramAsset": "8e1a08fcfb79d210bbc78ec55a1e8de8d8520dc50e9b6254de4c7b4887110dbe.png",
+    "difficultyReason": "编写判断（未实测）：容积只给出底边的间接信息，反求另一边后还要区分半周长与周长。",
+    "purpose": "由盒高和容积恢复底面尺寸并算周长。"
   },
   {
     "id": "7a-normal-pdf54-q7",
@@ -31987,7 +32130,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：数值系数和同底幂同时相除，指数不能照搬系数的除法。",
+    "purpose": "分步处理20与5的商和m的指数差。"
   },
   {
     "id": "7a-normal-pdf54-q8",
@@ -32336,7 +32481,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：括号前的负单项式须乘遍两项，第二项有两个负号。",
+    "purpose": "逐项分配−3x并核对符号。"
   },
   {
     "id": "7a-normal-pdf54-q9",
@@ -32701,7 +32848,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：常数排在前且为负，平方项转正而交叉项仍负。",
+    "purpose": "写全负常数与3a的完全平方展开式。"
   },
   {
     "id": "7a-normal-pdf54-q10",
@@ -33075,7 +33224,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：前两个因式的乘积恰能与第三个再构成一组和差。",
+    "purpose": "连续两次识别平方差结构。"
   },
   {
     "id": "7a-normal-pdf54-q11",
@@ -33334,7 +33485,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：底数与指数均含未知数，要分清底为1、底为−1且指数为偶数及指数为零等路径。"
   },
   {
     "id": "7a-normal-pdf54-q12",
@@ -33849,7 +34001,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数中只有x带倍数2，拆幂后不能连同另一因子一起平方。",
+    "purpose": "按指数2x+y把两个给定幂组合起来。"
   },
   {
     "id": "7a-normal-pdf55-q13",
@@ -34309,7 +34463,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：展开两式后一次项相同，需作差并借平方非负才能判断恒定顺序。"
   },
   {
     "id": "7a-normal-pdf55-q14",
@@ -34693,7 +34848,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：条件直接给出和的平方，若再开方会增加不必要的符号处理。",
+    "purpose": "扣除两倍积求平方和。"
   },
   {
     "id": "7a-normal-pdf55-q15",
@@ -35127,7 +35284,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "122708ddbfc14795e44bce88d6ad52ae0e116c32e1747057e08113c4e41df453.png"
+    "studentDiagramAsset": "122708ddbfc14795e44bce88d6ad52ae0e116c32e1747057e08113c4e41df453.png",
+    "difficultyReason": "编写判断（未实测）：几何公式中的二分之一恰与底边公因数抵消，随后才能看出和差。",
+    "purpose": "把三角形面积化成平方差。"
   },
   {
     "id": "7a-normal-pdf55-q16",
@@ -35503,7 +35662,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：展开后两项混合积相消，还要识别余式是已知量的三倍。",
+    "purpose": "重组为含3a−4b的整体再求值。"
   },
   {
     "id": "7a-normal-pdf55-q17",
@@ -35879,7 +36040,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两因式相加时常数抵消，相减时却要累加两份2。",
+    "purpose": "按平方差公式分别利用a+b和a−b。"
   },
   {
     "id": "7a-normal-pdf55-q18",
@@ -36297,7 +36460,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：积中的一次项来自两次交叉相乘，需把系数之和设为零。",
+    "purpose": "找全产生一次项的乘积并确定b。"
   },
   {
     "id": "7a-normal-pdf55-q19",
@@ -36902,7 +37067,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：需从4、6、9的乘积关系提取指数约束，再结合底数6的等式求目标指数。",
+    "purpose": "把目标写成3的幂并联用两条指数关系。"
   },
   {
     "id": "7a-normal-pdf55-q20",
@@ -37289,7 +37456,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：大整数相邻，改用中间数展开后一次项相消，分母的−2也能抵消。",
+    "purpose": "以分子底数为整体简化分母。"
   },
   {
     "id": "7a-normal-pdf55-q21",
@@ -37600,7 +37769,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：三种乘方和相乘写法最终同次，合并前须先核负系数的奇次幂。",
+    "purpose": "化为六次同类项后合并系数。"
   },
   {
     "id": "7a-normal-pdf55-q22",
@@ -37970,7 +38141,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：第二个乘积的混合项先需合并，再受外层减号影响。",
+    "purpose": "比较平方展开式与普通乘积并正确作差。"
   },
   {
     "id": "7a-normal-pdf55-q23",
@@ -38285,7 +38458,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两个负除数使结果为正，n、p要经过两次相除才完全约去。",
+    "purpose": "检查连续除法的符号和剩余字母。"
   },
   {
     "id": "7a-normal-pdf56-q24",
@@ -38658,7 +38833,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：末项和除数完全相同，约尽后仍须保留常数项。",
+    "purpose": "逐项除以−12mn并核对常数项。"
   },
   {
     "id": "7a-normal-pdf56-q25",
@@ -39079,7 +39256,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：平方差与逐项相除并列，商外还有减号，代入负值前需先合并。",
+    "purpose": "先化简含商的差式再代入带符号的数。"
   },
   {
     "id": "7a-normal-pdf56-q26",
@@ -39465,7 +39644,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：多出的y项要先相消，随后才能提取已知二次式的倍数。",
+    "purpose": "通过平方差和完全平方还原x²−4x。"
   },
   {
     "id": "7a-normal-pdf56-q27",
@@ -40039,7 +40220,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数合并时b消去，须区分关于x的恒等与特殊值等式，再处理大幂相减。"
   },
   {
     "id": "7a-normal-pdf56-q28-s1",
@@ -40421,7 +40603,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两个给定平方相减时交叉项相加，系数从2变成4。",
+    "purpose": "由和差的平方之差恢复mn。"
   },
   {
     "id": "7a-normal-pdf56-q28-s2",
@@ -40806,7 +40990,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：同时需要平方和与积，给定两式作和、作差后的倍数不同。",
+    "purpose": "组合两个平方关系求平方和减积。"
   },
   {
     "id": "7a-normal-pdf57-q29-s1",
@@ -41280,7 +41466,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "60f88e9450d41ecf25a41800857bd20b08a7926981b61624b310c00780c65585.png"
+    "studentDiagramAsset": "60f88e9450d41ecf25a41800857bd20b08a7926981b61624b310c00780c65585.png",
+    "difficultyReason": "编写判断（未实测）：两条通道交叉，分别扣除会把交叉处重复计算一次。",
+    "purpose": "用加回重叠部分的方法表示绿化面积。"
   },
   {
     "id": "7a-normal-pdf57-q29-s2",
@@ -41754,7 +41942,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "60f88e9450d41ecf25a41800857bd20b08a7926981b61624b310c00780c65585.png"
+    "studentDiagramAsset": "60f88e9450d41ecf25a41800857bd20b08a7926981b61624b310c00780c65585.png",
+    "difficultyReason": "编写判断（未实测）：数值代入依赖前一步面积表达式，需保留含两变量的乘积项。",
+    "purpose": "将实测参数代入已扣除通道的面积式。"
   },
   {
     "id": "7a-normal-pdf57-q30-s2",
@@ -42216,7 +42406,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：多项式长除法中系数未定，除尽要求余式的一次项与常数项同时为零。"
   },
   {
     "id": "7a-normal-pdf107-q1",
@@ -42443,7 +42634,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：须限定在传送带的直线段观察箱体各点，不能只看物体是否前进。"
   },
   {
     "id": "7a-normal-pdf107-q2",
@@ -42685,7 +42877,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "48debeddc357af7ffd877b45b3696b58100deb25d84b7dcfc4f733ef1b301e15.png"
+    "studentDiagramAsset": "48debeddc357af7ffd877b45b3696b58100deb25d84b7dcfc4f733ef1b301e15.png",
+    "difficultyReason": "编写判断（未实测）：鱼头朝向相同还不够，眼和尾在上下方向也不能翻转。"
   },
   {
     "id": "7a-normal-pdf107-q3",
@@ -42927,7 +43120,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "c517796700dbfd266fa86e31bd88676c6032571911d282917ab2877b6f47d759.png"
+    "studentDiagramAsset": "c517796700dbfd266fa86e31bd88676c6032571911d282917ab2877b6f47d759.png",
+    "difficultyReason": "编写判断（未实测）：要从复杂字形抽出重复部件，并核对两部件方向完全相同。"
   },
   {
     "id": "7a-normal-pdf107-q4",
@@ -43171,7 +43365,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "94d11725a6bdf9062f27afcd7b3f44e1cbe54e0ba4b35a12517f4ec912deb103.png"
+    "studentDiagramAsset": "94d11725a6bdf9062f27afcd7b3f44e1cbe54e0ba4b35a12517f4ec912deb103.png",
+    "difficultyReason": "编写判断（未实测）：图中有原线段长度和对应点距离两种数据，只有后者描述位移。"
   },
   {
     "id": "7a-normal-pdf107-q5",
@@ -43430,7 +43625,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "640b2aa340d9fac2d2d05fdd7d5e388b789eb6b3e3514bcc41a98618843420c0.png"
+    "studentDiagramAsset": "640b2aa340d9fac2d2d05fdd7d5e388b789eb6b3e3514bcc41a98618843420c0.png",
+    "difficultyReason": "编写判断（未实测）：须先把圆重合换成圆心重合，再累加三个共线的小段。"
   },
   {
     "id": "7a-normal-pdf107-q6",
@@ -43700,7 +43896,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "739344f94c14c719e098158fe567207552be334be6dab00acfe349240f30ce5c.png"
+    "studentDiagramAsset": "739344f94c14c719e098158fe567207552be334be6dab00acfe349240f30ce5c.png",
+    "difficultyReason": "编写判断（未实测）：EC只是重合的部分，还要补上B到E的位移才能得到对应边长。"
   },
   {
     "id": "7a-normal-pdf108-q7",
@@ -43983,7 +44180,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "a8f61c0529eef66b2211797733b38a5d04ffa1bd1b8f0dfb828bbec97ed50004.png"
+    "studentDiagramAsset": "a8f61c0529eef66b2211797733b38a5d04ffa1bd1b8f0dfb828bbec97ed50004.png",
+    "difficultyReason": "编写判断（未实测）：两次平移分别缩短重合区域的长和宽，不能只扣去一个方向。"
   },
   {
     "id": "7a-normal-pdf108-q8",
@@ -44253,7 +44451,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "d45884f87b00475ce89da54e993d4fde212adc467d6b496ec7c4b15a826d02ad.png"
+    "studentDiagramAsset": "d45884f87b00475ce89da54e993d4fde212adc467d6b496ec7c4b15a826d02ad.png",
+    "difficultyReason": "编写判断（未实测）：已知移动的是A，找C的像需把原来C相对A的位置转移到P旁。"
   },
   {
     "id": "7a-normal-pdf108-q9",
@@ -44528,7 +44727,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "e918c3bf8ce6e67c7fa4253d91d15691e6007eaf58246132f22ab9dc62df0340.png"
+    "studentDiagramAsset": "e918c3bf8ce6e67c7fa4253d91d15691e6007eaf58246132f22ab9dc62df0340.png",
+    "difficultyReason": "编写判断（未实测）：要先由对应边补出OE，再以两大三角形等积扣去公共区域换算阴影。"
   },
   {
     "id": "7a-normal-pdf108-q10",
@@ -44804,7 +45004,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "0b6adb0c3201e264837f58fa1a55721b6f0d403850daed3a41c554d786a292de.png"
+    "studentDiagramAsset": "0b6adb0c3201e264837f58fa1a55721b6f0d403850daed3a41c554d786a292de.png",
+    "difficultyReason": "编写判断（未实测）：同样宽的交叠会在进入和离开时各出现一次，不能只求首次位移。"
   },
   {
     "id": "7a-normal-pdf108-q11-s1",
@@ -45103,7 +45304,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "0c004c95f79c34455f0c12e23a1ef6429de1f6566d68dc800ccff073d038156d.png"
+    "studentDiagramAsset": "0c004c95f79c34455f0c12e23a1ef6429de1f6566d68dc800ccff073d038156d.png",
+    "difficultyReason": "编写判断（未实测）：既要统一移动三个顶点，又要区分斜向距离和水平、竖直两个分量。"
   },
   {
     "id": "7a-normal-pdf108-q11-s2",
@@ -45416,7 +45618,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "c4f9ab5bd532fd8505c9db37bcb23fc1497f496431819f8683867f1ad6f10ddb.png"
+    "studentDiagramAsset": "c4f9ab5bd532fd8505c9db37bcb23fc1497f496431819f8683867f1ad6f10ddb.png",
+    "difficultyReason": "编写判断（未实测）：扇形除了圆心还需移动两端点，保留半径和原弧的朝向。"
   },
   {
     "id": "7a-normal-pdf109-q12-s1",
@@ -45746,7 +45949,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "de8490117f2ba44ff0ca3de08bc76b6b3e8e7268b9cd43cbed454a658b1ccab8.png"
+    "studentDiagramAsset": "de8490117f2ba44ff0ca3de08bc76b6b3e8e7268b9cd43cbed454a658b1ccab8.png",
+    "difficultyReason": "编写判断（未实测）：射线给方向而非长度，需另量实际2厘米并对三个点保持一致。"
   },
   {
     "id": "7a-normal-pdf109-q12-s2",
@@ -46078,7 +46282,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "de8490117f2ba44ff0ca3de08bc76b6b3e8e7268b9cd43cbed454a658b1ccab8.png"
+    "studentDiagramAsset": "de8490117f2ba44ff0ca3de08bc76b6b3e8e7268b9cd43cbed454a658b1ccab8.png",
+    "difficultyReason": "编写判断（未实测）：任取的P也要沿相同方向移动2厘米，只落在像边上不足以定位。"
   },
   {
     "id": "7a-normal-pdf109-q13-s1",
@@ -46388,7 +46593,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "223eaa8bab3a1ae4238ba6c11104710484a6815ebabfc5d7a2b1831e01dd10ca.png"
+    "studentDiagramAsset": "223eaa8bab3a1ae4238ba6c11104710484a6815ebabfc5d7a2b1831e01dd10ca.png",
+    "difficultyReason": "编写判断（未实测）：从B到B′要同时读出横纵两个分量，再复制到其余顶点。"
   },
   {
     "id": "7a-normal-pdf109-q13-s2",
@@ -46720,7 +46926,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "223eaa8bab3a1ae4238ba6c11104710484a6815ebabfc5d7a2b1831e01dd10ca.png"
+    "studentDiagramAsset": "223eaa8bab3a1ae4238ba6c11104710484a6815ebabfc5d7a2b1831e01dd10ca.png",
+    "difficultyReason": "编写判断（未实测）：要先认出线段扫过的平行四边形，再在斜边网格上用外框补面积。"
   },
   {
     "id": "7a-normal-pdf110-q14",
@@ -47052,7 +47259,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "de5fcfe191ff7949423869af0d296460e6211cf0fa1fe00655b9e07a94f4e650.png"
+    "studentDiagramAsset": "de5fcfe191ff7949423869af0d296460e6211cf0fa1fe00655b9e07a94f4e650.png",
+    "difficultyReason": "编写判断（未实测）：路径弯曲无法直接套矩形公式，须说明每一高度的水平占宽不变。"
   },
   {
     "id": "7a-normal-pdf111-q1",
@@ -47294,7 +47502,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "d39302ca9369376f477dc632f2af58b85c9eaf230b9b474b348979c616a464e0.png"
+    "studentDiagramAsset": "d39302ca9369376f477dc632f2af58b85c9eaf230b9b474b348979c616a464e0.png",
+    "difficultyReason": "编写判断（未实测）：问的是不能平移拼出的图形，须从多个全等块里找方向改变的那块。"
   },
   {
     "id": "7a-normal-pdf111-q2",
@@ -47588,7 +47797,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "73f392d387b27818b5cc21ca86100aff6811e31165f07d68b22db88110cd051d.png"
+    "studentDiagramAsset": "73f392d387b27818b5cc21ca86100aff6811e31165f07d68b22db88110cd051d.png",
+    "difficultyReason": "编写判断（未实测）：分步平移顺序可换，但用对应点描述方向时起终点不能对调。"
   },
   {
     "id": "7a-normal-pdf111-q3",
@@ -47869,7 +48079,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "276f748bca1f99359a68c07d09a42702ba05fb6b52d3072618ac8eed202f56fa.png"
+    "studentDiagramAsset": "276f748bca1f99359a68c07d09a42702ba05fb6b52d3072618ac8eed202f56fa.png",
+    "difficultyReason": "编写判断（未实测）：需综合核查对应边、位移与扣除共同三角形后的面积关系。"
   },
   {
     "id": "7a-normal-pdf111-q4",
@@ -48123,7 +48334,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "e2304adcc65ef8e5eeec8407ac768bd416f309a53e4417de0e38868a5e6334b4.png"
+    "studentDiagramAsset": "e2304adcc65ef8e5eeec8407ac768bd416f309a53e4417de0e38868a5e6334b4.png",
+    "difficultyReason": "编写判断（未实测）：A与H并非对应点，须按共线次序把位移和正方形边长相加。"
   },
   {
     "id": "7a-normal-pdf111-q5",
@@ -48377,7 +48589,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "09dc2ed0c29cd71fe7e52c7558ae8134c466aedea7c21df7bf8c8150f1261fe1.png"
+    "studentDiagramAsset": "09dc2ed0c29cd71fe7e52c7558ae8134c466aedea7c21df7bf8c8150f1261fe1.png",
+    "difficultyReason": "编写判断（未实测）：总长BF含位移和整条像边，先求位移再扣出重合段。"
   },
   {
     "id": "7a-normal-pdf112-q6",
@@ -48632,7 +48845,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "6e7978989786a5a6cd56867593ac1271c0a805c3f4cc5b9c64e672c7cd7adce9.png"
+    "studentDiagramAsset": "6e7978989786a5a6cd56867593ac1271c0a805c3f4cc5b9c64e672c7cd7adce9.png",
+    "difficultyReason": "编写判断（未实测）：新周界中一个边段加长且多一条位移边，不能只沿用原三角形周长。"
   },
   {
     "id": "7a-normal-pdf112-q7",
@@ -48927,7 +49141,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "246eadb42392e337cde19e6edd0b31f7d1ccbc5c7349e02eb102c9be1f144a68.png"
+    "studentDiagramAsset": "246eadb42392e337cde19e6edd0b31f7d1ccbc5c7349e02eb102c9be1f144a68.png",
+    "difficultyReason": "编写判断（未实测）：折带的水平宽度不是斜段的垂直宽度，须沿水平方向剪拼。"
   },
   {
     "id": "7a-normal-pdf112-q8",
@@ -49182,7 +49397,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b836235dd4a493a10c46824c471c1edf54dfb46d68f2da8fec638fdc851b4346.png"
+    "studentDiagramAsset": "b836235dd4a493a10c46824c471c1edf54dfb46d68f2da8fec638fdc851b4346.png",
+    "difficultyReason": "编写判断（未实测）：三条路分属两个方向，拼草坪时要按各方向分别扣减以免重复去交叉处。"
   },
   {
     "id": "7a-normal-pdf112-q9",
@@ -49860,7 +50076,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "e246796cbde00c1d3bcb2d69ccaf925951845301f680aa18abe9ca998e99ca3e.png"
+    "studentDiagramAsset": "e246796cbde00c1d3bcb2d69ccaf925951845301f680aa18abe9ca998e99ca3e.png",
+    "difficultyReason": "编写判断（未实测）：重叠六边形各边长未知，需借平移后的平行线与60°角转移边长。"
   },
   {
     "id": "7a-normal-pdf112-q10",
@@ -50308,7 +50525,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "16c5f9b10734630dcd6ef0308b927a84cbad932434f739b595845f284df0cf7b.png"
+    "studentDiagramAsset": "16c5f9b10734630dcd6ef0308b927a84cbad932434f739b595845f284df0cf7b.png",
+    "difficultyReason": "编写判断（未实测）：三条线段既要首尾相接又要步数最少，须比较不同端点对接的格数。"
   },
   {
     "id": "7a-normal-pdf112-q11",
@@ -50587,7 +50805,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "c94603ae487149578ced040260dac20b1c4f119937a650100e72f0e0ebeb538d.png"
+    "studentDiagramAsset": "c94603ae487149578ced040260dac20b1c4f119937a650100e72f0e0ebeb538d.png",
+    "difficultyReason": "编写判断（未实测）：从像还原原图须把A到D的位移反向，照原方向平移会离目标更远。"
   },
   {
     "id": "7a-normal-pdf113-q12-s1",
@@ -50900,7 +51119,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "740fbe88c4d75cb028f929deb70fbc2d310886263513c7c9b7b114f4a2b0a6e7.png"
+    "studentDiagramAsset": "740fbe88c4d75cb028f929deb70fbc2d310886263513c7c9b7b114f4a2b0a6e7.png",
+    "difficultyReason": "编写判断（未实测）：逐个平移易漏数，须把固定点在像内改写为原三角形内部格点的计数。"
   },
   {
     "id": "7a-normal-pdf113-q12-s2",
@@ -51182,7 +51402,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "740fbe88c4d75cb028f929deb70fbc2d310886263513c7c9b7b114f4a2b0a6e7.png"
+    "studentDiagramAsset": "740fbe88c4d75cb028f929deb70fbc2d310886263513c7c9b7b114f4a2b0a6e7.png",
+    "difficultyReason": "编写判断（未实测）：对应线段方向相同并不保证在不同直线上，须补查位移沿原边的情况。"
   },
   {
     "id": "7a-normal-pdf113-q12-s3",
@@ -51676,7 +51897,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "740fbe88c4d75cb028f929deb70fbc2d310886263513c7c9b7b114f4a2b0a6e7.png"
+    "studentDiagramAsset": "740fbe88c4d75cb028f929deb70fbc2d310886263513c7c9b7b114f4a2b0a6e7.png",
+    "difficultyReason": "编写判断（未实测）：作图要把面积相等转换为同高等底，从而锁定一边中点。"
   },
   {
     "id": "7a-normal-pdf113-q13-s1",
@@ -51923,7 +52145,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "5297f7ecc5efa8e337a09a1253ef75adb6014590de510aca98fe20d6c5add927.png"
+    "studentDiagramAsset": "5297f7ecc5efa8e337a09a1253ef75adb6014590de510aca98fe20d6c5add927.png",
+    "difficultyReason": "编写判断（未实测）：须从C出发读到B，横向向左记负而纵向向上记正。"
   },
   {
     "id": "7a-normal-pdf113-q13-s2",
@@ -52229,7 +52452,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "5297f7ecc5efa8e337a09a1253ef75adb6014590de510aca98fe20d6c5add927.png"
+    "studentDiagramAsset": "5297f7ecc5efa8e337a09a1253ef75adb6014590de510aca98fe20d6c5add927.png",
+    "difficultyReason": "编写判断（未实测）：有序数对两个分量方向不同，三顶点都须先解读同一符号约定。"
   },
   {
     "id": "7a-normal-pdf114-q14",
@@ -52661,7 +52885,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "6123db245e8b1ff317ab25fd5f96314eca2714c4d7812587ea93575c656459da.png"
+    "studentDiagramAsset": "6123db245e8b1ff317ab25fd5f96314eca2714c4d7812587ea93575c656459da.png",
+    "difficultyReason": "编写判断（未实测）：已知的是有次序的面积差，转成目标乘积时要追踪a−b的正负。"
   },
   {
     "id": "7a-enhanced-pdf45-q3",
@@ -53093,7 +53318,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按两端平方的二倍积核对中间项是否吻合。"
   },
   {
     "id": "7a-enhanced-pdf45-q5",
@@ -53559,7 +53785,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别分解后辨认整体差一个负号的公共因式。"
   },
   {
     "id": "7a-enhanced-pdf45-q6",
@@ -55591,7 +55818,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提出负公因式并保留最后一项的商1。"
   },
   {
     "id": "7a-enhanced-pdf46-q22",
@@ -56054,7 +56282,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先提出带符号的xy，再对剩余部分作平方差分解。"
   },
   {
     "id": "7a-enhanced-pdf46-q23",
@@ -56520,7 +56749,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把二项式当整体套平方差，并继续提取两因式中的数因子。"
   },
   {
     "id": "7a-enhanced-pdf46-q24",
@@ -56969,7 +57199,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以x²为整体认出完全平方后继续拆分平方差。"
   },
   {
     "id": "7a-enhanced-pdf47-q25",
@@ -57434,7 +57665,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提取51后利用两数和为100的结构简算。"
   },
   {
     "id": "7a-enhanced-pdf47-q26",
@@ -57878,7 +58110,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将中间的平方差还原为首尾底数之积，凑完全平方。"
   },
   {
     "id": "7a-enhanced-pdf47-q28-s1",
@@ -61923,7 +62156,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以代入1筛查是否含x−1，再用分解式核验。"
   },
   {
     "id": "7a-enhanced-pdf49-q2",
@@ -62349,7 +62583,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由两个一次因式的交叉项和常数项依次反推参数。"
   },
   {
     "id": "7a-enhanced-pdf49-q3",
@@ -63272,7 +63507,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以x+y为整体核对两因式的交叉项和末项符号。"
   },
   {
     "id": "7a-enhanced-pdf49-q5",
@@ -65006,7 +65242,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "选取积为−12、和为−1的整数配出两个一次因式。"
   },
   {
     "id": "7a-enhanced-pdf49-q11",
@@ -65505,7 +65742,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "把后三项整体提负号凑平方，再与x²作差。"
   },
   {
     "id": "7a-enhanced-pdf49-q12",
@@ -65928,7 +66166,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "比较常数项确定a的符号，再核对一次项系数。"
   },
   {
     "id": "7a-enhanced-pdf49-q13",
@@ -66351,7 +66590,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先用一次系数恢复缺失的因式，再补乘积常数。"
   },
   {
     "id": "7a-enhanced-pdf49-q15",
@@ -66840,7 +67080,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将含a和3b的三项识别为负平方再分解。"
   },
   {
     "id": "7a-enhanced-pdf49-q17",
@@ -67680,7 +67921,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以a+b换元，将含积的式子转为二次式再分解。"
   },
   {
     "id": "7a-enhanced-pdf50-q24",
@@ -68178,7 +68420,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按是否含c分组，并将剩余四项继续拆成乘积。"
   },
   {
     "id": "7a-enhanced-pdf51-q25",
@@ -68720,7 +68963,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以x²+x为整体分解后，再逐个分解所得二次因式。"
   },
   {
     "id": "7a-enhanced-pdf51-q26",
@@ -69609,7 +69853,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由零乘积和边长为正排除和为零，确定长宽关系。"
   },
   {
     "id": "7a-enhanced-pdf51-q28",
@@ -70094,7 +70339,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由最高次齐次项确定两因式结构，比较一次项与常数筛整数参数。"
   },
   {
     "id": "7a-enhanced-pdf52-q29",

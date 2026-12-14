@@ -316,7 +316,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "98ced577bab6d7544322f9d85183049aa18b694fd915b52bc43b8840f82618b7.png"
+    "studentDiagramAsset": "98ced577bab6d7544322f9d85183049aa18b694fd915b52bc43b8840f82618b7.png",
+    "purpose": "用多数共线数据检出错列。"
   },
   {
     "id": "8b-normal-pdf119-q23-s3",
@@ -858,7 +859,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5d477442174cb7bee7e071d84856f11d178e20ecd81994b18fa573d969d8429d.png"
+    "studentDiagramAsset": "5d477442174cb7bee7e071d84856f11d178e20ecd81994b18fa573d969d8429d.png",
+    "purpose": "借竖直边确定D再求常数积。"
   },
   {
     "id": "8b-normal-pdf123-q11-s1",
@@ -2037,7 +2039,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用正系数判定同支变化。"
   },
   {
     "id": "8b-normal-pdf124-q14-s1-1",
@@ -2371,7 +2374,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "避开−1填写函数值表。"
   },
   {
     "id": "8b-normal-pdf124-q14-s1-2",
@@ -3162,7 +3166,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1b0641b834173481796348f9860c24984a45c75cd089d2022785822f700c8b95.png"
+    "studentDiagramAsset": "1b0641b834173481796348f9860c24984a45c75cd089d2022785822f700c8b95.png",
+    "purpose": "从表格找断点两侧的变化。"
   },
   {
     "id": "8b-normal-pdf124-q14-s3",
@@ -3887,7 +3892,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用新中心定位平移后的两支。"
   },
   {
     "id": "8b-normal-pdf125-q1",
@@ -4194,7 +4200,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6adbd04d303a8e58465a0c4eb7764ee0653238d6835c11e1232958c3fed1dc9e.png"
+    "studentDiagramAsset": "6adbd04d303a8e58465a0c4eb7764ee0653238d6835c11e1232958c3fed1dc9e.png",
+    "purpose": "把竖边内的高度限制化为系数范围。"
   },
   {
     "id": "8b-normal-pdf125-q2",
@@ -5505,7 +5512,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从右支递增反推系数符号。"
   },
   {
     "id": "8b-normal-pdf125-q8",
@@ -6316,7 +6324,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bc25fa0de84658666bff0f713605558773441faa4f2d71054d6812a7bb97b715.png"
+    "studentDiagramAsset": "bc25fa0de84658666bff0f713605558773441faa4f2d71054d6812a7bb97b715.png",
+    "purpose": "用a与k除以a构成底高积。"
   },
   {
     "id": "8b-normal-pdf126-q11-s1",
@@ -7845,7 +7854,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ed8946e22f6cb1dcd276cd27317cba7f5dc4706e2e530dd9d81b8b4e8b90f91c.png"
+    "studentDiagramAsset": "ed8946e22f6cb1dcd276cd27317cba7f5dc4706e2e530dd9d81b8b4e8b90f91c.png",
+    "purpose": "由底和面积还原第一象限点。"
   },
   {
     "id": "8b-normal-pdf126-q12-s3",
@@ -8371,7 +8381,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "按a和a+3的符号分区。"
   },
   {
     "id": "8b-normal-pdf127-q1",
@@ -9290,7 +9301,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "5dd76dd2d63139619e2e3a70009d834930b55bb439ae803cde745f1d5f028415.png"
+    "studentDiagramAsset": "5dd76dd2d63139619e2e3a70009d834930b55bb439ae803cde745f1d5f028415.png",
+    "purpose": "从两截距长还原特殊直角关系。"
   },
   {
     "id": "8b-normal-pdf127-q4",
@@ -9826,7 +9838,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "分别检验正负参数对幂和系数的影响。"
   },
   {
     "id": "8b-normal-pdf127-q6",
@@ -10404,7 +10417,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "先由递减确定系数正负。"
   },
   {
     "id": "8b-normal-pdf127-q8",
@@ -10996,7 +11010,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1d83f468bd320aef9641b426ef36d34659b967dd41d50209a1447dfc0b8c0e02.png"
+    "studentDiagramAsset": "1d83f468bd320aef9641b426ef36d34659b967dd41d50209a1447dfc0b8c0e02.png",
+    "purpose": "将小于2的输入按零禁值拆开。"
   },
   {
     "id": "8b-normal-pdf128-q10",
@@ -11383,7 +11398,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2cf43c98862321eb157610adb151cb22917f25fa73dd759f12ff3c6371637ccc.png"
+    "studentDiagramAsset": "2cf43c98862321eb157610adb151cb22917f25fa73dd759f12ff3c6371637ccc.png",
+    "purpose": "把矩形周长转为两正坐标之和。"
   },
   {
     "id": "8b-normal-pdf128-q11-s1",
@@ -11586,7 +11602,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "分别求出两系数再复合。"
   },
   {
     "id": "8b-normal-pdf128-q11-s2",
@@ -12215,7 +12232,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "0aa997cd734ee7b7bdc3929ee470fe7c17884427c4e725851450e705c7f4f543.png"
+    "studentDiagramAsset": "0aa997cd734ee7b7bdc3929ee470fe7c17884427c4e725851450e705c7f4f543.png",
+    "purpose": "由B定乘积再补A的纵坐标。"
   },
   {
     "id": "8b-normal-pdf128-q12-s2",
@@ -12628,7 +12646,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "0aa997cd734ee7b7bdc3929ee470fe7c17884427c4e725851450e705c7f4f543.png"
+    "studentDiagramAsset": "0aa997cd734ee7b7bdc3929ee470fe7c17884427c4e725851450e705c7f4f543.png",
+    "purpose": "先定两图再求轴上截点。"
   },
   {
     "id": "8b-normal-pdf129-q13-s1",
@@ -13560,7 +13579,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5b3ed177fe170de38f924cc3ceab7343145007651e20af0712ca7248ea5ee07b.png"
+    "studentDiagramAsset": "5b3ed177fe170de38f924cc3ceab7343145007651e20af0712ca7248ea5ee07b.png",
+    "purpose": "由中心点纵坐标求左移距离。"
   },
   {
     "id": "8b-normal-pdf129-q14-s1",
@@ -14245,7 +14265,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "950710ada3befd4617e11460ffd7e806bb3caed20c36822856f25a9aee718528.png"
+    "studentDiagramAsset": "950710ada3befd4617e11460ffd7e806bb3caed20c36822856f25a9aee718528.png",
+    "purpose": "辨别从A出发的两条等角方向。"
   },
   {
     "id": "8b-normal-pdf130-q1",
@@ -14800,7 +14821,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "27d4bf3fcc633530689b2a810bbfab9e6792f342aba3089dc7ef65bccabce641.png"
+    "studentDiagramAsset": "27d4bf3fcc633530689b2a810bbfab9e6792f342aba3089dc7ef65bccabce641.png",
+    "purpose": "用电压恒定建立电流电阻模型。"
   },
   {
     "id": "8b-normal-pdf130-q3",
@@ -15352,7 +15374,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由给定正值数据确定乘积。"
   },
   {
     "id": "8b-normal-pdf130-q5",
@@ -15656,7 +15679,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把进价30从售价中扣除再设乘积。"
   },
   {
     "id": "8b-normal-pdf131-q6-s1",
@@ -16407,7 +16431,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "04bd121bc1780afc335ce4acbf9a6ec6de3e0a1e7ae0fbd7e4a09a4b0464d0de.png"
+    "studentDiagramAsset": "04bd121bc1780afc335ce4acbf9a6ec6de3e0a1e7ae0fbd7e4a09a4b0464d0de.png",
+    "purpose": "用水量连接流量和时长。"
   },
   {
     "id": "8b-normal-pdf131-q8",
@@ -16943,7 +16968,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从分数初值追踪负倒数循环。"
   },
   {
     "id": "8b-normal-pdf131-q10-s1",
@@ -17550,7 +17576,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d93235151b1905cd3d067b261734e041614064c5ff1eff8ef4d67f617249c133.png"
+    "studentDiagramAsset": "d93235151b1905cd3d067b261734e041614064c5ff1eff8ef4d67f617249c133.png",
+    "purpose": "写相邻两项竖边长度。"
   },
   {
     "id": "8b-normal-pdf132-q11-s1",
@@ -17885,7 +17912,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7f1c8078c1f868a312ca4f4c8267e2097349ac9a40967f96284e8d7bb6c6fe86.png"
+    "studentDiagramAsset": "7f1c8078c1f868a312ca4f4c8267e2097349ac9a40967f96284e8d7bb6c6fe86.png",
+    "purpose": "用120定乘积和取值范围。"
   },
   {
     "id": "8b-normal-pdf132-q11-s2",
@@ -18255,7 +18283,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7f1c8078c1f868a312ca4f4c8267e2097349ac9a40967f96284e8d7bb6c6fe86.png"
+    "studentDiagramAsset": "7f1c8078c1f868a312ca4f4c8267e2097349ac9a40967f96284e8d7bb6c6fe86.png",
+    "purpose": "联立7.5倍与定面积求正边长。"
   },
   {
     "id": "8b-normal-pdf132-q12-s1",
@@ -19051,7 +19080,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f33b28afba8fa8510e07667f8f4838be3ea0566dd536511b1b9e4809cfdb5495.png"
+    "studentDiagramAsset": "f33b28afba8fa8510e07667f8f4838be3ea0566dd536511b1b9e4809cfdb5495.png",
+    "purpose": "扣除初次升温后分整周期。"
   },
   {
     "id": "8b-normal-pdf133-q1",
@@ -19471,7 +19501,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "127d19fd843722ab7ba2ca7c0da2dcd1c7b7f4b8d796fd704cf7fe7755be66dd.png"
+    "studentDiagramAsset": "127d19fd843722ab7ba2ca7c0da2dcd1c7b7f4b8d796fd704cf7fe7755be66dd.png",
+    "purpose": "把压强阈值转换为正体积范围。"
   },
   {
     "id": "8b-normal-pdf133-q3",
@@ -19811,7 +19842,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "说明固定身高为何使BMI正比于体重。"
   },
   {
     "id": "8b-normal-pdf133-q4",
@@ -20330,7 +20362,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由销售额定反比后写总利润。"
   },
   {
     "id": "8b-normal-pdf133-q6",
@@ -21004,7 +21037,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ff0ab9883755c390b7f5a7dc924cd7ed99ec22a7bb78c069ab53f1b43cb5269c.png"
+    "studentDiagramAsset": "ff0ab9883755c390b7f5a7dc924cd7ed99ec22a7bb78c069ab53f1b43cb5269c.png",
+    "purpose": "用平行线说明高固定。"
   },
   {
     "id": "8b-normal-pdf134-q8",
@@ -21357,7 +21391,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "10b14be835802e01b7b0453811a204ae42eaaeea9179daf17e7f986fc7959ff4.png"
+    "studentDiagramAsset": "10b14be835802e01b7b0453811a204ae42eaaeea9179daf17e7f986fc7959ff4.png",
+    "purpose": "辨认同一双曲线上的对顶点。"
   },
   {
     "id": "8b-normal-pdf134-q9",
@@ -21824,7 +21859,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a5b61139ec5bfef2ea3b4ecfc51504a160e1a577d16bc26ec2913b49a59737c4.png"
+    "studentDiagramAsset": "a5b61139ec5bfef2ea3b4ecfc51504a160e1a577d16bc26ec2913b49a59737c4.png",
+    "purpose": "代反比式定两点再求邻边长。"
   },
   {
     "id": "8b-normal-pdf134-q10",
@@ -22214,7 +22250,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "47dfbd12e35c0e2dbb4382275438936cd4935b539783d80216e67ebf9c2702bc.png"
+    "studentDiagramAsset": "47dfbd12e35c0e2dbb4382275438936cd4935b539783d80216e67ebf9c2702bc.png",
+    "purpose": "从斜边两端表示等腰直角顶点。"
   },
   {
     "id": "8b-normal-pdf134-q11-s1",
@@ -23244,7 +23281,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "ec682987e53076cea04f05a4e69d4d279aef284aef8876c285f771e99d0ff6a8.png"
+    "studentDiagramAsset": "ec682987e53076cea04f05a4e69d4d279aef284aef8876c285f771e99d0ff6a8.png",
+    "purpose": "将反比阈值限于前段定义域。"
   },
   {
     "id": "8b-normal-pdf135-q13-s1",
@@ -23594,7 +23632,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d96c4f5a6ca0104bc99e4dc4b36f000fbf55626f22c881947f1c370de4f995bf.png"
+    "studentDiagramAsset": "d96c4f5a6ca0104bc99e4dc4b36f000fbf55626f22c881947f1c370de4f995bf.png",
+    "purpose": "用固定面积消去正边长y。"
   },
   {
     "id": "8b-normal-pdf135-q13-s2",
@@ -23952,7 +23991,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d96c4f5a6ca0104bc99e4dc4b36f000fbf55626f22c881947f1c370de4f995bf.png"
+    "studentDiagramAsset": "d96c4f5a6ca0104bc99e4dc4b36f000fbf55626f22c881947f1c370de4f995bf.png",
+    "purpose": "按新旧墙分别合计长度再乘高。"
   },
   {
     "id": "8b-normal-pdf136-q1",
@@ -24946,7 +24986,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d3711fdd70c836d09b36329f4b3db09ad8f0e90d8716e944cb0617bf42ea0e06.png"
+    "studentDiagramAsset": "d3711fdd70c836d09b36329f4b3db09ad8f0e90d8716e944cb0617bf42ea0e06.png",
+    "purpose": "由双曲线象限核直线下降与截距。"
   },
   {
     "id": "8b-normal-pdf136-q5",
@@ -25303,7 +25344,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "87ce8260ae4d62b0229a84e0cc9245818a7123a01f3dcc71adc9980efc553652.png"
+    "studentDiagramAsset": "87ce8260ae4d62b0229a84e0cc9245818a7123a01f3dcc71adc9980efc553652.png",
+    "purpose": "用纵差与正横距消去t。"
   },
   {
     "id": "8b-normal-pdf136-q6",
@@ -25819,7 +25861,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a4a20968b9fdb0a520d2bd1399309b191f0765c32b485c2c5f313103aac61e76.png"
+    "studentDiagramAsset": "a4a20968b9fdb0a520d2bd1399309b191f0765c32b485c2c5f313103aac61e76.png",
+    "purpose": "由等腰直角条件定等坐标点。"
   },
   {
     "id": "8b-normal-pdf137-q7",
@@ -26523,7 +26566,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将面积1转为乘积2。"
   },
   {
     "id": "8b-normal-pdf137-q10",
@@ -26883,7 +26927,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "22f56602151195de6da176022ef51b76d1365173b40e81d74de034ed26fcfc2e.png"
+    "studentDiagramAsset": "22f56602151195de6da176022ef51b76d1365173b40e81d74de034ed26fcfc2e.png",
+    "purpose": "在负半轴核实纵差和高的符号。"
   },
   {
     "id": "8b-normal-pdf137-q11",
@@ -27139,7 +27184,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用恒正系数先比较跨支点的正负。"
   },
   {
     "id": "8b-normal-pdf137-q12",
@@ -27480,7 +27526,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3d5b37ad025a428cfcbdc558cc3a6487c0e7e7beddc79fd4e53da2d3f510ab67.png"
+    "studentDiagramAsset": "3d5b37ad025a428cfcbdc558cc3a6487c0e7e7beddc79fd4e53da2d3f510ab67.png",
+    "purpose": "由B和D对角配对求C与系数。"
   },
   {
     "id": "8b-normal-pdf137-q13",
@@ -27812,7 +27859,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "776ded13211e1b9342f9d1c256e8bdcffae8013b2e6db952718446e772a2fd6f.png"
+    "studentDiagramAsset": "776ded13211e1b9342f9d1c256e8bdcffae8013b2e6db952718446e772a2fd6f.png",
+    "purpose": "在纵轴两侧表示共同高度下的边长。"
   },
   {
     "id": "8b-normal-pdf137-q14",
@@ -28649,7 +28697,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4f52f182f2d05bb8cf79237cf847bbb86f2d30df6f31accd4076c2b65ac5d210.png"
+    "studentDiagramAsset": "4f52f182f2d05bb8cf79237cf847bbb86f2d30df6f31accd4076c2b65ac5d210.png",
+    "purpose": "用左宽和上下高表示三顶点。"
   },
   {
     "id": "8b-normal-pdf138-q16",
@@ -28999,7 +29048,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从三种配对中剔除Q与A重合。"
   },
   {
     "id": "8b-normal-pdf138-q17-s1",
@@ -29209,7 +29259,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "627eae1ce9bf0947c30dca1fed027319cdcb0ab115e31654745db91a5fd013b3.png"
+    "studentDiagramAsset": "627eae1ce9bf0947c30dca1fed027319cdcb0ab115e31654745db91a5fd013b3.png",
+    "purpose": "把交点代直线反求截距。"
   },
   {
     "id": "8b-normal-pdf138-q17-s2",
@@ -29543,7 +29594,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "627eae1ce9bf0947c30dca1fed027319cdcb0ab115e31654745db91a5fd013b3.png"
+    "studentDiagramAsset": "627eae1ce9bf0947c30dca1fed027319cdcb0ab115e31654745db91a5fd013b3.png",
+    "purpose": "先求原点B的纵坐标再算移动量。"
   },
   {
     "id": "8b-normal-pdf138-q18-s1",
@@ -30614,7 +30666,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "03be7e5b55d10210ecc7d90b408f289e97f0caad096bd176f6a43c2ce36334e6.png"
+    "studentDiagramAsset": "03be7e5b55d10210ecc7d90b408f289e97f0caad096bd176f6a43c2ce36334e6.png",
+    "purpose": "利用菱形边长恢复负半轴附近的点。"
   },
   {
     "id": "8b-normal-pdf139-q19-s1",
@@ -31173,7 +31226,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3b2101ac17308c32b65eb917f0c92142acc682c9917b067e3f4ec7cb267ed980.png"
+    "studentDiagramAsset": "3b2101ac17308c32b65eb917f0c92142acc682c9917b067e3f4ec7cb267ed980.png",
+    "purpose": "截取升温段内满足温度下限的时段。"
   },
   {
     "id": "8b-normal-pdf139-q20-s1",
@@ -31793,7 +31847,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ed49fd263a1ed18758a04fe4180ccbb963e832c247a881372bfc1e901e5f7ba0.png"
+    "studentDiagramAsset": "ed49fd263a1ed18758a04fe4180ccbb963e832c247a881372bfc1e901e5f7ba0.png",
+    "purpose": "求直线与双曲线交点并加零分界。"
   },
   {
     "id": "8b-normal-pdf139-q20-s3",
@@ -32475,7 +32530,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "db697b70cc1370fc57d3253833d09a902ffeabd961c984014b257a92eb9a3655.png"
+    "studentDiagramAsset": "db697b70cc1370fc57d3253833d09a902ffeabd961c984014b257a92eb9a3655.png",
+    "purpose": "从截距三角形面积反求点位。"
   },
   {
     "id": "8b-normal-pdf140-q21-s2",
@@ -32875,7 +32931,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "db697b70cc1370fc57d3253833d09a902ffeabd961c984014b257a92eb9a3655.png"
+    "studentDiagramAsset": "db697b70cc1370fc57d3253833d09a902ffeabd961c984014b257a92eb9a3655.png",
+    "purpose": "用已定两交点分别比较各段高低。"
   },
   {
     "id": "8b-normal-pdf140-q21-s3",
@@ -33497,7 +33554,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "排除绝对值等于3的两点。"
   },
   {
     "id": "8b-normal-pdf140-q22-s2",
@@ -33924,7 +33982,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "对分母含绝对值的图像先画右半。"
   },
   {
     "id": "8b-normal-pdf140-q22-s3",
@@ -34219,7 +34278,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从同一非零分子推出两分母相等。"
   },
   {
     "id": "8b-normal-pdf140-q22-s4",
@@ -34608,7 +34668,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨认r大于3时自动满足的分支。"
   },
   {
     "id": "8b-normal-pdf58-q1",
@@ -35347,7 +35408,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4716ce6ddcb3945eb3e22c759fae12e9b9286bde65e6924fc0051d576e795dfd.png"
+    "studentDiagramAsset": "4716ce6ddcb3945eb3e22c759fae12e9b9286bde65e6924fc0051d576e795dfd.png",
+    "purpose": "用已知两点反推原来位置置。"
   },
   {
     "id": "8b-normal-pdf58-q4",
@@ -37824,7 +37886,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7253e5003b35ac558602aef8102a04f10516639af25f6e8f04372d676e716383.png"
+    "studentDiagramAsset": "7253e5003b35ac558602aef8102a04f10516639af25f6e8f04372d676e716383.png",
+    "purpose": "写出顺时针四分之一周变换。"
   },
   {
     "id": "8b-normal-pdf59-q11-s4",
@@ -38713,7 +38776,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "40e4c1175953f7660957d649dd0e8c787c5b9fc7a75f614683af2a834ff82099.png"
+    "studentDiagramAsset": "40e4c1175953f7660957d649dd0e8c787c5b9fc7a75f614683af2a834ff82099.png",
+    "purpose": "由三边平方不同确定对应。"
   },
   {
     "id": "8b-normal-pdf60-q14-s1",
@@ -40399,7 +40463,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按完美点定义解正负两支。"
   },
   {
     "id": "8b-normal-pdf62-q13-s3",
@@ -40945,7 +41010,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bb40a54cf99c802c9cc5e1bd1e6c6839fdc53e5784b4ff2c14ad26cbbfcf8d4a.png"
+    "studentDiagramAsset": "bb40a54cf99c802c9cc5e1bd1e6c6839fdc53e5784b4ff2c14ad26cbbfcf8d4a.png",
+    "purpose": "解释平方根与绝对值同时为零。"
   },
   {
     "id": "8b-normal-pdf62-q14-s2",
@@ -43459,7 +43525,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dca45702b8b0bed0bf7df1ea2ff7109d46a363e6c982c04432cb3c2cc8416910.png"
+    "studentDiagramAsset": "dca45702b8b0bed0bf7df1ea2ff7109d46a363e6c982c04432cb3c2cc8416910.png",
+    "purpose": "上下移动保横坐标且不强限格点。"
   },
   {
     "id": "8b-normal-pdf64-q12-s1",
@@ -43888,7 +43955,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "807e3e42fb097cbed51138294e879ce353d1d0c4580f1a3051625a6e919bca91.png"
+    "studentDiagramAsset": "807e3e42fb097cbed51138294e879ce353d1d0c4580f1a3051625a6e919bca91.png",
+    "purpose": "用横轴对称把PA换成等长段。"
   },
   {
     "id": "8b-normal-pdf64-q12-s2",
@@ -44302,7 +44370,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "807e3e42fb097cbed51138294e879ce353d1d0c4580f1a3051625a6e919bca91.png"
+    "studentDiagramAsset": "807e3e42fb097cbed51138294e879ce353d1d0c4580f1a3051625a6e919bca91.png",
+    "purpose": "从两点坐标算出距离差上界。"
   },
   {
     "id": "8b-normal-pdf65-q13-s1",
@@ -45287,7 +45356,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "00dd7929a042b00a874b7b7e3c3d3c91c8c439743aa1fffebbae4ebddb5bc7de.png"
+    "studentDiagramAsset": "00dd7929a042b00a874b7b7e3c3d3c91c8c439743aa1fffebbae4ebddb5bc7de.png",
+    "purpose": "由竖直BD和横向距离先求面积。"
   },
   {
     "id": "8b-normal-pdf66-q1",
@@ -46253,7 +46323,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "73fb6cd99f9c43ad50c4d6bc909a1757f0799925a6cddba07050e7791885c3df.png"
+    "studentDiagramAsset": "73fb6cd99f9c43ad50c4d6bc909a1757f0799925a6cddba07050e7791885c3df.png",
+    "purpose": "由A处直角列式并限制轴上动点。"
   },
   {
     "id": "8b-normal-pdf66-q4",
@@ -47240,7 +47311,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3a45e0f82d907dcdbd3e94e93488a89ab4aba95d14c82e224ffe4faa799fe187.png"
+    "studentDiagramAsset": "3a45e0f82d907dcdbd3e94e93488a89ab4aba95d14c82e224ffe4faa799fe187.png",
+    "purpose": "分别计算经过图书馆的两段路。"
   },
   {
     "id": "8b-normal-pdf66-q7",
@@ -48567,7 +48639,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "排除恒共线组后对其余点对去重。"
   },
   {
     "id": "8b-normal-pdf67-q11-s1",
@@ -49246,7 +49319,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ad3ed74905bd7462dff7c1d4fe5cef54ed5fcd3c9c9fea7e6d00813121b8b23b.png"
+    "studentDiagramAsset": "ad3ed74905bd7462dff7c1d4fe5cef54ed5fcd3c9c9fea7e6d00813121b8b23b.png",
+    "purpose": "验三边平方关系证明AC垂直BC。"
   },
   {
     "id": "8b-normal-pdf67-q12",
@@ -50584,7 +50658,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6c382fc176a8a4dffdfe41a64d60e16613d6bdd8eea2b4b217d8652f4bce1a3c.png"
+    "studentDiagramAsset": "6c382fc176a8a4dffdfe41a64d60e16613d6bdd8eea2b4b217d8652f4bce1a3c.png",
+    "purpose": "列全等长垂直的两种位移。"
   },
   {
     "id": "8b-normal-pdf68-q15-s1",
@@ -51442,7 +51517,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "724a6748a890d853cbb72695af914c56977386c7fc955a033ba879dee4eecacd.png"
+    "studentDiagramAsset": "724a6748a890d853cbb72695af914c56977386c7fc955a033ba879dee4eecacd.png",
+    "purpose": "把CB整体搬到DA。"
   },
   {
     "id": "8b-normal-pdf68-q15-s3",
@@ -52290,7 +52366,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从B到B₁的位移恢复A₁。"
   },
   {
     "id": "8b-normal-pdf69-q3",
@@ -53125,7 +53202,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f5a693e10501513c58f91f9aa8469891cef83a59ec7b78dba2fb52f9cd496aba.png"
+    "studentDiagramAsset": "f5a693e10501513c58f91f9aa8469891cef83a59ec7b78dba2fb52f9cd496aba.png",
+    "purpose": "分别写出两正方形的轴向范围。"
   },
   {
     "id": "8b-normal-pdf69-q6",
@@ -53918,7 +53996,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "e1c8342c62a68af0cf39c5f97ec4fc7212be06cd1a930536bb0ec53c11874783.png"
+    "studentDiagramAsset": "e1c8342c62a68af0cf39c5f97ec4fc7212be06cd1a930536bb0ec53c11874783.png",
+    "purpose": "将正方形内部与三角形内部取交。"
   },
   {
     "id": "8b-normal-pdf70-q9-s1",

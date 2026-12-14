@@ -71678,7 +71678,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：体积随棱长取三次方，须用立方差而非棱长差的立方。"
   },
   {
     "id": "G7-20261202-12-18-delayed",
@@ -71869,7 +71870,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：面积与周长相加后须补常数凑积，再按正整数因子对排除不合法尺寸。"
   },
   {
     "id": "G7-20261202-12-22-delayed",
@@ -72035,7 +72037,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：既需用整数根的范围排除其余参数，又要比较系数恢复二次因式。"
   },
   {
     "id": "G7-20261202-13-14-practice",
@@ -72209,7 +72212,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：奇数分母相隔2，裂项时需保留二分之一并由末项反推项数。"
   },
   {
     "id": "G7-20261202-13-25-delayed",
@@ -72373,7 +72377,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：去回坡向互换，须把两程同类坡段合并再按不同速度算时间。"
   },
   {
     "id": "G7-20261202-13-28-practice",
@@ -72561,7 +72566,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由和的平方先还原积，目标再转成倒数对称式才能解释交换不变。"
   },
   {
     "id": "G7-20261202-13-36-delayed",
@@ -72762,7 +72768,8 @@
         },
         "scope": "有来源的改编及独立数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：混合合格率以产量为权重，作差后须结合产量差与合格率差判断符号。"
   },
   {
     "id": "G7A-FULL-10-01-construct",
@@ -72926,7 +72933,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：构造三种例子都须同时含两个字母，还要排除分母可约尽的假分式。"
   },
   {
     "id": "G7A-FULL-10-bounded-integer-coefficients-weight",
@@ -73117,7 +73125,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：代入负数得系数关系后，要用另一系数的上下界筛整数解。"
   },
   {
     "id": "G7A-FULL-10-bounded-integer-coefficients-digit",
@@ -73308,7 +73317,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：需比较低次项能达到的最大余量，不能直接把目标数每一位当作系数。"
   },
   {
     "id": "G7A-FULL-10-cube-net-opposites-net",
@@ -73472,7 +73482,8 @@
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
     ],
-    "studentDiagramAsset": "d5844aaf99a4d31df2c7e8a048e3c77c6f24388a5526f85825583c1cfe475926.png"
+    "studentDiagramAsset": "d5844aaf99a4d31df2c7e8a048e3c77c6f24388a5526f85825583c1cfe475926.png",
+    "difficultyReason": "编写判断（未实测）：一排四格折成侧面后，上下异位的两格也须跟踪到各自的面。"
   },
   {
     "id": "G7A-FULL-10-cube-net-opposites-missing",
@@ -73636,7 +73647,8 @@
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
     ],
-    "studentDiagramAsset": "51241bdc264ee1d5cbde7bdfea92e93d7c812ed6e79f471146c9a2c5ea94e021.png"
+    "studentDiagramAsset": "51241bdc264ee1d5cbde7bdfea92e93d7c812ed6e79f471146c9a2c5ea94e021.png",
+    "difficultyReason": "编写判断（未实测）：两个候选格看似都能封口，需检查折起后是否与已有侧面重合。"
   },
   {
     "id": "G7A-FULL-10-program-state-iteration-stop",
@@ -73806,7 +73818,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要区分到1终止与回到起点，证明循环还要说明每个状态后继唯一。"
   },
   {
     "id": "G7A-FULL-10-row-grid-window-calendar",
@@ -73984,7 +73997,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：用左上日期表达其余三格后，还要回到日历检查是否跨行。"
   },
   {
     "id": "G7A-FULL-10-row-grid-window-grid",
@@ -74156,7 +74170,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：按编号加1或加5前须核查行尾和下边界，不能仅看算出的数。"
   },
   {
     "id": "G7A-FULL-10-square-parameter-branches-counter",
@@ -74343,7 +74358,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：平方还原有两支，找反例后还须重新施加非正限制筛解。"
   },
   {
     "id": "G7A-FULL-11-17-gap",
@@ -74513,7 +74529,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：漏掉第4个因子使连乘抵消断开，须分别保留两段的端点。"
   },
   {
     "id": "G7A-FULL-11-17-inverse",
@@ -74693,7 +74710,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：分解后相隔两项才约分，首尾各多留一因子且须单查短乘积。"
   },
   {
     "id": "G7A-FULL-11-19-paramroot",
@@ -74864,7 +74882,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个一次因式要求同一个参数同时满足两次代入检验。"
   },
   {
     "id": "G7A-FULL-11-arithmetic-sum-pairing-row",
@@ -75035,7 +75054,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：首尾配对要求说明前排增加量与后排减少量相抵，并数对配对数。"
   },
   {
     "id": "G7A-FULL-11-bivariate-linear-factor-substitution-line",
@@ -75205,7 +75225,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：沿直线代入要对所有y成立，只用原点不能确定系数。"
   },
   {
     "id": "G7A-FULL-11-bivariate-linear-factor-substitution-point",
@@ -75385,7 +75406,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：单点可否定整条直线恒为零，但要确认修正式含因式还须给出分解。"
   },
   {
     "id": "G7A-FULL-11-coefficient-sum-at-one-parameter",
@@ -75564,7 +75586,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：目标含常数项，需想到取x为1让各次贡献同时变为对应系数。"
   },
   {
     "id": "G7A-FULL-11-cubic-product-identity-cubeproduct",
@@ -75743,7 +75766,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：立方和的第二因子比和的平方少三倍积，直接套完全平方会少扣一份。"
   },
   {
     "id": "G7A-FULL-11-cubic-product-identity-volume",
@@ -75923,7 +75947,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：已知高度限制底面多项式的交叉项符号，纠错后还须乘回验证体积。"
   },
   {
     "id": "G7A-FULL-11-equal-base-exponents-quantifier",
@@ -76094,7 +76119,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：底数1让指数信息消失，须区别单次相等和对每个正底数都成立。"
   },
   {
     "id": "G7A-FULL-11-indexed-polynomial-sum-coefficients-coefficient",
@@ -76263,7 +76289,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：常数项实际上在数求和项数，确定起始下标时两端都要计入。"
   },
   {
     "id": "G7A-FULL-11-pascal-coefficient-recurrence-pascal",
@@ -76440,7 +76467,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先追踪低一行的两个来源，再把−2随y一同平方计入系数。"
   },
   {
     "id": "G7A-FULL-11-pascal-coefficient-recurrence-error",
@@ -76611,7 +76639,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：中心项由两条不同的乘法路径汇合，不能直接抄上一行中央的10。"
   },
   {
     "id": "G7A-FULL-11-polynomial-difference-telescoping-squarestep",
@@ -76787,7 +76816,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：每圈取相邻平方差，连加时要看清最初内边与最终外边。"
   },
   {
     "id": "G7A-FULL-11-polynomial-difference-telescoping-consecutive",
@@ -76966,7 +76996,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先证明相邻三因子积之差，再调整倍数与求和端点才能抵消。"
   },
   {
     "id": "G7A-FULL-11-polynomial-identity-cancellation-cancel",
@@ -77150,7 +77181,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：在x为2时公共因子为零，须区分逐点约分与非零多项式的消去。"
   },
   {
     "id": "G7A-FULL-11-polynomial-identity-cancellation-identity",
@@ -77330,7 +77362,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：一点代入给出空等式，唯一性却要从整个多项式乘积恒等为零来证明。"
   },
   {
     "id": "G7A-FULL-11-power-one-base-cases-domain",
@@ -77511,7 +77544,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：底数0、1和−1对零指数及负指数的表现不同，必须分底数和奇偶。"
   },
   {
     "id": "7a-full-12-12-teach",
@@ -77683,7 +77717,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：首项非首一，常数因子的符号和排列都要与交叉和−5匹配。"
   },
   {
     "id": "7a-full-12-12-delayed",
@@ -77855,7 +77890,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：整数乘积为1只留下两对，仍须按不同的首项权重合并交叉项。"
   },
   {
     "id": "7a-full-12-13-practice",
@@ -78043,7 +78079,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个相邻二项式要先各看成整体，再借和与积降低二次因子的运算量。"
   },
   {
     "id": "7a-full-12-13-delayed",
@@ -78231,7 +78268,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：没有单独的a、b值，须把立方和分解后再将剩余二次式转成和与积。"
   },
   {
     "id": "7a-full-12-14-practice",
@@ -78419,7 +78457,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：立方差先只显出因子3，余下二次因子还需再提出一个3。"
   },
   {
     "id": "7a-full-12-14-delayed",
@@ -78598,7 +78637,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把体积差除以非零棱长差，再比较所得式与平方和之间的增量。"
   },
   {
     "id": "7a-full-12-15-practice",
@@ -78780,7 +78820,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：六次式需先按平方差分层，再分别处理立方和与差并对准给定因子。"
   },
   {
     "id": "7a-full-12-15-delayed",
@@ -78971,7 +79012,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同一整数要拆成四个低次因子，判断各整除关系时须追踪因子来源。"
   },
   {
     "id": "7a-full-12-17-delayed",
@@ -79142,7 +79184,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两种连续数的平方差同为偶数，须继续比较除以8的余数才可区分。"
   },
   {
     "id": "7a-full-12-19-practice",
@@ -79305,7 +79348,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：补1变成64的因子对后，既要排除还原出零也要排除两数相等。"
   },
   {
     "id": "7a-full-12-19-delayed",
@@ -79469,7 +79513,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由质数平方的因子结构反推拆分，须同时使用正整数和互不相等两个条件。"
   },
   {
     "id": "7a-full-12-20-practice",
@@ -79641,7 +79686,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：面积固定时要从较小边的平方界限列全因子对，再比较边差。"
   },
   {
     "id": "7a-full-12-20-delayed",
@@ -79814,7 +79860,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：三个整数的候选因子对不同，须先论证选取的较小因子使目标最优。"
   },
   {
     "id": "7a-full-12-22-practice",
@@ -79995,7 +80042,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：试根只确定一个一次因式，比较缺失项系数后还需继续分解二次式。"
   },
   {
     "id": "7a-full-12-23-practice",
@@ -80165,7 +80213,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：原式中两个平方共享b，须正确拆分b²的系数才能用非负性判边相等。"
   },
   {
     "id": "7a-full-12-23-delayed",
@@ -80346,7 +80395,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：配方只能锁定两边相等，反例还要同时满足周长与三角形不等式。"
   },
   {
     "id": "7a-full-12-algebra-tile-grid-construction-delayed",
@@ -80529,7 +80579,8 @@
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
     ],
-    "studentDiagramAsset": "9f700160799f4b59c234b96c92859fb2f4fe575735749e2b382780b3ea18a7b0.svg"
+    "studentDiagramAsset": "9f700160799f4b59c234b96c92859fb2f4fe575735749e2b382780b3ea18a7b0.svg",
+    "difficultyReason": "编写判断（未实测）：卡片旋转会改变行列排法，需同时核对库存数量和拼成矩形的总面积。"
   },
   {
     "id": "7a-full-12-equal-height-rectangle-ratio-practice",
@@ -80699,7 +80750,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同高使面积比转为宽比，分完总宽还须用面积差恢复公共高。"
   },
   {
     "id": "7a-full-12-equal-height-rectangle-ratio-delayed",
@@ -80869,7 +80921,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先扣掉通道再按面积比分宽，判断放置还要逐侧核对两个尺寸。"
   },
   {
     "id": "7a-full-12-integer-power-remainders-delayed",
@@ -81048,7 +81101,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：负底数须先转成非负余数，再按13的幂次拆分逐步取余。"
   },
   {
     "id": "7a-full-12-quadratic-definition-symmetry-practice",
@@ -81219,7 +81273,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：配方能给出候选中心，证明没有别的中心还需对任意偏移比较两侧函数值。"
   },
   {
     "id": "7a-full-12-quadratic-definition-symmetry-delayed",
@@ -81400,7 +81455,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相对两点的函数值作差后，含k的系数可能消失，不能统一除以k。"
   },
   {
     "id": "7a-full-12-rational-square-obstruction-practice",
@@ -81582,6 +81638,7 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两式都要求有理系数分解，但需分别辨认负数与非有理平方这两种障碍。"
   }
 ]

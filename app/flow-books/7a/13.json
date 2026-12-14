@@ -177,7 +177,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先提出非单位首项系数，再由两因子常数之差的平方检验有理性。"
   },
   {
     "id": "7a-full-12-rational-two-squares-mod3-teach",
@@ -350,7 +351,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要将有理数化成最简公共分母，利用平方模3的余数反推三数有公因子。"
   },
   {
     "id": "7a-full-12-rational-two-squares-mod3-practice",
@@ -521,7 +523,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由模3推出两分子都含3，再利用最简条件保证分母不会约去因子9。"
   },
   {
     "id": "7a-full-12-rational-two-squares-mod3-delayed",
@@ -694,7 +697,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：清分母后还保留交叉项pq，须先判两分子同被3整除再反推分母。"
   },
   {
     "id": "7a-full-12-real-sum-product-by-square-teach",
@@ -864,7 +868,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：积为负允许异号，需用均值两侧的偏移构造并检验精确实数解。"
   },
   {
     "id": "7a-full-12-real-sum-product-by-square-practice",
@@ -1032,7 +1037,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：不仅要用差平方非负排除较大积，还要构造取到上界的相等两数。"
   },
   {
     "id": "7a-full-12-real-sum-product-by-square-delayed",
@@ -1204,7 +1210,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：固定周长限定了面积上界，可行值还需还原出两条均为正数的精确边长。"
   },
   {
     "id": "7a-full-12-zero-product-linear-branches-delayed",
@@ -1394,7 +1401,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：参数为1使整式恒为零，若先约去参数因子会漏掉所有实数均可的分支。"
   },
   {
     "id": "G7A-13full-04-practice",
@@ -1557,7 +1565,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：公分母兼顾x的最高次数与反向因式，第二个分子需随变号调整。"
   },
   {
     "id": "G7A-13full-04-delayed",
@@ -1720,7 +1729,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：反向平方差分解后有重复因式，须说明删去哪一份仍可保持整式分子。"
   },
   {
     "id": "G7A-13full-14-delayed",
@@ -1878,7 +1888,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：连续三个因子的倒数要拆成相邻两项之差，通分产生的2还要抵消。"
   },
   {
     "id": "G7A-13full-15-practice",
@@ -2077,7 +2088,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：负公比使错位相减变为三倍原和，反求项数时还要核对末幂奇偶。"
   },
   {
     "id": "G7A-13full-15-delayed",
@@ -2275,7 +2287,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：加权幂和错位后还剩普通幂和，需再次消项且保留最高端的额外项。"
   },
   {
     "id": "G7A-13full-19-delayed",
@@ -2444,7 +2457,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：零解不能约去，另一候选根既可能与它重合也可能落在分母禁值。"
   },
   {
     "id": "G7A-13full-20-practice",
@@ -2622,7 +2636,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个分母根要分别检验，恰好约去一个还要求排除同时消去并保留原禁值。"
   },
   {
     "id": "G7A-13full-20-delayed",
@@ -2801,7 +2816,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先将有理根条件收紧为整数因子对，再逐个检验断言的结论。"
   },
   {
     "id": "G7A-13full-21-practice",
@@ -2968,7 +2984,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两次负倒数能复原，还要排除一步复原的实数，再按101的奇偶反求初值。"
   },
   {
     "id": "G7A-13full-21-delayed",
@@ -3140,7 +3157,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：逆推时有新的禁值，须先定位周期中的第2026项再验证全过程能持续递推。"
   },
   {
     "id": "G7A-13full-24-practice",
@@ -3342,7 +3360,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：时间随速度的倒数线性变化，要先用每千米耗时联立再取倒数还原速度。"
   },
   {
     "id": "G7A-13full-24-delayed",
@@ -3523,7 +3542,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：倒数换元所得两未知量都不能为零，参数使其中任一为零都会导致无解。"
   },
   {
     "id": "G7A-13full-26-practice",
@@ -3692,7 +3712,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：四项一周期，积与和的整周期贡献不同，要靠余段的积筛出可行项数。"
   },
   {
     "id": "G7A-13full-26-delayed",
@@ -3865,7 +3886,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相邻两项积固定，奇数项乘积多出的首项可确定整列并排除另一初值。"
   },
   {
     "id": "G7A-13full-27-practice",
@@ -4034,7 +4056,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：约去公共因子后求整数因子对，仍须剔除原分母为零的候选。"
   },
   {
     "id": "G7A-13full-27-delayed",
@@ -4204,7 +4227,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把m+1当作12的因子缩小枚举范围，再用x大于m筛选。"
   },
   {
     "id": "G7A-13full-29-practice",
@@ -4386,7 +4410,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：比较各项权重后借裂项求和夹逼，还要说明两端为何都不取等。"
   },
   {
     "id": "G7A-13full-29-delayed",
@@ -4568,7 +4593,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相邻函数值的差随平移量改变，须先比较差的大小再抵消求界。"
   },
   {
     "id": "G7A-13full-30-practice",
@@ -4750,7 +4776,8 @@
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
     ],
-    "studentDiagramAsset": "47c88e957b0309531bbace9bdb02a92192bca05a0d379ec77b7cb1502d282d9d.png"
+    "studentDiagramAsset": "47c88e957b0309531bbace9bdb02a92192bca05a0d379ec77b7cb1502d282d9d.png",
+    "difficultyReason": "编写判断（未实测）：图形拼接时每步只净增五边，所得相邻边数之差决定裂项形式。"
   },
   {
     "id": "G7A-13full-30-delayed",
@@ -4957,7 +4984,8 @@
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
     ],
-    "studentDiagramAsset": "570880226c3f79748581ed6384c66b0a24363c787a30d29377fa8dc1654c1da2.png"
+    "studentDiagramAsset": "570880226c3f79748581ed6384c66b0a24363c787a30d29377fa8dc1654c1da2.png",
+    "difficultyReason": "编写判断（未实测）：线段计数需去掉两端重复，转成倒数后再由部分和倒推起始编号。"
   },
   {
     "id": "G7A-13full-31-practice",
@@ -5127,7 +5155,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：按字母而非按原式分组能配出两个1，还需用不满足uv为1的例子否定必要性。"
   },
   {
     "id": "G7A-13full-31-delayed",
@@ -5296,7 +5325,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个代入点恰使余项为零，须在共同定义域另选一点检验恒等断言。"
   },
   {
     "id": "G7A-13full-32-practice",
@@ -5465,7 +5495,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相反自变量相加使奇次项消失，余下系数还要借单独给出的函数值恢复。"
   },
   {
     "id": "G7A-13full-32-delayed",
@@ -5637,7 +5668,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：清分母后待定整数也参与系数比较，须保证所得式在整个共同域内成立。"
   },
   {
     "id": "G7A-13full-33-delayed",
@@ -5845,7 +5877,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：重因式通分后有两个待定量，一个代入值一般只能给一条约束。"
   },
   {
     "id": "G7A-13full-34-practice",
@@ -6014,7 +6047,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相同分子若直接约去会漏根，须保留公共因式并核对两个禁值。"
   },
   {
     "id": "G7A-13full-34-delayed",
@@ -6187,7 +6221,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：始终有零根，余下二次因式还涉及重合、无实根及原分母禁值三种筛选。"
   },
   {
     "id": "G7A-13full-35-delayed",
@@ -6356,7 +6391,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：十二项要按互换下标配成六对，先从总和恢复删项再辨清所求比的方向。"
   },
   {
     "id": "G7A-13full-37-practice",
@@ -6536,7 +6572,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：固定面积的正方形不在限制内，需要在允许区间另证端点下界能取到。"
   },
   {
     "id": "G7A-13full-37-delayed",
@@ -6714,7 +6751,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：总费用含正比与反比项，通分配成平方后还要核对取等时间。"
   },
   {
     "id": "G7A-13full-38-delayed",
@@ -6905,7 +6943,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：分离常数后要由值域反推参数，再证明开区间每一点都有合规原像。"
   },
   {
     "id": "G7A-13full-signed-solution-domain-delayed",
@@ -7074,7 +7113,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：解的半开区间转为参数范围时不等号反向，另须删去导致分母为零的整数。"
   },
   {
     "id": "G7A-13full-cuboid-face-area-model-practice",
@@ -7245,7 +7285,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：原板尺寸与盒底尺寸不同，扣边后还要另计盒盖和两对不同侧面。"
   },
   {
     "id": "G7A-13full-cuboid-face-area-model-delayed",
@@ -7415,7 +7456,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：算出三对面的总面积后还须联立三个乘积，验证正棱长能同时实现。"
   },
   {
     "id": "G7A-13full-real-quadratic-feasibility-teach",
@@ -7593,7 +7635,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：配方产生两支平方根，每一支都要再检查附带的非零条件。"
   },
   {
     "id": "G7A-13full-real-quadratic-feasibility-practice",
@@ -7771,7 +7814,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：配方后右端随参数越过零，等于零时两个形式解恰好重合。"
   },
   {
     "id": "G7A-13full-real-quadratic-feasibility-delayed",
@@ -7951,7 +7995,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：固定和转成乘积的平方上界，既要排除指定积又要给出取等的两数。"
   },
   {
     "id": "G7A-13full-polynomial-root-existence-bridge-teach",
@@ -8136,7 +8181,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：消元要除以非零量，转成三次式后须验证异号区间与回代均合法。"
   },
   {
     "id": "G7A-13full-polynomial-root-existence-bridge-practice",
@@ -8318,7 +8364,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：须分别在两段验证端点异号，再排查所得零点是否触及另一式的禁值。"
   },
   {
     "id": "G7A-13full-polynomial-root-existence-bridge-delayed",
@@ -8497,7 +8544,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同样是两端异号，分式中途有断点而多项式连续，使用零点结论前须区分。"
   },
   {
     "id": "ADP-7a-full-14-grid-translation-enumerate-delayed",
@@ -8660,7 +8708,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个端点都要留在指定范围，须对横纵分量分别取交集再最小化步数。"
   },
   {
     "id": "ADP-7a-full-14-grid-vector-route-practice",
@@ -8820,7 +8869,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：路程计入折返而位移抵消反向步，回程下界要由两个净分量共同给出。"
   },
   {
     "id": "ADP-7a-full-14-grid-vector-route-delayed",
@@ -8980,7 +9030,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：最少步数只给下界，还需用往返成对的奇偶性排除6步并构造7步路线。"
   },
   {
     "id": "ADP-7a-full-14-reflection-shortest-path-delayed",
@@ -9158,7 +9209,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：反射拉直的交点超出允许区段，须另比较区段内的路径而不能直接取交点。"
   },
   {
     "id": "ADP-7a-full-14-iterated-square-cut-practice",
@@ -9316,7 +9368,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：每次去方后长短边可能交换，最后剩下正方形是停止状态并未再切割。"
   },
   {
     "id": "ADP-7a-full-14-iterated-square-cut-delayed",
@@ -9481,7 +9534,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：反推时需枚举沿不同边补方的可能，再将仅差转向的起始尺寸合并。"
   },
   {
     "id": "ADP-7a-full-14-set-distance-practice",
@@ -9650,7 +9704,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：到直线的垂足在线段外，需在横坐标闭区间内比较距离平方。"
   },
   {
     "id": "ADP-7a-full-14-set-distance-delayed",
@@ -9826,7 +9881,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：竖直距离只是下界，横向投影相交才可取等，分离时另算端点距离。"
   },
   {
     "id": "ADP-7a-full-14-grid-translation-median-minimum-practice",
@@ -9998,7 +10054,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：三支箭头的目标起点彼此约束，要先归到同一参考点再分别优化横纵步数。"
   },
   {
     "id": "ADP-7a-full-14-grid-translation-median-minimum-delayed",
@@ -10168,7 +10225,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：须证明六步不可达，除找到放置方案外还要给出各方向距离和的下界。"
   },
   {
     "id": "ADP-7a-full-14-regular-polygon-axes-delayed",
@@ -10329,7 +10387,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：需从轴穿过顶点或边中点的可能性解释奇偶分类，并排除重复计数。"
   },
   {
     "id": "ADP-7a-full-14-drawn-triangle-pair-enumerate-delayed",
@@ -10498,7 +10557,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：镜像固定轴上点，要排除自映、共线或缺边的组合再按无序对计数。"
   },
   {
     "id": "ADP-7a-full-14-grid-billiard-reflection-route-practice",
@@ -10663,7 +10723,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：每次碰边只改一个方向分量，连续追踪三段还要检查是否中途碰角。"
   },
   {
     "id": "ADP-7a-full-14-grid-billiard-reflection-route-delayed",
@@ -10821,7 +10882,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先逆向恢复发球点，再正向跟踪两次反射，横竖边改变的分量不同。"
   },
   {
     "id": "ADP-7a-full-14-coordinate-metric-proof-teach",
@@ -10988,7 +11050,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两边平方相等只说明等腰，还要用第三边平方核实直角及其位置。"
   },
   {
     "id": "ADP-7a-full-14-coordinate-metric-proof-practice",
@@ -11155,7 +11218,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先将垂直转成含参数的数量关系，再用三边平方独立反验。"
   },
   {
     "id": "ADP-7a-full-14-coordinate-metric-proof-delayed",
@@ -11327,7 +11391,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：等长与垂直无法区分两个相反的四分之一转，还需核对像所在象限。"
   },
   {
     "id": "ADP-7a-full-14-coordinate-area-orientation-proof-teach",
@@ -11501,7 +11566,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：交换两顶点会使行列式变号，普通面积须取行列式绝对值的一半。"
   },
   {
     "id": "ADP-7a-full-14-coordinate-area-orientation-proof-practice",
@@ -11666,7 +11732,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：普通面积给出两个相反参数，需借顺时针的符号条件筛去一支。"
   },
   {
     "id": "ADP-7a-full-14-coordinate-area-orientation-proof-delayed",
@@ -11840,7 +11907,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：多边形沿边累加要包含闭合边，反射改变有向面积符号却保留普通面积。"
   },
   {
     "id": "ADP-7a-full-14-trigonometric-feasibility-proof-teach",
@@ -12011,7 +12079,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：给出的边比要与对角正确配对，不能按相邻的角直接套正弦值。"
   },
   {
     "id": "ADP-7a-full-14-trigonometric-feasibility-proof-practice",
@@ -12189,7 +12258,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：高度与跨度对应不同锐角，需分别换算再用勾股关系核查数据。"
   },
   {
     "id": "ADP-7a-full-14-trigonometric-feasibility-proof-delayed",
@@ -12359,7 +12429,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同一正弦值可对应互补两角，须用三角形内角和检验每个候选。"
   },
   {
     "id": "ADP-7a-full-14-reflection-prescribed-bounce-path-practice",
@@ -12529,7 +12600,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两次反射要求倒序展开终点，回折时须检验碰边先后与交点范围。"
   },
   {
     "id": "ADP-7a-full-14-reflection-prescribed-bounce-path-delayed",
@@ -12703,7 +12775,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：展开后的直线若恰过角点就无法分成两次合法反弹，不能只看终点像。"
   },
   {
     "id": "ADP-7a-full-14-rotation-arc-length-practice",
@@ -12874,7 +12947,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：门板各点转角相等但弧长不同，先由P求圈数再按Q的半径换算。"
   },
   {
     "id": "ADP-7a-full-14-rotation-center-delayed",
@@ -13043,7 +13117,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先用两条中垂线定位未知中心，再据半径方向辨认转角并复核第二对像点。"
   },
   {
     "id": "7a-integrated-10-12-practice",
@@ -13211,7 +13286,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：标签数量、幂次和正负各有规律，写一般项时须对齐从1开始的奇偶编号。"
   },
   {
     "id": "7a-integrated-10-12-delayed",
@@ -13381,7 +13457,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：第六项的符号和分母都对，需单独核查奇数指数与项号的对应关系。"
   },
   {
     "id": "7a-integrated-11-16-delayed",
@@ -13547,7 +13624,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：每轮人数与累计人数不同，错位相减要保留首尾两项再反求轮数。"
   },
   {
     "id": "7a-integrated-11-positive-integer-power-order-delayed",
@@ -13717,7 +13795,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：比较前系数与10的幂都须立方，再将共同正因子消去求整数上界。"
   },
   {
     "id": "7a-integrated-12-16-practice",
@@ -13899,7 +13978,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：配方后须在给定整数范围筛出有理平方，还需排除使两因式相同的越界参数。"
   },
   {
     "id": "7a-integrated-12-16-delayed",
@@ -14079,7 +14159,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：整数因子枚举之外，还要证明首一整系数式允许有理系数时没有新增根。"
   },
   {
     "id": "7a-integrated-12-17-practice",
@@ -14249,7 +14330,8 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：相邻偶边长的面积差有固定除8余数，可同时反求原边和排除改值。"
   },
   {
     "id": "7a-integrated-12-22-delayed",
@@ -14429,6 +14511,7 @@
         ],
         "reviewVersion": "grade7-fullbook-20261202-r3-7a"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：已知根不保证商式没有同根，须对照各次系数恢复二次式再检查重复因子。"
   }
 ]

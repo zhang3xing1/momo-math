@@ -58932,7 +58932,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：要找固定转动中心，不能只凭标枪等物体在空中改变朝向判定。"
   },
   {
     "id": "7a-normal-pdf115-q2",
@@ -59211,7 +59212,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4199680ecbc955b60ed1ed0b01ca4b8a2ad57e5ac60c37c47597acc4fa9a7b52.png"
+    "studentDiagramAsset": "4199680ecbc955b60ed1ed0b01ca4b8a2ad57e5ac60c37c47597acc4fa9a7b52.png",
+    "difficultyReason": "编写判断（未实测）：固定点是B，直角顶点和另一端点都须按顺时针转过同一个直角。"
   },
   {
     "id": "7a-normal-pdf115-q3",
@@ -59487,7 +59489,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "c84719e4507aa16b39492dc27650a69134b9ef7324f6477b82339f66cc85c79f.png"
+    "studentDiagramAsset": "c84719e4507aa16b39492dc27650a69134b9ef7324f6477b82339f66cc85c79f.png",
+    "difficultyReason": "编写判断（未实测）：要区分能绕同一中心转动的图和沿公共边翻折的镜像。"
   },
   {
     "id": "7a-normal-pdf115-q4",
@@ -59752,7 +59755,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "aea0e01d89daefd2356edb1a6a8d91267ec87b903ba7adbe7eb325e53176d7a2.png"
+    "studentDiagramAsset": "aea0e01d89daefd2356edb1a6a8d91267ec87b903ba7adbe7eb325e53176d7a2.png",
+    "difficultyReason": "编写判断（未实测）：已知角包含在对应射线的旋转角内，须按射线顺序做减法。"
   },
   {
     "id": "7a-normal-pdf115-q5",
@@ -60044,7 +60048,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "acd5174891dad8e50c5ea9063de7835ac64aecb6905562a65cc8beec0e893ce9.png"
+    "studentDiagramAsset": "acd5174891dad8e50c5ea9063de7835ac64aecb6905562a65cc8beec0e893ce9.png",
+    "difficultyReason": "编写判断（未实测）：两次同向旋转的累计角只是120°的一部分，还要扣出原夹角。"
   },
   {
     "id": "7a-normal-pdf115-q6",
@@ -60309,7 +60314,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "9f5b56e149479651ed28a622ff6893bee4413f7cc1381729370a1fe2ff1a6352.png"
+    "studentDiagramAsset": "9f5b56e149479651ed28a622ff6893bee4413f7cc1381729370a1fe2ff1a6352.png",
+    "difficultyReason": "编写判断（未实测）：先把AE、AB转到同一直线上的对应半径，再由延长关系相减。"
   },
   {
     "id": "7a-normal-pdf116-q7",
@@ -60730,7 +60736,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "3e00a5835535916c77feffcf22ee7b36d1f9a2e3ff47c2535d82b0e95ef2f9db.png"
+    "studentDiagramAsset": "3e00a5835535916c77feffcf22ee7b36d1f9a2e3ff47c2535d82b0e95ef2f9db.png",
+    "difficultyReason": "编写判断（未实测）：共线的是不同组的射线，须找准对应射线再利用平角补足转角。"
   },
   {
     "id": "7a-normal-pdf116-q8",
@@ -61360,7 +61367,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "c7760db21639a976e17ec5ff12c3d598d8ac81343d19410923374f6dc0b7b1fa.png"
+    "studentDiagramAsset": "c7760db21639a976e17ec5ff12c3d598d8ac81343d19410923374f6dc0b7b1fa.png",
+    "difficultyReason": "编写判断（未实测）：一个顶点等距不足以选中心，还要核对其余点的半径与有向角。"
   },
   {
     "id": "7a-normal-pdf116-q10",
@@ -61915,7 +61923,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "7b05501b670669baad3b843a16151665767abbb65f300cdec148810df812d2b6.png"
+    "studentDiagramAsset": "7b05501b670669baad3b843a16151665767abbb65f300cdec148810df812d2b6.png",
+    "difficultyReason": "编写判断（未实测）：需把像上的角转回原图，再借垂线构造的直角三角形求差。"
   },
   {
     "id": "7a-normal-pdf116-q11",
@@ -62243,7 +62252,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "91c9f69bc4e71382f80ebd599fe69329753492dabc0640ede8527af619dd7ef8.png"
+    "studentDiagramAsset": "91c9f69bc4e71382f80ebd599fe69329753492dabc0640ede8527af619dd7ef8.png",
+    "difficultyReason": "编写判断（未实测）：同一原图需分别作四分之一转和半周转，不能把后者接在前一次像上。"
   },
   {
     "id": "7a-normal-pdf117-q12",
@@ -62555,7 +62565,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "74e47abe45471aad1177331b3bf7591378c01fea59fc3bb08bdec569eae2d411.png"
+    "studentDiagramAsset": "74e47abe45471aad1177331b3bf7591378c01fea59fc3bb08bdec569eae2d411.png",
+    "difficultyReason": "编写判断（未实测）：120°偏离网格常见直角，须逐点同时保持到O的距离与转角方向。"
   },
   {
     "id": "7a-normal-pdf117-q13",
@@ -62963,7 +62974,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ae4a8281b914cf9235a804cab1f878faa410177407c155f2244d1e059bb4c3fb.png"
+    "studentDiagramAsset": "ae4a8281b914cf9235a804cab1f878faa410177407c155f2244d1e059bb4c3fb.png",
+    "difficultyReason": "编写判断（未实测）：题中只给一对像点，先从PC与PC′读出有向角再转其余射线。"
   },
   {
     "id": "7a-normal-pdf118-q14-si",
@@ -63471,7 +63483,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "34112cee820167fa0a0a5ea2bce7d0a8a150535280dbb01d00afcd4f91ce8dcc.png"
+    "studentDiagramAsset": "34112cee820167fa0a0a5ea2bce7d0a8a150535280dbb01d00afcd4f91ce8dcc.png",
+    "difficultyReason": "编写判断（未实测）：多图之间夹角位置改变，须分别利用45°平分与直角互余关系。"
   },
   {
     "id": "7a-normal-pdf118-q14-sii",
@@ -63902,7 +63915,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "34112cee820167fa0a0a5ea2bce7d0a8a150535280dbb01d00afcd4f91ce8dcc.png"
+    "studentDiagramAsset": "34112cee820167fa0a0a5ea2bce7d0a8a150535280dbb01d00afcd4f91ce8dcc.png",
+    "difficultyReason": "编写判断（未实测）：需先合成135°角，再区分图中不同位置但度数相同的补角。"
   },
   {
     "id": "7a-normal-pdf119-q1",
@@ -64159,7 +64173,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：局部往返摆动也可绕定点旋转，不必完成整圈才计数。"
   },
   {
     "id": "7a-normal-pdf119-q2",
@@ -64460,7 +64475,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "d80f1f4534e686e4d27a1b44c8956cf41758b713e17e99eb4c6fcc92c0b55d65.png"
+    "studentDiagramAsset": "d80f1f4534e686e4d27a1b44c8956cf41758b713e17e99eb4c6fcc92c0b55d65.png",
+    "difficultyReason": "编写判断（未实测）：先由L形凸出处确定旋转方向，再按缺口位置决定左右平移。"
   },
   {
     "id": "7a-normal-pdf119-q3",
@@ -64824,7 +64840,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "f4582948b6c7e6ae2068b211686cf76aeedb38ea50c6fa6c6161a17992de096d.png"
+    "studentDiagramAsset": "f4582948b6c7e6ae2068b211686cf76aeedb38ea50c6fa6c6161a17992de096d.png",
+    "difficultyReason": "编写判断（未实测）：会徽中多组顶点易混，既要核转动方向又要从不同分割核对面积恒等式。"
   },
   {
     "id": "7a-normal-pdf119-q4",
@@ -65236,7 +65253,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "8ecfd40462fa92e0b6da6a51f0498af3131679037bd9cce67905068b8e0f591a.png"
+    "studentDiagramAsset": "8ecfd40462fa92e0b6da6a51f0498af3131679037bd9cce67905068b8e0f591a.png",
+    "difficultyReason": "编写判断（未实测）：像点在BA反向延长线上，所求转角是给定60°的补角。"
   },
   {
     "id": "7a-normal-pdf119-q5",
@@ -65492,7 +65510,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "de187239aa8b391252eab869ceb398ec43888e0afdd9b9373668b5064d366ae5.png"
+    "studentDiagramAsset": "de187239aa8b391252eab869ceb398ec43888e0afdd9b9373668b5064d366ae5.png",
+    "difficultyReason": "编写判断（未实测）：要求四分之一转重合，仅有半周对称的装饰图案不能计入。"
   },
   {
     "id": "7a-normal-pdf120-q6",
@@ -65756,7 +65775,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "9e891278e04363873470df2f4d2013b70c900d2001eb708abfea1f8f25ae696e.png"
+    "studentDiagramAsset": "9e891278e04363873470df2f4d2013b70c900d2001eb708abfea1f8f25ae696e.png",
+    "difficultyReason": "编写判断（未实测）：外周界包含两份平移距离，须把新增长度与原周长联系起来。"
   },
   {
     "id": "7a-normal-pdf120-q7",
@@ -66057,7 +66077,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "d81ba33b6fdefd3f0cb39d2a7eb55aba1f9e40de95953ad0f85da69f75805bec.png"
+    "studentDiagramAsset": "d81ba33b6fdefd3f0cb39d2a7eb55aba1f9e40de95953ad0f85da69f75805bec.png",
+    "difficultyReason": "编写判断（未实测）：同一转角一方面是被平分角的一半，另一方面受三点共线的平角约束。"
   },
   {
     "id": "7a-normal-pdf120-q8",
@@ -66357,7 +66378,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "063a61b7b33c5f946f195e1a1a3b27218ef29ffb2ee5a3e9885050854b13bd4c.png"
+    "studentDiagramAsset": "063a61b7b33c5f946f195e1a1a3b27218ef29ffb2ee5a3e9885050854b13bd4c.png",
+    "difficultyReason": "编写判断（未实测）：求的是两块非重叠区域，两个原面积中都需扣去交集。"
   },
   {
     "id": "7a-normal-pdf120-q9",
@@ -66661,7 +66683,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "d2500756bb313037dc72fd12f9ba53b2f16e2540336178913804b6d334e79775.png"
+    "studentDiagramAsset": "d2500756bb313037dc72fd12f9ba53b2f16e2540336178913804b6d334e79775.png",
+    "difficultyReason": "编写判断（未实测）：两条斜路用水平间距，横路用竖直间距，需分两次拼合六块草坪。"
   },
   {
     "id": "7a-normal-pdf120-q10",
@@ -66978,7 +67001,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "8f1636808e32e8cb96a61fa8914227dc7e30dd1f9550920cd69778a6a9a45434.png"
+    "studentDiagramAsset": "8f1636808e32e8cb96a61fa8914227dc7e30dd1f9550920cd69778a6a9a45434.png",
+    "difficultyReason": "编写判断（未实测）：旋转射线可在直角两侧，较小夹角要写成绝对值再分类求转角。"
   },
   {
     "id": "7a-normal-pdf121-q11",
@@ -67318,7 +67342,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "e32d4a516471aa90674bc2ef4037f27b5c554d38722587b65ac254ad052de884.png"
+    "studentDiagramAsset": "e32d4a516471aa90674bc2ef4037f27b5c554d38722587b65ac254ad052de884.png",
+    "difficultyReason": "编写判断（未实测）：两次变换有顺序，第二次绕第一次得到的像点而非原顶点旋转。"
   },
   {
     "id": "7a-normal-pdf121-q12-s1",
@@ -67573,7 +67598,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png"
+    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png",
+    "difficultyReason": "编写判断（未实测）：共用位置须与顶点对应关系一起核对，才能认定A为不动点。"
   },
   {
     "id": "7a-normal-pdf121-q12-s2",
@@ -67839,7 +67865,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png"
+    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png",
+    "difficultyReason": "编写判断（未实测）：需依照AD到AB的对应顺序读顺时针角，不能任取两条边量角。"
   },
   {
     "id": "7a-normal-pdf121-q12-s3",
@@ -68416,7 +68443,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png"
+    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png",
+    "difficultyReason": "编写判断（未实测）：要同时用半径不变和直角转动，才能确定三角形的边角类别。"
   },
   {
     "id": "7a-normal-pdf121-q12-s4",
@@ -68732,7 +68760,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png"
+    "studentDiagramAsset": "4d776da9fd1215c0fb8d0a640980258cf7bebc613fde5b495a6ece8d5d3254c8.png",
+    "difficultyReason": "编写判断（未实测）：先转移四分之一边长并补出外延段，再按分区计算目标三角形面积。"
   },
   {
     "id": "7a-normal-pdf121-q13",
@@ -69125,7 +69154,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "47260091b461a01efc53c291a34806f49b09994cdaab4d6547b12ebc99c3db77.png"
+    "studentDiagramAsset": "47260091b461a01efc53c291a34806f49b09994cdaab4d6547b12ebc99c3db77.png",
+    "difficultyReason": "编写判断（未实测）：既要反驳错误的重合方案，又要逐端点验证旋转再平移的复合操作。"
   },
   {
     "id": "7a-normal-pdf122-q14-s1",
@@ -69696,7 +69726,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b75de86d116e3abe443d5984796f98699fb038f2d6fbd21385d90d493439e3a1.png"
+    "studentDiagramAsset": "b75de86d116e3abe443d5984796f98699fb038f2d6fbd21385d90d493439e3a1.png",
+    "difficultyReason": "编写判断（未实测）：点P位置变化时须沿用同一旋转，并核对延长后交点是否落在指定射线上。"
   },
   {
     "id": "7a-normal-pdf122-q14-s2",
@@ -70019,7 +70050,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b75de86d116e3abe443d5984796f98699fb038f2d6fbd21385d90d493439e3a1.png"
+    "studentDiagramAsset": "b75de86d116e3abe443d5984796f98699fb038f2d6fbd21385d90d493439e3a1.png",
+    "difficultyReason": "编写判断（未实测）：对应角相等后还要看M在CD内部还是延长线上，决定使用等角还是补角。"
   },
   {
     "id": "7a-enhanced-pdf61-q1",
@@ -70743,7 +70775,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先合并负乘积再除以负分数单项式，核查最终符号。"
   },
   {
     "id": "7a-enhanced-pdf61-q2",
@@ -71454,7 +71487,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "同时核对分子为零与分母非零，区分零值和无意义。"
   },
   {
     "id": "7a-enhanced-pdf61-q3",
@@ -72193,7 +72227,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "同步放大x、y并检查分子分母能否约去同一常数。"
   },
   {
     "id": "7a-enhanced-pdf61-q4",
@@ -73864,7 +73899,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "bfade46415626ab0d16e3e3025109a6aa54a65f28ffa697175d544782549a45f.png"
+    "studentDiagramAsset": "bfade46415626ab0d16e3e3025109a6aa54a65f28ffa697175d544782549a45f.png",
+    "purpose": "从无意义点、已知函数值与零值分别核查表中参数。"
   },
   {
     "id": "7a-enhanced-pdf61-q9",
@@ -75561,7 +75597,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用倒数和条件改写a+b，验证化简后的分母非零。"
   },
   {
     "id": "7a-enhanced-pdf62-q13",
@@ -79041,7 +79078,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "配成两平方之和求x和y，再逐层核查复合分母。"
   },
   {
     "id": "7a-enhanced-pdf62-q18",
@@ -79944,7 +79982,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别求上下坡耗时，以总路程除总时间求平均速度。"
   },
   {
     "id": "7a-enhanced-pdf62-q20",
@@ -80953,7 +80992,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "e2f43ebbc314f4e01ddeef50f36db5c4886ea133bc0f2e549a797ea70808cd8c.png"
+    "studentDiagramAsset": "e2f43ebbc314f4e01ddeef50f36db5c4886ea133bc0f2e549a797ea70808cd8c.png",
+    "purpose": "拆成常数加倒数，分正负区间讨论变化趋势与能否取到1。"
   },
   {
     "id": "7a-enhanced-pdf63-q21-s3",

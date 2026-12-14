@@ -1,5 +1,5 @@
 {
-  "version": "grade7-local-reviewed-2026-11-30+four-books-85cb742a277816a1-4a85173b69da-skip-7b17-r1",
+  "version": "grade7-local-reviewed-2026-11-30+four-books-85cb742a277816a1-4a85173b69da-skip-7b17-r1-notes-r1",
   "counts": {
     "6a": [
       62,
@@ -28,7 +28,7 @@
   },
   "runtime": {
     "count": 4575,
-    "sha256": "4bf85f1ddff3410e7b1f09440f51c3c9bf49ec915577b001a769ab09f853c329"
+    "sha256": "db1ff26bd66a85dc8866c8e6a4fa649cf2010408cf321ac7700e93964eed258c"
   },
   "source": {
     "count": 1099,
@@ -36,5 +36,12 @@
   },
   "receiptSha256": "3622c6ea2d4b70b1a47a93cb260719b31542f39454f7105be318786bd7b3274e",
   "jointAppSha256": "95e33710efb552cdb33705969a426b01040592dc66012bb6192ae0b0fb816113",
-  "jointPreviewSha256": "24aa0f85f08e4a28dcf6c7573a2bfa6d7f9a217a0a888867afb33a9d33d71261"
+  "jointPreviewSha256": "24aa0f85f08e4a28dcf6c7573a2bfa6d7f9a217a0a888867afb33a9d33d71261",
+  "patches": {
+    "7a.json": "0bd941ad76e62ad111ebb7b9416e4dfca43b610f6b1e1476757e9d35fa7e1d8e",
+    "7b.hold.json": "0618650d1430e25a6e416b794061efdcebe4659d9a88c4b156598532b7557e67",
+    "7b.json": "6018699d293ca023e3fc093fc522f08c56464b0ed90bcfbca099cb5c24a1cae3",
+    "7b.purpose.json": "8243d9d9bb4835f0e2e08bfce48783b1f7eabec9b4eb3fbb75c19e15c472acce",
+    "8b.json": "722cca3def069b0d4745e722f1cf4da4ff82ec7dd134d91e113c436c4c9784bf"
+  }
 }

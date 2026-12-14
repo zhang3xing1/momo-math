@@ -766,7 +766,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由负半轴递增判断反比系数为负。"
   },
   {
     "pdfPage": 107,
@@ -2215,7 +2216,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由分母根式严格为正反推两坐标符号。"
   },
   {
     "pdfPage": 42,
@@ -4849,7 +4851,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "1cc23a66c54897bbee1764c431bfd35bcb226c50e835aa4ae4cc7d849ba40608.png"
+    "studentDiagramAsset": "1cc23a66c54897bbee1764c431bfd35bcb226c50e835aa4ae4cc7d849ba40608.png",
+    "purpose": "由根式与平方同时为零解两参数。"
   },
   {
     "pdfPage": 43,
@@ -7023,7 +7026,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6ae32b1d0e70144dd9fb2ab171e688252f01bf4e3dfefb08dd74cf254e22af99.png"
+    "studentDiagramAsset": "6ae32b1d0e70144dd9fb2ab171e688252f01bf4e3dfefb08dd74cf254e22af99.png",
+    "purpose": "由非负和求a、b，夹定√10的整数部分，再定垂足坐标。"
   },
   {
     "pdfPage": 44,
@@ -8566,7 +8570,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用8减x表示剩余BP。"
   },
   {
     "pdfPage": 60,
@@ -10055,7 +10060,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "检查水量8与16各自只归一个档位。"
   },
   {
     "pdfPage": 61,
@@ -10273,7 +10279,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将首8立方米与超额水量分开计费。"
   },
   {
     "pdfPage": 61,
@@ -10759,7 +10766,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "e5ac1e4c83070262e2affba607ec2ed60acee6accbc238ddca8deacda4bec39a.png"
+    "studentDiagramAsset": "e5ac1e4c83070262e2affba607ec2ed60acee6accbc238ddca8deacda4bec39a.png",
+    "purpose": "由上下两底之和乘半高建一次式。"
   },
   {
     "pdfPage": 61,
@@ -14397,7 +14405,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把指数负一与系数非零联立。"
   },
   {
     "pdfPage": 95,
@@ -26549,7 +26558,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "ba0f1d6ab95fc4dee2d90078828e633d66a875a2b077430807777b91b5d402b0.png"
+    "studentDiagramAsset": "ba0f1d6ab95fc4dee2d90078828e633d66a875a2b077430807777b91b5d402b0.png",
+    "purpose": "从初始点读取乘积60并迁移到新条件。"
   },
   {
     "pdfPage": 106,
@@ -27831,7 +27841,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "为两个分量分别设非零系数。"
   },
   {
     "pdfPage": 108,
@@ -36055,7 +36066,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把两轴距离分别落到正确坐标上。"
   },
   {
     "pdfPage": 65,
@@ -39320,7 +39332,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "利用原点和整数点画第一条直线。"
   },
   {
     "pdfPage": 67,
@@ -41029,7 +41042,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "cdd592307105dcce3da617211e02d8319c712bbd75825a651fde41728eb826a1.png"
+    "studentDiagramAsset": "cdd592307105dcce3da617211e02d8319c712bbd75825a651fde41728eb826a1.png",
+    "purpose": "由3和4求OA再匹配等腰边。"
   },
   {
     "pdfPage": 68,
@@ -41426,7 +41440,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用正横坐标参数枚举等边关系。"
   },
   {
     "pdfPage": 69,
@@ -42220,7 +42235,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "474867cb8987cac96cda2286f4edc5afc25504d289b3d9bdc0b379d79ef36531.png"
+    "studentDiagramAsset": "474867cb8987cac96cda2286f4edc5afc25504d289b3d9bdc0b379d79ef36531.png",
+    "purpose": "识别相邻方格拼成的中心矩形。"
   },
   {
     "pdfPage": 69,

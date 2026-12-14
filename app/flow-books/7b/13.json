@@ -180,7 +180,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：外作等边把折线路程转为同一直线距离，还须检查三点次序以证明等号可取。"
   },
   {
     "id": "7b-adapted-18-fermat-rotation-distance-C2",
@@ -366,7 +367,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：旋转方向决定像点能否接成直线，要把构造点与任意动点分别旋转以证明下界。"
   },
   {
     "id": "7b-adapted-18-grid-isosceles-enumeration-C1",
@@ -567,7 +569,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：等腰的底边可能是固定边也可能含动点，对应直线和圆两种轨迹须分别筛格点。"
   },
   {
     "id": "7b-adapted-18-grid-isosceles-enumeration-C2",
@@ -771,7 +774,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：中垂线会给出多个整点，另两支等长条件还要补查并排除重合与共线。"
   },
   {
     "id": "7b-adapted-18-incenter-bisector-concurrency-C1",
@@ -957,7 +961,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两条平分线分别给出一对垂距相等，再用等距的逆命题并核实内部位置。"
   },
   {
     "id": "7b-adapted-18-incenter-bisector-concurrency-C2",
@@ -1152,7 +1157,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：垂距的已知数值要跨两个角传递，还要确定交点位于哪一支角平分线上。"
   },
   {
     "id": "7b-adapted-18-incenter-bisector-concurrency-C3",
@@ -1347,7 +1353,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：须把角平分转成到直线的垂距相等，并解释公共边如何连接两组等式。"
   },
   {
     "id": "7b-adapted-18-isosceles-altitude-angle-cases-C1",
@@ -1551,7 +1558,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：已知垂直关系只能给直线锐夹角，还须说明点序怎样排除对应的补角分支。"
   },
   {
     "id": "7b-adapted-18-iterated-isosceles-half-angle-C1",
@@ -1742,7 +1750,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由外角构成下一顶角，要反推初值再切换到第五个顶角，留意下标相差一轮。"
   },
   {
     "id": "7b-adapted-18-iterated-isosceles-half-angle-C2",
@@ -1933,7 +1942,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从补角构造中推导底角递减规律，再核对首次严格低于阈值的前后两轮。"
   },
   {
     "id": "7b-adapted-18-median-extension-congruence-C1",
@@ -2119,7 +2129,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：中点与对顶角产生全等，求另一图形的周长时还要区分被倍长的线段和原边。"
   },
   {
     "id": "7b-adapted-18-midpoint-congruence-isosceles-cases-C1",
@@ -2320,7 +2331,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：中点构造的全等可转移角度，之后仍要分别设置三种可能的等腰关系。"
   },
   {
     "id": "7b-adapted-18-midpoint-congruence-isosceles-cases-C2",
@@ -2512,7 +2524,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先利用对顶角和两中点取得全等，目标角的可能值还受等边角色及点序限制。"
   },
   {
     "id": "7b-adapted-18-midpoint-parallel-side-C1",
@@ -2695,7 +2708,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：不能直接引用待证中位线结论，需补作平行线再用全等把中点信息传到另一边。"
   },
   {
     "id": "7b-adapted-18-midpoint-parallel-side-C2",
@@ -2877,7 +2891,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：过顶点作平行线后要逐对说明全等依据，再把对应边关系接到所求等分结论。"
   },
   {
     "id": "7b-adapted-18-midpoint-parallel-side-C3",
@@ -3060,7 +3075,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两组等段与对顶角先产生全等，随后还要把倍长段与原边联系起来求比。"
   },
   {
     "id": "7b-adapted-18-moving-bisector-piecewise-distance-C1",
@@ -3272,7 +3288,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：按拐点分段写出动点位置，再轮流检查三个顶点的等距条件，首末时刻不能漏掉。"
   },
   {
     "id": "7b-adapted-18-moving-bisector-piecewise-distance-C2",
@@ -3454,7 +3471,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两点的横坐标随阶段而变，解等距式后还要剔除两点重合导致中垂线无定义的时刻。"
   },
   {
     "id": "7b-adapted-18-moving-bisector-piecewise-distance-C3",
@@ -3645,7 +3663,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：第一段可能整段都满足而非只有孤立时刻，须按后续各段重新判断并合并边界。"
   },
   {
     "id": "7b-adapted-18-moving-congruence-and-chase-C1",
@@ -3827,7 +3846,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：夹角两侧有两种边长配对，解出的速度与时间还要放回折线路径检查相遇。"
   },
   {
     "id": "7b-adapted-18-moving-congruence-and-chase-C2",
@@ -4013,7 +4033,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由首次追及反推速度后，仍需按拐点分段核对全等所需的两组对应边。"
   },
   {
     "id": "7b-adapted-18-moving-congruence-and-chase-C3",
@@ -4198,7 +4219,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：直角边配对决定两人的速度，首次相遇位置还要按周界方向和拐点还原。"
   },
   {
     "id": "7b-adapted-18-parallelogram-bisector-position-C1",
@@ -4401,7 +4423,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把两侧腰长映到同一底边，再沿一致方向定位两个截点以判断点序和距离。"
   },
   {
     "id": "7b-adapted-18-parallelogram-bisector-position-C2",
@@ -4601,7 +4624,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：已知截点间距只给差的绝对值，反求腰长必须分别讨论两个截点的先后。"
   },
   {
     "id": "7b-adapted-18-perfect-isosceles-split-C1",
@@ -4796,7 +4820,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：分割角是未知量，两侧小三角形各有几种可能的等角配对，要证明仅中点构形成立。"
   },
   {
     "id": "7b-adapted-18-perfect-isosceles-split-C2",
@@ -5019,7 +5044,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从含60°的等腰小三角形推出等边后，还须按另一侧三个顶角角色逐一验证。"
   },
   {
     "id": "7b-adapted-18-perpendicular-bisector-angle-cases-C1",
@@ -5205,7 +5231,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由两直线锐夹角还原内角有两支，需要具体说明交点位置为何排除其中一支。"
   },
   {
     "id": "7b-adapted-18-perpendicular-bisector-angle-cases-C2",
@@ -5391,7 +5418,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：钝顶角与锐顶角可能给出相同的直线夹角，要分清比较的是内角还是方向。"
   },
   {
     "id": "7b-adapted-18-perpendicular-bisector-angle-proof-C1",
@@ -5586,7 +5614,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：作图痕迹要还原为两段等长，再从等腰底角导出倍角，不能直接量角。"
   },
   {
     "id": "7b-adapted-18-perpendicular-bisector-angle-proof-C2",
@@ -5781,7 +5810,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：必须从中垂线导出等长再独立证明两边小三角形全等，不能预设角已平分。"
   },
   {
     "id": "7b-adapted-18-perpendicular-coordinate-area-C1",
@@ -5966,7 +5996,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：垂线方向可由坐标位移旋转得到，再求它与指定边界的交点并选取对应底高。"
   },
   {
     "id": "7b-adapted-18-perpendicular-coordinate-area-C2",
@@ -6160,7 +6191,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：动点决定垂线位置，交点坐标又决定面积，需反解并检验面积取绝对值产生的分支。"
   },
   {
     "id": "7b-adapted-18-reflection-line-angle-construction-C1",
@@ -6355,7 +6387,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：坐标交点只解决共线，还须查两个向量同向，排除只平分外角的构形。"
   },
   {
     "id": "7b-adapted-18-reflection-line-angle-construction-C2",
@@ -6546,7 +6579,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：反射后连线可能平行于目标轴，需分别判断是否存在交点及交点处是否为内角平分。"
   },
   {
     "id": "7b-adapted-18-reflection-shortest-broken-line-C1",
@@ -6749,7 +6783,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：反射保距只把问题转到镜像侧，动点受闭线段约束，须核最优落点及端点。"
   },
   {
     "id": "7b-adapted-18-reflection-shortest-broken-line-C2",
@@ -6952,7 +6987,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：折线反射成直线后还要检查交点能否落在规定范围，并给出取到下界的位置。"
   },
   {
     "id": "7b-adapted-18-reflection-triangle-difference-bound-C1",
@@ -7147,7 +7183,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：反射后要用同一射线上的点序找到线段差的上界，并单独说明等号位置。"
   },
   {
     "id": "7b-adapted-18-reflection-triangle-difference-bound-C2",
@@ -7338,7 +7375,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：镜像将两点移到同向射线上，可以不求动点坐标而用两边差界判断能否触发。"
   },
   {
     "id": "7b-adapted-18-right-isosceles-location-enumeration-C1",
@@ -7533,7 +7571,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：直角可能位于不同顶点，每支都要核垂直、等长和指定射线的位置限制。"
   },
   {
     "id": "7b-adapted-18-right-isosceles-location-enumeration-C2",
@@ -7727,7 +7766,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：平行线限制纵坐标，两个横坐标仍待定，要按直角位置分别建立等长与方向条件。"
   },
   {
     "id": "7b-adapted-18-rotated-sector-area-C1",
@@ -7927,7 +7967,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先比较半径和方形最远点距离，再利用旋转对称计算交域并从扇形中扣去。"
   },
   {
     "id": "7b-adapted-18-rotated-sector-area-C2",
@@ -8131,7 +8172,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：须先证明半径不会截去顶点，再证明任意起始方向下旋转各份仍恰好覆盖整图。"
   },
   {
     "id": "7b-adapted-18-special-right-triangle-lengths-C1",
@@ -8325,7 +8367,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两架梯的高度对应不同的特殊角边比，要先分别找准斜边与短直角边再作差。"
   },
   {
     "id": "7b-adapted-18-special-right-triangle-lengths-C2",
@@ -8516,7 +8559,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：梯形两底之差先给斜腰的投影，再由60°直角三角形确定腰长和高。"
   },
   {
     "id": "7b-adapted-18-special-right-triangle-lengths-C3",
@@ -8711,7 +8755,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：共同高度在45°与30°三角形中扮演的边不同，须先配对再比较实际长度。"
   },
   {
     "id": "7b-adapted-18-tangram-length-composition-C1",
@@ -8923,7 +8968,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从面积反推两块板的直角边后，还要在合并长度时扣掉重叠段。"
   },
   {
     "id": "7b-adapted-18-tangram-length-composition-C2",
@@ -9135,7 +9181,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先用两段和反求整板面积，再换算替代板块边长，不可直接按面积比例换长。"
   },
   {
     "id": "7b-adapted-18-thirty-degree-short-leg-C1",
@@ -9318,7 +9365,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：将30°通过轴反射倍增为60°，还要证明两腰相等才能得到等边并还原半长。"
   },
   {
     "id": "7b-adapted-18-thirty-degree-short-leg-C2",
@@ -9504,7 +9552,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由给定长度反向拼出等边，再用镜轴证明半角，推理方向与直接代公式相反。"
   },
   {
     "id": "7b-adapted-18-thirty-degree-short-leg-C3",
@@ -9699,7 +9748,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两条直角边分别对应水平和竖直，须先用反射证明哪一条才是30°所对的半斜边。"
   },
   {
     "id": "7b-adapted-18-three-isosceles-point-enumeration-C1",
@@ -9911,7 +9961,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：坐标先保证一组等距，但共线时会退化，还要对另一组三角形逐支检验等腰。"
   },
   {
     "id": "7b-adapted-18-three-isosceles-point-enumeration-C2",
@@ -10121,7 +10172,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个等腰条件各有三种边配对，须各自列全后取交并排除重合点。"
   },
   {
     "id": "7b-adapted-18-triangle-two-isosceles-split-enumeration-C1",
@@ -10316,6 +10368,7 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个小三角形要同时等腰，每边三种顶角角色分别求候选后还须取交。"
   }
 ]

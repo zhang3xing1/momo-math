@@ -2254,7 +2254,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分解两分母中的a+b，再按分式相除规则约去公共幂。"
   },
   {
     "id": "7a-enhanced-pdf64-q26",
@@ -2986,7 +2987,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用三个偏差的和为零建立平方和与两两乘积的关系。"
   },
   {
     "id": "7a-enhanced-pdf64-q27-s1",
@@ -3739,7 +3741,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "从连续项的商读出符号交替和分子分母指数变化。"
   },
   {
     "id": "7a-enhanced-pdf64-q27-s2",
@@ -8989,7 +8992,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "362b27626be0e50efefc1fcb702bd3023199200ac667049991d3935bd5af5b41.png"
+    "studentDiagramAsset": "362b27626be0e50efefc1fcb702bd3023199200ac667049991d3935bd5af5b41.png",
+    "purpose": "保持反向因式的负号，逐步核对分式运算中的填空。"
   },
   {
     "id": "7a-enhanced-pdf66-q3",
@@ -10683,7 +10687,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "1b3eb9046f165d528256cd40f5a42d3f9796299c77d0ccfd6e998d193be1506d.png"
+    "studentDiagramAsset": "1b3eb9046f165d528256cd40f5a42d3f9796299c77d0ccfd6e998d193be1506d.png",
+    "purpose": "把负指数改写为倒数并用两组数据复核代数式。"
   },
   {
     "id": "7a-enhanced-pdf66-q5",
@@ -12389,7 +12394,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "对M、N通分作差，结合分母和差式符号核验两个结论。"
   },
   {
     "id": "7a-enhanced-pdf66-q8",
@@ -13099,7 +13105,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由内向外处理两层负指数，明确取倒数的范围。"
   },
   {
     "id": "7a-enhanced-pdf66-q9",
@@ -13855,7 +13862,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别消去零指数与负指数，再比较正分数大小。"
   },
   {
     "id": "7a-enhanced-pdf67-q10",
@@ -14651,7 +14659,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先在底数10下确定指数差，再转求底数3的商。"
   },
   {
     "id": "7a-enhanced-pdf67-q11",
@@ -17782,7 +17791,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "约去非零的ab+1，找出目标分式与给定比值的幂关系。"
   },
   {
     "id": "7a-enhanced-pdf67-q16",
@@ -18562,7 +18572,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "通过相反指数的倒数关系消去a、b，并保留1−x非零。"
   },
   {
     "id": "7a-enhanced-pdf67-q17",
@@ -19315,7 +19326,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "化简m后单独整理am−b，再通分相减。"
   },
   {
     "id": "7a-enhanced-pdf67-q18",
@@ -21431,7 +21443,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先通分括号内的和，再分解平方差与外部因子约分。"
   },
   {
     "id": "7a-enhanced-pdf68-q22",
@@ -22186,7 +22199,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "通分时保留被减式括号，再乘除式的倒数约分。"
   },
   {
     "id": "7a-enhanced-pdf68-q24-s1",
@@ -22968,7 +22982,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先提取括号中共有的x−1，再与除式约分并代入3。"
   },
   {
     "id": "7a-enhanced-pdf69-q25-s1",
@@ -26624,7 +26639,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "借abc=1将三个循环分式变成同分母，并核对非零条件。"
   },
   {
     "id": "7a-enhanced-pdf70-q29-s1",
@@ -27920,7 +27936,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把大数分式概括为两组相差1与2的数，利用交叉乘积比较。"
   },
   {
     "id": "7a-enhanced-pdf70-q29-s3",
@@ -28747,7 +28764,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "交叉相乘后消去xy，并回代检验所得关系是否充分。"
   },
   {
     "id": "7a-enhanced-pdf72-q1",
@@ -29567,7 +29585,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "辨别分母中出现的是未知数x还是参数。"
   },
   {
     "id": "7a-enhanced-pdf72-q2",
@@ -32571,7 +32590,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从日产量差和两段时间的相减顺序判断提前或延期。"
   },
   {
     "id": "7a-enhanced-pdf73-q9",
@@ -34360,7 +34380,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以第一式的分母禁值作为共同增根候选，检验第二式的绝对值参数。"
   },
   {
     "id": "7a-enhanced-pdf73-q16",
@@ -36734,7 +36755,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "拆出各分式的常数1，配对作差降低方程次数并验根。"
   },
   {
     "id": "7a-enhanced-pdf74-q24",
@@ -37592,7 +37614,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提取共同的常数项与分子4，在分母非零前提下比较两分母。"
   },
   {
     "id": "7a-enhanced-pdf74-q25-s2",
@@ -38544,7 +38567,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从工期差恢复日产量，再按人员调动后的生产率列式。"
   },
   {
     "id": "7a-enhanced-pdf75-q26-s1",
@@ -42652,7 +42676,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "核对分子分母是否同步乘同一非零数及负号是否一致。"
   },
   {
     "id": "7a-enhanced-pdf78-q2",
@@ -43452,7 +43477,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从分子零点排除使分母也为零的值，再代入目标式。"
   },
   {
     "id": "7a-enhanced-pdf78-q3",
@@ -44191,7 +44217,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "通分相减时保留整个第二分子，检查平方差与反向因子的符号。"
   },
   {
     "id": "7a-enhanced-pdf78-q4",
@@ -45648,7 +45675,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "由速度倍数与用时差推断出发和到达时刻的关系。"
   },
   {
     "id": "7a-enhanced-pdf78-q6",
@@ -47214,7 +47242,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "合并零次幂底数、分母及整个除数的非零限制。"
   },
   {
     "id": "7a-enhanced-pdf79-q8",
@@ -48840,7 +48869,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "比较减法与除法得到同一简式时对x为零的不同限制。"
   },
   {
     "id": "7a-enhanced-pdf79-q10",
@@ -49566,7 +49596,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先把十的负次幂化为分数，再处理负底数的负奇次幂。"
   },
   {
     "id": "7a-enhanced-pdf79-q11",
@@ -50276,7 +50307,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "区分零次幂与负一次幂，保留负底数取倒数后的符号。"
   },
   {
     "id": "7a-enhanced-pdf79-q12",
@@ -52233,7 +52265,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分解平方差后识别相反因式，再利用给定二次关系求值。"
   },
   {
     "id": "7a-enhanced-pdf79-q15",
@@ -53909,7 +53942,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按新运算的定义换元，解分子为零并检验原分母。"
   },
   {
     "id": "7a-enhanced-pdf79-q17",
@@ -54789,7 +54823,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别把两个禁值代入去分母后的方程，筛出能产生增根的参数。"
   },
   {
     "id": "7a-enhanced-pdf79-q19",
@@ -55966,7 +56001,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由第k个因式的规律相消，保留首尾错开两位的因子。"
   },
   {
     "id": "7a-enhanced-pdf80-q21",
@@ -56719,7 +56755,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分解完全平方与平方差，先乘倒数约分再减同分母分式。"
   },
   {
     "id": "7a-enhanced-pdf80-q22",
@@ -57472,7 +57509,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "约去括号中的公因式并通分，检查相除前后原禁值不丢失。"
   },
   {
     "id": "7a-enhanced-pdf80-q23",
@@ -58288,7 +58326,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "配方求出两个变量，再分层分解四次差并检查各分母。"
   },
   {
     "id": "7a-enhanced-pdf80-q24",
@@ -59131,7 +59170,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "乘最简公分母后对括号完整变号，求根并代回验禁值。"
   },
   {
     "id": "7a-enhanced-pdf81-q25-s1",
@@ -60354,7 +60394,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "10c38f6501dd8bf827353783bb65c24aa1a3964f1f800aa3f7c820785bd7c7e5.png"
+    "studentDiagramAsset": "10c38f6501dd8bf827353783bb65c24aa1a3964f1f800aa3f7c820785bd7c7e5.png",
+    "purpose": "区分成套与单卖的桌椅数量，按各自售价和进价核算总利润。"
   },
   {
     "id": "7a-enhanced-pdf81-q26",
@@ -61161,7 +61202,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将被除部分配成平方，约分后代入负一次幂的值。"
   },
   {
     "id": "7a-enhanced-pdf81-q27",
@@ -61935,7 +61977,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别化简A与B，验证在共同定义域内乘积是否恒定。"
   },
   {
     "id": "7a-enhanced-pdf82-q28-s1",
@@ -63929,7 +63972,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将倒数差的分子分母同乘a，匹配已知的m、n。"
   },
   {
     "id": "7a-enhanced-pdf82-q29-s1",
@@ -90125,7 +90169,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "890b77f37600ca9a9198b279b533c5f55a8c8ee8537b6a3124f74fdfbded343c.png"
+    "studentDiagramAsset": "890b77f37600ca9a9198b279b533c5f55a8c8ee8537b6a3124f74fdfbded343c.png",
+    "difficultyReason": "编写判断（未实测）：外形对称不代表棋局对称，反射对应的棋子还要同色。"
   },
   {
     "id": "7a-normal-pdf123-q2",
@@ -90373,7 +90418,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "41838d37abf18563e5aa5435c21e34e0c25b56df49e7866c3c5459f5814ac4ad.png"
+    "studentDiagramAsset": "41838d37abf18563e5aa5435c21e34e0c25b56df49e7866c3c5459f5814ac4ad.png",
+    "difficultyReason": "编写判断（未实测）：全等块拼出的普通平行四边形能半周重合，却未必有对折轴。"
   },
   {
     "id": "7a-normal-pdf123-q3",
@@ -90620,7 +90666,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "22eda65c88cf288f6d532967fd6470938b6f32a453405fbaace64e0346a1882c.png"
+    "studentDiagramAsset": "22eda65c88cf288f6d532967fd6470938b6f32a453405fbaace64e0346a1882c.png",
+    "difficultyReason": "编写判断（未实测）：阴阳图的半周重合容易混作反射重合，需连内部小圆一起检查。"
   },
   {
     "id": "7a-normal-pdf123-q4",
@@ -90866,7 +90913,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：既要找出从各顶点到对边中点的直线，又要防止把同一轴反向重复计数。"
   },
   {
     "id": "7a-normal-pdf123-q5",
@@ -91113,7 +91161,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b65be182024e051b362073973e76119352b6bb4410c6cac640cd45048bbb7974.png"
+    "studentDiagramAsset": "b65be182024e051b362073973e76119352b6bb4410c6cac640cd45048bbb7974.png",
+    "difficultyReason": "编写判断（未实测）：外框之外还要核对分割线和阴影三角形能否关于同一条轴配对。"
   },
   {
     "id": "7a-normal-pdf124-q6",
@@ -91363,7 +91412,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "a6603668442e04809996369f0211a87308f81b3ed97518bda659f48f054a2dde.png"
+    "studentDiagramAsset": "a6603668442e04809996369f0211a87308f81b3ed97518bda659f48f054a2dde.png",
+    "difficultyReason": "编写判断（未实测）：题目按轴数分组，须检查水平反射会不会改变箭头方向。"
   },
   {
     "id": "7a-normal-pdf124-q7",
@@ -91613,7 +91663,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：线段、角和封闭图形需分别核对能否对折，并区分一般图形与特殊情形。"
   },
   {
     "id": "7a-normal-pdf124-q8",
@@ -91908,7 +91959,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b62104c73d0cb855812dd9ba8a0bd310200e338f1ffbeea59ccb53bc9aa3c787.png"
+    "studentDiagramAsset": "b62104c73d0cb855812dd9ba8a0bd310200e338f1ffbeea59ccb53bc9aa3c787.png",
+    "difficultyReason": "编写判断（未实测）：曲边展板须先辨认两块四分之一圆与中间挖空的面积抵消关系。"
   },
   {
     "id": "7a-normal-pdf124-q9",
@@ -92199,7 +92251,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "65614ed63bbe04fc8bd3d0d22018a67e8da899a8bace446d8ab0e5db29b47968.png"
+    "studentDiagramAsset": "65614ed63bbe04fc8bd3d0d22018a67e8da899a8bace446d8ab0e5db29b47968.png",
+    "difficultyReason": "编写判断（未实测）：只准新增一格，需按不同候选轴寻找唯一缺口并对相同涂法去重。"
   },
   {
     "id": "7a-normal-pdf124-q10",
@@ -92566,7 +92619,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "f99b3f29b090609f751c7048132dd3d9d8dec59283d1cc17ffc44d6c036e7784.png"
+    "studentDiagramAsset": "f99b3f29b090609f751c7048132dd3d9d8dec59283d1cc17ffc44d6c036e7784.png",
+    "difficultyReason": "编写判断（未实测）：折叠给出两块等面积，先从总面积比例还原单块，再用同高关系换算边长。"
   },
   {
     "id": "7a-normal-pdf124-q11",
@@ -92848,7 +92902,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "0310825a59668d9fe391363ccfb14c978c179029ac25f6a4627dd9b36ec00377.png"
+    "studentDiagramAsset": "0310825a59668d9fe391363ccfb14c978c179029ac25f6a4627dd9b36ec00377.png",
+    "difficultyReason": "编写判断（未实测）：奇数边与偶数边正多边形的轴经过不同位置，偶数边还需画齐两类轴。"
   },
   {
     "id": "7a-normal-pdf125-q12-sfig1",
@@ -93164,7 +93219,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png"
+    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png",
+    "difficultyReason": "编写判断（未实测）：以右上至左下的网格对角线为轴时行列要互换并反向，且新增两格必须都是空格。"
   },
   {
     "id": "7a-normal-pdf125-q12-sfig2",
@@ -93480,7 +93536,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png"
+    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png",
+    "difficultyReason": "编写判断（未实测）：补三格产生奇数个涂色格，除成对补足外还须安排落在斜轴上的自对称格。"
   },
   {
     "id": "7a-normal-pdf125-q12-sfig3",
@@ -93796,7 +93853,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png"
+    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png",
+    "difficultyReason": "编写判断（未实测）：补齐原两格的镜像后仍有配额，剩余位置也必须整体关于斜轴封闭。"
   },
   {
     "id": "7a-normal-pdf125-q12-sfig4",
@@ -94112,7 +94170,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png"
+    "studentDiagramAsset": "ad2d4d23c92de923a83edc1d5ba71e09a5f5d3dbf901527480e3ac61de90a880.png",
+    "difficultyReason": "编写判断（未实测）：五个新增格与原格组成奇数总量，要同时配置轴上格、镜像配对与空格数量。"
   },
   {
     "id": "7a-normal-pdf125-q13",
@@ -94422,7 +94481,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "aa77aeec7ca9cbead929ff0417c2777a10ffc5021a00a7fbde82460921201841.png"
+    "studentDiagramAsset": "aa77aeec7ca9cbead929ff0417c2777a10ffc5021a00a7fbde82460921201841.png",
+    "difficultyReason": "编写判断（未实测）：四种补法都要与原图相接，须更换候选轴并排除重复的完成图。"
   },
   {
     "id": "7a-normal-pdf125-q14-s1",
@@ -94851,7 +94911,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b645d2a50167fdff0e73a630d3425e323b19842abb2d5e9be6d1c716d02570c4.png"
+    "studentDiagramAsset": "b645d2a50167fdff0e73a630d3425e323b19842abb2d5e9be6d1c716d02570c4.png",
+    "difficultyReason": "编写判断（未实测）：两折痕各等分一对角，按图①次序还要把重叠的α计入两倍角之和。"
   },
   {
     "id": "7a-normal-pdf125-q14-s2",
@@ -95280,7 +95341,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "b645d2a50167fdff0e73a630d3425e323b19842abb2d5e9be6d1c716d02570c4.png"
+    "studentDiagramAsset": "b645d2a50167fdff0e73a630d3425e323b19842abb2d5e9be6d1c716d02570c4.png",
+    "difficultyReason": "编写判断（未实测）：图②折后射线次序已换，平角中要为α预留位置再将剩余角平分。"
   },
   {
     "id": "7a-normal-pdf126-q1",
@@ -95544,7 +95606,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "4aca86ed2442a569fe4c9dd9d37f979a1a457c33fc64c286511a448fdbf1e2a0.png"
+    "studentDiagramAsset": "4aca86ed2442a569fe4c9dd9d37f979a1a457c33fc64c286511a448fdbf1e2a0.png",
+    "difficultyReason": "编写判断（未实测）：每对对应点不仅要等距，还要在同一条过轴的垂线上。"
   },
   {
     "id": "7a-normal-pdf126-q2",
@@ -95790,7 +95853,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：须分清一个图形自身有轴、两个图形互为镜像和两个图形全等三种说法。"
   },
   {
     "id": "7a-normal-pdf126-q3",
@@ -96057,7 +96121,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "0b108fee8bbb04ecc9f039d2af4f2ecdbcb90beab0ae4d840f60113417278a4f.png"
+    "studentDiagramAsset": "0b108fee8bbb04ecc9f039d2af4f2ecdbcb90beab0ae4d840f60113417278a4f.png",
+    "difficultyReason": "编写判断（未实测）：台边夹角与法线夹角互余，来回转换后才能沿反射路线追角。"
   },
   {
     "id": "7a-normal-pdf126-q4",
@@ -96316,7 +96381,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "78dff961a3fc1dc7ea7fcfff204b8c38267fa8e179e54396b67753497ab0b46f.png"
+    "studentDiagramAsset": "78dff961a3fc1dc7ea7fcfff204b8c38267fa8e179e54396b67753497ab0b46f.png",
+    "difficultyReason": "编写判断（未实测）：长度与角度同时给出，先按顶点顺序匹配对应边和角再读数。"
   },
   {
     "id": "7a-normal-pdf126-q5",
@@ -96595,7 +96661,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "7b65bdd4bef03f0f8ef79ca9140ba31f785f4638e632d2f7a3b71cb1acfa851d.png"
+    "studentDiagramAsset": "7b65bdd4bef03f0f8ef79ca9140ba31f785f4638e632d2f7a3b71cb1acfa851d.png",
+    "difficultyReason": "编写判断（未实测）：先从矩形直角中扣去60°，折痕平分的是剩下的角。"
   },
   {
     "id": "7a-normal-pdf126-q6",
@@ -96854,7 +96921,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "09a74084b0ad5c454656178e19d2f15bbca1b898ec95818c132c705c0b6c13ce.png"
+    "studentDiagramAsset": "09a74084b0ad5c454656178e19d2f15bbca1b898ec95818c132c705c0b6c13ce.png",
+    "difficultyReason": "编写判断（未实测）：同一折痕既给垂直关系又给中点关系，两问要分别使用。"
   },
   {
     "id": "7a-normal-pdf127-q7",
@@ -97164,7 +97232,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "acb3fc992f485e626ccea2e381a9b71dc0646503dd475195c72bc1e27b502a3c.png"
+    "studentDiagramAsset": "acb3fc992f485e626ccea2e381a9b71dc0646503dd475195c72bc1e27b502a3c.png",
+    "difficultyReason": "编写判断（未实测）：折叠复制的是直角中扣除18°后的角，求目标还要核对BA的位置。"
   },
   {
     "id": "7a-normal-pdf127-q8",
@@ -97443,7 +97512,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "f583129fd12534594a6bc1bc1ab40fee6afef32bba168a01a13dca93953b60a4.png"
+    "studentDiagramAsset": "f583129fd12534594a6bc1bc1ab40fee6afef32bba168a01a13dca93953b60a4.png",
+    "difficultyReason": "编写判断（未实测）：需用角平分线和成对垂线确定各顶点的像，再按三角形配对去重。"
   },
   {
     "id": "7a-normal-pdf127-q9",
@@ -97771,7 +97841,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "00debec741adb0ff327966fe7e82e042eb74ec34dbc26e4ce80a7ebd070149a0.png"
+    "studentDiagramAsset": "00debec741adb0ff327966fe7e82e042eb74ec34dbc26e4ce80a7ebd070149a0.png",
+    "difficultyReason": "编写判断（未实测）：格点限制与同一反射轴必须同时成立，枚举时还要剔除越界像点。"
   },
   {
     "id": "7a-normal-pdf127-q10",
@@ -98099,7 +98170,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "bddd005fc21d8657e65fb8031b92dab6cd7cc51334bb0ef2aaf3eb62052b7a7a.png"
+    "studentDiagramAsset": "bddd005fc21d8657e65fb8031b92dab6cd7cc51334bb0ef2aaf3eb62052b7a7a.png",
+    "difficultyReason": "编写判断（未实测）：边长相同只能筛出全等候选，还须逐一排除只能平移或旋转到达者。"
   },
   {
     "id": "7a-normal-pdf127-q11",
@@ -98568,7 +98640,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "fe5cb9a6799f61d5ebb228714154c9cb45331a5db938acc789dea512115f4aaf.png"
+    "studentDiagramAsset": "fe5cb9a6799f61d5ebb228714154c9cb45331a5db938acc789dea512115f4aaf.png",
+    "difficultyReason": "编写判断（未实测）：补图要逐点作垂线取等距像，轴上点不重复，原有线段也须保留。"
   },
   {
     "id": "7a-normal-pdf127-q12-sfig1",
@@ -99226,7 +99299,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2c2e7030b364f18926d6734df9b4f7f1db0b81a4e3df5ca101446b00a2a31df3.png"
+    "studentDiagramAsset": "2c2e7030b364f18926d6734df9b4f7f1db0b81a4e3df5ca101446b00a2a31df3.png",
+    "difficultyReason": "编写判断（未实测）：图①需先认准对应位置，作一对对应点连线的中垂线后还要用全图核验。"
   },
   {
     "id": "7a-normal-pdf127-q12-sfig2",
@@ -99884,7 +99958,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2c2e7030b364f18926d6734df9b4f7f1db0b81a4e3df5ca101446b00a2a31df3.png"
+    "studentDiagramAsset": "2c2e7030b364f18926d6734df9b4f7f1db0b81a4e3df5ca101446b00a2a31df3.png",
+    "difficultyReason": "编写判断（未实测）：图②若把邻近但不对应的点连起来也能作出中垂线，须核查其余点是否共用该轴。"
   },
   {
     "id": "7a-normal-pdf128-q13",
@@ -100529,7 +100604,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "11ae7dd78c0f80101bcb5fe53617e5d1d1278ab6ecfec2f604d1d67fcdf3cfb3.png"
+    "studentDiagramAsset": "11ae7dd78c0f80101bcb5fe53617e5d1d1278ab6ecfec2f604d1d67fcdf3cfb3.png",
+    "difficultyReason": "编写判断（未实测）：只给一对像点，须先恢复未知反射轴再构造其余顶点。"
   },
   {
     "id": "7a-normal-pdf128-q14-stask1",
@@ -100832,7 +100908,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "f2921817c3be54c1ae1f77beca07863298afc656d057fff9d90df761066310be.png"
+    "studentDiagramAsset": "f2921817c3be54c1ae1f77beca07863298afc656d057fff9d90df761066310be.png",
+    "difficultyReason": "编写判断（未实测）：风筝主体和装饰必须共用对称轴，局部左右相似不足以判定。"
   },
   {
     "id": "7a-normal-pdf128-q14-stask2",
@@ -101180,7 +101257,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2593a5cd2c58c0ea962ecc7da32d33abc3ff4e8806d051ac577f26d69b639258.png"
+    "studentDiagramAsset": "2593a5cd2c58c0ea962ecc7da32d33abc3ff4e8806d051ac577f26d69b639258.png",
+    "difficultyReason": "编写判断（未实测）：骨架有多个转折点，轴上点固定，其余点水平离轴格数须逐一复制。"
   },
   {
     "id": "7a-normal-pdf128-q14-stask3",
@@ -101498,7 +101576,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "df84a68cc9693b02fd97baab2f36a3541eb31138bd8dc7bbe9642e9113bcfe2b.png"
+    "studentDiagramAsset": "df84a68cc9693b02fd97baab2f36a3541eb31138bd8dc7bbe9642e9113bcfe2b.png",
+    "difficultyReason": "编写判断（未实测）：已知竹条只到中点，需由轴对称关系将半段还原为全长。"
   },
   {
     "id": "7a-normal-pdf128-q14-sreflection",
@@ -101801,7 +101880,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：开放作答须把对称性质对应到取点或量长的一步具体制作操作。"
   },
   {
     "id": "7a-normal-pdf76-q1",

@@ -44524,7 +44524,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "排除分数系数，按字母指数之和与项数给单项式分类。"
   },
   {
     "id": "7a-normal-pdf7-q11",
@@ -44869,7 +44870,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由绝对值求出两个指数参数后，排除使首项系数为零的一支。"
   },
   {
     "id": "7a-normal-pdf7-q12-s2",
@@ -45409,7 +45411,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "依字母优先次序逐级比较指数，正确放置不含x的项。"
   },
   {
     "id": "7a-normal-pdf8-q14-s1",
@@ -45787,7 +45790,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "972d02be506844e8cfc1ad892a6b06c5ee24374df4e8aaebdd7c0c45fff1bc7a.png"
+    "studentDiagramAsset": "972d02be506844e8cfc1ad892a6b06c5ee24374df4e8aaebdd7c0c45fff1bc7a.png",
+    "purpose": "按日历行列差写四格日期并验证对角和相等。"
   },
   {
     "id": "7a-normal-pdf8-q14-s2",
@@ -46164,7 +46168,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "以中心日期为基准配对九宫格中相对的数。"
   },
   {
     "id": "7a-normal-pdf8-q14-s3",
@@ -46697,7 +46702,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "辨认交换字母顺序后的同类项，并保留合并后的字母部分。"
   },
   {
     "id": "7a-normal-pdf9-q3",
@@ -47032,7 +47038,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "ad23bc367b93b3537eb3ec1f5fb42c6410ec0f1c104417ade12a16e727f43485.png"
+    "studentDiagramAsset": "ad23bc367b93b3537eb3ec1f5fb42c6410ec0f1c104417ade12a16e727f43485.png",
+    "purpose": "从纵横两处表示阴影边长，消元后判断桌面长宽差只依赖哪张卡片的边长。"
   },
   {
     "id": "7a-normal-pdf9-q4",
@@ -47354,7 +47361,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由非零两项相加仍是单项式反求对应指数。"
   },
   {
     "id": "7a-normal-pdf9-q9",
@@ -47710,7 +47718,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用同类条件求两个参数，处理减去负单项式的符号。"
   },
   {
     "id": "7a-normal-pdf9-q10",
@@ -48086,7 +48095,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "区分降到的单价与降价幅度，按三天销量和收入列式。"
   },
   {
     "id": "7a-normal-pdf10-q12",
@@ -48442,7 +48452,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把缺少三次项和二次项转为两个系数为零的条件。"
   },
   {
     "id": "7a-normal-pdf10-q13",
@@ -49060,7 +49071,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "95ea6e385c351356a12717e03aa082d95f3ed9faea02617f4d1539c2155e670f.png"
+    "studentDiagramAsset": "95ea6e385c351356a12717e03aa082d95f3ed9faea02617f4d1539c2155e670f.png",
+    "purpose": "将户型分成矩形，依图确定各部分边长再合计地面面积。"
   },
   {
     "id": "7a-normal-pdf10-q14-s2",
@@ -49427,7 +49439,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "95ea6e385c351356a12717e03aa082d95f3ed9faea02617f4d1539c2155e670f.png"
+    "studentDiagramAsset": "95ea6e385c351356a12717e03aa082d95f3ed9faea02617f4d1539c2155e670f.png",
+    "purpose": "核对边长允许范围并用铺砖面积与单位价格计算费用。"
   },
   {
     "id": "7a-normal-pdf11-q1",
@@ -49714,7 +49727,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "比较多元项的总次数，连同符号写出最高次项。"
   },
   {
     "id": "7a-normal-pdf11-q2",
@@ -50092,7 +50106,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "同时利用二项式的项数和次数约束筛选参数。"
   },
   {
     "id": "7a-normal-pdf11-q3",
@@ -50380,7 +50395,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "区分含常数分母的整式、二次项和二次项系数。"
   },
   {
     "id": "7a-normal-pdf11-q5",
@@ -50672,7 +50688,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "只按n的指数降幂重排并保留每项的符号。"
   },
   {
     "id": "7a-normal-pdf11-q6",
@@ -50959,7 +50976,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "列全所有并列达到最高总次数的项。"
   },
   {
     "id": "7a-normal-pdf11-q7",
@@ -51259,7 +51277,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先限定指数为非负整数，再分别检查两项何时给出五次。"
   },
   {
     "id": "7a-normal-pdf11-q8",
@@ -51593,7 +51612,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由二项式要求排除零系数，再限制另一项的总次数。"
   },
   {
     "id": "7a-normal-pdf11-q9",
@@ -52123,7 +52143,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把严格降幂次序转成中间指数的整数范围。"
   },
   {
     "id": "7a-normal-pdf11-q11",
@@ -52478,7 +52499,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按两字母分别列指数相等条件，再代入合并后的多项式。"
   },
   {
     "id": "7a-normal-pdf12-q12-s1",
@@ -52840,7 +52862,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "令二次系数为零后确认一次项仍在，并还原常数。"
   },
   {
     "id": "7a-normal-pdf12-q12-s2",
@@ -53205,7 +53228,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "保留非零二次项和一次项，利用常数消失确定参数。"
   },
   {
     "id": "7a-normal-pdf12-q12-s3",
@@ -53526,7 +53550,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用最高次项系数非零描述二次式的参数范围。"
   },
   {
     "id": "7a-normal-pdf12-q13",
@@ -53861,7 +53886,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "1e1a2111959e1d2448757eb798f2816b7f4cea794f0d8f2e2d34a60c6643df4d.png"
+    "studentDiagramAsset": "1e1a2111959e1d2448757eb798f2816b7f4cea794f0d8f2e2d34a60c6643df4d.png",
+    "purpose": "比较剪角和开槽替换的边段，求两图周长差。"
   },
   {
     "id": "7a-normal-pdf12-q14-s1",
@@ -55581,7 +55607,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "识别多项式中必须连同负号读出的项。"
   },
   {
     "id": "7a-normal-pdf13-q4",
@@ -55934,7 +55961,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "合并左侧二次项后比较恒等式的系数。"
   },
   {
     "id": "7a-normal-pdf13-q5",
@@ -56221,7 +56249,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "区分多元项总次数与单个字母的最高指数。"
   },
   {
     "id": "7a-normal-pdf13-q6",
@@ -56568,7 +56597,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用两组对应指数的相等关系列方程求参数积。"
   },
   {
     "id": "7a-normal-pdf13-q7",
@@ -56879,7 +56909,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把奇次项和常数分开，推断换成相反数代入后的值。"
   },
   {
     "id": "7a-normal-pdf13-q9",
@@ -57182,7 +57213,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由两条件作差求a−b，整体合并相同的平方因子。"
   },
   {
     "id": "7a-normal-pdf13-q10",
@@ -57600,7 +57632,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "利用异号条件判断两个绝对值内部的正负再化简。"
   },
   {
     "id": "7a-normal-pdf13-q11",
@@ -57959,7 +57992,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由绝对值和为零确定字母值，按指数分类合并后求值。"
   },
   {
     "id": "7a-normal-pdf14-q12-s1",
@@ -58311,7 +58345,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "让指定幂次系数同时为零并核查常数项随参数的变化。"
   },
   {
     "id": "7a-normal-pdf14-q12-s2",
@@ -58665,7 +58700,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "在消项后的四次式中代入2并按顺序计算。"
   },
   {
     "id": "7a-normal-pdf14-q13",
@@ -59013,7 +59049,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按数位权展开三位数，利用各位只能取0到9筛选。"
   },
   {
     "id": "7a-normal-pdf14-q14-s1",
@@ -59367,7 +59404,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "566e3a5c76567873785680150b546ce6feb62429c1d41a6e60f8d6c2e5d978bc.png"
+    "studentDiagramAsset": "566e3a5c76567873785680150b546ce6feb62429c1d41a6e60f8d6c2e5d978bc.png",
+    "purpose": "从窗宽确定半径，合计两个四分之一圆的面积。"
   },
   {
     "id": "7a-normal-pdf14-q14-s2",
@@ -59731,7 +59769,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "566e3a5c76567873785680150b546ce6feb62429c1d41a6e60f8d6c2e5d978bc.png"
+    "studentDiagramAsset": "566e3a5c76567873785680150b546ce6feb62429c1d41a6e60f8d6c2e5d978bc.png",
+    "purpose": "以整窗面积扣除扇形装饰，表示透光面积。"
   },
   {
     "id": "7a-normal-pdf14-q14-s3",
@@ -60097,7 +60136,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "566e3a5c76567873785680150b546ce6feb62429c1d41a6e60f8d6c2e5d978bc.png"
+    "studentDiagramAsset": "566e3a5c76567873785680150b546ce6feb62429c1d41a6e60f8d6c2e5d978bc.png",
+    "purpose": "在透光面积式中代入分数宽与指定圆周率近似值。"
   },
   {
     "id": "7a-normal-pdf26-q1",
@@ -60395,7 +60435,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：同样的字母连写成幂，运算符却决定能否相加指数。",
+    "purpose": "辨清幂的乘积与同类项相加。"
   },
   {
     "id": "7a-normal-pdf26-q2",
@@ -60621,7 +60663,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：须把单独的2计作一次幂，才能补足到指数8。"
   },
   {
     "id": "7a-normal-pdf26-q3",
@@ -60937,7 +60980,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：负号在幂外时不随奇偶改变，判断需覆盖任意底数。",
+    "purpose": "借奇偶性比较−aⁿ和(−a)ⁿ。"
   },
   {
     "id": "7a-normal-pdf26-q7",
@@ -61294,7 +61339,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：合并三段指数后仍须辨清恒等与特定底数下等值的差别。"
   },
   {
     "id": "7a-normal-pdf26-q8",
@@ -61609,7 +61655,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：大指数不宜展开，两个相邻幂相加时需先处理负底数的符号。",
+    "purpose": "提取共同的99次幂并辨别两项正负。"
   },
   {
     "id": "7a-normal-pdf26-q9",
@@ -62172,7 +62220,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两边已有的9和4会占去部分指数，余下还要分别解一次方程。",
+    "purpose": "先约去数值因子再由同底幂求a、b。"
   },
   {
     "id": "7a-normal-pdf26-q10",
@@ -62736,7 +62786,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：30除了含3和5还多一个底数2，漏掉它会使指数少1。",
+    "purpose": "由因数分解写出c与a、b的关系。"
   },
   {
     "id": "7a-normal-pdf26-q11",
@@ -63034,7 +63086,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：各项内部先相加指数，跨项却只能合并同次项。",
+    "purpose": "分辨乘积化简后的九次项与七次项。"
   },
   {
     "id": "7a-normal-pdf26-q12",
@@ -63349,7 +63403,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：幂的奇偶与项前减号叠加，三项次数相同容易误判符号。",
+    "purpose": "逐项确定带括号负底数的乘积符号。"
   },
   {
     "id": "7a-normal-pdf27-q13",
@@ -63618,7 +63674,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数和对应乘积，所求却是两幂之和，须先由35反求缺少的因子。"
   },
   {
     "id": "7a-normal-pdf27-q14",
@@ -64529,7 +64586,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：干扰项混用加法、乘法和乘方，且负号也在平方范围内。",
+    "purpose": "判别幂的乘方时指数如何变化。"
   },
   {
     "id": "7a-normal-pdf28-q2",
@@ -64832,7 +64891,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：先算嵌套幂，再乘同底幂，两种指数运算在一式中切换。",
+    "purpose": "区分指数2与3相乘及所得指数再加5。"
   },
   {
     "id": "7a-normal-pdf28-q3",
@@ -65152,7 +65213,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：外层指数决定负号，而底数为零时无法靠约去幂来判断奇偶。"
   },
   {
     "id": "7a-normal-pdf28-q7",
@@ -65667,7 +65729,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数2m要读作整体的平方，不能把已知值乘2。",
+    "purpose": "把3²ᵐ还原成已知幂的平方。"
   },
   {
     "id": "7a-normal-pdf28-q8",
@@ -66183,7 +66247,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：2x与y的和要先拆成乘积，再识别其中的平方。",
+    "purpose": "将目标幂拆成只含2ˣ与2ʸ的式子。"
   },
   {
     "id": "7a-normal-pdf28-q9",
@@ -66443,7 +66509,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两项都能用同一已知幂代换，但相加时不能合并指数。"
   },
   {
     "id": "7a-normal-pdf28-q10",
@@ -66772,7 +66839,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：指数很大且底数不同，找到公共指数25后才能直接比较正底数。"
   },
   {
     "id": "7a-normal-pdf28-q11",
@@ -67091,7 +67159,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：三处负号的作用范围不同，末项还要处理括号外的减号。",
+    "purpose": "分别核查十二次项和六次项的符号与合并。"
   },
   {
     "id": "7a-normal-pdf28-q12",
@@ -67406,7 +67476,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两种相反的差要先统一方向，五次幂还会保留负号。",
+    "purpose": "将b−a改写成−(a−b)再合并含m的指数。"
   },
   {
     "id": "7a-normal-pdf29-q13",
@@ -67926,7 +67998,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：末项的同底因子被打散，重组后才能识别两个已知幂。",
+    "purpose": "将混合乘积改写为a³ᵐ的平方乘b³ⁿ。"
   },
   {
     "id": "7a-normal-pdf29-q14-s1",
@@ -68241,7 +68315,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：四组底数形式不同，负数与二项式均须整体保留再乘指数。",
+    "purpose": "比较成对嵌套幂互换指数后的结果。"
   },
   {
     "id": "7a-normal-pdf29-q14-s2",
@@ -68550,7 +68626,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：需从成对算例抽取一般式，还要交代正整数指数的范围。",
+    "purpose": "用指数乘法交换律解释观察到的相等关系。"
   },
   {
     "id": "7a-normal-pdf29-q14-s3",
@@ -69070,7 +69148,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：算例只涉及整数次幂，此问多出二分之一次幂的正根含义。"
   },
   {
     "id": "7a-normal-pdf44-q1",
@@ -69436,7 +69515,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：各式外形相近，判错时要同时核对系数平方、字母次数与符号。",
+    "purpose": "核对平方差中两项是否都完整平方。"
   },
   {
     "id": "7a-normal-pdf44-q2",
@@ -69684,7 +69765,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：只看首项会留下正负两解，交叉项才能确定m的符号。"
   },
   {
     "id": "7a-normal-pdf44-q3",
@@ -70123,7 +70205,9 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "1e80105ffc561bd6b22b3a8a631d38e1fd49b041042a4b853f174bbf4d24fff0.png"
+    "studentDiagramAsset": "1e80105ffc561bd6b22b3a8a631d38e1fd49b041042a4b853f174bbf4d24fff0.png",
+    "difficultyReason": "编写判断（未实测）：周长给出的是边长和的两倍，须与两个正方形面积之和联用。",
+    "purpose": "由半周长与平方和反求矩形面积。"
   },
   {
     "id": "7a-normal-pdf44-q4",
@@ -70485,7 +70569,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：两因式互为相反数而非一对和差，负号应覆盖整个平方。",
+    "purpose": "辨认可化为负的完全平方的乘积。"
   },
   {
     "id": "7a-normal-pdf44-q5",
@@ -70850,7 +70936,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：三个字母产生三对交叉项，尤其两个减项相乘要变正。",
+    "purpose": "用b+c分组展开并检查bc项符号。"
   },
   {
     "id": "7a-normal-pdf44-q6",
@@ -71081,7 +71169,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：三项式先要认成差的平方，再把条件移项才能整体代入。"
   },
   {
     "id": "7a-normal-pdf44-q7",
@@ -71328,7 +71417,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：已知和与积，转为差的平方时两个交叉项的差为4ab。"
   },
   {
     "id": "7a-normal-pdf44-q8",
@@ -71702,6 +71792,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "difficultyReason": "编写判断（未实测）：首尾项只固定了平方根的绝对值，中项正负均须考虑。",
+    "purpose": "列全完全平方式中一次项系数的两种取值。"
   }
 ]

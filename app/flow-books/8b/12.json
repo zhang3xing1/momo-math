@@ -126,7 +126,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按BC、CA、AB的着地次序追踪右端。"
   },
   {
     "id": "8b-adapted-24-f02550528c0a",
@@ -256,7 +257,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用三步净位移和余步求远处顶点。"
   },
   {
     "id": "8b-adapted-24-8dbde4bc62e5",
@@ -381,7 +383,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "分别从横纵格差验证每格为2。"
   },
   {
     "id": "8b-adapted-24-f716955d31e9",
@@ -503,7 +506,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由第二象限与轴距定负立方根。"
   },
   {
     "id": "8b-adapted-24-3225ca04d7cf",
@@ -624,7 +628,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从横轴条件求u并检验横坐标符号。"
   },
   {
     "id": "8b-adapted-24-d874aaba7e0b",
@@ -749,7 +754,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由固定和反证两项不可能同时小于3。"
   },
   {
     "id": "8b-adapted-24-7ea1c74504d3",
@@ -875,7 +881,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把固定纵差作为下界再限制横差。"
   },
   {
     "id": "8b-adapted-24-7a224e8b3d30",
@@ -1008,7 +1015,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先求斜镜线上的垂足再倍长。"
   },
   {
     "id": "8b-adapted-ch25-21ef1c4ae0",
@@ -1139,7 +1147,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按左开右闭逐档比较费用。"
   },
   {
     "id": "8b-adapted-ch25-7811ca102f",
@@ -1270,7 +1279,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将每15分钟的费用对应到正确档位。"
   },
   {
     "id": "8b-adapted-ch25-c3e09f8821",
@@ -1402,7 +1412,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用半转对应边上两点说明中点在中心。"
   },
   {
     "id": "8b-adapted-ch25-1328a448c2",
@@ -1534,7 +1545,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "连两中心求同时平分面积的直线。"
   },
   {
     "id": "8b-adapted-ch25-a97d3bc60b",
@@ -1666,7 +1678,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在AP平行DQ之外补齐第二组平行。"
   },
   {
     "id": "8b-adapted-ch25-19413a6021",
@@ -1798,7 +1811,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "验证过中心的平行截线能同时平分对边。"
   },
   {
     "id": "8b-adapted-ch25-b6821e19ba",
@@ -1929,7 +1943,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把长度2的半径拆成带符号的横纵分量。"
   },
   {
     "id": "8b-adapted-ch25-ef8e1f52a0",
@@ -2060,7 +2075,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由水平分量3反求沿斜向路程。"
   },
   {
     "id": "8b-adapted-ch25-17a4b4a447",
@@ -2191,7 +2207,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "令纵坐标为零后验证两根。"
   },
   {
     "id": "8b-adapted-ch25-8574cc21d5",
@@ -2322,7 +2339,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用任意相反输入证明平方减常数为偶。"
   },
   {
     "id": "8b-adapted-ch25-64599b6e8e",
@@ -2454,7 +2472,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "对所有实数说明正比例式为奇。"
   },
   {
     "id": "8b-adapted-ch25-c6c191611e",
@@ -2585,7 +2604,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用1和负1的输出构造反例。"
   },
   {
     "id": "8b-adapted-ch25-b5ff1f4c46",
@@ -2714,7 +2734,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先平分中央矩形再核两侧余格。"
   },
   {
     "id": "8b-adapted-ch25-e962c0e56d",
@@ -2845,7 +2866,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按x等于1拆核心并验证其余部分。"
   },
   {
     "id": "8b-adapted-ch25-3bd7eced37",
@@ -2976,7 +2998,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从中点沿垂线向上向下各取3。"
   },
   {
     "id": "8b-adapted-ch25-36fbf2a0ee",
@@ -3107,7 +3130,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从矩形各边求出比值上下界。"
   },
   {
     "id": "8b-adapted-ch25-105673cbd2",
@@ -3238,7 +3262,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在纵差为负时寻找最陡和最缓位置。"
   },
   {
     "id": "8b-adapted-ch25-802bf75d8d",
@@ -3367,7 +3392,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用等步长增量抵消两端附加量。"
   },
   {
     "id": "8b-adapted-ch25-2d05b84255",
@@ -3499,7 +3525,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从两点连线扩展成完整直线。"
   },
   {
     "id": "8b-adapted-ch25-f7979337e3",
@@ -3628,7 +3655,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从面积18推出两直角边和的下界。"
   },
   {
     "id": "8b-adapted-ch25-19ce75123d",
@@ -3759,7 +3787,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将围栏长度写成定积两正项之和。"
   },
   {
     "id": "8b-adapted-ch25-8125545868",
@@ -3888,7 +3917,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "识别取等点4越界而下界不可达。"
   },
   {
     "id": "8b-adapted-ch25-3f28e7a197",
@@ -4018,7 +4048,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "借两权之和为1说明加权点在线段内。"
   },
   {
     "id": "8b-adapted-ch25-d3e512b92b",
@@ -4147,7 +4178,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从H出发消去两条变化的距离。"
   },
   {
     "id": "8b-adapted-ch25-555a894750",
@@ -4276,7 +4308,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "固定PQ后分别在左右构造R。"
   },
   {
     "id": "8b-adapted-ch25-1df848d380",
@@ -4408,7 +4441,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用PR必须对应AC排除错位候选。"
   },
   {
     "id": "8b-adapted-ch25-d2b1a16900",
@@ -4540,7 +4574,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "分别给出不动点和不满足等式的输入。"
   },
   {
     "id": "8b-adapted-ch25-5a026c58b1",
@@ -4671,7 +4706,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用反例否定全称并反推恒等直线。"
   },
   {
     "id": "8b-adapted-ch25-06e1e7eee7",
@@ -4800,7 +4836,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "给出正值区间并用零点反驳全为正。"
   },
   {
     "id": "8b-adapted-ch25-dc0312f159",
@@ -4931,7 +4968,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "代入横截距5消去直线斜率。"
   },
   {
     "id": "8b-adapted-ch25-941fadb90c",
@@ -5063,7 +5101,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "识别两截点式与点坐标关系等价。"
   },
   {
     "id": "8b-adapted-ch25-af88aa769c",
@@ -5194,7 +5233,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "剔除小于1却来自右段的根。"
   },
   {
     "id": "8b-adapted-ch25-ee925373c7",
@@ -5324,7 +5364,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把负根送回真实分支检验是否有效。"
   },
   {
     "id": "8b-adapted-ch25-70b6b03992",
@@ -5455,7 +5496,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "识别参数为零时的恒等情形。"
   },
   {
     "id": "8b-adapted-ch25-9f3bcd3d5f",
@@ -5586,7 +5628,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把一次唯一根和二次重根分别计入。"
   },
   {
     "id": "8b-adapted-ch25-e7ae5eef62",
@@ -5717,7 +5760,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由判别式正求c的严格上界。"
   },
   {
     "id": "8b-adapted-ch25-c53b8ae65a",
@@ -5848,7 +5892,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把无根与重根并为判别式非正。"
   },
   {
     "id": "8b-adapted-ch25-e431670089",
@@ -5977,7 +6022,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由同额少买一件建分式并验根。"
   },
   {
     "id": "8b-adapted-ch25-419d13120c",
@@ -6106,7 +6152,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "以经过(3,4)的时刻为绝对值分界。"
   },
   {
     "id": "8b-adapted-ch25-e525ab24b7",
@@ -6235,7 +6282,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由每秒位移找第2秒的参照点。"
   },
   {
     "id": "8b-adapted-ch25-47988dde6c",
@@ -6366,7 +6414,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由镜像直线与镜面相交恢复反射点。"
   },
   {
     "id": "8b-adapted-ch25-377db5e467",
@@ -6497,7 +6546,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把面积占比五分之八转换为圆心角。"
   },
   {
     "id": "8b-adapted-ch25-964c807d2e",
@@ -6628,7 +6678,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从30°扇面面积求每度对应面积。"
   },
   {
     "id": "8b-adapted-ch25-0506f6036b",
@@ -6757,7 +6808,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "说明斜边不能兼作等腰直角三角形的腰。"
   },
   {
     "id": "8b-adapted-ch25-a00741c4a2",
@@ -6888,7 +6940,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用中垂线对称合并重复的腰条件。"
   },
   {
     "id": "8b-adapted-ch25-e9d3614b62",
@@ -7018,7 +7071,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在左端横坐标上加边长定位右端。"
   },
   {
     "id": "8b-adapted-ch25-7ffa8c99ab",
@@ -7149,7 +7203,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由右边到纵轴的距离定边长和顶点。"
   },
   {
     "id": "8b-adapted-ch25-ecad6433eb",
@@ -7280,7 +7335,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用三个正横坐标点的比值排序。"
   },
   {
     "id": "8b-adapted-ch25-8db0470cd8",
@@ -7409,7 +7465,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "负横坐标下反向比较斜率。"
   },
   {
     "id": "8b-adapted-ch25-f57d6fbb4e",
@@ -7540,7 +7597,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "检查参数使根等于1的情形。"
   },
   {
     "id": "8b-adapted-ch25-4dea86f648",
@@ -7671,7 +7729,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用平移后的根筛整数和禁值。"
   },
   {
     "id": "8b-adapted-ch25-9531326fa2",
@@ -7802,7 +7861,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用两笔金额反解正单价。"
   },
   {
     "id": "8b-adapted-ch25-4fff08a3b8",
@@ -7933,7 +7993,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将温度表达式整体代入速度式。"
   },
   {
     "id": "8b-adapted-ch25-7b2bf1182c",
@@ -8064,7 +8125,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把每天通话时间换入余额式。"
   },
   {
     "id": "8b-adapted-ch25-1d615bd24a",
@@ -8195,7 +8257,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "解释固定底与系数恒定的关系。"
   },
   {
     "id": "8b-adapted-ch25-d58653c89c",
@@ -8326,7 +8389,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把正纵坐标识别为到OA的高。"
   },
   {
     "id": "8b-adapted-ch25-60d45ad4bb",
@@ -8457,7 +8521,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从初距扣除两点相向路程。"
   },
   {
     "id": "8b-adapted-ch25-274971112b",
@@ -8586,7 +8651,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由背向路程之和与共同高列面积。"
   },
   {
     "id": "8b-adapted-ch25-57af749b4f",
@@ -8715,7 +8781,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "分清5与6对应的计算式。"
   },
   {
     "id": "8b-adapted-ch25-bcc65ddadf",
@@ -8844,7 +8911,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用闭区间限制含参交点。"
   },
   {
     "id": "8b-adapted-ch25-dae3d741d0",
@@ -8976,7 +9044,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将交点两坐标和线段位置对照。"
   },
   {
     "id": "8b-adapted-ch25-9bf5f1586e",
@@ -9107,7 +9176,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将千米化为米后用速度求时间。"
   },
   {
     "id": "8b-adapted-ch25-733bb1dd8e",
@@ -9238,7 +9308,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "辨清三边围栏中的定长与变化边。"
   },
   {
     "id": "8b-adapted-ch25-abeb3e79cb",
@@ -9370,7 +9441,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "区分固定山顶读数和不同海拔取值。"
   },
   {
     "id": "8b-adapted-ch25-f6bc06d155",
@@ -9501,7 +9573,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "对比定积约束与和不等式下的输出唯一性。"
   },
   {
     "id": "8b-adapted-ch25-231165efb0",
@@ -9632,7 +9705,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "识别折痕为高并用半底计算。"
   },
   {
     "id": "8b-adapted-ch25-8f41aa3f1d",
@@ -9763,7 +9837,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "识别一个条件完全覆盖另一个的情形。"
   },
   {
     "id": "8b-adapted-ch25-a90ca77bec",
@@ -9892,7 +9967,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由目标严格左界反推b。"
   },
   {
     "id": "8b-adapted-ch25-df7ba2561b",
@@ -10021,7 +10097,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用固定总数建立预算不等式。"
   },
   {
     "id": "8b-adapted-ch25-2a4bc4a7b0",
@@ -10152,7 +10229,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由最大座位数排除少车方案。"
   },
   {
     "id": "8b-adapted-ch25-ea11bd3890",
@@ -10283,7 +10361,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先从周长扣底再还原单腰。"
   },
   {
     "id": "8b-adapted-ch25-b062096531",
@@ -10412,7 +10491,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由等边特例确定公共高。"
   },
   {
     "id": "8b-adapted-ch25-5401f841fa",
@@ -10543,7 +10623,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用对角线平分求中心高度。"
   },
   {
     "id": "8b-adapted-ch25-da1d69a71c",
@@ -10675,7 +10756,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从中点与低端反求高端。"
   },
   {
     "id": "8b-adapted-ch25-0cb153a439",
@@ -10806,7 +10888,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "区分有向纵坐标与实际高度。"
   },
   {
     "id": "8b-adapted-ch25-467edcc3f9",
@@ -10937,7 +11020,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把载荷增量还原成每克伸长量。"
   },
   {
     "id": "8b-adapted-ch25-07fcb4a923",
@@ -11068,7 +11152,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从总额扣起步费求额外里程。"
   },
   {
     "id": "8b-adapted-ch25-dac0ce9d7a",
@@ -11197,7 +11282,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由两种预算反推可支付次数。"
   },
   {
     "id": "8b-adapted-ch25-8e0a6cd5b7",
@@ -11328,7 +11414,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由两件的总增量反求净增量。"
   },
   {
     "id": "8b-adapted-ch25-b5211abac0",
@@ -11459,7 +11546,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "展开含括号的分量再代值。"
   },
   {
     "id": "8b-adapted-ch25-c6c1f16e3e",
@@ -11589,7 +11677,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把候选点代入直线核共线。"
   },
   {
     "id": "8b-adapted-ch25-dbd735ad04",
@@ -11719,7 +11808,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "区分交点位置和到横轴的距离。"
   },
   {
     "id": "8b-adapted-ch25-ba34893c4f",
@@ -11851,7 +11941,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由两点拟式后检验其余观测。"
   },
   {
     "id": "8b-adapted-ch25-ec68ce0988",
@@ -11983,7 +12074,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用四点共线锁定偏离项。"
   },
   {
     "id": "8b-adapted-ch25-7d8edf396a",
@@ -12115,7 +12207,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "比较预测值与实测值的差额。"
   },
   {
     "id": "8b-adapted-ch25-6f6abb26fa",
@@ -12247,7 +12340,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "检验高次项消失后剩余项次数。"
   },
   {
     "id": "8b-adapted-ch25-e7088d3ba9",
@@ -12378,7 +12472,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "反向求解并保留一开一闭的端点。"
   },
   {
     "id": "8b-adapted-ch25-36dc7d6f4b",
@@ -12510,7 +12605,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "辨明线段和整条函数图像。"
   },
   {
     "id": "8b-adapted-ch25-735f1c4f7f",
@@ -12640,7 +12736,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "说明两图等值为何对应交点。"
   },
   {
     "id": "8b-adapted-ch25-d27777fff0",
@@ -12772,7 +12869,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "竖直平移后重新求轴交点。"
   },
   {
     "id": "8b-adapted-ch25-d1a3d8b926",
@@ -12903,7 +13001,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用平行斜率求新截距与面积。"
   },
   {
     "id": "8b-adapted-ch25-b3b72d9a09",
@@ -13034,7 +13133,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从差函数递减判断极值方向。"
   },
   {
     "id": "8b-adapted-ch25-83ecef7d2f",
@@ -13165,7 +13265,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将节省额按B减A求最大值。"
   },
   {
     "id": "8b-adapted-ch25-bceebac604",
@@ -13296,7 +13397,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由指定点定截距并排查重合。"
   },
   {
     "id": "8b-adapted-ch25-e72cc736fb",
@@ -13427,7 +13529,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由坐标约束反解含等号范围。"
   },
   {
     "id": "8b-adapted-ch25-9d83360531",
@@ -13558,7 +13661,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "解释两侧非负后平方的等价性。"
   },
   {
     "id": "8b-adapted-ch25-1e94773632",
@@ -13687,7 +13791,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按次数增量抵消年卡固定费。"
   },
   {
     "id": "8b-adapted-ch25-4dd445da3e",
@@ -13818,7 +13923,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用可达最高工资排除方案。"
   },
   {
     "id": "8b-adapted-ch25-67d9821dc0",
@@ -13947,7 +14053,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在销量端点检验补贴差额。"
   },
   {
     "id": "8b-adapted-ch25-acf04d5a94",
@@ -14076,7 +14183,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在售价12处读销量再计利润。"
   },
   {
     "id": "8b-adapted-ch25-0ce3a2a1b5",
@@ -14207,7 +14315,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "比较两个售价的销量与单位利润。"
   },
   {
     "id": "8b-adapted-ch25-48c28072fc",
@@ -14339,7 +14448,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "检查零斜率边界与负半轴符号。"
   },
   {
     "id": "8b-adapted-ch25-0bdddc8cc0",
@@ -14470,7 +14580,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把宽高相等代入直线。"
   },
   {
     "id": "8b-adapted-ch25-99df811c9c",
@@ -14601,7 +14712,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在全平面分同号和异号并排零。"
   },
   {
     "id": "8b-adapted-ch25-83edc84dc2",
@@ -14730,7 +14842,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "利用互换系数作差求单价差。"
   },
   {
     "id": "8b-adapted-ch25-ba17bc71b3",
@@ -14862,7 +14975,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用闭起点对照开区间判断能否取3。"
   },
   {
     "id": "8b-adapted-ch25-cb44b7496b",
@@ -14994,7 +15108,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "辨析输入本身不含上界的情形。"
   },
   {
     "id": "8b-adapted-ch25-45314604f6",
@@ -15123,7 +15238,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "比较首段最高回款和整批成本。"
   },
   {
     "id": "8b-adapted-ch25-8c1a1848fd",
@@ -15254,7 +15370,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "追踪余货再分批计算收入。"
   },
   {
     "id": "8b-adapted-ch25-737b8b91df",
@@ -15383,7 +15500,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "合并两次骑行用时以分离停留。"
   },
   {
     "id": "8b-adapted-ch25-6c0591f20f",
@@ -15512,7 +15630,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把两因子积配方求备选售价。"
   },
   {
     "id": "8b-adapted-ch25-f827427f13",
@@ -15643,7 +15762,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由利润下限求可行价区间。"
   },
   {
     "id": "8b-adapted-ch25-d14654e6d6",
@@ -15774,7 +15894,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "检查常数项为零时的首项。"
   },
   {
     "id": "8b-adapted-ch25-5753ad6267",
@@ -15906,7 +16027,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把1代回并检查参数造成的退化。"
   },
   {
     "id": "8b-adapted-ch25-b56da1f760",
@@ -16037,7 +16159,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从12的因数筛正奇数。"
   },
   {
     "id": "8b-adapted-ch25-6bc09a9ba3",
@@ -16169,7 +16292,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用分母下界筛7的因数。"
   },
   {
     "id": "8b-adapted-ch25-e9d66d766c",
@@ -16300,7 +16424,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将1.01千克超额折为整档。"
   },
   {
     "id": "8b-adapted-ch25-c0aeba7e1b",
@@ -16431,7 +16556,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由预算限定最高收费档。"
   },
   {
     "id": "8b-adapted-ch25-4743edfb8a",
@@ -16560,7 +16686,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从两档费用倒推左开右闭时间段。"
   },
   {
     "id": "8b-adapted-ch25-4503624b40",
@@ -16692,7 +16819,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "根据射线方向确定等腰顶角。"
   },
   {
     "id": "8b-adapted-ch25-196649733d",
@@ -16824,7 +16952,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "借对角线中垂关系构造直角三角形。"
   },
   {
     "id": "8b-adapted-ch25-1700a5ebee",
@@ -16953,7 +17082,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "给出总和为零时的非零分量例子。"
   },
   {
     "id": "8b-adapted-ch25-e7c1997b3a",
@@ -17085,7 +17215,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "逐支检查1+r是否可约。"
   },
   {
     "id": "8b-adapted-ch25-6c8d3ba680",
@@ -17216,7 +17347,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从目标面积反推BD长度。"
   },
   {
     "id": "8b-adapted-ch25-806b2eb6a0",
@@ -17345,7 +17477,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用辅助线建立连续同高面积比。"
   },
   {
     "id": "8b-adapted-ch25-d5fec72632",
@@ -17474,7 +17607,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按两直线相交位置分距离符号。"
   },
   {
     "id": "8b-adapted-ch25-faf534bbbd",
@@ -17603,7 +17737,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将到横轴的距离写成函数值绝对值。"
   },
   {
     "id": "8b-adapted-ch25-57bb0f48fa",
@@ -17733,7 +17868,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由半斜边分量恢复另一端及垂线方向。"
   },
   {
     "id": "8b-adapted-ch25-7246da79de",
@@ -17865,7 +18001,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "相对水平线y=2建立面积方程。"
   },
   {
     "id": "8b-adapted-ch25-47f033c3f2",
@@ -17997,7 +18134,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从板数与接缝数写出净宽。"
   },
   {
     "id": "8b-adapted-ch26-4-c",
@@ -18124,7 +18262,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将固定乘积写成关于u的分式。"
   },
   {
     "id": "8b-adapted-ch26-8-c",
@@ -18256,7 +18395,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从给定高度反推半底长度。"
   },
   {
     "id": "8b-adapted-ch26-9-c",
@@ -18389,7 +18529,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将长短差与常数积联立后验根。"
   },
   {
     "id": "8b-adapted-ch26-11-b",
@@ -18517,7 +18658,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从原销量与利润定常数。"
   },
   {
     "id": "8b-adapted-ch26-11-c",
@@ -18648,7 +18790,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "以两档销量反求未知进价。"
   },
   {
     "id": "8b-adapted-ch26-13-b",
@@ -18777,7 +18920,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "验证回到2且全程避开1。"
   },
   {
     "id": "8b-adapted-ch26-13-c",
@@ -18905,7 +19049,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "说明非零输入经两次操作复原。"
   },
   {
     "id": "8b-adapted-ch26-14-b",
@@ -19033,7 +19178,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "识别间距为2时的纵差变化。"
   },
   {
     "id": "8b-adapted-ch26-14-c",
@@ -19165,7 +19311,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用t−1作高建立面积关系。"
   },
   {
     "id": "8b-adapted-ch26-15-b",
@@ -19292,7 +19439,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按2比3引入共同正尺度。"
   },
   {
     "id": "8b-adapted-ch26-15-c",
@@ -19420,7 +19568,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由宽求长后按围栏实际边数计长。"
   },
   {
     "id": "8b-adapted-ch26-16-b",
@@ -19551,7 +19700,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由周期数反推降温时长。"
   },
   {
     "id": "8b-adapted-ch26-16-c",
@@ -19679,7 +19829,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按余数所在断电段统计工作时间。"
   },
   {
     "id": "8b-adapted-ch26-17-b",
@@ -19807,7 +19958,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "借正销量说明收入上界不能取到。"
   },
   {
     "id": "8b-adapted-ch26-17-c",
@@ -19935,7 +20087,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在单位利润乘销量后再扣固定费。"
   },
   {
     "id": "8b-adapted-ch26-18-c",
@@ -20066,7 +20219,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由OA底高求面积再换底表示。"
   },
   {
     "id": "8b-adapted-ch26-19-c",
@@ -20195,7 +20349,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "直接计算一次旋转前后乘积。"
   },
   {
     "id": "8b-adapted-ch26-20-c",
@@ -20331,7 +20486,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由OC等长和轴上位置确定A。"
   },
   {
     "id": "8b-adapted-ch26-21-b",
@@ -20467,7 +20623,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用和差积化出相邻平方差。"
   },
   {
     "id": "8b-adapted-ch26-21-c",
@@ -20603,7 +20760,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由顶点坐标积递推端点位置。"
   },
   {
     "id": "8b-adapted-ch26-22-b",
@@ -20730,7 +20888,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "分辨严格上限和非严格下限对应的端点。"
   },
   {
     "id": "8b-adapted-ch26-22-c",
@@ -20859,7 +21018,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "联立两边上限并检查是否有可行尺寸。"
   },
   {
     "id": "8b-adapted-ch26-23-b",
@@ -20986,7 +21146,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用24除以一边还原另一边计费。"
   },
   {
     "id": "8b-adapted-ch26-23-c",
@@ -21114,7 +21275,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先用长宽比求实长再分墙面。"
   },
   {
     "id": "8b-adapted-ch26-25-c",
@@ -21242,7 +21404,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "跨横轴求竖边全长再算面积。"
   },
   {
     "id": "8b-adapted-ch26-26-b",
@@ -21378,7 +21541,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "以u写两点并约束正坐标。"
   },
   {
     "id": "8b-adapted-ch26-26-c",
@@ -21521,7 +21685,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用半长关系恢复坐标积。"
   },
   {
     "id": "8b-adapted-ch26-27-b",
@@ -21649,7 +21814,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用补出的C定位乘积20的曲线。"
   },
   {
     "id": "8b-adapted-ch26-27-c",
@@ -21781,7 +21947,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从E定系数后以轴上D表示平行边。"
   },
   {
     "id": "8b-adapted-ch26-29-b",
@@ -21909,7 +22076,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把四面积分成行高列宽的乘积。"
   },
   {
     "id": "8b-adapted-ch26-29-c",
@@ -22037,7 +22205,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由已知分块面积反推缺失边长。"
   },
   {
     "id": "8b-adapted-ch26-30-c",
@@ -22165,7 +22334,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把三种坐标和分别代入xy=3。"
   },
   {
     "id": "8b-adapted-ch26-31-b",
@@ -22292,7 +22462,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "对照目标和原高度判断方向。"
   },
   {
     "id": "8b-adapted-ch26-31-c",
@@ -22423,7 +22594,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将上移2写成两函数的等量式。"
   },
   {
     "id": "8b-adapted-ch26-33-b",
@@ -22551,7 +22723,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按−a的符号判断禁值个数。"
   },
   {
     "id": "8b-adapted-ch26-33-c",
@@ -22683,7 +22856,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由两禁值间距核对平移参数。"
   },
   {
     "id": "8b-adapted-ch26-34-b",
@@ -22823,7 +22997,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "584c5c8bdde62ca48b18bdc87a93f379643be5a3b9e9843029563e79b2371a97.svg"
+    "studentDiagramAsset": "584c5c8bdde62ca48b18bdc87a93f379643be5a3b9e9843029563e79b2371a97.svg",
+    "purpose": "反射成对样点并保留轴上点。"
   },
   {
     "id": "8b-adapted-ch26-34-c",
@@ -22964,7 +23139,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "584c5c8bdde62ca48b18bdc87a93f379643be5a3b9e9843029563e79b2371a97.svg"
+    "studentDiagramAsset": "584c5c8bdde62ca48b18bdc87a93f379643be5a3b9e9843029563e79b2371a97.svg",
+    "purpose": "复制负纵坐标支而不翻转正负。"
   },
   {
     "id": "8b-adapted-ch26-35-b",
@@ -23091,7 +23267,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在距2为3的两侧取点。"
   },
   {
     "id": "8b-adapted-ch26-35-c",
@@ -23222,7 +23399,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由−3与7等距定位对称轴。"
   },
   {
     "id": "8b-adapted-ch26-36-b",
@@ -23349,7 +23527,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "区分1左侧负值和1处无定义。"
   },
   {
     "id": "8b-adapted-ch26-36-c",
@@ -23477,6 +23656,7 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在2两侧解阈值再还原绝对值。"
   }
 ]

@@ -1,0 +1,62 @@
+{
+  "6a": {
+    "methods": {},
+    "questions": {}
+  },
+  "6b": {
+    "methods": {},
+    "questions": {}
+  },
+  "7a": {
+    "methods": {},
+    "questions": {
+      "7a-normal-pdf27-q14": "blocked",
+      "7a-enhanced-pdf62-q19": "blocked",
+      "7a-enhanced-pdf77-q30-s3": "blocked",
+      "7a-enhanced-pdf79-q18": "blocked",
+      "7a-normal-pdf116-q8": "blocked",
+      "7a-normal-pdf136-q5": "blocked"
+    }
+  },
+  "7b": {
+    "methods": {
+      "17-angle-sum-difference-construction": [
+        "讲题与独立练习",
+        "解答与检查目的"
+      ]
+    },
+    "questions": {
+      "7b-normal-pdf135-q9": "blocked",
+      "7b-normal-pdf21-q14(推广)": "blocked",
+      "7b-normal-pdf41-q14(3)": "blocked",
+      "7b-normal-pdf47-q14(2②)": "blocked",
+      "7b-normal-pdf61-q1": "blocked",
+      "7b-normal-pdf64-q3": "blocked",
+      "7b-normal-pdf71-q10": "blocked",
+      "7b-enhanced-pdf121-q4": "blocked",
+      "7b-enhanced-pdf123-q19": "blocked",
+      "7b-enhanced-pdf133-q6": "blocked",
+      "7b-enhanced-pdf138-q27(2)": "blocked",
+      "7b-normal-pdf92-q6": "blocked",
+      "7b-normal-pdf94-q14": "blocked",
+      "7b-normal-pdf96-q9": "blocked",
+      "7b-enhanced-pdf55-q6": "blocked",
+      "7b-enhanced-pdf61-q2": "blocked",
+      "7b-enhanced-pdf63-q15": "blocked",
+      "7b-enhanced-pdf65-q25(2)": "blocked",
+      "7b-normal-pdf98-q2": "blocked",
+      "7b-normal-pdf104-q10": "blocked",
+      "7b-normal-pdf113-q15": "blocked",
+      "7b-normal-pdf119-q7": "blocked",
+      "7b-normal-pdf133-q13(3)": "blocked"
+    }
+  },
+  "8a": {
+    "methods": {},
+    "questions": {}
+  },
+  "8b": {
+    "methods": {},
+    "questions": {}
+  }
+}

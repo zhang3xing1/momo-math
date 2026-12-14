@@ -194,7 +194,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要由同垂线和平行转角建立全等，再区分两段垂距分别对应哪两条平行线。",
+    "purpose": "说明两条公垂线段为何等长，并指出各自量的是哪两线间距。"
   },
   {
     "id": "7b-adapted-16-parallel-line-distance-full-p",
@@ -405,7 +407,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：辅助平行线能转移距离，但同侧决定交点落在哪条射线上，还需说明异侧的变化。",
+    "purpose": "画出同侧与异侧两种位置，核实辅助平行线交点是否在射线上。"
   },
   {
     "id": "7b-adapted-16-parallel-line-distance-full-d",
@@ -621,7 +625,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：通过垂直和平行构造全等后，还要区分斜跨河面的线段与真正的河宽。",
+    "purpose": "由OH和OK的对应推出总河宽，说明斜桥为何不能代替垂距。"
   },
   {
     "id": "7b-adapted-16-perpendicular-parallel-period-full-p",
@@ -795,7 +801,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要识别任意连续三步的方向变化总量，并说明从哪一步开始都成立。",
+    "purpose": "从任意起点取三步，说明两次垂直对方向的合成效果。"
   },
   {
     "id": "7b-adapted-16-perpendicular-parallel-period-full-d",
@@ -964,7 +972,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：利用整周期中垂直次数的奇偶诊断异常，再判断方向信息能否唯一定位错误。",
+    "purpose": "检验异常方向能否反推出唯一的装错步号。"
   },
   {
     "id": "7b-adapted-16-perpendicular-rays-angle-relation-full-p",
@@ -1152,7 +1162,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要分别枚举两边同向转与反向转，说明为什么看似不同的转法会得到同一角度。",
+    "purpose": "按同向与异向转动把所有转法归为角度相同的组。"
   },
   {
     "id": "7b-adapted-16-perpendicular-rays-angle-relation-full-d",
@@ -1346,7 +1358,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由锐钝关系排除等角并求补角范围，再与附加的线性关系联立求值。",
+    "purpose": "先用钝角要求选出补角分支，再核验β=3α+20°及α的范围。"
   },
   {
     "id": "7b-adapted-16-proposition-identification-full-d",
@@ -1516,7 +1530,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：多种句型混杂，既要识别操作与询问，还要从含字母的语句中判断断言范围。",
+    "purpose": "将操作、询问和含字母的判断分开，说明分类依据。"
   },
   {
     "id": "7b-adapted-16-rotating-triangle-edge-perpendicular-full-t",
@@ -1693,7 +1709,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：三条边各有初始方向，须逐一加上转角并检验与矩形两组边垂直的情况。",
+    "purpose": "给出每个垂直转角对应的运动边和矩形边。"
   },
   {
     "id": "7b-adapted-16-rotating-triangle-edge-perpendicular-full-p",
@@ -1871,7 +1889,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：矩形多条边共享方向，须区分满足条件的运动边条数和实际配对数。",
+    "purpose": "对同一时刻满足条件的不同运动边分开计数。"
   },
   {
     "id": "7b-adapted-16-rotating-triangle-edge-perpendicular-full-d",
@@ -2075,7 +2095,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：目标边是倾斜的，要先换算垂直方向，再按半周周期列全可能转角。",
+    "purpose": "从倾斜边的方向求垂直方向并说明半周后的重复原因。"
   },
   {
     "id": "7b-adapted-16-segment-equality-cancellation-full-p",
@@ -2253,7 +2275,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把两段行程各自拆开，须解释为什么比较总路程的差与公共段实际长度无关。",
+    "purpose": "说明比较甲乙路程时是否必须知道BC的实际长度。"
   },
   {
     "id": "7b-adapted-16-segment-equality-cancellation-full-d",
@@ -2423,7 +2447,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：点序变化会使公共部分从相加变为相减，两幅构形须分别重列等式。",
+    "purpose": "按两种点序分别写出含公共段的等式。"
   },
   {
     "id": "7b-adapted-16-two-reflection-parallel-proof-full-d",
@@ -2613,7 +2639,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由最终反向倒推第二面镜的方位，需统一两次反射的有向角并区分直线和行进方向。",
+    "purpose": "分别标出两次反射后的方向，并由反向行进检验镜面方向。"
   },
   {
     "id": "7b-adapted-16-two-rotating-rays-parallel-full-p",
@@ -2796,7 +2824,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要求所有时刻，须把角速度差写成含时间的式子，再由时间窗限定半周倍数。",
+    "purpose": "说明给定时间段内可能出现哪些半周倍数。"
   },
   {
     "id": "7b-adapted-16-two-rotating-rays-parallel-full-d",
@@ -2984,7 +3014,9 @@
         "reviewVersion": "7b-ch16-four-book-20261202",
         "scope": "改编题文、逐步证明、依据题、同源关系和角色独立性；出版社答案仅适用于原题。"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：前段方向差固定，后段速度关系变化，须在分界时刻两侧分别求解。",
+    "purpose": "检验前15秒方向差不变时能否出现平行，再查后段。"
   },
   {
     "id": "7b-adapted-17-altitude-bisector-difference-ind-1",
@@ -3224,7 +3256,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "以BC的垂线为基准比较高与平分线方向，论证充要条件，举出非等边例子。"
   },
   {
     "id": "7b-adapted-17-angle-bisector-fixed-point-triangle-invariants-ind-1",
@@ -3518,7 +3551,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将四边形沿OP拆成两块面积，用实际数值检验所给规则。"
   },
   {
     "id": "7b-adapted-17-angle-bisector-fixed-point-triangle-invariants-ind-2",
@@ -3794,7 +3828,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将面积写成截长的函数，由不随截长变化反推两垂距相等。"
   },
   {
     "id": "7b-adapted-17-angle-bisector-length-extension-ind-1",
@@ -4044,7 +4079,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "延长OM截取ON的等长段，用夹角全等替换PN。"
   },
   {
     "id": "7b-adapted-17-angle-change-conservation-ind-1",
@@ -4269,7 +4305,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "利用内角总和不变求第三角变化并区分变化量与新角度。"
   },
   {
     "id": "7b-adapted-17-angle-change-conservation-ind-2",
@@ -4491,7 +4528,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用正负号表示增减，联立二倍关系和变化总和。"
   },
   {
     "id": "7b-adapted-17-angle-change-conservation-ind-3",
@@ -4713,7 +4751,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "核对三角变化量的代数和，并构造可行角组。"
   },
   {
     "id": "7b-adapted-17-angle-ratio-equation-ind-1",
@@ -4953,7 +4992,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "以最小角为变量表示最大角，结合钝角和正角限制范围。"
   },
   {
     "id": "7b-adapted-17-angle-sum-parallel-proof-ind-1",
@@ -5194,7 +5234,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用过顶点的平行线将两个底角移到同一平角。"
   },
   {
     "id": "7b-adapted-17-bisector-reference-triangle-ind-1",
@@ -5416,7 +5457,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "区分角平分射线与从顶点到对边的完整线段。"
   },
   {
     "id": "7b-adapted-17-bisector-reference-triangle-ind-2",
@@ -5647,7 +5689,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "93d7a0e80f0cd3bf441344ad87a82cd0ad57fa5988d2a82db8e11c51c00194ab.png"
+    "studentDiagramAsset": "93d7a0e80f0cd3bf441344ad87a82cd0ad57fa5988d2a82db8e11c51c00194ab.png",
+    "purpose": "固定被平分的角和对边，辨明AD属于哪个三角形。"
   },
   {
     "id": "7b-adapted-17-bisector-side-difference-ind-1",
@@ -5899,7 +5942,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "截取AD的等长段造全等，再在小三角形中比较边差。"
   },
   {
     "id": "7b-adapted-17-bisector-side-difference-ind-2",
@@ -6148,7 +6192,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将异侧距离转回同一射线，用严格三角不等式限定差值。"
   },
   {
     "id": "7b-adapted-17-bouncing-segment-position-ind-1",
@@ -6379,7 +6424,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "以到达B为分界写出往返两段距A的表达式。"
   },
   {
     "id": "7b-adapted-17-bouncing-segment-position-ind-2",
@@ -6619,7 +6665,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由往返时间反求岸距，再按航行阶段确定位置。"
   },
   {
     "id": "7b-adapted-17-boundary-half-perimeter-point-ind-1",
@@ -6841,7 +6888,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "比较半周长与前两边累计长度，确定铁丝中点距B多远。"
   },
   {
     "id": "7b-adapted-17-boundary-half-perimeter-point-ind-2",
@@ -7063,7 +7111,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分别沿两条方向累计边长，由半周长倒推接缝位置。"
   },
   {
     "id": "7b-adapted-17-center-square-quadrant-area-ind-1",
@@ -7303,7 +7352,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用绕中心90°旋转说明四块全等，再由总面积求单块。"
   },
   {
     "id": "7b-adapted-17-circle-radius-construction-ind-1",
@@ -7535,7 +7585,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用两个定半径圆的交点作图，说明线段两侧各有一解。"
   },
   {
     "id": "7b-adapted-17-circle-radius-construction-ind-2",
@@ -7767,7 +7818,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "比较两半径和与桩距，区分外切与相离。"
   },
   {
     "id": "7b-adapted-17-collinear-point-order-cases-ind-1",
@@ -7998,7 +8050,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按Q在P左侧或右侧分别求到B的距离。"
   },
   {
     "id": "7b-adapted-17-collinear-point-order-cases-ind-2",
@@ -8220,7 +8273,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分M、N顺序比较两端长度和，检验相等是否迫使重合。"
   },
   {
     "id": "7b-adapted-17-collinear-point-order-cases-ind-3",
@@ -8442,7 +8496,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按两个折痕的先后顺序分别使用线段加法和减法。"
   },
   {
     "id": "7b-adapted-17-concave-configuration-angle-chain-ind-1",
@@ -8673,7 +8728,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "延长内射线并连续使用外角定理，把已知角移到目标处。"
   },
   {
     "id": "7b-adapted-17-concave-configuration-angle-chain-ind-2",
@@ -8914,7 +8970,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "e74b035da143a4216dd6e3bbb42d03f7f32fcecf0b48dfa77a1c9c8e9d688eba.png"
+    "studentDiagramAsset": "e74b035da143a4216dd6e3bbb42d03f7f32fcecf0b48dfa77a1c9c8e9d688eba.png",
+    "purpose": "延长LT到KM，以外角关系追踪凹折角的变化量。"
   },
   {
     "id": "7b-adapted-17-concave-quadrilateral-triangulation-ind-1",
@@ -9145,7 +9202,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "7f2a29ade40d33ced61ba9d75b7c581a8a965d431ca95cc128b2e59628886af8.png"
+    "studentDiagramAsset": "7f2a29ade40d33ced61ba9d75b7c581a8a965d431ca95cc128b2e59628886af8.png",
+    "purpose": "沿AC拆分凹四边形，区分反角与缺口角。"
   },
   {
     "id": "7b-adapted-17-concave-quadrilateral-triangulation-ind-2",
@@ -9376,7 +9434,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由缺口求凹内角，再检验剩余两等角的可行性。"
   },
   {
     "id": "7b-adapted-17-congruence-definition-ind-1",
@@ -9589,7 +9648,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "构造同周长的不同边长组，检验能成形且不全等。"
   },
   {
     "id": "7b-adapted-17-congruence-dissection-area-ind-1",
@@ -9830,7 +9890,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用等斜边和互余锐角证明中心为正方形，再算面积。"
   },
   {
     "id": "7b-adapted-17-congruence-dissection-area-ind-2",
@@ -10088,7 +10149,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从外方面积扣去中心空隙，反求单片面积及两直角边。"
   },
   {
     "id": "7b-adapted-17-congruence-overlap-angle-ind-1",
@@ -10328,7 +10390,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从全等对应角中扣除公共部分，比较剩余两角。"
   },
   {
     "id": "7b-adapted-17-congruence-overlap-angle-ind-2",
@@ -10568,7 +10631,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用两角各68°与非重叠部分还原公共角。"
   },
   {
     "id": "7b-adapted-17-congruence-overlap-segment-ind-1",
@@ -10799,7 +10863,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "在同一数轴定位平移后的端点，分别求交叠长与覆盖长。"
   },
   {
     "id": "7b-adapted-17-congruence-parallel-condition-ind-1",
@@ -11039,7 +11104,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "在基线同侧按同向射线建立平行与角相等的对应。"
   },
   {
     "id": "7b-adapted-17-congruence-parallel-condition-ind-2",
@@ -11279,7 +11345,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "在基线异侧检验对应射线何时能平行。"
   },
   {
     "id": "7b-adapted-17-congruence-union-frame-length-ind-1",
@@ -11510,7 +11577,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从两个周长中辨出共用杆的重复计数。"
   },
   {
     "id": "7b-adapted-17-congruence-union-frame-length-ind-2",
@@ -11741,7 +11809,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "计算链式拼接的总杆长，两条公共边各只扣一次。"
   },
   {
     "id": "7b-adapted-17-construction-mirror-branches-ind-1",
@@ -11973,7 +12042,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "区分在水平基线上下两侧复制40°所得的射线。"
   },
   {
     "id": "7b-adapted-17-construction-mirror-branches-ind-2",
@@ -12204,7 +12274,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用带符号的两次转角列全终边方向并说明回到原位的条件。"
   },
   {
     "id": "7b-adapted-17-coordinate-metric-audit-ind-1",
@@ -12435,7 +12506,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "联立直线求交点，再检验它是否落在指定线段内。"
   },
   {
     "id": "7b-adapted-17-coordinate-metric-audit-ind-2",
@@ -12676,7 +12748,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用坐标求顶点并分别核实等腰和直角条件。"
   },
   {
     "id": "7b-adapted-17-coordinate-metric-audit-ind-3",
@@ -12907,7 +12980,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用参数定位交点，辨别交在原线段还是延长线上。"
   },
   {
     "id": "7b-adapted-17-crossed-bisector-angle-balance-ind-1",
@@ -13150,7 +13224,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从两侧角和式中消去相等的对顶角，建立角差关系。"
   },
   {
     "id": "7b-adapted-17-crossed-bisector-angle-balance-ind-2",
@@ -13381,7 +13456,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将两个外角中的半角还原为整角，说明直接作差的错误。"
   },
   {
     "id": "7b-adapted-17-crossed-triangle-configuration-count-ind-1",
@@ -13603,7 +13679,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按交叉点两侧独立选边，重算删除连线后的组合数。"
   },
   {
     "id": "7b-adapted-17-crossed-triangle-configuration-count-ind-2",
@@ -13825,7 +13902,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按对顶扇区配对，求破坏所有八字形至少要删的线数。"
   },
   {
     "id": "7b-adapted-17-crossed-triangles-angle-balance-ind-1",
@@ -14056,7 +14134,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "利用两侧三角形对顶角相等求未知端角。"
   },
   {
     "id": "7b-adapted-17-crossed-triangles-angle-balance-ind-2",
@@ -14287,7 +14366,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "先求一侧两端角总量，再按另一侧的比例分配。"
   },
   {
     "id": "7b-adapted-17-crossed-trisector-angle-balance-ind-1",
@@ -14530,7 +14610,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "借公共对顶角说明分角比例如何影响两侧角差。"
   },
   {
     "id": "7b-adapted-17-crossed-trisector-angle-balance-ind-2",
@@ -14770,7 +14851,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "把两侧相等角与共同交点角设为未知量，联立外角关系。"
   },
   {
     "id": "7b-adapted-17-cut-triangle-angle-cases-ind-1",
@@ -15001,7 +15083,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用切口处两角互补检验能否同时剪出指定角型。"
   },
   {
     "id": "7b-adapted-17-cut-triangle-angle-cases-ind-2",
@@ -15233,7 +15316,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "给出一组具体钝角三角形并检验切分后两部分角度。"
   },
   {
     "id": "7b-adapted-17-defined-threefold-angle-cases-ind-1",
@@ -15473,7 +15557,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分别以顶角和底角作三倍角，列全等腰角组。"
   },
   {
     "id": "7b-adapted-17-defined-uneven-triangle-ind-1",
@@ -15704,7 +15789,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "把相邻边差的不等式化为中间边限制，构造周长24的例子。"
   },
   {
     "id": "7b-adapted-17-defined-uneven-triangle-ind-2",
@@ -15935,7 +16021,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "先由x大于3确定三杆次序，再比较相邻长度差。"
   },
   {
     "id": "7b-adapted-17-double-angle-pair-cases-ind-1",
@@ -16157,7 +16244,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将105°按一比二分配，保留A、B交换后的角组。"
   },
   {
     "id": "7b-adapted-17-double-angle-pair-cases-ind-2",
@@ -16379,7 +16467,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用C比A少30°消元，再分A、B谁为倍角。"
   },
   {
     "id": "7b-adapted-17-double-corner-fold-angle-sum-ind-1",
@@ -16622,7 +16711,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "把两个折痕的底角写成原底角的函数，通过角和消元。"
   },
   {
     "id": "7b-adapted-17-double-corner-fold-angle-sum-ind-2",
@@ -16862,7 +16952,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由折后标角和之差反推原底角差，再与总和联立。"
   },
   {
     "id": "7b-adapted-17-drawn-triangle-pair-enumeration-ind-1",
@@ -17120,7 +17211,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "fe553dc41d98838100ddaf0c6a09a37cf488663bc208be10cce085da344cc4d6.png"
+    "studentDiagramAsset": "fe553dc41d98838100ddaf0c6a09a37cf488663bc208be10cce085da344cc4d6.png",
+    "purpose": "按已画对角线列出闭合三边，核对矩形两半的对应顺序。"
   },
   {
     "id": "7b-adapted-17-drawn-triangle-pair-enumeration-ind-2",
@@ -17369,7 +17461,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "7fe3098b64a09708cfa55f082f1683f6970f0ea131ad1bbda9f79f1e2666105a.png"
+    "studentDiagramAsset": "7fe3098b64a09708cfa55f082f1683f6970f0ea131ad1bbda9f79f1e2666105a.png",
+    "purpose": "辨别有三条实画边的三角形，排除需要补线的组合。"
   },
   {
     "id": "7b-adapted-17-drawn-triangle-pair-enumeration-ind-3",
@@ -17639,7 +17732,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "d952a836b32004a17273eddf69ec3efec0cdcac8273eb936425ec0689f913d0b.png"
+    "studentDiagramAsset": "d952a836b32004a17273eddf69ec3efec0cdcac8273eb936425ec0689f913d0b.png",
+    "purpose": "排除对角线上的共线点组，用半对角线识别成对全等。"
   },
   {
     "id": "7b-adapted-17-equal-oblique-segment-review-ind-1",
@@ -17889,7 +17983,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从EF为中垂线取得等长，再用直角三角形对应转移AG。"
   },
   {
     "id": "7b-adapted-17-equal-oblique-segment-review-ind-2",
@@ -18138,7 +18233,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "沿中垂线和等斜边关系求BU，并检验删去条件后的唯一性。"
   },
   {
     "id": "7b-adapted-17-exterior-angle-inequality-ind-1",
@@ -18369,7 +18465,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "构造相邻内角为钝角的例子，逐一比较外角与三个内角。"
   },
   {
     "id": "7b-adapted-17-fixed-side-altitude-angle-branches-ind-1",
@@ -18609,7 +18706,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按垂足在A的哪一侧区分30°和150°两种顶角。"
   },
   {
     "id": "7b-adapted-17-fixed-side-altitude-angle-branches-ind-2",
@@ -18840,7 +18938,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由垂距不超过斜边判断唯一构形与无解的高度。"
   },
   {
     "id": "7b-adapted-17-fixed-side-congruence-circle-branches-ind-1",
@@ -19089,7 +19188,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "依固定边是腰还是底列出可能顶点，避免重复计数。"
   },
   {
     "id": "7b-adapted-17-fold-line-to-line-construction-ind-1",
@@ -19320,7 +19420,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用两次折痕各自垂直的对象解释为何第二折平行原线。"
   },
   {
     "id": "7b-adapted-17-fold-line-to-line-construction-ind-2",
@@ -19551,7 +19652,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "指出重复在原线上取点折叠为何只能再次得到垂线。"
   },
   {
     "id": "7b-adapted-17-integer-angle-ratio-recognition-ind-1",
@@ -19782,7 +19884,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用120°外角恢复另外两个内角并按题设逐项核验。"
   },
   {
     "id": "7b-adapted-17-integer-angle-ratio-recognition-ind-2",
@@ -20013,7 +20116,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "列出各组三个角的无序角对，逐对检验倍数要求。"
   },
   {
     "id": "7b-adapted-17-interior-exterior-bisectors-ind-1",
@@ -20244,7 +20348,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由内外半角之差反求顶角，再核对三角形类型。"
   },
   {
     "id": "7b-adapted-17-kite-adjacent-pair-cases-ind-1",
@@ -20484,7 +20589,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按筝形相等邻边的两种配对选择对角线证全等。"
   },
   {
     "id": "7b-adapted-17-kite-adjacent-pair-cases-ind-2",
@@ -20724,7 +20830,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分别以两条对角线为对称轴，结合角和核对未知角。"
   },
   {
     "id": "7b-adapted-17-median-boundary-perimeter-cases-ind-1",
@@ -20973,7 +21080,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "利用腰上中点抵消两条外周的等长段，推得第三边也等长。"
   },
   {
     "id": "7b-adapted-17-median-boundary-perimeter-cases-ind-2",
@@ -21222,7 +21330,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按底边取值还原两条外周路径，验算三边能否成形。"
   },
   {
     "id": "7b-adapted-17-median-concurrency-ind-1",
@@ -21453,7 +21562,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "10550dcbd7bcfce39df6452bd88b30fd9d55935f4e2a48ebb29119568c3a0633.png"
+    "studentDiagramAsset": "10550dcbd7bcfce39df6452bd88b30fd9d55935f4e2a48ebb29119568c3a0633.png",
+    "purpose": "用三中线共点定位第三边中点并辨认重心位置。"
   },
   {
     "id": "7b-adapted-17-median-concurrency-ind-2",
@@ -21675,7 +21785,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由两中线的交点和第三顶点定直线，判断第三杆能否偏离中点。"
   },
   {
     "id": "7b-adapted-17-median-side-bound-range-ind-1",
@@ -21906,7 +22017,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "倍长中线考查边和上限，再加入边差限制重新判断短中线。"
   },
   {
     "id": "7b-adapted-17-median-side-bound-range-ind-2",
@@ -22167,7 +22279,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由重心分中线的比例将两条已知中线转为第三条的严格范围。"
   },
   {
     "id": "7b-adapted-17-metric-consistency-audit-ind-1",
@@ -22407,7 +22520,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "以底边中点为原点，联用两端距离求中线长度。"
   },
   {
     "id": "7b-adapted-17-metric-consistency-audit-ind-2",
@@ -22650,7 +22764,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用底边两端对称的坐标检验三边与所记中线是否相容。"
   },
   {
     "id": "7b-adapted-17-metric-consistency-audit-ind-3",
@@ -22890,7 +23005,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将两腰平方相加消去横坐标一次项，检验记录值。"
   },
   {
     "id": "7b-adapted-17-motion-metric-audit-ind-1",
@@ -23166,7 +23282,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "a8a06925eb0937c5634d601f38e9e18f1c1c7bb63be002d83e4f5a1d769379d1.png"
+    "studentDiagramAsset": "a8a06925eb0937c5634d601f38e9e18f1c1c7bb63be002d83e4f5a1d769379d1.png",
+    "purpose": "列出三种等腰边对的距离平方等式并筛选轨道内时刻。"
   },
   {
     "id": "7b-adapted-17-motion-metric-audit-ind-2",
@@ -23433,7 +23550,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "排除斜边与任一直角边相等，再由两直角边等长求时刻与周长。"
   },
   {
     "id": "7b-adapted-17-motion-metric-audit-ind-3",
@@ -23703,7 +23821,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用关于纵轴对称的距离式说明等腰条件是否贯穿全程。"
   },
   {
     "id": "7b-adapted-17-moving-congruence-time-ind-1",
@@ -23934,7 +24053,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将两段行程按两种直角边对应方式匹配，要求时刻一致。"
   },
   {
     "id": "7b-adapted-17-moving-congruence-time-ind-2",
@@ -24165,7 +24285,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分别匹配可变直角边与6、8，核实共同可行时刻。"
   },
   {
     "id": "7b-adapted-17-moving-polyline-congruence-ind-1",
@@ -24405,7 +24526,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "剔除前段投影重合的退化情形，再按转折后的竖直距离求时刻。"
   },
   {
     "id": "7b-adapted-17-opposite-bisectors-angle-difference-ind-1",
@@ -24645,7 +24767,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "相减对角线两侧的角和式，检验一端平分时另一端的条件。"
   },
   {
     "id": "7b-adapted-17-opposite-bisectors-angle-difference-ind-2",
@@ -24876,7 +24999,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "沿PR消去R处半角，分角差方向求Q的可能值。"
   },
   {
     "id": "7b-adapted-17-parallelogram-basic-proof-ind-1",
@@ -25117,7 +25241,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "8c3d8a9e6cd97221a99ee6e72ac8781fb0885521e09e7bfe13622fd455774b06.png"
+    "studentDiagramAsset": "8c3d8a9e6cd97221a99ee6e72ac8781fb0885521e09e7bfe13622fd455774b06.png",
+    "purpose": "连接AC，用两组内错角及公共边证明两组对边相等。"
   },
   {
     "id": "7b-adapted-17-parallelogram-basic-proof-ind-2",
@@ -25357,7 +25482,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "b3aec70308243c72d91bab384ef23b64ca659ab15a8bc01005491a522395080b.png"
+    "studentDiagramAsset": "b3aec70308243c72d91bab384ef23b64ca659ab15a8bc01005491a522395080b.png",
+    "purpose": "先证对边相等，再用交点两侧的全等关系求半对角线与全长。"
   },
   {
     "id": "7b-adapted-17-parallelogram-basic-proof-ind-3",
@@ -25589,7 +25715,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由对角线两侧全等反查工匠记录中互相冲突的对边。"
   },
   {
     "id": "7b-adapted-17-perpendicular-congruent-pairs-ind-1",
@@ -25842,7 +25969,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用同向旋转90°同时说明连接线段等长且垂直。"
   },
   {
     "id": "7b-adapted-17-quadrilateral-angle-sum-ind-1",
@@ -26064,7 +26192,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "沿对角线拆成两个三角形，用360°扣除三个已知角。"
   },
   {
     "id": "7b-adapted-17-quadrilateral-angle-sum-ind-2",
@@ -26286,7 +26415,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由首尾差求三个间隔的公差，再以平均角90°恢复四角。"
   },
   {
     "id": "7b-adapted-17-rectangle-square-basic-facts-ind-1",
@@ -26526,7 +26656,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从矩形的直角定位与AB垂直的邻边，分清邻边与对边。"
   },
   {
     "id": "7b-adapted-17-rectangle-square-basic-facts-ind-2",
@@ -26757,7 +26888,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "比较中心到边中点的垂距与到顶点的斜距。"
   },
   {
     "id": "7b-adapted-17-rectangle-square-basic-facts-ind-3",
@@ -26988,7 +27120,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用非正方形矩形反驳充分性并补相邻边相等条件。"
   },
   {
     "id": "7b-adapted-17-repeated-inner-outer-bisectors-ind-1",
@@ -27210,7 +27343,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "逐轮追踪内外平分后顶角减半，将停止范围倒推回原角。"
   },
   {
     "id": "7b-adapted-17-repeated-inner-outer-bisectors-ind-2",
@@ -27441,7 +27575,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从末轮角度逆推原顶角，核验它能否满足初始要求。"
   },
   {
     "id": "7b-adapted-17-right-congruence-correspondence-cases-ind-1",
@@ -27672,7 +27807,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "交换两直角边的配对，再检查短边限制对解数的影响。"
   },
   {
     "id": "7b-adapted-17-right-isosceles-quadrilateral-area-ind-1",
@@ -27933,7 +28069,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用四角三角形全等算出中点围成的面积，再检验改动后的构形。"
   },
   {
     "id": "7b-adapted-17-right-isosceles-quadrilateral-area-ind-2",
@@ -28182,7 +28319,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "检查直角、锐角和斜边能否确定所剪图形，再回补面积。"
   },
   {
     "id": "7b-adapted-17-self-crossing-turning-sum-ind-1",
@@ -28422,7 +28560,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用截角前后总转向不变求六尖角和，检验是否必须等分转角。"
   },
   {
     "id": "7b-adapted-17-self-crossing-turning-sum-ind-2",
@@ -28653,7 +28792,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用五个转角的总和判断绕行圈数并与凸五边形区分。"
   },
   {
     "id": "7b-adapted-17-set-square-angle-composition-ind-1",
@@ -28875,7 +29015,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分同侧作差与异侧求和，列全两三角板的夹角。"
   },
   {
     "id": "7b-adapted-17-shared-base-triangle-pairs-ind-1",
@@ -29097,7 +29238,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分别按异侧配对和任意两顶点配对计数。"
   },
   {
     "id": "7b-adapted-17-shared-base-triangle-pairs-ind-2",
@@ -29319,7 +29461,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "核对每个顶点是否实际连到底边两端，排除缺边的D。"
   },
   {
     "id": "7b-adapted-17-side-angle-order-ind-1",
@@ -29550,7 +29693,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "先排出38°、76°和剩余角的大小，再按对边排序。"
   },
   {
     "id": "7b-adapted-17-side-angle-order-ind-2",
@@ -29781,7 +29925,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "构造跨三角形的反例，说明大边对大角的适用范围。"
   },
   {
     "id": "7b-adapted-17-simultaneous-defined-angle-cases-ind-1",
@@ -30021,7 +30166,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按角从小到大的顺序枚举倍角组合，取两组都满足的x。"
   },
   {
     "id": "7b-adapted-17-simultaneous-defined-angle-cases-ind-2",
@@ -30261,7 +30407,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将三个样板值代入两组三角形，按要求逐一排除。"
   },
   {
     "id": "7b-adapted-17-speed-time-segment-ind-1",
@@ -30492,7 +30639,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "扣除Q迟出的两秒，再由同一时刻的两段路程求相遇时间。"
   },
   {
     "id": "7b-adapted-17-ssa-nonacute-uniqueness-ind-1",
@@ -30732,7 +30880,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用垂足在120°射线反向的事实判断交点唯一性。"
   },
   {
     "id": "7b-adapted-17-ssa-nonacute-uniqueness-ind-2",
@@ -30972,7 +31121,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "比较斜边s与直角边6，区分不存在、退化与指定侧唯一。"
   },
   {
     "id": "7b-adapted-17-ssa-two-intersections-ind-1",
@@ -31212,7 +31362,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "借垂足左右的水平距离求两交点并核实在正半轴。"
   },
   {
     "id": "7b-adapted-17-ssa-two-intersections-ind-2",
@@ -31452,7 +31603,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "比较半径与垂距、AB长，逐段判断射线上的有效交点数。"
   },
   {
     "id": "7b-adapted-17-straightedge-compass-tools-ind-1",
@@ -31665,7 +31817,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "区分圆规可转移的长度与无单位时无法直接量取的数值。"
   },
   {
     "id": "7b-adapted-17-three-corner-fold-angle-sum-ind-1",
@@ -31905,7 +32058,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从等腰折片的底角还原各原角，再核验角和。"
   },
   {
     "id": "7b-adapted-17-three-corner-fold-angle-sum-ind-2",
@@ -32148,7 +32302,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将钝底角产生的有向负值改为相机记录的小夹角后重算总和。"
   },
   {
     "id": "7b-adapted-17-translation-area-subtraction-ind-1",
@@ -32406,7 +32561,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "按各高度的连续平移确定扫过区外框，比较扫过面积与首尾两片面积之和。"
   },
   {
     "id": "7b-adapted-17-translation-area-subtraction-ind-2",
@@ -32664,7 +32820,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用45°斜边写出重叠高度随位移的变化，核对唯一解。"
   },
   {
     "id": "7b-adapted-17-triangle-bound-absolute-value-ind-1",
@@ -32895,7 +33052,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用第三边严格范围拆开两处绝对值，解释端点退化。"
   },
   {
     "id": "7b-adapted-17-triangle-count-common-altitude-ind-1",
@@ -33126,7 +33284,8 @@
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
     ],
-    "studentDiagramAsset": "5a7a768e7d9582479b44fe96ddefa242b934cd11923ea6cef042041c3fc17b15.png"
+    "studentDiagramAsset": "5a7a768e7d9582479b44fe96ddefa242b934cd11923ea6cef042041c3fc17b15.png",
+    "purpose": "固定顶点S列全底边组合，再按垂足是否在底边内部筛选。"
   },
   {
     "id": "7b-adapted-17-triangle-count-common-altitude-ind-2",
@@ -33348,7 +33507,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "比较全部底边数与端点分居H两侧的底边数。"
   },
   {
     "id": "7b-adapted-17-triangle-rigidity-sss-ind-1",
@@ -33570,7 +33730,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用三边定形解释三杆框稳定，指出四杆框可变的原因。"
   },
   {
     "id": "7b-adapted-17-triangle-side-inequality-ind-1",
@@ -33792,7 +33953,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由平均数与严格边和分别给出最长边可取下界和不可取上界。"
   },
   {
     "id": "7b-adapted-17-triangle-side-inequality-ind-2",
@@ -34014,7 +34176,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "逐组并列比较短杆和与最长杆，剔除只能拉直的组合。"
   },
   {
     "id": "7b-adapted-17-two-base-height-area-ind-1",
@@ -34245,7 +34408,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "用同一面积在AB和AC两种底高配对之间换算。"
   },
   {
     "id": "7b-adapted-17-two-base-height-area-ind-2",
@@ -34476,7 +34640,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "由等面积说明底边比与高的比相反，再恢复各自长度。"
   },
   {
     "id": "7b-adapted-17-two-congruences-segment-sum-ind-1",
@@ -34726,7 +34891,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "分两次用夹角全等转移长度，只把共线且首尾相接的对应段相加。"
   },
   {
     "id": "7b-adapted-17-two-exterior-bisectors-ind-1",
@@ -34957,7 +35123,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "把两个外半角表示为原底角的函数，再反推顶角并验证。"
   },
   {
     "id": "7b-adapted-17-vertex-triple-enumeration-ind-1",
@@ -35179,7 +35346,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "从所有三点组中扣除四个共线点内部产生的退化组。"
   },
   {
     "id": "7b-adapted-17-vertex-triple-enumeration-ind-2",
@@ -35401,7 +35569,8 @@
         "reviewVersion": "7b-ch17-full-local-r1",
         "scope": "依据新题条件逐题推导；见推导和限制。"
       }
-    ]
+    ],
+    "purpose": "将交点O计入两条线的点数，各自扣除共线三点组合。"
   },
   {
     "id": "7b-adapted-18-area-bisect-construction-C1",
@@ -35624,7 +35793,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：已知中线能平分面积，却未经过指定点，须用平行线等高移补再求底边上的位置比。"
   },
   {
     "id": "7b-adapted-18-area-bisect-construction-C2",
@@ -35819,7 +35989,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由中点建立面积基准，再用平行移补换到指定入口，还要说明其他位置不能等面积。"
   },
   {
     "id": "7b-adapted-18-arrow-area-budget-C1",
@@ -36004,7 +36175,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：伸出长度同时增加底边两端，须先建立面积与费用关系再检查预算边界。"
   },
   {
     "id": "7b-adapted-18-arrow-area-budget-C2",
@@ -36198,7 +36370,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：尖端间距给出高度下限，材料或费用又给出另一侧限制，须同时满足。"
   },
   {
     "id": "7b-adapted-18-bisector-perpendicular-midpoint-difference-C1",
@@ -36402,7 +36575,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：中点处的垂线同时截两条对称射线，须借镜像与中位线把相等关系转成半差。"
   },
   {
     "id": "7b-adapted-18-bisector-perpendicular-midpoint-difference-C2",
@@ -36602,7 +36776,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把两条射线上的点反射到同一方向后，须由中点及垂距信息还原两段的和与差。"
   },
   {
     "id": "7b-adapted-18-bridge-translation-bisector-C1",
@@ -36797,7 +36972,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：将桥长转成平移量后，两个桥头的要求合到同一岸上，再由等距条件反求坐标。"
   },
   {
     "id": "7b-adapted-18-bridge-translation-bisector-C2",
@@ -36983,7 +37159,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：横坐标固定时，平移后的两定点可能产生特殊的中垂线位置，要检验与岸线的交集。"
   },
   {
     "id": "7b-adapted-18-brocard-orientation-angle-chain-C1",
@@ -37168,7 +37345,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：三个顶点的公共角沿固定方向分配，每个小三角形都须将整角减去相应份额再求交角。"
   },
   {
     "id": "7b-adapted-18-brocard-orientation-angle-chain-C2",
@@ -37360,7 +37538,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：循环方向反过来后余下的角落在不同顶点，需按角名重新定位48°所在位置。"
   },
   {
     "id": "7b-adapted-18-circumcenter-equidistance-concurrency-C1",
@@ -37543,7 +37722,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由坐标先得到两条中垂线的唯一交点，还须独立用等距证明第三条也经过它。"
   },
   {
     "id": "7b-adapted-18-circumcenter-equidistance-concurrency-C2",
@@ -37728,7 +37908,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把外心限制在已知中垂线上，再利用另一对等距求坐标并核实位置。"
   },
   {
     "id": "7b-adapted-18-compass-bearing-equal-speed-C1",
@@ -37913,7 +38094,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：等速同时间先给等腰，再把船上观测角还原为底角，最后换回港口的方位基准。"
   },
   {
     "id": "7b-adapted-18-compass-bearing-equal-speed-C2",
@@ -38098,7 +38280,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：共同航程配合60°夹角可识别等边，但方向要从不同观测点换算，距离再由航程确定。"
   },
   {
     "id": "7b-adapted-18-cyclic-two-speed-piecewise-route-C1",
@@ -38280,7 +38463,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先用相对速度求首次追及时刻，再按两人各自起点换算所在边和过顶点时刻。"
   },
   {
     "id": "7b-adapted-18-cyclic-two-speed-piecewise-route-C2",
@@ -38462,7 +38646,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：起点不同使两人转弯时刻错开，要在同一时间轴分段并统一到距A的度量。"
   },
   {
     "id": "7b-adapted-18-double-angle-side-decomposition-C1",
@@ -38657,7 +38842,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由中垂线与已知长度拼成等腰结构，再通过外角把边长和还原为倍角关系。"
   },
   {
     "id": "7b-adapted-18-double-angle-side-decomposition-C2",
@@ -38849,7 +39035,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先在长边上截出已知长度，再用角条件证明剩余部分恰好是指定线段的两倍。"
   },
   {
     "id": "7b-adapted-18-equal-length-zigzag-rays-C1",
@@ -39040,7 +39227,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：恰能加四段意味着第四段可行而第五段失败，两个角度门槛的开闭须分别判断。"
   },
   {
     "id": "7b-adapted-18-equal-length-zigzag-rays-C2",
@@ -39235,7 +39423,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：第二个底角变为初始角的两倍，须由补角关系推出一般项并核对停止时的严格界。"
   },
   {
     "id": "7b-adapted-18-equilateral-altitude-feasibility-C1",
@@ -39436,7 +39625,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：边上动点到对顶点的最短距离是高，最长距离在端点，需证中间各值都能达到。"
   },
   {
     "id": "7b-adapted-18-equilateral-altitude-feasibility-C2",
@@ -39639,7 +39829,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：定长圆与整条边的交点数随半径变化，要分别检查高、边长及其间范围。"
   },
   {
     "id": "7b-adapted-18-equilateral-altitude-feasibility-C3",
@@ -39839,7 +40030,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由等边高反推到中点的偏移量，还须检验是否超过半边长而落到延长线上。"
   },
   {
     "id": "7b-adapted-18-equilateral-completion-angle-transfer-C1",
@@ -40034,7 +40226,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：补形给出两组等段与30°夹角，先由全等转移边长，再在新构形内求角。"
   },
   {
     "id": "7b-adapted-18-equilateral-completion-angle-transfer-C2",
@@ -40226,7 +40419,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要选择能让两个等边三角形同步对应的旋转方向，由同一次旋转保证目标线段等长。"
   },
   {
     "id": "7b-adapted-18-equilateral-signed-area-distance-C1",
@@ -40430,7 +40624,8 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要把三段垂距都转成同底长的小三角形面积，并说明内部条件为何保证无重叠覆盖。"
   },
   {
     "id": "7b-adapted-18-equilateral-signed-area-distance-C2",
@@ -40615,6 +40810,7 @@
         "reviewVersion": "7b-ch18-full-20261202-r1",
         "scope": "改编自题级依据，学生题面及逐题数学推导"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：外点使一块面积应当扣除，需从总面积等式反查哪条边两侧的点异侧。"
   }
 ]

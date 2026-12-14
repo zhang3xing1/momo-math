@@ -1520,7 +1520,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "690bbced6ed0ba301a87bf8e07b5c9947eeddca8903524d70535cf8b654f239e.png"
+    "studentDiagramAsset": "690bbced6ed0ba301a87bf8e07b5c9947eeddca8903524d70535cf8b654f239e.png",
+    "purpose": "把AO与CO相等和OE垂直合用。"
   },
   {
     "id": "8b-normal-pdf25-q7",
@@ -1888,7 +1889,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "761abb1e002a1ae3552618d98de34fa4a1b06e7d33a9d72b0e4dbe6d2aeee26a.png"
+    "studentDiagramAsset": "761abb1e002a1ae3552618d98de34fa4a1b06e7d33a9d72b0e4dbe6d2aeee26a.png",
+    "purpose": "由邻角互补推出两条平分线的夹角。"
   },
   {
     "id": "8b-normal-pdf25-q8",
@@ -2787,7 +2789,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ccd91adc0acabe5e214ac1f584e73e4a5928d2b588e0b15681c1d0d61bfaac4a.png"
+    "studentDiagramAsset": "ccd91adc0acabe5e214ac1f584e73e4a5928d2b588e0b15681c1d0d61bfaac4a.png",
+    "purpose": "用30°边比先建立坐标基准。"
   },
   {
     "id": "8b-normal-pdf25-q10-s1",
@@ -3186,7 +3189,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "17d6fd8c08e8306dfd5caf98004056addd5f60b6b8c15d96eede6abd73a3b071.png"
+    "studentDiagramAsset": "17d6fd8c08e8306dfd5caf98004056addd5f60b6b8c15d96eede6abd73a3b071.png",
+    "purpose": "用两对等长连杆先判平行四边形。"
   },
   {
     "id": "8b-normal-pdf25-q10-s2",
@@ -3954,7 +3958,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "099d6f4af40585974416c6375e4dfb115a13157f3f671354015c337809432464.png"
+    "studentDiagramAsset": "099d6f4af40585974416c6375e4dfb115a13157f3f671354015c337809432464.png",
+    "purpose": "用旋转等角和等腰底角衔接。"
   },
   {
     "id": "8b-normal-pdf25-q11-s2",
@@ -4664,7 +4669,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3fe07eedf3ad5c7749011a0dc688d37a3ffde7fd57674a14ed97c792dbdf9abf.png"
+    "studentDiagramAsset": "3fe07eedf3ad5c7749011a0dc688d37a3ffde7fd57674a14ed97c792dbdf9abf.png",
+    "purpose": "由固定平行边确定F的水平位置。"
   },
   {
     "id": "8b-normal-pdf26-q13-s1",
@@ -5336,7 +5342,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "46d2f494c251c073997f00d6227abf6e623203ddd991e9dd603d2fdd04fa903c.png"
+    "studentDiagramAsset": "46d2f494c251c073997f00d6227abf6e623203ddd991e9dd603d2fdd04fa903c.png",
+    "purpose": "在长底截出等于短底的一段。"
   },
   {
     "id": "8b-normal-pdf26-q13-s3",
@@ -5963,7 +5970,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "de7a9f03e5f91ff79f7420eaadb8da52c232be17579cb4e019f166267e505193.png"
+    "studentDiagramAsset": "de7a9f03e5f91ff79f7420eaadb8da52c232be17579cb4e019f166267e505193.png",
+    "purpose": "由固定四边和新直角判断形状。"
   },
   {
     "id": "8b-normal-pdf28-q6",
@@ -6393,7 +6401,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3adbd315e4966a9a10f9d4c50bbfccc345e6f0dfeded7f2af36ee395d219a995.png"
+    "studentDiagramAsset": "3adbd315e4966a9a10f9d4c50bbfccc345e6f0dfeded7f2af36ee395d219a995.png",
+    "purpose": "用中垂线转移到两端点的距离。"
   },
   {
     "id": "8b-normal-pdf28-q7",
@@ -6855,7 +6864,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c446248027b3f881135fbb1ee4b4a8991896225c65a72cfa5c05f1cd847dda91.png"
+    "studentDiagramAsset": "c446248027b3f881135fbb1ee4b4a8991896225c65a72cfa5c05f1cd847dda91.png",
+    "purpose": "先求整条BD再表示剩余BM。"
   },
   {
     "id": "8b-normal-pdf28-q8",
@@ -7210,7 +7220,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "37342b4872dcad7d5ae9e74dde2d55d15916993e89d146fca018c7f8be2129d4.png"
+    "studentDiagramAsset": "37342b4872dcad7d5ae9e74dde2d55d15916993e89d146fca018c7f8be2129d4.png",
+    "purpose": "按速度表示两条变化边再配对。"
   },
   {
     "id": "8b-normal-pdf28-q9",
@@ -7623,7 +7634,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ef1f04751a403af5e44f306cd31c25962f779f54156f79e68dea0b37a0877ffb.png"
+    "studentDiagramAsset": "ef1f04751a403af5e44f306cd31c25962f779f54156f79e68dea0b37a0877ffb.png",
+    "purpose": "从CP等于CD确定两底角。"
   },
   {
     "id": "8b-normal-pdf28-q10",
@@ -8030,7 +8042,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "442b322e49b6de392af7213befecdc135100fff95efdacbbb4c1cbc8aca18f21.png"
+    "studentDiagramAsset": "442b322e49b6de392af7213befecdc135100fff95efdacbbb4c1cbc8aca18f21.png",
+    "purpose": "由中心距离复原矩形再累计两片的高度。"
   },
   {
     "id": "8b-normal-pdf28-q11-s1",
@@ -8399,7 +8412,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "acf134047e5b457b3b94302cf493245cc50b4f7af907b42ea9bfa599c8280c93.png"
+    "studentDiagramAsset": "acf134047e5b457b3b94302cf493245cc50b4f7af907b42ea9bfa599c8280c93.png",
+    "purpose": "从对顶角与平行角建立全等。"
   },
   {
     "id": "8b-normal-pdf28-q11-s2",
@@ -8876,7 +8890,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "acf134047e5b457b3b94302cf493245cc50b4f7af907b42ea9bfa599c8280c93.png"
+    "studentDiagramAsset": "acf134047e5b457b3b94302cf493245cc50b4f7af907b42ea9bfa599c8280c93.png",
+    "purpose": "由全等确定延长后端点对应。"
   },
   {
     "id": "8b-normal-pdf29-q12-s1",
@@ -9409,7 +9424,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "75d8e977e1af35d62a26d7e71f729acf2ad3f093fea1846b49e40bd28328b773.png"
+    "studentDiagramAsset": "75d8e977e1af35d62a26d7e71f729acf2ad3f093fea1846b49e40bd28328b773.png",
+    "purpose": "以公共斜边和相等直角边证全等。"
   },
   {
     "id": "8b-normal-pdf29-q12-s2",
@@ -10679,7 +10695,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0df507a8acd28bb3c0e83789ce4b45653ec158335e6ca5be4f7180db6aa3a535.png"
+    "studentDiagramAsset": "0df507a8acd28bb3c0e83789ce4b45653ec158335e6ca5be4f7180db6aa3a535.png",
+    "purpose": "借中点和平行角建立全等。"
   },
   {
     "id": "8b-normal-pdf29-q14-s1",
@@ -11419,7 +11436,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5fffe32d60d144b4ae83e9ae26fff43ec3740f2e4ebb0145dc0522db80fc803e.png"
+    "studentDiagramAsset": "5fffe32d60d144b4ae83e9ae26fff43ec3740f2e4ebb0145dc0522db80fc803e.png",
+    "purpose": "以3和4求斜边再双算面积。"
   },
   {
     "id": "8b-normal-pdf30-q3",
@@ -11904,7 +11922,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3cb0fa15e28f49605a207a5b04833cae47d10b815053329d74f478e568c90e77.png"
+    "studentDiagramAsset": "3cb0fa15e28f49605a207a5b04833cae47d10b815053329d74f478e568c90e77.png",
+    "purpose": "连接BD分出两个等边三角形。"
   },
   {
     "id": "8b-normal-pdf31-q8",
@@ -12345,7 +12364,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "088cf015c0dc835e909385de39af0124fc6d6b95e51d3faabaf6a9bae35c4e0b.png"
+    "studentDiagramAsset": "088cf015c0dc835e909385de39af0124fc6d6b95e51d3faabaf6a9bae35c4e0b.png",
+    "purpose": "由半长还原BD后反求另一对角线。"
   },
   {
     "id": "8b-normal-pdf31-q9",
@@ -12756,7 +12776,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "049082a45485b5ba1a98231553bad7b8eb65fd5955ab3b8448bf01baab535692.png"
+    "studentDiagramAsset": "049082a45485b5ba1a98231553bad7b8eb65fd5955ab3b8448bf01baab535692.png",
+    "purpose": "用长边减去AM表示MD。"
   },
   {
     "id": "8b-normal-pdf31-q10",
@@ -13385,7 +13406,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "cd80ccb54c29e7d64628dc48b71d19f53a125fc3301c3b9e89edd0deff6c78a3.png"
+    "studentDiagramAsset": "cd80ccb54c29e7d64628dc48b71d19f53a125fc3301c3b9e89edd0deff6c78a3.png",
+    "purpose": "用边长2与60°定位斜边端点。"
   },
   {
     "id": "8b-normal-pdf31-q11-s1",
@@ -13734,7 +13756,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "404ef83fe7187512045e04d4b2be49543b3a1a084b6b781268b72f9187ff6f70.png"
+    "studentDiagramAsset": "404ef83fe7187512045e04d4b2be49543b3a1a084b6b781268b72f9187ff6f70.png",
+    "purpose": "用平行角和对顶角建立角对应。"
   },
   {
     "id": "8b-normal-pdf31-q11-s2",
@@ -14120,7 +14143,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "404ef83fe7187512045e04d4b2be49543b3a1a084b6b781268b72f9187ff6f70.png"
+    "studentDiagramAsset": "404ef83fe7187512045e04d4b2be49543b3a1a084b6b781268b72f9187ff6f70.png",
+    "purpose": "用ADE和FCE全等恢复底边。"
   },
   {
     "id": "8b-normal-pdf31-q12-s1",
@@ -14493,7 +14517,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "28ee11391a87951cccda55f9fe3a7a1b8707322f30e82a1b70e138414f0e3616.png"
+    "studentDiagramAsset": "28ee11391a87951cccda55f9fe3a7a1b8707322f30e82a1b70e138414f0e3616.png",
+    "purpose": "从等腰底角找另一组平行。"
   },
   {
     "id": "8b-normal-pdf31-q12-s2",
@@ -14862,7 +14887,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "28ee11391a87951cccda55f9fe3a7a1b8707322f30e82a1b70e138414f0e3616.png"
+    "studentDiagramAsset": "28ee11391a87951cccda55f9fe3a7a1b8707322f30e82a1b70e138414f0e3616.png",
+    "purpose": "由平分角和邻边相等还原平行关系。"
   },
   {
     "id": "8b-normal-pdf32-q13-s1",
@@ -15418,7 +15444,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "7ba146fc9539da7d34516a10345cb89b6c6eb9122ad87e35a56e54f1a403c318.png"
+    "studentDiagramAsset": "7ba146fc9539da7d34516a10345cb89b6c6eb9122ad87e35a56e54f1a403c318.png",
+    "purpose": "分别写出P和F到原像的等距。"
   },
   {
     "id": "8b-normal-pdf32-q13-s2",
@@ -16239,7 +16266,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bd1d3019e9413d903e97ccc0d81e0424f6cdc81f963f782db534dad5156029a2.png"
+    "studentDiagramAsset": "bd1d3019e9413d903e97ccc0d81e0424f6cdc81f963f782db534dad5156029a2.png",
+    "purpose": "分清给定条件中平行、等边与直角的作用。"
   },
   {
     "id": "8b-normal-pdf33-q2",
@@ -16634,7 +16662,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2ccc6980bb0b5c7fd1d45544cb74e5b3e9c66d9b43a98bd4dbd7136f37e6203d.png"
+    "studentDiagramAsset": "2ccc6980bb0b5c7fd1d45544cb74e5b3e9c66d9b43a98bd4dbd7136f37e6203d.png",
+    "purpose": "由90°与60°的差找等腰顶角。"
   },
   {
     "id": "8b-normal-pdf33-q3",
@@ -17154,7 +17183,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dd31a10968ada5b8df3bd0a0861998df3311558b6d3422db256c02a2b3f333a6.png"
+    "studentDiagramAsset": "dd31a10968ada5b8df3bd0a0861998df3311558b6d3422db256c02a2b3f333a6.png",
+    "purpose": "由EA与ED共同等于EG定中点。"
   },
   {
     "id": "8b-normal-pdf33-q4",
@@ -17614,7 +17644,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f22cf8d35acd60c6b949c822db77574453958ae5896ab9a5172eaf6a0ff5982c.png"
+    "studentDiagramAsset": "f22cf8d35acd60c6b949c822db77574453958ae5896ab9a5172eaf6a0ff5982c.png",
+    "purpose": "从AC换算原边及中心到底边距离。"
   },
   {
     "id": "8b-normal-pdf33-q5",
@@ -18020,7 +18051,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b0152d877e60012815eb3d744f288dcef17dfc2f41bfdd212d15fcc9d37806b2.png"
+    "studentDiagramAsset": "b0152d877e60012815eb3d744f288dcef17dfc2f41bfdd212d15fcc9d37806b2.png",
+    "purpose": "用半直角找等腰直角结构。"
   },
   {
     "id": "8b-normal-pdf34-q6",
@@ -18515,7 +18547,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "b808ea4aa8e2cfeead0562e2bc4b0e4122ce76ba9a10e4444a482613e5678062.png"
+    "studentDiagramAsset": "b808ea4aa8e2cfeead0562e2bc4b0e4122ce76ba9a10e4444a482613e5678062.png",
+    "purpose": "核实AD经逆时针旋转落到哪条边。"
   },
   {
     "id": "8b-normal-pdf34-q7",
@@ -18971,7 +19004,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9856f8ce3e469a235d22434a61b4d23f714ecdef93f32be098fc8012a06ec4c2.png"
+    "studentDiagramAsset": "9856f8ce3e469a235d22434a61b4d23f714ecdef93f32be098fc8012a06ec4c2.png",
+    "purpose": "将AG换为AB并恢复像直角。"
   },
   {
     "id": "8b-normal-pdf34-q8",
@@ -19468,7 +19502,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "f9cdd724c920d282928f49ad89eeb64c0cc29f25ae07b7b334ccb7f27d0c96fd.png"
+    "studentDiagramAsset": "f9cdd724c920d282928f49ad89eeb64c0cc29f25ae07b7b334ccb7f27d0c96fd.png",
+    "purpose": "恢复大正方形边长后取AF的一半。"
   },
   {
     "id": "8b-normal-pdf34-q9",
@@ -19890,7 +19925,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4a7fc1c2efc9f39578c5d35b025c58f4ce1d953bc50c28fd8d2ddc5f41ce5380.png"
+    "studentDiagramAsset": "4a7fc1c2efc9f39578c5d35b025c58f4ce1d953bc50c28fd8d2ddc5f41ce5380.png",
+    "purpose": "过F作平行辅助线定位H。"
   },
   {
     "id": "8b-normal-pdf34-q10",
@@ -20470,7 +20506,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dac02aaccb9b09770dd54ba09ff91d7ceb1268afb1f4616bc3e7ae794c7941eb.png"
+    "studentDiagramAsset": "dac02aaccb9b09770dd54ba09ff91d7ceb1268afb1f4616bc3e7ae794c7941eb.png",
+    "purpose": "以正方形边长8建立等距坐标模型。"
   },
   {
     "id": "8b-normal-pdf34-q11",
@@ -20856,7 +20893,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3344e0a54cd7da8d9dc16eb675059b8d90c2b08df1aeecd3d4964c2f958d0a85.png"
+    "studentDiagramAsset": "3344e0a54cd7da8d9dc16eb675059b8d90c2b08df1aeecd3d4964c2f958d0a85.png",
+    "purpose": "引入公共垂距OH连接两组等长。"
   },
   {
     "id": "8b-normal-pdf35-q12-s1",
@@ -21338,7 +21376,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a2bbb2050889f57ae82a96c4314e0fb04a41355b2ae3faaf7b24a1a3fe585c42.png"
+    "studentDiagramAsset": "a2bbb2050889f57ae82a96c4314e0fb04a41355b2ae3faaf7b24a1a3fe585c42.png",
+    "purpose": "用正方形邻边和两组垂直配角。"
   },
   {
     "id": "8b-normal-pdf35-q12-s2",
@@ -22683,7 +22722,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bf2bdcf732c0e38c6a3f5f898d36e886af157ab64dea6224aedb0b5551124c05.png"
+    "studentDiagramAsset": "bf2bdcf732c0e38c6a3f5f898d36e886af157ab64dea6224aedb0b5551124c05.png",
+    "purpose": "用边长4的坐标框架追踪像点。"
   },
   {
     "id": "8b-normal-pdf35-q14-s1-1",
@@ -23313,7 +23353,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "77e58b2b3d55a11be067094b01301fffed766bc24b56dce393cf2604a36521fe.png"
+    "studentDiagramAsset": "77e58b2b3d55a11be067094b01301fffed766bc24b56dce393cf2604a36521fe.png",
+    "purpose": "从ADF与CDE全等补出判定等量。"
   },
   {
     "id": "8b-normal-pdf35-q14-s2",
@@ -24097,7 +24138,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "77e58b2b3d55a11be067094b01301fffed766bc24b56dce393cf2604a36521fe.png"
+    "studentDiagramAsset": "77e58b2b3d55a11be067094b01301fffed766bc24b56dce393cf2604a36521fe.png",
+    "purpose": "用两小三角形全等补足互相平分。"
   },
   {
     "id": "8b-normal-pdf36-q1",
@@ -24851,7 +24893,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "e4d4d90101fa4e6a5ac61afeb7ce61aaaf67c87fe56f52da0562755d99b9ce4d.png"
+    "studentDiagramAsset": "e4d4d90101fa4e6a5ac61afeb7ce61aaaf67c87fe56f52da0562755d99b9ce4d.png",
+    "purpose": "从两组等距定位BF的中垂线。"
   },
   {
     "id": "8b-normal-pdf36-q3",
@@ -25605,7 +25648,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "cbf88119659bed8b743c4765624e06a74a0a572b21ccc944405cfee56299b3cc.png"
+    "studentDiagramAsset": "cbf88119659bed8b743c4765624e06a74a0a572b21ccc944405cfee56299b3cc.png",
+    "purpose": "检查BF上下界时是否仍可折叠。"
   },
   {
     "id": "8b-normal-pdf36-q4",
@@ -25986,7 +26030,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "774aa6fb1f417fd43ac8378927e74113f9b152d2255981f468c115d2d2a0e67d.png"
+    "studentDiagramAsset": "774aa6fb1f417fd43ac8378927e74113f9b152d2255981f468c115d2d2a0e67d.png",
+    "purpose": "从AC平分顶角确定P的等距对象。"
   },
   {
     "id": "8b-normal-pdf36-q5",
@@ -26958,7 +27003,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "85a26c11ae160ca4deeb992d003d830579d1e11a8f25986840c5ae8352312c68.png"
+    "studentDiagramAsset": "85a26c11ae160ca4deeb992d003d830579d1e11a8f25986840c5ae8352312c68.png",
+    "purpose": "在首段比较BP与AQ说明何时首次相等。"
   },
   {
     "id": "8b-normal-pdf37-q8",
@@ -27423,7 +27469,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2650c226b4d84fb7f4a888284f1890f142ffc6d567354abd35f3c5707c6dea5f.png"
+    "studentDiagramAsset": "2650c226b4d84fb7f4a888284f1890f142ffc6d567354abd35f3c5707c6dea5f.png",
+    "purpose": "从正方形对角线求木条长。"
   },
   {
     "id": "8b-normal-pdf37-q9",
@@ -27901,7 +27948,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1098d8f82eaa932c4a6bc1844c63f995e286a00c2d6b610b063dbe6dfa1c2f93.png"
+    "studentDiagramAsset": "1098d8f82eaa932c4a6bc1844c63f995e286a00c2d6b610b063dbe6dfa1c2f93.png",
+    "purpose": "从BE与BC等长和像直角恢复局部关系。"
   },
   {
     "id": "8b-normal-pdf37-q10",
@@ -28379,7 +28427,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1f08a8310e9d317632d161adf94caaabd881cac1a40075700bcdb87655a71523.png"
+    "studentDiagramAsset": "1f08a8310e9d317632d161adf94caaabd881cac1a40075700bcdb87655a71523.png",
+    "purpose": "用共斜边全等确定平分关系。"
   },
   {
     "id": "8b-normal-pdf37-q11-s1",
@@ -29037,7 +29086,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a36120fa0ea20a664128c8f2ae86af4cd730bfdec8611595e58b1c76c2b72baa.png"
+    "studentDiagramAsset": "a36120fa0ea20a664128c8f2ae86af4cd730bfdec8611595e58b1c76c2b72baa.png",
+    "purpose": "从两平分线垂直再找矩形平行边。"
   },
   {
     "id": "8b-normal-pdf38-q12-s1",
@@ -29466,7 +29516,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9c6743cde4b83710d601f6f620bb38a30fefad8780d2bf9b8a70fc482d05b98b.png"
+    "studentDiagramAsset": "9c6743cde4b83710d601f6f620bb38a30fefad8780d2bf9b8a70fc482d05b98b.png",
+    "purpose": "用AO等于CO与平行角证明截段相等。"
   },
   {
     "id": "8b-normal-pdf38-q12-s2",
@@ -29933,7 +29984,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9c6743cde4b83710d601f6f620bb38a30fefad8780d2bf9b8a70fc482d05b98b.png"
+    "studentDiagramAsset": "9c6743cde4b83710d601f6f620bb38a30fefad8780d2bf9b8a70fc482d05b98b.png",
+    "purpose": "先证截线平分后用和与平方和求面积。"
   },
   {
     "id": "8b-normal-pdf38-q13-s1",
@@ -30435,7 +30487,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "e54e62ece8267b45676a1418cbd1c1c9ece663ee2e3468fe2fcea87652a47e9a.png"
+    "studentDiagramAsset": "e54e62ece8267b45676a1418cbd1c1c9ece663ee2e3468fe2fcea87652a47e9a.png",
+    "purpose": "从菱形已有条件找尚缺的等长关系。"
   },
   {
     "id": "8b-normal-pdf38-q13-s2",
@@ -31223,7 +31276,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5ca97d7eee9d2b2373ba98870f490a9461500c7a8074eef7166cb146eaee8cca.png"
+    "studentDiagramAsset": "5ca97d7eee9d2b2373ba98870f490a9461500c7a8074eef7166cb146eaee8cca.png",
+    "purpose": "从两组直角找出共同余角。"
   },
   {
     "id": "8b-normal-pdf39-q14-s2",
@@ -31799,7 +31853,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5ca97d7eee9d2b2373ba98870f490a9461500c7a8074eef7166cb146eaee8cca.png"
+    "studentDiagramAsset": "5ca97d7eee9d2b2373ba98870f490a9461500c7a8074eef7166cb146eaee8cca.png",
+    "purpose": "用对角线为轴辨别像点所在半轴。"
   },
   {
     "id": "8b-normal-pdf39-q14-s3",
@@ -32581,7 +32636,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3cd2b2aa00e10529e865b14eb73fac063288fb4dbaf85a40dd77c6b9c09bb85d.png"
+    "studentDiagramAsset": "3cd2b2aa00e10529e865b14eb73fac063288fb4dbaf85a40dd77c6b9c09bb85d.png",
+    "purpose": "延长FE至AB以平行关系定位M。"
   },
   {
     "id": "8b-normal-pdf40-q2",
@@ -32909,7 +32965,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "23cd3d587d1eada235f25d4875d670ff6ec8be982c4271c1c03c9069d9eecebf.png"
+    "studentDiagramAsset": "23cd3d587d1eada235f25d4875d670ff6ec8be982c4271c1c03c9069d9eecebf.png",
+    "purpose": "由DE平行且半长确定局部底。"
   },
   {
     "id": "8b-normal-pdf40-q3",
@@ -33382,7 +33439,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b9b9af327498fa907a5568e071f01591f783193efca024121be77cf23b1b40c8.png"
+    "studentDiagramAsset": "b9b9af327498fa907a5568e071f01591f783193efca024121be77cf23b1b40c8.png",
+    "purpose": "坐标化公共斜边并求中点约束。"
   },
   {
     "id": "8b-normal-pdf40-q4",
@@ -33793,7 +33851,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "08a1eca07941edafb9750c0af18b4ecbe538e400861ae59f057bc82fd33a0745.png"
+    "studentDiagramAsset": "08a1eca07941edafb9750c0af18b4ecbe538e400861ae59f057bc82fd33a0745.png",
+    "purpose": "用平行线把半角转成等腰底角。"
   },
   {
     "id": "8b-normal-pdf40-q5",
@@ -34085,7 +34144,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "938c75fb96d2b9e7d7daa2f88bf5c62284f72999f5730d3c2f03edfdea2f5dfd.png"
+    "studentDiagramAsset": "938c75fb96d2b9e7d7daa2f88bf5c62284f72999f5730d3c2f03edfdea2f5dfd.png",
+    "purpose": "在MBC中由中位线反求底边。"
   },
   {
     "id": "8b-normal-pdf40-q6",
@@ -34438,7 +34498,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0b9daac515ae04d2d97599ccf97d83b3c4d0be85e849faba14e04470fd3fbc12.png"
+    "studentDiagramAsset": "0b9daac515ae04d2d97599ccf97d83b3c4d0be85e849faba14e04470fd3fbc12.png",
+    "purpose": "由两重垂直得EF平行BC。"
   },
   {
     "id": "8b-normal-pdf41-q7",
@@ -34812,7 +34873,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5f539dae1032838ce45f97c7beadc85b078e32128f4ebbd89912707186efc306.png"
+    "studentDiagramAsset": "5f539dae1032838ce45f97c7beadc85b078e32128f4ebbd89912707186efc306.png",
+    "purpose": "用13与5先恢复矩形内直角边。"
   },
   {
     "id": "8b-normal-pdf41-q8",
@@ -35443,7 +35505,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ec3b43f669022923875cfc6cb8893156d25a3286357c501dc97d91e6fd46d66f.png"
+    "studentDiagramAsset": "ec3b43f669022923875cfc6cb8893156d25a3286357c501dc97d91e6fd46d66f.png",
+    "purpose": "用半角与垂直证明BA等于BE。"
   },
   {
     "id": "8b-normal-pdf41-q10",
@@ -35841,7 +35904,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2c6f6836cb8e3d9ade2486cbb0db25aa4c55aa66243e457adf8055ddd6af1dc5.png"
+    "studentDiagramAsset": "2c6f6836cb8e3d9ade2486cbb0db25aa4c55aa66243e457adf8055ddd6af1dc5.png",
+    "purpose": "在AM中点找到与AN相等的半长。"
   },
   {
     "id": "8b-normal-pdf41-q11-s1",
@@ -36555,7 +36619,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b6078512cfed5f3f72e9cd2548fdcf1f79500f79aad626f92048cbed1e41ad9e.png"
+    "studentDiagramAsset": "b6078512cfed5f3f72e9cd2548fdcf1f79500f79aad626f92048cbed1e41ad9e.png",
+    "purpose": "由OD等于AD推出E平分AO。"
   },
   {
     "id": "8b-normal-pdf42-q13-s1",
@@ -36902,7 +36967,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "8ab43669a0db68ef9b1978310ecb293325fd8204a09f87537394a2406683064f.png"
+    "studentDiagramAsset": "8ab43669a0db68ef9b1978310ecb293325fd8204a09f87537394a2406683064f.png",
+    "purpose": "从两中点同时得平行与半长。"
   },
   {
     "id": "8b-normal-pdf42-q13-s2",
@@ -37615,7 +37681,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dbc76336f672e0e1a76112c710266adb1f6a4875d944cc1ad38ec88a74088c01.png"
+    "studentDiagramAsset": "dbc76336f672e0e1a76112c710266adb1f6a4875d944cc1ad38ec88a74088c01.png",
+    "purpose": "把对角线等长垂直传到两中位线。"
   },
   {
     "id": "8b-normal-pdf42-q14-s2",
@@ -38130,7 +38197,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dbc76336f672e0e1a76112c710266adb1f6a4875d944cc1ad38ec88a74088c01.png"
+    "studentDiagramAsset": "dbc76336f672e0e1a76112c710266adb1f6a4875d944cc1ad38ec88a74088c01.png",
+    "purpose": "从两个正方形配出等边和夹角。"
   },
   {
     "id": "8b-normal-pdf43-q1",
@@ -38543,7 +38611,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "e18f17fb1e4565ad007411c9bf59f8c634e6c42c900ae4d97d6d0b76b35da4a0.png"
+    "studentDiagramAsset": "e18f17fb1e4565ad007411c9bf59f8c634e6c42c900ae4d97d6d0b76b35da4a0.png",
+    "purpose": "按网格统一原点再平均坐标。"
   },
   {
     "id": "8b-normal-pdf43-q2",
@@ -38847,7 +38916,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7a9fec59e2384545d83b953dffe78386ddc588364865ea59145f073b36f3c685.png"
+    "studentDiagramAsset": "7a9fec59e2384545d83b953dffe78386ddc588364865ea59145f073b36f3c685.png",
+    "purpose": "沿两条重心连线定位D和E。"
   },
   {
     "id": "8b-normal-pdf43-q3",
@@ -39155,7 +39225,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b01d0e987cc3cc399c3a55f4e2be675e9ee61edda1c506dd1584472ba71ea197.png"
+    "studentDiagramAsset": "b01d0e987cc3cc399c3a55f4e2be675e9ee61edda1c506dd1584472ba71ea197.png",
+    "purpose": "固定BD按高比换算小三角形面积。"
   },
   {
     "id": "8b-normal-pdf43-q4",
@@ -39464,7 +39535,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bc8386e033183a452a6b86a80fe2e37a63b1cdd58224dca54c9c80ba4694b807.png"
+    "studentDiagramAsset": "bc8386e033183a452a6b86a80fe2e37a63b1cdd58224dca54c9c80ba4694b807.png",
+    "purpose": "由中线平分底边补出等长边。"
   },
   {
     "id": "8b-normal-pdf43-q5",
@@ -39838,7 +39910,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将BC折半得到AF。"
   },
   {
     "id": "8b-normal-pdf43-q6",
@@ -40162,7 +40235,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "700f2938ae82ddfced19bee9627d3a5b01e3d86338cf9a1706c7c7c76ee32bdf.png"
+    "studentDiagramAsset": "700f2938ae82ddfced19bee9627d3a5b01e3d86338cf9a1706c7c7c76ee32bdf.png",
+    "purpose": "由面积求B到AC的高再缩比。"
   },
   {
     "id": "8b-normal-pdf43-q7",
@@ -40478,7 +40552,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "87a806b2f6bca9a196b168dd51cac05befe0ab00ccff2c916d4ec949c504b33e.png"
+    "studentDiagramAsset": "87a806b2f6bca9a196b168dd51cac05befe0ab00ccff2c916d4ec949c504b33e.png",
+    "purpose": "由GD占比推到BC的高度比。"
   },
   {
     "id": "8b-normal-pdf43-q8",
@@ -40871,7 +40946,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dd001c1267b37c63fce91af1858f53d892a2f021642deee4b1e7da922318bf56.png"
+    "studentDiagramAsset": "dd001c1267b37c63fce91af1858f53d892a2f021642deee4b1e7da922318bf56.png",
+    "purpose": "结合A、D、B次序使用AD等于CD。"
   },
   {
     "id": "8b-normal-pdf44-q9",
@@ -41275,7 +41351,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "52ef764a4447ea00b73d2be0e71310b3bef5701d7b9fb67b1aec99da9b667f9e.png"
+    "studentDiagramAsset": "52ef764a4447ea00b73d2be0e71310b3bef5701d7b9fb67b1aec99da9b667f9e.png",
+    "purpose": "由BG恢复整条中线BD。"
   },
   {
     "id": "8b-normal-pdf44-q10",
@@ -41872,7 +41949,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2f795598b534723fe5b1f94c66a512f9de12db74ebcc495d232e96418515c335.png"
+    "studentDiagramAsset": "2f795598b534723fe5b1f94c66a512f9de12db74ebcc495d232e96418515c335.png",
+    "purpose": "先用中线二分再按重心比例分割。"
   },
   {
     "id": "8b-normal-pdf44-q12",
@@ -42229,7 +42307,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "109a31bbcad8ae8963e1454362b0b40e8daa64801022401392d3eb2a98210051.png"
+    "studentDiagramAsset": "109a31bbcad8ae8963e1454362b0b40e8daa64801022401392d3eb2a98210051.png",
+    "purpose": "由AF占比定位重心并找中点。"
   },
   {
     "id": "8b-normal-pdf45-q13-s1",
@@ -42596,7 +42675,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "c4e8f901055d7abe923ba74120cfba7d82a39a759e5f13c30a7ba819562a3135.png"
+    "studentDiagramAsset": "c4e8f901055d7abe923ba74120cfba7d82a39a759e5f13c30a7ba819562a3135.png",
+    "purpose": "将BG延长到对边并恢复GD。"
   },
   {
     "id": "8b-normal-pdf45-q13-s2",
@@ -43510,7 +43590,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "149e6e870989fa30d37bca9d915c0385260d6cf362683da2375fc4b4b91e08a8.png"
+    "studentDiagramAsset": "149e6e870989fa30d37bca9d915c0385260d6cf362683da2375fc4b4b91e08a8.png",
+    "purpose": "以D为对称中心拼出等于CG的线段。"
   },
   {
     "id": "8b-normal-pdf46-q1",
@@ -43864,7 +43945,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2699afb8eef55d3ded393768117a0188a62800078cce6e09ea2214e358328045.png"
+    "studentDiagramAsset": "2699afb8eef55d3ded393768117a0188a62800078cce6e09ea2214e358328045.png",
+    "purpose": "从BC求DE再按比例取DF。"
   },
   {
     "id": "8b-normal-pdf46-q2",
@@ -44208,7 +44290,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0613465cfae70447c3ba78bd00f62f86d9ffbde7b274ca183b6aeee7784a68bc.png"
+    "studentDiagramAsset": "0613465cfae70447c3ba78bd00f62f86d9ffbde7b274ca183b6aeee7784a68bc.png",
+    "purpose": "分别查明DE与FG所在三角形。"
   },
   {
     "id": "8b-normal-pdf46-q3",
@@ -44598,7 +44681,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "ab0bad190f6ddca828641b56023491a929d31227187a4da0c960302e25fa894f.png"
+    "studentDiagramAsset": "ab0bad190f6ddca828641b56023491a929d31227187a4da0c960302e25fa894f.png",
+    "purpose": "用倍长后的对顶角证明全等。"
   },
   {
     "id": "8b-normal-pdf46-q4",
@@ -44911,7 +44995,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把三条中位线分别加倍还原三边。"
   },
   {
     "id": "8b-normal-pdf46-q5",
@@ -45228,7 +45313,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将6与10轮流作腰。"
   },
   {
     "id": "8b-normal-pdf47-q6",
@@ -45622,7 +45708,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bed7cd45e758db9106143b503cf9836c8df28606fd4b238a356fef9d267b2822.png"
+    "studentDiagramAsset": "bed7cd45e758db9106143b503cf9836c8df28606fd4b238a356fef9d267b2822.png",
+    "purpose": "由E为BC中点推出G平分CD。"
   },
   {
     "id": "8b-normal-pdf47-q7",
@@ -45992,7 +46079,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a8f9a6608a0403f03995047b60a7bd041dc69126cc3b27bac4dd0edf6e7e6fde.png"
+    "studentDiagramAsset": "a8f9a6608a0403f03995047b60a7bd041dc69126cc3b27bac4dd0edf6e7e6fde.png",
+    "purpose": "从GD占三分之一求其他重心段。"
   },
   {
     "id": "8b-normal-pdf47-q8",
@@ -46373,7 +46461,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "23a9633d53aa8396e00858f17508a541ef4e5112cc2d387e8a01f8baccf92b3f.png"
+    "studentDiagramAsset": "23a9633d53aa8396e00858f17508a541ef4e5112cc2d387e8a01f8baccf92b3f.png",
+    "purpose": "用5、12、13先证重心处直角。"
   },
   {
     "id": "8b-normal-pdf47-q9",
@@ -46799,7 +46888,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d486201b7f21f53c75ef9b49c33f08aa0797d4c052995f7f278fbc8e83eafdad.png"
+    "studentDiagramAsset": "d486201b7f21f53c75ef9b49c33f08aa0797d4c052995f7f278fbc8e83eafdad.png",
+    "purpose": "用菱形半对角线求两侧重心距。"
   },
   {
     "id": "8b-normal-pdf47-q10",
@@ -47189,7 +47279,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ae45161ee9f52b79327f7173ee60c4a5cea4343d127f5b67263b630066d0bb40.png"
+    "studentDiagramAsset": "ae45161ee9f52b79327f7173ee60c4a5cea4343d127f5b67263b630066d0bb40.png",
+    "purpose": "在底边延长线上识别对称中点。"
   },
   {
     "id": "8b-normal-pdf47-q11-s1",
@@ -47856,7 +47947,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "bd9f52d9a00dab95929c98c99521124f364bbfa92298bc4d7b316110364deefb.png"
+    "studentDiagramAsset": "bd9f52d9a00dab95929c98c99521124f364bbfa92298bc4d7b316110364deefb.png",
+    "purpose": "由半底与腰求高后定位重心。"
   },
   {
     "id": "8b-normal-pdf48-q12-s1",
@@ -48173,7 +48265,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d02cb364e974db98d5cbc42fcdbf686e57d02cb88789ec6d280c9522e1e37139.png"
+    "studentDiagramAsset": "d02cb364e974db98d5cbc42fcdbf686e57d02cb88789ec6d280c9522e1e37139.png",
+    "purpose": "用两段半腰及公共顶角判全等。"
   },
   {
     "id": "8b-normal-pdf48-q12-s2",
@@ -48614,7 +48707,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d02cb364e974db98d5cbc42fcdbf686e57d02cb88789ec6d280c9522e1e37139.png"
+    "studentDiagramAsset": "d02cb364e974db98d5cbc42fcdbf686e57d02cb88789ec6d280c9522e1e37139.png",
+    "purpose": "以底边为参数联系高度与AO。"
   },
   {
     "id": "8b-normal-pdf48-q13-s1",
@@ -49377,7 +49471,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f7f3f9ef9cded62893a5a88eb5615ce0dca2e26b0edae55724adf935043a5509.png"
+    "studentDiagramAsset": "f7f3f9ef9cded62893a5a88eb5615ce0dca2e26b0edae55724adf935043a5509.png",
+    "purpose": "以BC中点为基准对齐两个外作顶点。"
   },
   {
     "id": "8b-normal-pdf48-q13-s3",
@@ -49869,7 +49964,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f7f3f9ef9cded62893a5a88eb5615ce0dca2e26b0edae55724adf935043a5509.png"
+    "studentDiagramAsset": "f7f3f9ef9cded62893a5a88eb5615ce0dca2e26b0edae55724adf935043a5509.png",
+    "purpose": "用MD非零排除退化后勾股求DE。"
   },
   {
     "id": "8b-normal-pdf49-q1",
@@ -50248,7 +50344,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "解释CE与DF为何各等于AB一半。"
   },
   {
     "id": "8b-normal-pdf49-q2",
@@ -50959,7 +51056,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9d0347e5263b77a43056f030f049e6ddb911cf5e47c03eeb23cd82fb472e0995.png"
+    "studentDiagramAsset": "9d0347e5263b77a43056f030f049e6ddb911cf5e47c03eeb23cd82fb472e0995.png",
+    "purpose": "用45°直角结构检验边长断言。"
   },
   {
     "id": "8b-normal-pdf49-q4",
@@ -51629,7 +51727,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2cff7ae51c9ef90e2a8d7562a3b2f3cfa6c4aa1d5dee808e708982665095c7ac.png"
+    "studentDiagramAsset": "2cff7ae51c9ef90e2a8d7562a3b2f3cfa6c4aa1d5dee808e708982665095c7ac.png",
+    "purpose": "把周长最小转成两段距离和最小。"
   },
   {
     "id": "8b-normal-pdf50-q6",
@@ -51999,7 +52098,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f9f4f0cd2ce41e0ef61affd7a65b5882d98bf2c414cd682576ce41ffacc05050.png"
+    "studentDiagramAsset": "f9f4f0cd2ce41e0ef61affd7a65b5882d98bf2c414cd682576ce41ffacc05050.png",
+    "purpose": "由中位线平行构造直角锁定轨迹。"
   },
   {
     "id": "8b-normal-pdf50-q7",
@@ -52605,7 +52705,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "说明对角线乘积为何折半。"
   },
   {
     "id": "8b-normal-pdf50-q9",
@@ -52960,7 +53061,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "451aae78781e646aac9670f1c94f9f40501a450342df3339119d6cea5dd9db6a.png"
+    "studentDiagramAsset": "451aae78781e646aac9670f1c94f9f40501a450342df3339119d6cea5dd9db6a.png",
+    "purpose": "按两交点构造PBCQ并还原完整角。"
   },
   {
     "id": "8b-normal-pdf50-q10",
@@ -53372,7 +53474,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "36f21e4f5a149e9bb2f87c44aba6b4c9171864a8a114c126265a9c9e10690865.png"
+    "studentDiagramAsset": "36f21e4f5a149e9bb2f87c44aba6b4c9171864a8a114c126265a9c9e10690865.png",
+    "purpose": "分清直角和邻边相等分别能推出什么。"
   },
   {
     "id": "8b-normal-pdf50-q11",
@@ -54631,7 +54734,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d127fbae7112ecbb362a32200dfb170c9270c09279a15983c2c77243feb636ac.png"
+    "studentDiagramAsset": "d127fbae7112ecbb362a32200dfb170c9270c09279a15983c2c77243feb636ac.png",
+    "purpose": "以直角边为统一尺度表示周长6。"
   },
   {
     "id": "8b-normal-pdf51-q14",
@@ -55089,7 +55193,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "e6fe9d386e8365ad4c19e5fdacb26ec078fb881ccfb02b9cd0ea86070550ddb3.png"
+    "studentDiagramAsset": "e6fe9d386e8365ad4c19e5fdacb26ec078fb881ccfb02b9cd0ea86070550ddb3.png",
+    "purpose": "从3、4、5关系设有界AP并分支。"
   },
   {
     "id": "8b-normal-pdf51-q15",
@@ -55507,7 +55612,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ef59f6ee2f85e1bab1890221bb7442e0f65d36bd3b5184b87abe7b936eb19336.png"
+    "studentDiagramAsset": "ef59f6ee2f85e1bab1890221bb7442e0f65d36bd3b5184b87abe7b936eb19336.png",
+    "purpose": "以对角线10表示各块面积。"
   },
   {
     "id": "8b-normal-pdf51-q16",
@@ -55925,7 +56031,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f7b92b41446db7fea66fecc45ff8b9179d687e70e9c7552dc569c765acb8913a.png"
+    "studentDiagramAsset": "f7b92b41446db7fea66fecc45ff8b9179d687e70e9c7552dc569c765acb8913a.png",
+    "purpose": "用AP与CP共同等于边长建立等腰。"
   },
   {
     "id": "8b-normal-pdf51-q17-s1",
@@ -57506,7 +57613,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "787ef5e9b4dff8f4a569fa7f115638ef015a8cd5e3338fc5b46442c24622ffa4.png"
+    "studentDiagramAsset": "787ef5e9b4dff8f4a569fa7f115638ef015a8cd5e3338fc5b46442c24622ffa4.png",
+    "purpose": "分别从两条中位线补足两组平行。"
   },
   {
     "id": "8b-normal-pdf52-q19-s2",
@@ -58550,7 +58658,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "71d0f90e84bff07b525183bd20095c80a6824c4db61ce36437be7dd66ca4d89f.png"
+    "studentDiagramAsset": "71d0f90e84bff07b525183bd20095c80a6824c4db61ce36437be7dd66ca4d89f.png",
+    "purpose": "对应DC与FE并找矩形直角。"
   },
   {
     "id": "8b-normal-pdf52-q21-s1",
@@ -59216,7 +59325,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1a1733076081f09be5fcff1f4d0d324cf7340bbccfc8dba324b47ce83602c79e.png"
+    "studentDiagramAsset": "1a1733076081f09be5fcff1f4d0d324cf7340bbccfc8dba324b47ce83602c79e.png",
+    "purpose": "作平行辅助线将横跨线转为直角关系。"
   },
   {
     "id": "8b-normal-pdf52-q21-s3",
@@ -59645,7 +59755,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1a1733076081f09be5fcff1f4d0d324cf7340bbccfc8dba324b47ce83602c79e.png"
+    "studentDiagramAsset": "1a1733076081f09be5fcff1f4d0d324cf7340bbccfc8dba324b47ce83602c79e.png",
+    "purpose": "作FP把边长40转为投影。"
   },
   {
     "id": "8b-normal-pdf53-q22-s1",
@@ -59927,7 +60038,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0772902af9331f55de10f07eb71b884defd861b6eff04d127a35a069dd1da008.png"
+    "studentDiagramAsset": "0772902af9331f55de10f07eb71b884defd861b6eff04d127a35a069dd1da008.png",
+    "purpose": "连接AF配对ABF与ADE。"
   },
   {
     "id": "8b-normal-pdf53-q22-s2",
@@ -60602,7 +60714,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0772902af9331f55de10f07eb71b884defd861b6eff04d127a35a069dd1da008.png"
+    "studentDiagramAsset": "0772902af9331f55de10f07eb71b884defd861b6eff04d127a35a069dd1da008.png",
+    "purpose": "由M平分BC确定AM并求垂足H。"
   },
   {
     "id": "8b-normal-pdf53-q23-s1",
@@ -61093,7 +61206,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "20272358ec911bc5855fda3ecd194c2834efb8664441dbbff8d66b5a4eb51249.png"
+    "studentDiagramAsset": "20272358ec911bc5855fda3ecd194c2834efb8664441dbbff8d66b5a4eb51249.png",
+    "purpose": "将AE垂直DD′转为CD′垂直DD′。"
   },
   {
     "id": "8b-normal-pdf53-q23-s2",
@@ -61764,7 +61878,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "20272358ec911bc5855fda3ecd194c2834efb8664441dbbff8d66b5a4eb51249.png"
+    "studentDiagramAsset": "20272358ec911bc5855fda3ecd194c2834efb8664441dbbff8d66b5a4eb51249.png",
+    "purpose": "以非负DE写出折叠点位置。"
   },
   {
     "id": "8b-normal-pdf141-q1",
@@ -62518,7 +62633,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用两半角和解释直角来源。"
   },
   {
     "id": "8b-normal-pdf141-q4",
@@ -63340,7 +63456,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5ba9db839614b15d9174be4545c8004bbc63d23c2bc2ed6cf54a62f69715d689.png"
+    "studentDiagramAsset": "5ba9db839614b15d9174be4545c8004bbc63d23c2bc2ed6cf54a62f69715d689.png",
+    "purpose": "由反向射线列一倍角与二倍角之和。"
   },
   {
     "id": "8b-normal-pdf141-q6",
@@ -64553,7 +64670,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "82e1f9a56ac7b986aa07f3dc7a5034d16b3947f9f56962fb82788ba84c644907.png"
+    "studentDiagramAsset": "82e1f9a56ac7b986aa07f3dc7a5034d16b3947f9f56962fb82788ba84c644907.png",
+    "purpose": "由菱形半角求共用对角线再换算正方形边。"
   },
   {
     "id": "8b-normal-pdf142-q10",
@@ -64985,7 +65103,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "cec2dea7490523547ef7cc87046701e02b95c6b286b974d4280a749d994d8334.png"
+    "studentDiagramAsset": "cec2dea7490523547ef7cc87046701e02b95c6b286b974d4280a749d994d8334.png",
+    "purpose": "以中心建系确定点位与面积。"
   },
   {
     "id": "8b-normal-pdf142-q11",
@@ -66250,7 +66369,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "260a23e31aa321c643722c57675d72ae00710415de7adb80b8b8c323c4b26763.png"
+    "studentDiagramAsset": "260a23e31aa321c643722c57675d72ae00710415de7adb80b8b8c323c4b26763.png",
+    "purpose": "逐项核验全等、线段和与面积。"
   },
   {
     "id": "8b-normal-pdf142-q14",
@@ -66729,7 +66849,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "85f5b9b4fa7dea96e1d51eb140a8c42e46815c48e3b676b8543ab40ee54bc302.png"
+    "studentDiagramAsset": "85f5b9b4fa7dea96e1d51eb140a8c42e46815c48e3b676b8543ab40ee54bc302.png",
+    "purpose": "建立长6宽4的矩形坐标求垂足。"
   },
   {
     "id": "8b-normal-pdf143-q15",
@@ -67631,7 +67752,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0d51b777f5f635ecf5973d0e0c8ad25353bbe21c885e3a91825149a218b502df.png"
+    "studentDiagramAsset": "0d51b777f5f635ecf5973d0e0c8ad25353bbe21c885e3a91825149a218b502df.png",
+    "purpose": "从60°菱形的半对角线求垂足矩形周长。"
   },
   {
     "id": "8b-normal-pdf143-q17",
@@ -68028,7 +68150,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "55f5d7e170467a3e6b14d959f44ebc0c0ea09e16060b46dc74f51ca28096753b.png"
+    "studentDiagramAsset": "55f5d7e170467a3e6b14d959f44ebc0c0ea09e16060b46dc74f51ca28096753b.png",
+    "purpose": "用三种边长区分可拼形状。"
   },
   {
     "id": "8b-normal-pdf143-q18",
@@ -68635,7 +68758,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "72fb2ea306c3f9f36b8f76158534892373f18dca7bc6aab20af9c2bf215c711c.png"
+    "studentDiagramAsset": "72fb2ea306c3f9f36b8f76158534892373f18dca7bc6aab20af9c2bf215c711c.png",
+    "purpose": "按图形朝向确定负坐标后列等距。"
   },
   {
     "id": "8b-normal-pdf143-q19",
@@ -68919,7 +69043,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "83269dd4b22a34cf9eb719388b818912dfdc9aac24c6be5b6c74fe99ce389e41.png"
+    "studentDiagramAsset": "83269dd4b22a34cf9eb719388b818912dfdc9aac24c6be5b6c74fe99ce389e41.png",
+    "purpose": "沿CD延长线转出与AB对应的角。"
   },
   {
     "id": "8b-normal-pdf143-q20-s1",
@@ -69295,7 +69420,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d7137b7c5ff3055ab10d9b74e22b7ebb3c87ab2f4d137a7a17e1735740683488.png"
+    "studentDiagramAsset": "d7137b7c5ff3055ab10d9b74e22b7ebb3c87ab2f4d137a7a17e1735740683488.png",
+    "purpose": "借角平分与平行转出相等邻边。"
   },
   {
     "id": "8b-normal-pdf143-q20-s2",
@@ -69816,7 +69942,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d7137b7c5ff3055ab10d9b74e22b7ebb3c87ab2f4d137a7a17e1735740683488.png"
+    "studentDiagramAsset": "d7137b7c5ff3055ab10d9b74e22b7ebb3c87ab2f4d137a7a17e1735740683488.png",
+    "purpose": "先用逆定理证直角再用勾股求BE。"
   },
   {
     "id": "8b-normal-pdf144-q21",
@@ -70206,6 +70333,7 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "367e5c263df303bc4c06448948260208cb34aaca4600d659ef1c380f98f79a67.png"
+    "studentDiagramAsset": "367e5c263df303bc4c06448948260208cb34aaca4600d659ef1c380f98f79a67.png",
+    "purpose": "由AD与DE等长平分剩余角。"
   }
 ]

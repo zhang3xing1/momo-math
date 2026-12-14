@@ -46,7 +46,7 @@ test('grade-seven release preserves inherited question objects and fixed route, 
  assert.deepEqual(content.teachingRoute.map(x=>x.chapter),[8,9,10,11,12,13,15]);
  assert.deepEqual(content.terms['7a'].chapterOrder,[10,11,12,13,14]);
  assert.deepEqual(content.terms['7b'].chapterOrder,[15,16,17,18]);
- const gaps=JSON.parse(fs.readFileSync(new URL('./fixtures/content-gaps-226cd5681a34.json',import.meta.url)));
+ const gaps=JSON.parse(fs.readFileSync(new URL('./fixtures/content-gaps-notes-r1.json',import.meta.url)));
  const families=independentQuestionKeys(Object.values(content.terms).flatMap(b=>b.questions));
  const confirmed=state();
  for(const term of ['7a','7b']){
@@ -276,4 +276,24 @@ test('isolated grade-seven API records exposure/rubric and retains historical sn
  assert.ok(questionSeen(exposureHistory(continuation.data,content.terms['7a'].questions),samePage));
  assert.deepEqual((await api(route+'/papers/'+oldPaper.id)).data,oldPaper);
  assert.deepEqual((await api(route+'/papers/'+paper.id)).data,paper);
+});
+
+test('editorial additions cover every formerly publishable grade seven gap without changing admission',()=>{
+ const old=JSON.parse(fs.readFileSync(new URL('./fixtures/content-gaps-226cd5681a34.json',import.meta.url)));
+ for(const [term,count] of [['7a',450],['7b',1482]]){
+  const questions=new Map(content.terms[term].questions.map(q=>[q.id,q]));
+  let filled=0;
+  for(const [id,status] of Object.entries(old[term].questions)){
+   const q=questions.get(id);
+   assert.equal(questionPublishable(q,term),status==='publishable',id);
+   if(q.difficultyReason){
+    assert.match(q.difficultyReason,/^编写判断（未实测）：\S+/,id);
+    filled++;
+   }else{
+    assert.equal(q.enabled,false,id);
+    assert.equal(q.publicationStatus,id==='7b-normal-pdf21-q14(推广)'?'disabled':'quarantined',id);
+   }
+  }
+  assert.equal(filled,count);
+ }
 });

@@ -465,7 +465,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由和与积求M对应的平方和并检查原除式不为零。"
   },
   {
     "id": "7a-enhanced-pdf44-q27-s1",
@@ -2347,7 +2348,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2aaffadb5bd02c078820cb5403581c9d5e4ab6faf1d7aaa03c1a6276bb5e573d.png"
+    "studentDiagramAsset": "2aaffadb5bd02c078820cb5403581c9d5e4ab6faf1d7aaa03c1a6276bb5e573d.png",
+    "purpose": "逐段统计两图外边和凹入边，用周长差检验参数能否消去。"
   },
   {
     "id": "7a-enhanced-pdf44-q29-s1",

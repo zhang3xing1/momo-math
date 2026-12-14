@@ -1124,7 +1124,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "15557e5d0c1ff45c7b6d71dc9a9b63f890871ec3b477c3abed23b3257b34f45d.png"
+    "studentDiagramAsset": "15557e5d0c1ff45c7b6d71dc9a9b63f890871ec3b477c3abed23b3257b34f45d.png",
+    "purpose": "以A为固定中心旋转B的相对坐标。"
   },
   {
     "id": "8b-normal-pdf145-q23-s3",
@@ -1406,7 +1407,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "15557e5d0c1ff45c7b6d71dc9a9b63f890871ec3b477c3abed23b3257b34f45d.png"
+    "studentDiagramAsset": "15557e5d0c1ff45c7b6d71dc9a9b63f890871ec3b477c3abed23b3257b34f45d.png",
+    "purpose": "用对角顶点坐标和消去B。"
   },
   {
     "id": "8b-normal-pdf145-q24-s1",
@@ -1799,7 +1801,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "449d467dcaa2875d879fdfe05ca838449c418a4adef345571136fc0ffcfe17fd.png"
+    "studentDiagramAsset": "449d467dcaa2875d879fdfe05ca838449c418a4adef345571136fc0ffcfe17fd.png",
+    "purpose": "用矩形平行和折后等长确定形状。"
   },
   {
     "id": "8b-normal-pdf145-q24-s2-1",
@@ -2289,7 +2292,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "449d467dcaa2875d879fdfe05ca838449c418a4adef345571136fc0ffcfe17fd.png"
+    "studentDiagramAsset": "449d467dcaa2875d879fdfe05ca838449c418a4adef345571136fc0ffcfe17fd.png",
+    "purpose": "合并折叠半角与平行线角。"
   },
   {
     "id": "8b-normal-pdf145-q24-s2-2",
@@ -2814,7 +2818,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "449d467dcaa2875d879fdfe05ca838449c418a4adef345571136fc0ffcfe17fd.png"
+    "studentDiagramAsset": "449d467dcaa2875d879fdfe05ca838449c418a4adef345571136fc0ffcfe17fd.png",
+    "purpose": "从折叠对应关系中找等边和等角。"
   },
   {
     "id": "8b-normal-pdf146-q1",
@@ -3372,7 +3377,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dc35b2dc722c481dfd8673d56e9fa7f3358deda6cf4ed414f8a51fa14b58c0f9.png"
+    "studentDiagramAsset": "dc35b2dc722c481dfd8673d56e9fa7f3358deda6cf4ed414f8a51fa14b58c0f9.png",
+    "purpose": "核对正k时直线方向和负截距。"
   },
   {
     "id": "8b-normal-pdf146-q3",
@@ -4169,7 +4175,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "74260b9955f1060ade3e4ac9710f648bbdb78532dc4479ec253503faa34ef7c8.png"
+    "studentDiagramAsset": "74260b9955f1060ade3e4ac9710f648bbdb78532dc4479ec253503faa34ef7c8.png",
+    "purpose": "以短边a建系逐条核验。"
   },
   {
     "id": "8b-normal-pdf146-q5",
@@ -4554,7 +4561,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f2edc8518a6a55be025aeff569ce08e5fccc15eb84a8f9fc62715f0e49dd8820.png"
+    "studentDiagramAsset": "f2edc8518a6a55be025aeff569ce08e5fccc15eb84a8f9fc62715f0e49dd8820.png",
+    "purpose": "由OA与OB均为4识别等腰。"
   },
   {
     "id": "8b-normal-pdf146-q6",
@@ -5983,7 +5991,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d937b261b42946e1f55edee8415289d5d49a443dd07a891cf604d7b25a851912.png"
+    "studentDiagramAsset": "d937b261b42946e1f55edee8415289d5d49a443dd07a891cf604d7b25a851912.png",
+    "purpose": "绕B双向旋转后还原坐标。"
   },
   {
     "id": "8b-normal-pdf147-q11",
@@ -7039,7 +7048,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "173f97cccabe1912e447f6b5426c1038a4b34d555aa66af9fbbc1e7c0a36fb6d.png"
+    "studentDiagramAsset": "173f97cccabe1912e447f6b5426c1038a4b34d555aa66af9fbbc1e7c0a36fb6d.png",
+    "purpose": "以h同时表示顶点和中点。"
   },
   {
     "id": "8b-normal-pdf148-q14",
@@ -7747,7 +7757,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f9371b5038afd3f755f9d360a4d5243585a1d3e93938a9df58989ce024c3194c.png"
+    "studentDiagramAsset": "f9371b5038afd3f755f9d360a4d5243585a1d3e93938a9df58989ce024c3194c.png",
+    "purpose": "由两售价点求含参销量斜率。"
   },
   {
     "id": "8b-normal-pdf148-q16",
@@ -8487,7 +8498,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1ab9e4390abaae1aeb62a98bcf3c8f2d4b844c16385f00b2c4a8a1ce980fb9db.png"
+    "studentDiagramAsset": "1ab9e4390abaae1aeb62a98bcf3c8f2d4b844c16385f00b2c4a8a1ce980fb9db.png",
+    "purpose": "在水平边限定区间内筛折点。"
   },
   {
     "id": "8b-normal-pdf148-q18",
@@ -8888,7 +8900,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "6c4fa2c63a229887f29a49edf52561dc29a9d57aff8a74a7f5d40c8bad3098fe.png"
+    "studentDiagramAsset": "6c4fa2c63a229887f29a49edf52561dc29a9d57aff8a74a7f5d40c8bad3098fe.png",
+    "purpose": "从两组平行边确定分割线的两种斜率。"
   },
   {
     "id": "8b-normal-pdf148-q19-s1",
@@ -10389,7 +10402,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c36297cc3ed7140d4a31321e69c753894598a34b229042931636428b5f804c65.png"
+    "studentDiagramAsset": "c36297cc3ed7140d4a31321e69c753894598a34b229042931636428b5f804c65.png",
+    "purpose": "由等长差恢复一组相等对边。"
   },
   {
     "id": "8b-normal-pdf149-q21-s2",
@@ -10825,7 +10839,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c36297cc3ed7140d4a31321e69c753894598a34b229042931636428b5f804c65.png"
+    "studentDiagramAsset": "c36297cc3ed7140d4a31321e69c753894598a34b229042931636428b5f804c65.png",
+    "purpose": "由平分角恢复AD后用5与13求高。"
   },
   {
     "id": "8b-normal-pdf150-q22-s1",
@@ -11126,7 +11141,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "以无优惠单价作比较基准。"
   },
   {
     "id": "8b-normal-pdf150-q22-s2",
@@ -11433,7 +11449,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用首段最大消费额排除不合档位。"
   },
   {
     "id": "8b-normal-pdf150-q23-s1",
@@ -12295,7 +12312,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "fd4725cf0dd14cac6d00e4fc5e4ceb0bfbdefc099df431e1d7e16b02f2bf486c.png"
+    "studentDiagramAsset": "fd4725cf0dd14cac6d00e4fc5e4ceb0bfbdefc099df431e1d7e16b02f2bf486c.png",
+    "purpose": "单列乙未出发的距离表达式。"
   },
   {
     "id": "8b-normal-pdf151-q24-s1",
@@ -12964,7 +12982,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9348d71c73e267724035125069869c79cdfa592aec0f457e8545b62c7277d831.png"
+    "studentDiagramAsset": "9348d71c73e267724035125069869c79cdfa592aec0f457e8545b62c7277d831.png",
+    "purpose": "由两轴截点建等距方程。"
   },
   {
     "id": "8b-normal-pdf151-q24-s3",
@@ -13410,7 +13429,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9348d71c73e267724035125069869c79cdfa592aec0f457e8545b62c7277d831.png"
+    "studentDiagramAsset": "9348d71c73e267724035125069869c79cdfa592aec0f457e8545b62c7277d831.png",
+    "purpose": "先折叠定位C再补第四点。"
   },
   {
     "id": "8b-normal-pdf152-q25-s1-1",
@@ -13738,7 +13758,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "981927255e0d79866eab8f05c9b098e9d240143686573c5e1e72257f2560716a.png"
+    "studentDiagramAsset": "981927255e0d79866eab8f05c9b098e9d240143686573c5e1e72257f2560716a.png",
+    "purpose": "由D折至A定位AD中点。"
   },
   {
     "id": "8b-normal-pdf152-q25-s2",
@@ -14272,7 +14293,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "981927255e0d79866eab8f05c9b098e9d240143686573c5e1e72257f2560716a.png"
+    "studentDiagramAsset": "981927255e0d79866eab8f05c9b098e9d240143686573c5e1e72257f2560716a.png",
+    "purpose": "用DE的闭区间约束折点。"
   },
   {
     "id": "8b-normal-pdf90-q14-s2",
@@ -16748,7 +16770,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从2160°恢复边数。"
   },
   {
     "pdfPage": 5,
@@ -16979,7 +17002,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由等内角推出等外角再求边数。"
   },
   {
     "pdfPage": 5,
@@ -17206,7 +17230,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从整周扣除三个外角之和。"
   },
   {
     "pdfPage": 5,
@@ -17645,7 +17670,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用两缺角的和限定整数边数。"
   },
   {
     "pdfPage": 5,
@@ -19444,7 +19470,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "568fc0afc55c49bddf52d7676e4fe4939314ac4fdacd7f0495b7995799a931b7.png"
+    "studentDiagramAsset": "568fc0afc55c49bddf52d7676e4fe4939314ac4fdacd7f0495b7995799a931b7.png",
+    "purpose": "把四个池内扇形角合成一周。"
   },
   {
     "pdfPage": 6,
@@ -19663,7 +19690,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "说明为何排除自身与两邻点。"
   },
   {
     "pdfPage": 6,
@@ -19918,7 +19946,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "745ec40fa8014655518d581a0436d715c71662940ba257c9436e6b62ba700b00.png"
+    "studentDiagramAsset": "745ec40fa8014655518d581a0436d715c71662940ba257c9436e6b62ba700b00.png",
+    "purpose": "用两条垂线封口并扣去附加直角。"
   },
   {
     "pdfPage": 6,
@@ -20472,7 +20501,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把一个外角的开区间转为n的范围。"
   },
   {
     "pdfPage": 6,
@@ -20965,7 +20995,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "d4d2572532c0f1c5397de9d7804fedaee7f39efac1f6f14223544ce6269933f2.png"
+    "studentDiagramAsset": "d4d2572532c0f1c5397de9d7804fedaee7f39efac1f6f14223544ce6269933f2.png",
+    "purpose": "找出ABPO的内角与标角关系。"
   },
   {
     "pdfPage": 6,
@@ -21192,7 +21223,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "79937ef3f920386ec8d46c7cb13a56ff24181108fab8b45659e80cc957167485.png"
+    "studentDiagramAsset": "79937ef3f920386ec8d46c7cb13a56ff24181108fab8b45659e80cc957167485.png",
+    "purpose": "将六边形总角和平均。"
   },
   {
     "pdfPage": 6,
@@ -21686,7 +21718,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "306c459302cc7db5ac84679a50ef8472605c8cca34db6fbed323759d19e7eece.png"
+    "studentDiagramAsset": "306c459302cc7db5ac84679a50ef8472605c8cca34db6fbed323759d19e7eece.png",
+    "purpose": "用A角表达两半底角之和。"
   },
   {
     "pdfPage": 7,
@@ -22385,7 +22418,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2d8dc527c2764451db2365346d127984c0a7a5c0df3aca8a06ecdc593c57b1bc.png"
+    "studentDiagramAsset": "2d8dc527c2764451db2365346d127984c0a7a5c0df3aca8a06ecdc593c57b1bc.png",
+    "purpose": "连接FB拆分复合角。"
   },
   {
     "pdfPage": 7,
@@ -22886,7 +22920,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b680a7a59f447638f78d90e25f4abc88ce13a28b4bc7e3e0fd462eb888d0d398.png"
+    "studentDiagramAsset": "b680a7a59f447638f78d90e25f4abc88ce13a28b4bc7e3e0fd462eb888d0d398.png",
+    "purpose": "同时利用折痕两端的等角。"
   },
   {
     "pdfPage": 7,
@@ -23886,7 +23921,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "为两种拼片列整周角方程。"
   },
   {
     "pdfPage": 8,
@@ -24771,7 +24807,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b0234f06259c90403d9330917a4e21fe83d0390846ad164bb11d30bdba816f4f.png"
+    "studentDiagramAsset": "b0234f06259c90403d9330917a4e21fe83d0390846ad164bb11d30bdba816f4f.png",
+    "purpose": "合并第四象限两条严格不等式。"
   },
   {
     "pdfPage": 41,
@@ -25177,7 +25214,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由差的绝对值8恢复两种纵坐标。"
   },
   {
     "pdfPage": 41,
@@ -25412,7 +25450,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ddc578368aac2553f94c99a4b693ae2e2148778f5086401697964ccdfefb1e72.png"
+    "studentDiagramAsset": "ddc578368aac2553f94c99a4b693ae2e2148778f5086401697964ccdfefb1e72.png",
+    "purpose": "把东、北方向分别转成正增量。"
   },
   {
     "pdfPage": 41,
@@ -26219,7 +26258,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用两个负坐标差计算实际长度。"
   },
   {
     "pdfPage": 45,
@@ -28501,7 +28541,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把距离4化成含a的平方方程。"
   },
   {
     "pdfPage": 45,
@@ -29096,7 +29137,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "设横轴动点后以两坐标差列式。"
   },
   {
     "pdfPage": 49,
@@ -29311,7 +29353,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "先翻转横坐标再执行下一步。"
   },
   {
     "pdfPage": 49,
@@ -29539,7 +29582,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将含参横坐标整体变号。"
   },
   {
     "pdfPage": 49,
@@ -30831,7 +30875,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "追踪含m的纵向位移。"
   },
   {
     "pdfPage": 49,
@@ -31048,7 +31093,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5b1373301cb26341682e6eb7e5444a64b7d59b25b91bd7385511f3fe7edd78e5.png"
+    "studentDiagramAsset": "5b1373301cb26341682e6eb7e5444a64b7d59b25b91bd7385511f3fe7edd78e5.png",
+    "purpose": "由原像连线中垂线确定反射轴。"
   },
   {
     "pdfPage": 55,
@@ -31601,7 +31647,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从纵坐标为零反解m。"
   },
   {
     "pdfPage": 55,
@@ -31818,7 +31865,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "1ce27c1c91588db0d5dac54f125b7f59b8bed1abb5dbe4ac0c50a246f3ab0854.png"
+    "studentDiagramAsset": "1ce27c1c91588db0d5dac54f125b7f59b8bed1abb5dbe4ac0c50a246f3ab0854.png",
+    "purpose": "由AB格差恢复坐标单位和方向。"
   },
   {
     "pdfPage": 55,
@@ -32738,7 +32786,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "代回参数还原轴上点A。"
   },
   {
     "pdfPage": 55,
@@ -32953,7 +33002,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "算出向左3向上1的统一位移。"
   },
   {
     "pdfPage": 55,
@@ -33708,7 +33758,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用正数有两个平方根辨别非函数。"
   },
   {
     "pdfPage": 59,
@@ -34119,7 +34170,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "按标准形式识别纯倍数关系。"
   },
   {
     "pdfPage": 59,
@@ -34493,7 +34545,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "区分负一的平方与平方前负号。"
   },
   {
     "pdfPage": 59,
@@ -35030,7 +35083,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4131c7c53f853bd6ae6506fa1b7ebb7e3dee128b6db16767d63354ddcafe1080.png"
+    "studentDiagramAsset": "4131c7c53f853bd6ae6506fa1b7ebb7e3dee128b6db16767d63354ddcafe1080.png",
+    "purpose": "将二次方程两根分别送入程序。"
   },
   {
     "pdfPage": 59,
@@ -35237,7 +35291,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由平方指数候选排除使系数为零的根。"
   },
   {
     "pdfPage": 59,
@@ -35619,7 +35674,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由已知点反求正比例系数。"
   },
   {
     "pdfPage": 59,
@@ -36170,7 +36226,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由负斜率逆序排列纵坐标。"
   },
   {
     "pdfPage": 64,
@@ -36562,7 +36619,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用输入差与输出差建立斜率关系。"
   },
   {
     "pdfPage": 64,
@@ -36769,7 +36827,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "33ec99801799e93af99b246e4aa0ebe99d917796b28e33ebb842cf6ca02fe327.png"
+    "studentDiagramAsset": "33ec99801799e93af99b246e4aa0ebe99d917796b28e33ebb842cf6ca02fe327.png",
+    "purpose": "先按三条线的斜率方向分类。"
   },
   {
     "pdfPage": 64,
@@ -37562,7 +37621,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "先把x加1视作整体再定系数。"
   },
   {
     "pdfPage": 68,
@@ -37772,7 +37832,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "独立核对n决定的幂次与m决定的项。"
   },
   {
     "pdfPage": 68,
@@ -38514,7 +38575,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从严格反序求含参斜率范围。"
   },
   {
     "pdfPage": 72,
@@ -38724,7 +38786,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨认恒为一次与仅有条件成立的式子。"
   },
   {
     "pdfPage": 72,
@@ -39099,7 +39162,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "解绝对值指数后逐根验系数。"
   },
   {
     "pdfPage": 72,
@@ -41380,7 +41444,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨别能否保证xy为非零常数，核查k=0的例外。"
   },
   {
     "pdfPage": 94,
@@ -41793,7 +41858,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用负乘积检验两坐标异号。"
   },
   {
     "pdfPage": 94,
@@ -42800,7 +42866,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "af47d60ce1044a6069096aeb6ce9320ee5f9e7f107f84157bdc7632eefa06770.png"
+    "studentDiagramAsset": "af47d60ce1044a6069096aeb6ce9320ee5f9e7f107f84157bdc7632eefa06770.png",
+    "purpose": "按第二象限给面积对应的积定号。"
   },
   {
     "pdfPage": 100,
@@ -43333,7 +43400,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "3a16ab117ede13689b9fd2c20dae547807d8e9ba01f40ea471f7288ecdee17d3.png"
+    "studentDiagramAsset": "3a16ab117ede13689b9fd2c20dae547807d8e9ba01f40ea471f7288ecdee17d3.png",
+    "purpose": "由根式点定常数积再补B。"
   },
   {
     "pdfPage": 100,

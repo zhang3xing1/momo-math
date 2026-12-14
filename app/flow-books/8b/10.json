@@ -2194,7 +2194,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "8f09dec3c3ec1d4313c948d6ff0662462e424fb55f6e5ea48024aa2d3770f0d4.png"
+    "studentDiagramAsset": "8f09dec3c3ec1d4313c948d6ff0662462e424fb55f6e5ea48024aa2d3770f0d4.png",
+    "purpose": "在DAB中认出EO平行AB进而判矩形。"
   },
   {
     "pdfPage": 22,
@@ -7759,7 +7760,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6cf0478aab5316a3151a7fc46dfbcc52402e75a3c3165bb783e7d1fd48c29493.png"
+    "studentDiagramAsset": "6cf0478aab5316a3151a7fc46dfbcc52402e75a3c3165bb783e7d1fd48c29493.png",
+    "purpose": "只用中垂线性质说明AB等于AC。"
   },
   {
     "pdfPage": 24,
@@ -8155,7 +8157,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6cf0478aab5316a3151a7fc46dfbcc52402e75a3c3165bb783e7d1fd48c29493.png"
+    "studentDiagramAsset": "6cf0478aab5316a3151a7fc46dfbcc52402e75a3c3165bb783e7d1fd48c29493.png",
+    "purpose": "由顶角130°求共同底边上的底角。"
   },
   {
     "pdfPage": 24,
@@ -9619,7 +9622,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "af03196282624e7cf92fee24c17c781cfe2476e40b25c15b3d6c973b196ac181.png"
+    "studentDiagramAsset": "af03196282624e7cf92fee24c17c781cfe2476e40b25c15b3d6c973b196ac181.png",
+    "purpose": "从平行四边形加直角判矩形。"
   },
   {
     "pdfPage": 25,
@@ -10278,7 +10282,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "4f033c377ad1e336ee86e08b029f423f469086651b50385410670a789789c6b7.png"
+    "studentDiagramAsset": "4f033c377ad1e336ee86e08b029f423f469086651b50385410670a789789c6b7.png",
+    "purpose": "将60°与90°相加恢复EDC。"
   },
   {
     "pdfPage": 25,
@@ -10587,7 +10592,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ac0acda70096ca97af1448c1ea5070dcc9f2ccca159d3457a744c87d3b339870.png"
+    "studentDiagramAsset": "ac0acda70096ca97af1448c1ea5070dcc9f2ccca159d3457a744c87d3b339870.png",
+    "purpose": "核实B、C、E同向共线后转移45°。"
   },
   {
     "pdfPage": 25,
@@ -10951,7 +10957,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2112ea500c4891b9d25029440ea56d72c29d37b624186f879878e22cc8ce88d1.png"
+    "studentDiagramAsset": "2112ea500c4891b9d25029440ea56d72c29d37b624186f879878e22cc8ce88d1.png",
+    "purpose": "先证中心两侧全等再补特殊判据。"
   },
   {
     "pdfPage": 25,
@@ -13035,7 +13042,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "ec2b003cd7caca0bd32b6c9e20b152b3a587f9edb1e8754b6d7c485b94139f47.png"
+    "studentDiagramAsset": "ec2b003cd7caca0bd32b6c9e20b152b3a587f9edb1e8754b6d7c485b94139f47.png",
+    "purpose": "将22.5°从直角中扣除再结合对角线角。"
   },
   {
     "pdfPage": 26,
@@ -13591,7 +13599,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f827e0e5a76c068b499981f0a7ae9f7ff25fc63c9e25b99407bdc9dac6585f72.png"
+    "studentDiagramAsset": "f827e0e5a76c068b499981f0a7ae9f7ff25fc63c9e25b99407bdc9dac6585f72.png",
+    "purpose": "从直角EBC恢复正方形边长。"
   },
   {
     "pdfPage": 26,
@@ -14131,7 +14140,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6f5ae7a4c870de5948c9e98b64fb40c1589cad01a303a7bf52437fb52b7f996e.png"
+    "studentDiagramAsset": "6f5ae7a4c870de5948c9e98b64fb40c1589cad01a303a7bf52437fb52b7f996e.png",
+    "purpose": "用CQ参数逐对检验相等关系并核端点。"
   },
   {
     "pdfPage": 26,
@@ -17492,7 +17502,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "6a813ce8116b6778d1de6c2b4ba5248af760d747539723c5d96780e14e1575a9.png"
+    "studentDiagramAsset": "6a813ce8116b6778d1de6c2b4ba5248af760d747539723c5d96780e14e1575a9.png",
+    "purpose": "由30°旋转前后投影差求CC′。"
   },
   {
     "pdfPage": 27,
@@ -19957,7 +19968,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b81bfdd34b56c6f77212bd36607e1ab252bb604d8e0912d12c7b220e658ff3b5.png"
+    "studentDiagramAsset": "b81bfdd34b56c6f77212bd36607e1ab252bb604d8e0912d12c7b220e658ff3b5.png",
+    "purpose": "从正方形16扣除三个角落三角形。"
   },
   {
     "pdfPage": 29,
@@ -21740,7 +21752,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0e209753c13d183e0233dbacdedd23cdf182ef4bce2d69203f079508f4867f7f.png"
+    "studentDiagramAsset": "0e209753c13d183e0233dbacdedd23cdf182ef4bce2d69203f079508f4867f7f.png",
+    "purpose": "从30°边比定运动路径长度。"
   },
   {
     "pdfPage": 29,
@@ -22571,7 +22584,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "557d5617243004da393deccbabd4a687c374041e664acc36772fbfa766d8dcae.png"
+    "studentDiagramAsset": "557d5617243004da393deccbabd4a687c374041e664acc36772fbfa766d8dcae.png",
+    "purpose": "取两对角线所在直线交点建立四个直角关系。"
   },
   {
     "pdfPage": 29,
@@ -24086,7 +24100,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "8af26c29f4a9d223295522b81d04cdb0193aa9c3a03999ff297dbe72e50830b7.png"
+    "studentDiagramAsset": "8af26c29f4a9d223295522b81d04cdb0193aa9c3a03999ff297dbe72e50830b7.png",
+    "purpose": "用45°方向分解求三角形垂高。"
   },
   {
     "pdfPage": 30,
@@ -25010,7 +25025,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "5d161eb0b8d2fdba9de6a0d3d402090acee47ba05b5c7e266689659c62a3bd1b.png"
+    "studentDiagramAsset": "5d161eb0b8d2fdba9de6a0d3d402090acee47ba05b5c7e266689659c62a3bd1b.png",
+    "purpose": "从A经过重心确定BC中点D。"
   },
   {
     "pdfPage": 31,
@@ -25429,7 +25445,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "471ccd10051414c8898a6baffa3b570765696fa438e1f72fb453f5d84a4124a7.png"
+    "studentDiagramAsset": "471ccd10051414c8898a6baffa3b570765696fa438e1f72fb453f5d84a4124a7.png",
+    "purpose": "跨不同三角形分别求四条中位线。"
   },
   {
     "pdfPage": 31,
@@ -25835,7 +25852,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "f6f1376a1950ff5e189f5176d24ef23eeb49db255624c0187775b8d248ed7a83.png"
+    "studentDiagramAsset": "f6f1376a1950ff5e189f5176d24ef23eeb49db255624c0187775b8d248ed7a83.png",
+    "purpose": "按格点坐标平均核重心。"
   },
   {
     "pdfPage": 31,
@@ -27209,7 +27227,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f9ef6f2dbe124a6257588e8c19bb081b9daa18c0baaef32f0de6651f687c99da.png"
+    "studentDiagramAsset": "f9ef6f2dbe124a6257588e8c19bb081b9daa18c0baaef32f0de6651f687c99da.png",
+    "purpose": "由全等先证F为中点再把EF换成GC一半。"
   },
   {
     "pdfPage": 32,
@@ -27507,7 +27526,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由3、4、5三条中位线恢复原周长。"
   },
   {
     "pdfPage": 32,
@@ -28045,7 +28065,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由腰5底8求中线再取三分之二。"
   },
   {
     "pdfPage": 32,
@@ -34020,7 +34041,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "01758f58bfb0e7f2efc9f50d06a50316c6c08f8bf92b5a9b8cae49def26f7373.png"
+    "studentDiagramAsset": "01758f58bfb0e7f2efc9f50d06a50316c6c08f8bf92b5a9b8cae49def26f7373.png",
+    "purpose": "用四角面积合计证明逐次减半并校正首项。"
   },
   {
     "pdfPage": 33,
@@ -41030,7 +41052,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "8eb9bc5dcdc97327540b45680e0ef411dd3305286c8f1d308acb72683680924b.png"
+    "studentDiagramAsset": "8eb9bc5dcdc97327540b45680e0ef411dd3305286c8f1d308acb72683680924b.png",
+    "purpose": "从旋转导出两条对角线既等长又垂直。"
   },
   {
     "pdfPage": 36,
@@ -41363,7 +41386,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨别原图只给等对角线时可保证的形状。"
   },
   {
     "pdfPage": 36,
@@ -42755,7 +42779,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "fab375b932027a7f7d22c932d1bd2a2908c7494adc8e27fc9a082f0c02fcff0d.png"
+    "studentDiagramAsset": "fab375b932027a7f7d22c932d1bd2a2908c7494adc8e27fc9a082f0c02fcff0d.png",
+    "purpose": "借F的像把DF转到CB延长线。"
   },
   {
     "pdfPage": 36,
@@ -44013,7 +44038,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把内外角总和之比转为内角和再求n。"
   },
   {
     "pdfPage": 37,
@@ -47187,7 +47213,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "19d28cad83b0e85f4a066f660de9714bc2a88489960c34852e8dac2ef680748b.png"
+    "studentDiagramAsset": "19d28cad83b0e85f4a066f660de9714bc2a88489960c34852e8dac2ef680748b.png",
+    "purpose": "同时运用A和E处等距恢复折痕长度。"
   },
   {
     "pdfPage": 37,
@@ -47796,7 +47823,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f466883f502c6d3e66d875df69fad215009ed0b501307c8a26aa28881384696b.png"
+    "studentDiagramAsset": "f466883f502c6d3e66d875df69fad215009ed0b501307c8a26aa28881384696b.png",
+    "purpose": "连接EN利用E在折痕上建立EA与EN等长。"
   },
   {
     "pdfPage": 38,
@@ -57359,7 +57387,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "跨两个三角形找平行且相等的一组边。"
   },
   {
     "id": "8b-23-adapt-normal-midpoint-quadrilateral-proof-test-d5da93b3",
@@ -57503,7 +57532,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用t的范围检查共线临界。"
   },
   {
     "id": "8b-23-adapt-normal-midpoint-quadrilateral-proof-initialCheck-db2f7883",
@@ -57649,7 +57679,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由连续中点反推原顶点并核闭合。"
   },
   {
     "id": "8b-23-adapt-enhanced-square-grid-shear-area-test-fdb138df",
@@ -57793,7 +57824,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "以AB与AF的分量求形变前后面积比。"
   },
   {
     "id": "8b-23-adapt-enhanced-square-grid-shear-area-initialCheck-5867b297",
@@ -57931,7 +57963,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用两组坐标差复核面积缩放因子。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-area-initialCheck-d401b0e8",
@@ -58058,7 +58091,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先算面积再反求另一底的高。"
   },
   {
     "id": "8b-23-adapt-normal-rectangle-overlap-initialCheck-4199bbac",
@@ -58185,7 +58219,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由并集恢复重叠面积并筛位移根。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-exterior-walk-test-c05fb8f2",
@@ -58312,7 +58347,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由18°步转求一周步数。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-exterior-walk-initialCheck-578ffc29",
@@ -58448,7 +58484,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用两步方向差和角度范围求单步转角。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-cut-corner-test-4569e622",
@@ -58576,7 +58613,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先由单顶点对角线数恢复新边数。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-cut-corner-initialCheck-a246ac08",
@@ -58703,7 +58741,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按新增内点数统一表示边数变化。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-bisector-iteration-test-a4924a53",
@@ -58831,7 +58870,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "跟踪128°连续减半的递推。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-bisector-iteration-initialCheck-144fff8d",
@@ -58957,7 +58997,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从初值180°归纳第k次底角和。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-short-diagonal-angle-test-ff7964ac",
@@ -59093,7 +59134,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由五边形108°求底角。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-short-diagonal-angle-initialCheck-4be098a8",
@@ -59220,7 +59262,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用两邻边相等连接边数与底角。"
   },
   {
     "id": "8b-23-adapt-normal-quadrilateral-supplementary-opposites-test-76aeb0b1",
@@ -59348,7 +59391,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "先把68°外角换为内角。"
   },
   {
     "id": "8b-23-adapt-normal-quadrilateral-supplementary-opposites-initialCheck-ccaf8790",
@@ -59476,7 +59520,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用外角变量消去P处内角。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-perpendicular-projections-initialCheck-efcc81c2",
@@ -59604,7 +59649,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用垂足唯一性说明半转配对。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-diagonal-perimeter-test-4ad68ad6",
@@ -59750,7 +59796,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "借对边等长和平行角证明两半相等。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-diagonal-perimeter-initialCheck-847c3e27",
@@ -59886,7 +59933,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在周长和中保留两份AO。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-diagonal-proof-initialCheck-78fff69e",
@@ -60013,7 +60061,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用中心像的平行方向唯一确定第四点。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-diagonal-area-height-initialCheck-08349237",
@@ -60157,7 +60206,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用同高面积比追踪AP占比。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-angle-bisector-cases-test-52c6e9fe",
@@ -60284,7 +60334,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从平行半角找出BE所等的边。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-parallel-enumeration-initialCheck-45664ff6",
@@ -60411,7 +60462,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从三条竖线中任取两条并去重。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-sum-of-squares-test-3a94f4c8",
@@ -60548,7 +60600,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "利用平方和非负刻画取等。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-sum-of-squares-initialCheck-4de045f5",
@@ -60676,7 +60729,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由取等参数恢复两组等长对边。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-triangle-assembly-initialCheck-a1e3eebe",
@@ -60813,7 +60867,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由半转说明其余对应边平行且相等。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-unordered-sides-test-ccc9c9a4",
@@ -60957,7 +61012,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "轮换4和7对应的代数式解参。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-unordered-sides-initialCheck-e8e9a457",
@@ -61085,7 +61141,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由最短边也须成对排除唯一最短情形。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-shuttle-motion-test-2450c6c6",
@@ -61222,7 +61279,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按4秒转向分段比较AP与BQ。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-shuttle-motion-initialCheck-35a6d382",
@@ -61350,7 +61408,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "对照上下轨的分段位置函数。"
   },
   {
     "id": "8b-23-adapt-normal-rectangle-frame-invariants-initialCheck-2fefd057",
@@ -61488,7 +61547,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "比较60°时的等边结构与变形后距离。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-linkage-initialCheck-51ca6e1e",
@@ -61633,7 +61693,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从5、12及斜边核直角开度。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-grid-test-abecf7ad",
@@ -61769,7 +61830,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从中线2比1解释三点平均。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-grid-initialCheck-e0af8ed0",
@@ -61930,7 +61992,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "利用共底端点坐标和为零反求顶点。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-perpendicular-medians-test-0ecde13b",
@@ -62069,7 +62132,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由重心距离还原两条中线。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-perpendicular-medians-initialCheck-00feae85",
@@ -62213,7 +62277,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在直角AGB中用10和8求AB。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-midpoint-square-test-9582e0e7",
@@ -62359,7 +62424,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用水平截线和垂直平分线定方向。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-midpoint-square-initialCheck-2d44f2c6",
@@ -62496,7 +62562,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从顶点高度t写出重心高度t除以3。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-reflected-height-test-b3a00ea1",
@@ -62648,7 +62715,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由镜线上点等距建立底高关系。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-reflected-height-initialCheck-96a01e9f",
@@ -62809,7 +62877,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从反射垂距经勾股求中线XH。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-scaled-isosceles-perimeter-test-70b2164d",
@@ -62953,7 +63022,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由半直角边求斜中线的长度系数。"
   },
   {
     "id": "8b-23-adapt-normal-centroid-scaled-isosceles-perimeter-initialCheck-5f45a562",
@@ -63089,7 +63159,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用重心坐标比较OG与AG的不同倍率。"
   },
   {
     "id": "8b-23-adapt-normal-median-bisector-isosceles-test-d2db313f",
@@ -63245,7 +63316,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用相等垂距和等面积推两腰相等。"
   },
   {
     "id": "8b-23-adapt-normal-midsegment-angle-bisector-test-450d2732",
@@ -63372,7 +63444,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从半周长恢复邻边再定位截点。"
   },
   {
     "id": "8b-23-adapt-normal-midsegment-angle-bisector-initialCheck-adb61233",
@@ -63509,7 +63582,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "扣出EC后在BEC中使用中位线。"
   },
   {
     "id": "8b-23-adapt-normal-midsegment-bisector-reflection-test-6186885c",
@@ -63646,7 +63720,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将反射保距转为从B和C量起的长度。"
   },
   {
     "id": "8b-23-adapt-normal-midsegment-bisector-reflection-initialCheck-a9edc040",
@@ -63800,7 +63875,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在同一数轴写出D、E再取中点。"
   },
   {
     "id": "8b-23-adapt-normal-midsegment-fold-perimeter-test-32af611d",
@@ -63952,7 +64028,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将CH的中垂线认作三角形中位线。"
   },
   {
     "id": "8b-23-adapt-normal-midsegment-fold-perimeter-initialCheck-5f62db3c",
@@ -64098,7 +64175,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从AH的中点推出两侧截点也平分边。"
   },
   {
     "id": "8b-23-adapt-enhanced-polygon-angle-range-initialCheck-53edc3a0",
@@ -64226,7 +64304,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用残片两角和恢复原正多边形边数。"
   },
   {
     "id": "8b-23-adapt-normal-polygon-damaged-angle-initialCheck-60414f06",
@@ -64353,7 +64432,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用16°与32°之和反推边数。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-fold-angle-test-eaff1955",
@@ -64489,7 +64569,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "按上下两种方向写反射后的倍角。"
   },
   {
     "id": "8b-23-adapt-normal-parallelogram-fold-angle-initialCheck-6d4720b1",
@@ -64626,7 +64707,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "由对角线45°找折痕半角。"
   },
   {
     "id": "8b-23-adapt-enhanced-sector-area-sum-teach-0a9bb2b8",
@@ -64753,7 +64835,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从一周余角求未知扇形面积。"
   },
   {
     "id": "8b-23-adapt-enhanced-sector-area-sum-test-789a931a",
@@ -64880,7 +64963,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用六角总和反求公共半径。"
   },
   {
     "id": "8b-23-adapt-enhanced-triangle-inequality-range-test-15b21c19",
@@ -65016,7 +65100,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "恢复6和10再分是否允许共线求整数范围。"
   },
   {
     "id": "8b-23-adapt-enhanced-triangle-inequality-range-initialCheck-b4f7d250",
@@ -65152,7 +65237,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "在3与13之间筛偶整数并排除与外边等长者。"
   },
   {
     "id": "8b-23-adapt-enhanced-quadratic-double-root-transfer-test-b92a62e6",
@@ -65289,7 +65375,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "剔除k为负4时的负长度。"
   },
   {
     "id": "8b-23-adapt-enhanced-quadratic-double-root-transfer-initialCheck-d81e11c7",
@@ -65424,7 +65511,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "分别检查9与负3对应的公共半长。"
   },
   {
     "id": "8b-23-adapt-enhanced-definition-isosceles-supplement-test-76e0b417",
@@ -65551,7 +65639,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把互补顶角转为两个底角的和。"
   },
   {
     "id": "8b-23-adapt-enhanced-definition-isosceles-supplement-initialCheck-607b8bfa",
@@ -65696,6 +65785,7 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "以BC为轴用坐标检验两处等距与角条件。"
   }
 ]

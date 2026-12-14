@@ -516,7 +516,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由900°反求整数边数。"
   },
   {
     "id": "8b-normal-pdf5-q8",
@@ -1038,7 +1039,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从对角线条数等于边数反推内角和。"
   },
   {
     "id": "8b-normal-pdf8-q1",
@@ -1324,7 +1326,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从总和中先扣整周外角。"
   },
   {
     "id": "8b-normal-pdf8-q4",
@@ -2069,7 +2072,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "按比分配外角再逆序找最大内角。"
   },
   {
     "id": "8b-normal-pdf8-q8",
@@ -2367,7 +2371,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由内外角和的倍数求边数再去重。"
   },
   {
     "id": "8b-normal-pdf54-q2",
@@ -2627,7 +2632,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "用第二象限确定两坐标符号。"
   },
   {
     "id": "8b-normal-pdf54-q3",
@@ -3630,7 +3636,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "保留乘积为负的两种异号组合。"
   },
   {
     "id": "8b-normal-pdf54-q8",
@@ -3886,7 +3893,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "在第二象限范围内另验格点条件。"
   },
   {
     "id": "8b-normal-pdf54-q9",
@@ -4324,7 +4332,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "列全两支参数方程。"
   },
   {
     "id": "8b-normal-pdf54-q11-s1",
@@ -4574,7 +4583,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "求第四象限对应的开区间。"
   },
   {
     "id": "8b-normal-pdf54-q11-s2",
@@ -6753,7 +6763,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从水平条件反求M。"
   },
   {
     "id": "8b-normal-pdf56-q12-s1",
@@ -8346,7 +8357,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将绝对值等式化为大小关系筛点。"
   },
   {
     "id": "8b-normal-pdf61-q6",
@@ -9348,7 +9360,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "先求变换后的坐标再比较轴距。"
   },
   {
     "id": "8b-normal-pdf61-q11-s1",
@@ -10065,7 +10078,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用两轴上的截距构造直角边。"
   },
   {
     "id": "8b-normal-pdf63-q2",
@@ -10875,7 +10889,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "固定横坐标后区分内分和外分。"
   },
   {
     "id": "8b-normal-pdf63-q7",
@@ -11497,7 +11512,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "消去三次项后最小化距离平方。"
   },
   {
     "id": "8b-normal-pdf63-q10",
@@ -11865,7 +11881,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "分清AB作为腰的两种配对。"
   },
   {
     "id": "8b-normal-pdf82-q1",
@@ -12110,7 +12127,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "区分话费初值、单价和余额。"
   },
   {
     "id": "8b-normal-pdf82-q2",
@@ -12363,7 +12381,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将3代入一次式。"
   },
   {
     "id": "8b-normal-pdf82-q4",
@@ -12804,7 +12823,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从给定输出反求a。"
   },
   {
     "id": "8b-normal-pdf82-q7",
@@ -13059,7 +13079,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "拆出整数部分并保留禁值1。"
   },
   {
     "id": "8b-normal-pdf82-q8",
@@ -13418,7 +13439,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "扣除两个相等的角。"
   },
   {
     "id": "8b-normal-pdf85-q1",
@@ -13956,7 +13978,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨别一次幂和非零倍数。"
   },
   {
     "id": "8b-normal-pdf85-q3",
@@ -14268,7 +14291,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨认含参数的非零比例系数。"
   },
   {
     "id": "8b-normal-pdf85-q4",
@@ -14709,7 +14733,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从负横坐标求系数。"
   },
   {
     "id": "8b-normal-pdf85-q6",
@@ -14962,7 +14987,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用分数输入定系数再逆求输入。"
   },
   {
     "id": "8b-normal-pdf85-q7",
@@ -15286,7 +15312,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从零截距候选中剔除零系数。"
   },
   {
     "id": "8b-normal-pdf85-q8",
@@ -15610,7 +15637,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "联查指数、系数和常数项。"
   },
   {
     "id": "8b-normal-pdf85-q9",
@@ -16062,7 +16090,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "根据带方向的增量求比值。"
   },
   {
     "id": "8b-normal-pdf85-q11-s1",
@@ -16528,7 +16557,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "先定比例系数再代入负自变量。"
   },
   {
     "id": "8b-normal-pdf89-q1",
@@ -16981,7 +17011,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从m为负推断−m的符号并排序。"
   },
   {
     "id": "8b-normal-pdf89-q4",
@@ -17242,7 +17273,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由负分数系数判断增减。"
   },
   {
     "id": "8b-normal-pdf89-q5",
@@ -17697,7 +17729,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由第三象限推出和的符号再判图像。"
   },
   {
     "id": "8b-normal-pdf89-q7",
@@ -18246,7 +18279,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "消去二次项后复查一次项。"
   },
   {
     "id": "8b-normal-pdf93-q1",
@@ -18499,7 +18533,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将隐式关系整理成一次式。"
   },
   {
     "id": "8b-normal-pdf93-q3",
@@ -18760,7 +18795,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "解绝对值指数条件并排除降次。"
   },
   {
     "id": "8b-normal-pdf93-q4",
@@ -19207,7 +19243,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨明正比例与一次函数的包含关系。"
   },
   {
     "id": "8b-normal-pdf93-q6",
@@ -20226,7 +20263,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "区分首重费用和折后续重。"
   },
   {
     "id": "8b-normal-pdf93-q11-s1",
@@ -20852,7 +20890,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "同步变换三段不等式。"
   },
   {
     "id": "8b-normal-pdf120-q1",
@@ -21131,7 +21170,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "排除分母带常数加项的式子。"
   },
   {
     "id": "8b-normal-pdf120-q2",
@@ -22243,7 +22283,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "解线性指数条件后验系数。"
   },
   {
     "id": "8b-normal-pdf120-q6",
@@ -22752,7 +22793,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "消去含倍数的中间量z。"
   },
   {
     "id": "8b-normal-pdf121-q9",
@@ -23686,7 +23728,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "区分与平方成反比和与底数成反比。"
   },
   {
     "id": "8b-normal-pdf121-q12",
@@ -24581,7 +24624,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用已知点的乘积逐点核验。"
   },
   {
     "id": "8b-normal-pdf122-q3",
@@ -25188,7 +25232,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从绝对值指数的两根中筛掉零系数。"
   },
   {
     "id": "8b-normal-pdf122-q5",
@@ -26589,7 +26634,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由负区间上的函数值倒推系数符号。"
   },
   {
     "id": "8b-normal-pdf13-q1",
@@ -26874,7 +26920,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "44809cbe5fa8f6be1fc7520228a93b0cd0f1248218e6ba64099b91b0f3c4b45c.png"
+    "studentDiagramAsset": "44809cbe5fa8f6be1fc7520228a93b0cd0f1248218e6ba64099b91b0f3c4b45c.png",
+    "purpose": "从对角等量推出其余角。"
   },
   {
     "id": "8b-normal-pdf13-q4",
@@ -27240,7 +27287,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2483be4c77259364a34d4ddd88297a430875dc8881303e1c7183b46f51db574c.png"
+    "studentDiagramAsset": "2483be4c77259364a34d4ddd88297a430875dc8881303e1c7183b46f51db574c.png",
+    "purpose": "用内错角转移半角。"
   },
   {
     "id": "8b-normal-pdf13-q5",
@@ -27506,7 +27554,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把对边相等写成未知数方程。"
   },
   {
     "id": "8b-normal-pdf13-q6",
@@ -27780,7 +27829,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "按短边匹配给定高。"
   },
   {
     "id": "8b-normal-pdf13-q7",
@@ -28462,7 +28512,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "edb4940002375404df782577401abf39a006403293912bc5e6e52e22e6588797.png"
+    "studentDiagramAsset": "edb4940002375404df782577401abf39a006403293912bc5e6e52e22e6588797.png",
+    "purpose": "结合对边长度确定被截边段。"
   },
   {
     "id": "8b-normal-pdf18-q1",
@@ -28760,7 +28811,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "辨认两组对边分别相等的充分性。"
   },
   {
     "id": "8b-normal-pdf18-q6",
@@ -29067,7 +29119,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "筛选平行且相等落在同一对边的组合。"
   },
   {
     "id": "8b-normal-pdf27-q1",
@@ -29382,7 +29435,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "区分互相平分与等长的作用。"
   },
   {
     "id": "8b-normal-pdf27-q2",
@@ -30154,7 +30208,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7477b0cd7e68d18e4b80e7e10b7957225eff115c0dbd8ee0eded96cb829de609.png"
+    "studentDiagramAsset": "7477b0cd7e68d18e4b80e7e10b7957225eff115c0dbd8ee0eded96cb829de609.png",
+    "purpose": "作垂线把矩形宽转为直角边。"
   },
   {
     "id": "8b-normal-pdf27-q5",
@@ -30427,7 +30482,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a6f6a42c13ad85944a6e20a65d33a60beb01f78794bba4f30a820e142960c4e1.png"
+    "studentDiagramAsset": "a6f6a42c13ad85944a6e20a65d33a60beb01f78794bba4f30a820e142960c4e1.png",
+    "purpose": "从水平与竖直余量限定重叠范围。"
   },
   {
     "id": "8b-normal-pdf30-q1",
@@ -31436,7 +31492,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "将两候选边长分别代回几何限制。"
   },
   {
     "id": "8b-normal-pdf30-q5",
@@ -31881,7 +31938,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "42654f516ec3d98046a8538f720cd1717990e922850711cb06d38a4456599ee0.png"
+    "studentDiagramAsset": "42654f516ec3d98046a8538f720cd1717990e922850711cb06d38a4456599ee0.png",
+    "purpose": "用半对角线和边长切换面积算法。"
   },
   {
     "id": "8b-normal-pdf30-q6",
@@ -32262,7 +32320,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由周长还原直角三角形斜边。"
   },
   {
     "id": "8b-normal-pdf30-q7",
@@ -32568,7 +32627,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "dcddba4c5380880683e9c1935dd265541ce31b4a328fea62ab14e6f9c08b5708.png"
+    "studentDiagramAsset": "dcddba4c5380880683e9c1935dd265541ce31b4a328fea62ab14e6f9c08b5708.png",
+    "purpose": "用菱形对角线交点定位中点。"
   },
   {
     "id": "8b-normal-pdf82-q3",
@@ -32823,7 +32883,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "188d9b84b027296150a60c92ff47c96a03c142664d14f2f5091471a32659fba3.png"
+    "studentDiagramAsset": "188d9b84b027296150a60c92ff47c96a03c142664d14f2f5091471a32659fba3.png",
+    "purpose": "按靠墙方向数出两条相等边。"
   },
   {
     "id": "8b-normal-pdf82-q6",
@@ -33083,7 +33144,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "39fbc5b011a99d9fd28f2ffc1111cc04fb9b7ac91d850778556e18e42b09ebef.png"
+    "studentDiagramAsset": "39fbc5b011a99d9fd28f2ffc1111cc04fb9b7ac91d850778556e18e42b09ebef.png",
+    "purpose": "先判负输入所在分支再取绝对值。"
   },
   {
     "id": "8b-normal-pdf82-q9",
@@ -33361,7 +33423,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "在弹性限度内从表格读单位变化。"
   },
   {
     "id": "8b-normal-pdf83-q10",
@@ -33653,7 +33716,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "99131f020b2c6b1559c1173a7095c99aad7aa594bbd2a38cfbd631f68ee60f79.png"
+    "studentDiagramAsset": "99131f020b2c6b1559c1173a7095c99aad7aa594bbd2a38cfbd631f68ee60f79.png",
+    "purpose": "用余下的PC作底。"
   },
   {
     "id": "8b-normal-pdf83-q11-s1",
@@ -34074,7 +34138,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用半底写高与边长的关系。"
   },
   {
     "id": "8b-normal-pdf83-q11-s2",
@@ -35054,7 +35119,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "16f32d78e132092c568a06e4ec14edaa9e2537e3b82829727156f5e1b91b7ba4.png"
+    "studentDiagramAsset": "16f32d78e132092c568a06e4ec14edaa9e2537e3b82829727156f5e1b91b7ba4.png",
+    "purpose": "由腰10和半底6求固定高。"
   },
   {
     "id": "8b-normal-pdf83-q12-s3",
@@ -35810,7 +35876,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9f03537c5057fe0d8e9438cd4764927ec10f63e2d2a709f7d6d95664f68cbb1a.png"
+    "studentDiagramAsset": "9f03537c5057fe0d8e9438cd4764927ec10f63e2d2a709f7d6d95664f68cbb1a.png",
+    "purpose": "按链节间隙数扣重复长度。"
   },
   {
     "id": "8b-normal-pdf84-q13-s3",
@@ -36256,7 +36323,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用平移后的输入定系数。"
   },
   {
     "id": "8b-normal-pdf86-q12-s2",
@@ -36699,7 +36767,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "分别还原移项后的两个分量。"
   },
   {
     "id": "8b-normal-pdf86-q13-s2",
@@ -37369,7 +37438,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从底8提取面积系数。"
   },
   {
     "id": "8b-normal-pdf86-q14-s2",
@@ -38069,7 +38139,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由周长关系解出一次式并限制边长。"
   },
   {
     "id": "8b-normal-pdf94-q13-s1",
@@ -38321,7 +38392,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "相减消去截距后回代。"
   },
   {
     "id": "8b-normal-pdf94-q13-s2",
@@ -38764,7 +38836,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "展开两端平移量找截距。"
   },
   {
     "id": "8b-normal-pdf94-q14-s2",
@@ -39284,7 +39357,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把固定面积改写为一边关于另一边的函数。"
   },
   {
     "id": "8b-normal-pdf121-q10",
@@ -39834,7 +39908,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "fa7d659f7faca8bf98b71f3c51fd58d509f4cd94941ae195cedcae3ed39a22ef.png"
+    "studentDiagramAsset": "fa7d659f7faca8bf98b71f3c51fd58d509f4cd94941ae195cedcae3ed39a22ef.png",
+    "purpose": "把等边高代入双曲线并筛正根。"
   },
   {
     "id": "8b-normal-pdf121-q13-s1",
@@ -40562,7 +40637,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由面积与一条对角线求另一条。"
   },
   {
     "id": "8b-normal-pdf54-q1",
@@ -40818,7 +40894,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2325565ffead1b59f35ae6a0437aa7980d760bd93dbc255f9c7fb2454f1ac3ed.png"
+    "studentDiagramAsset": "2325565ffead1b59f35ae6a0437aa7980d760bd93dbc255f9c7fb2454f1ac3ed.png",
+    "purpose": "用棋子间距校准单位。"
   },
   {
     "id": "8b-normal-pdf55-q12-s1",
@@ -41085,7 +41162,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从横坐标反解a再代纵坐标。"
   },
   {
     "id": "8b-normal-pdf55-q12-s2",
@@ -41969,7 +42047,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由两次运算结果联立反求输入。"
   },
   {
     "id": "8b-normal-pdf56-q11-s1",
@@ -42218,7 +42297,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9d95fef55c448431d8ddbb2905346e096402ce91d6897b91eb5cf898e6cf4375.png"
+    "studentDiagramAsset": "9d95fef55c448431d8ddbb2905346e096402ce91d6897b91eb5cf898e6cf4375.png",
+    "purpose": "按向左向下的位移写负坐标。"
   },
   {
     "id": "8b-normal-pdf56-q11-s2",
@@ -42708,7 +42788,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "9d95fef55c448431d8ddbb2905346e096402ce91d6897b91eb5cf898e6cf4375.png"
+    "studentDiagramAsset": "9d95fef55c448431d8ddbb2905346e096402ce91d6897b91eb5cf898e6cf4375.png",
+    "purpose": "按ABCD顺序找AD的同向位移。"
   },
   {
     "id": "8b-normal-pdf57-q13-s1",
@@ -43192,7 +43273,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "用右侧限制确定水平边的端点。"
   },
   {
     "id": "8b-normal-pdf57-q14-s1",
@@ -43701,7 +43783,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由两种底高条件保留坐标正负支。"
   },
   {
     "id": "8b-normal-pdf87-q1",
@@ -44374,7 +44457,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "cdac231b601e607e28c970b9601f302cac3e59bec160d814cc1dac16694c040c.png"
+    "studentDiagramAsset": "cdac231b601e607e28c970b9601f302cac3e59bec160d814cc1dac16694c040c.png",
+    "purpose": "先由象限分系数正负。"
   },
   {
     "id": "8b-normal-pdf87-q4",
@@ -44627,7 +44711,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "选原点和单位横坐标点连线。"
   },
   {
     "id": "8b-normal-pdf87-q5",

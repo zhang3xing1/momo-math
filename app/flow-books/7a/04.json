@@ -1347,7 +1347,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "检查补入项既可作中间项也可作最高次项的情形。"
   },
   {
     "id": "7a-enhanced-pdf53-q3",
@@ -1792,7 +1793,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "由三次项消失确定待填数，再用平方差核对常数。"
   },
   {
     "id": "7a-enhanced-pdf53-q4",
@@ -2286,7 +2288,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把前三项凑成平方，并区分分解过程与最终乘积。"
   },
   {
     "id": "7a-enhanced-pdf53-q6",
@@ -3044,7 +3047,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提出y²后继续分解剩余的平方差。"
   },
   {
     "id": "7a-enhanced-pdf53-q10",
@@ -3467,7 +3471,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "比较(x+4)²的交叉项系数确定m。"
   },
   {
     "id": "7a-enhanced-pdf53-q11",
@@ -3945,7 +3950,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由常数项保留正负两支，再分别确定m+n。"
   },
   {
     "id": "7a-enhanced-pdf53-q12",
@@ -4405,7 +4411,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从平方差与已知和恢复差，再相加消去倒数项。"
   },
   {
     "id": "7a-enhanced-pdf53-q13",
@@ -4834,7 +4841,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "平方倒数和后扣除两倍的互逆乘积。"
   },
   {
     "id": "7a-enhanced-pdf54-q15",
@@ -5275,7 +5283,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将面积写成完全平方，并用正边长排除负根。"
   },
   {
     "id": "7a-enhanced-pdf54-q16",
@@ -6235,7 +6244,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别提取两份错误分解中仍可信的一次系数和常数。"
   },
   {
     "id": "7a-enhanced-pdf54-q18",
@@ -6677,7 +6687,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "根据两种交叉项符号列全使三项式成平方的参数。"
   },
   {
     "id": "7a-enhanced-pdf54-q19",
@@ -7103,7 +7114,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按三个字母分别配方，利用非负项之和为零求积。"
   },
   {
     "id": "7a-enhanced-pdf54-q20",
@@ -8450,7 +8462,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "核查三对二倍积，逆用三项和的平方公式。"
   },
   {
     "id": "7a-enhanced-pdf54-q24",
@@ -8907,7 +8920,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "为两个含x、y的一次因式补常数，并检验所有低次项。"
   },
   {
     "id": "7a-enhanced-pdf55-q26",
@@ -9407,7 +9421,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "展开两平方抵消混合项，再提取共同的平方和。"
   },
   {
     "id": "7a-enhanced-pdf55-q27-s1",
@@ -9903,7 +9918,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "通过分组显出两处相同的y+1因式。"
   },
   {
     "id": "7a-enhanced-pdf57-q1",
@@ -10326,7 +10342,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由常数乘积恢复缺失数，再检验交叉系数。"
   },
   {
     "id": "7a-enhanced-pdf57-q2",
@@ -10773,7 +10790,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提出2xy，使余因子与给出的差相匹配。"
   },
   {
     "id": "7a-enhanced-pdf57-q3",
@@ -11298,7 +11316,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用代入−1或直接分解找出不含a+1的式子。"
   },
   {
     "id": "7a-enhanced-pdf57-q4",
@@ -11750,7 +11769,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用配方确定非负性，并以等号实例区分非负与恒正。"
   },
   {
     "id": "7a-enhanced-pdf57-q5",
@@ -12176,7 +12196,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把相邻两差看作整体，用完全平方为零得到等差关系。"
   },
   {
     "id": "7a-enhanced-pdf57-q6",
@@ -12682,7 +12703,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "f58ea72ffd58884571948df92564a55977b80d4045f5aa91e53536e3cc0651da.svg"
+    "studentDiagramAsset": "f58ea72ffd58884571948df92564a55977b80d4045f5aa91e53536e3cc0651da.svg",
+    "purpose": "合计拼片面积并由完全平方式恢复正的边长。"
   },
   {
     "id": "7a-enhanced-pdf57-q7",
@@ -13153,7 +13175,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别求系数公约数和a、a−3的最低公共次数。"
   },
   {
     "id": "7a-enhanced-pdf57-q8",
@@ -13598,7 +13621,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提取3ab并检查两项相除后剩余的字母。"
   },
   {
     "id": "7a-enhanced-pdf57-q9",
@@ -14346,7 +14370,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把4x²还原为(2x)²再用平方差分解。"
   },
   {
     "id": "7a-enhanced-pdf57-q11",
@@ -15165,7 +15190,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将含b的三项写成负的完全平方再分解。"
   },
   {
     "id": "7a-enhanced-pdf57-q13",
@@ -15662,7 +15688,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按共同的差a−b分组，使两个已知条件都能整体代入。"
   },
   {
     "id": "7a-enhanced-pdf57-q14",
@@ -16101,7 +16128,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由一次系数的一半求完全平方式的常数项。"
   },
   {
     "id": "7a-enhanced-pdf57-q15",
@@ -16539,7 +16567,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "分配常数50配成两个平方，利用零和确定x、y。"
   },
   {
     "id": "7a-enhanced-pdf57-q16",
@@ -18003,7 +18032,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "从两份各错一项的结果恢复正确系数再重新分解。"
   },
   {
     "id": "7a-enhanced-pdf58-q19",
@@ -19339,7 +19369,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将a−1整体配方，再化简平方内的线性式。"
   },
   {
     "id": "7a-enhanced-pdf58-q22",
@@ -20183,7 +20214,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "重排a的各项组成负的差平方，再与b²合并分解。"
   },
   {
     "id": "7a-enhanced-pdf59-q24",
@@ -20680,7 +20712,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提取重复结构x²−x换元，还原后继续拆分两个二次式。"
   },
   {
     "id": "7a-enhanced-pdf59-q25-s1-i",
@@ -25772,7 +25805,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "同时满足五次项消失、四次项保留两个条件。"
   },
   {
     "id": "7a-enhanced-pdf6-q3",
@@ -26093,7 +26127,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "在两个字母都必须出现的条件下分配总次数2。"
   },
   {
     "id": "7a-enhanced-pdf6-q4",
@@ -27307,7 +27342,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "bd74679eee4e59e89a40541345de78a46d0738bcef737b96649c434f3768574c.png"
+    "studentDiagramAsset": "bd74679eee4e59e89a40541345de78a46d0738bcef737b96649c434f3768574c.png",
+    "purpose": "写出两种摆放的高度关系，作差消去大卡高度。"
   },
   {
     "id": "7a-enhanced-pdf6-q7",
@@ -27626,7 +27662,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将π计入带负号的数值系数，按r的指数定次数。"
   },
   {
     "id": "7a-enhanced-pdf6-q8",
@@ -27945,7 +27982,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "依指定系数和两个字母指数构造单项式。"
   },
   {
     "id": "7a-enhanced-pdf6-q9",
@@ -28288,7 +28326,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "识别各项都含字母时的零常数项。"
   },
   {
     "id": "7a-enhanced-pdf6-q10",
@@ -28631,7 +28670,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "逐项计算总次数并把最高次数与项数分开填写。"
   },
   {
     "id": "7a-enhanced-pdf7-q11",
@@ -28989,7 +29029,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "按x升幂排列，把只含y的项放在最前。"
   },
   {
     "id": "7a-enhanced-pdf7-q12",
@@ -29347,7 +29388,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "按y降幂排列，把不含y的项放在最后。"
   },
   {
     "id": "7a-enhanced-pdf7-q13",
@@ -29727,7 +29769,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从同类项条件求出负底数和指数，再算其奇次幂。"
   },
   {
     "id": "7a-enhanced-pdf7-q14",
@@ -30086,7 +30129,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "提取−2，保持m−2n整体代入。"
   },
   {
     "id": "7a-enhanced-pdf7-q15",
@@ -30449,7 +30493,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将相反数、互为倒数及负数绝对值转成系数条件。"
   },
   {
     "id": "7a-enhanced-pdf7-q16",
@@ -30813,7 +30858,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将x−2y视为同一因子合并分数系数后代值。"
   },
   {
     "id": "7a-enhanced-pdf7-q17",
@@ -31187,7 +31233,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "把目标拆为第一条件的两倍加第二条件。"
   },
   {
     "id": "7a-enhanced-pdf7-q18",
@@ -31561,7 +31608,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "用两条件的倍数作差并核对c的系数。"
   },
   {
     "id": "7a-enhanced-pdf7-q19",
@@ -32584,7 +32632,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别合并xy²和x²y，再处理分数与负值代入。"
   },
   {
     "id": "7a-enhanced-pdf7-q22",
@@ -32998,7 +33047,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由和仍是单项式反求指数参数，再代入多项式。"
   },
   {
     "id": "7a-enhanced-pdf8-q23",
@@ -33408,7 +33458,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由三次与一次系数为零定参并处理偶次大幂。"
   },
   {
     "id": "7a-enhanced-pdf8-q24-s1",
@@ -33769,7 +33820,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "利用零代入隔离常数项c。"
   },
   {
     "id": "7a-enhanced-pdf8-q24-s2",
@@ -34130,7 +34182,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "代入1后扣除已知一次项贡献，求其余系数之和。"
   },
   {
     "id": "7a-enhanced-pdf8-q24-s3",
@@ -34496,7 +34549,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "利用奇次部分在相反数处变号、常数不变推算函数值。"
   },
   {
     "id": "7a-enhanced-pdf8-q24-s4",
@@ -34881,7 +34935,8 @@
       }
     ],
     "relations": [],
-    "studentContext": "(3)已知x=3时值为−1，求x=−3时该式的值。"
+    "studentContext": "(3)已知x=3时值为−1，求x=−3时该式的值。",
+    "purpose": "联用x=3时的代入条件和系数比例比较a+b与c。"
   },
   {
     "id": "7a-enhanced-pdf8-q25",
@@ -35298,7 +35353,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按非负整数指数、非零项数与最高总次数逐项筛选a、b。"
   },
   {
     "id": "7a-enhanced-pdf8-q26",
@@ -36031,7 +36087,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "3b7a847a3ccff30b27af8420924861a5a6d48a4aa0573a4fa917fa338d91952d.png"
+    "studentDiagramAsset": "3b7a847a3ccff30b27af8420924861a5a6d48a4aa0573a4fa917fa338d91952d.png",
+    "purpose": "从矩形面积中扣除两个半径3的四分之一圆。"
   },
   {
     "id": "7a-enhanced-pdf9-q27-s2",
@@ -36468,7 +36525,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "3b7a847a3ccff30b27af8420924861a5a6d48a4aa0573a4fa917fa338d91952d.png"
+    "studentDiagramAsset": "3b7a847a3ccff30b27af8420924861a5a6d48a4aa0573a4fa917fa338d91952d.png",
+    "purpose": "分别计算两侧扇形与中央半圆面积，再算透光部分。"
   },
   {
     "id": "7a-enhanced-pdf9-q27-s3",
@@ -37430,7 +37488,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "39197c0fd02a7e21843f94222ba6dbfd74ef97e0cdbcc70bc21640875d8bd89b.png"
+    "studentDiagramAsset": "39197c0fd02a7e21843f94222ba6dbfd74ef97e0cdbcc70bc21640875d8bd89b.png",
+    "purpose": "由常数项和最高次数定位数轴两点并求绝对距离。"
   },
   {
     "id": "7a-enhanced-pdf9-q28-s2",
@@ -38705,7 +38764,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "核查添括号时正负号对被括各项的影响。"
   },
   {
     "id": "7a-enhanced-pdf10-q2",
@@ -39066,7 +39126,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将目标的−x+y还原为已知差的相反数。"
   },
   {
     "id": "7a-enhanced-pdf10-q3",
@@ -39469,7 +39530,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由展开后的二次系数−8+2m消失求m。"
   },
   {
     "id": "7a-enhanced-pdf10-q4",
@@ -39830,7 +39892,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "整体减去B后再代入负数a。"
   },
   {
     "id": "7a-enhanced-pdf10-q5",
@@ -40146,7 +40209,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别追踪符号交替、系数等差增长与指数递增。"
   },
   {
     "id": "7a-enhanced-pdf10-q6",
@@ -41086,7 +41150,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "构造加上x后不合并也不抵消的二次三项式。"
   },
   {
     "id": "7a-enhanced-pdf10-q8",
@@ -41437,7 +41502,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用被减式减已知差，反求括号中的整式。"
   },
   {
     "id": "7a-enhanced-pdf10-q9",
@@ -41780,7 +41846,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "去掉双层括号后按指定分组重新提取负号。"
   },
   {
     "id": "7a-enhanced-pdf10-q10",
@@ -42131,7 +42198,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从已知和中减去多项式3x²+9x并合并同类项。"
   },
   {
     "id": "7a-enhanced-pdf10-q11",
@@ -42553,7 +42621,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "联用x²项相消和y的幂次匹配确定参数。"
   },
   {
     "id": "7a-enhanced-pdf10-q12",
@@ -43278,7 +43347,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将−2乘到A的每一项再与B合并。"
   },
   {
     "id": "7a-enhanced-pdf10-q14",
@@ -43644,7 +43714,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "purpose": "按实际误写的加法反推原多项式M。"
   },
   {
     "id": "7a-enhanced-pdf10-q15",
@@ -44047,7 +44118,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "找全两式中贡献二次项的三部分系数并令和为零。"
   },
   {
     "id": "7a-enhanced-pdf11-q16",
@@ -44406,7 +44478,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "重组为x−xy的倍数，避免分别求x和y。"
   },
   {
     "id": "7a-enhanced-pdf11-q17",
@@ -44768,7 +44841,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用两个给定二次式作线性组合并核查混合项系数。"
   },
   {
     "id": "7a-enhanced-pdf11-q18",
@@ -46251,7 +46325,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "逐项分配括号前的倍数，先合并再代入带符号分数。"
   },
   {
     "id": "7a-enhanced-pdf11-q22",
@@ -46659,7 +46734,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按x²、xy、y²三类分别比较系数后求组合值。"
   },
   {
     "id": "7a-enhanced-pdf12-q23",
@@ -47067,7 +47143,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由与x无关令两项系数为零，再化简参数多项式的差。"
   },
   {
     "id": "7a-enhanced-pdf12-q24-s1",
@@ -47420,7 +47497,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "计算2A−3B+C时检查负倍数与分数系数相乘的符号。"
   },
   {
     "id": "7a-enhanced-pdf12-q24-s2",
@@ -47783,7 +47861,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "在化简所得二次式中区分平方项与负的混合积。"
   },
   {
     "id": "7a-enhanced-pdf12-q25-s1",
@@ -49816,7 +49895,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "2f1e9fd75ef6856058db3fc60462bce07fd5de6330d4f3eb474c7887d53a541d.png"
+    "studentDiagramAsset": "2f1e9fd75ef6856058db3fc60462bce07fd5de6330d4f3eb474c7887d53a541d.png",
+    "purpose": "分清直径和半径，分别表示半圆与矩形区域面积。"
   },
   {
     "id": "7a-enhanced-pdf13-q27-s2",
@@ -51842,7 +51922,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "借代入−1构造交错系数和，并核对目标的首项符号。"
   },
   {
     "id": "7a-enhanced-pdf15-q3",
@@ -52251,7 +52332,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从两字母对应指数求出m、n并计算线性组合。"
   },
   {
     "id": "7a-enhanced-pdf15-q4",
@@ -52610,7 +52692,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把x²−4x看成整体合并后再用已知等式。"
   },
   {
     "id": "7a-enhanced-pdf15-q5",
@@ -53013,7 +53096,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "找出二次项的总系数6−3a并令其消失。"
   },
   {
     "id": "7a-enhanced-pdf15-q6",
@@ -53734,7 +53818,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "构造与2a字母及指数相同而系数可异的项。"
   },
   {
     "id": "7a-enhanced-pdf15-q8",
@@ -54077,7 +54162,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由各项最高次数判断三个一次项之和的次数。"
   },
   {
     "id": "7a-enhanced-pdf15-q9",
@@ -54420,7 +54506,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "去负括号后保留a−d，重组余下两项。"
   },
   {
     "id": "7a-enhanced-pdf15-q10",
@@ -54808,7 +54895,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "由两组指数相等先求参数，再相加同类项的系数。"
   },
   {
     "id": "7a-enhanced-pdf15-q11",
@@ -55151,7 +55239,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "按x的次数而非各项总次数降幂排列。"
   },
   {
     "id": "7a-enhanced-pdf15-q12",
@@ -55510,7 +55599,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把−a+b作为给定差的相反数整体代入。"
   },
   {
     "id": "7a-enhanced-pdf15-q13",
@@ -55939,7 +56029,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "用零值和反例检查绝对值、同号与整式定义的边界。"
   },
   {
     "id": "7a-enhanced-pdf16-q14",
@@ -56290,7 +56381,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "展开2A−B时将B中的两个负项同时改号。"
   },
   {
     "id": "7a-enhanced-pdf16-q15",
@@ -56690,7 +56782,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分类检查中间项能与哪一项相消，并列全绝对值指数的分支。"
   },
   {
     "id": "7a-enhanced-pdf16-q16",
@@ -57446,7 +57539,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把已知等式倍乘得到x−2y，再统一表达一次与二次部分。"
   },
   {
     "id": "7a-enhanced-pdf16-q18",
@@ -58505,7 +58599,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "6d8bed795ee90232178ec30414b7b37872c7cbb35dca34b88bb722cf544470be.png"
+    "studentDiagramAsset": "6d8bed795ee90232178ec30414b7b37872c7cbb35dca34b88bb722cf544470be.png",
+    "purpose": "沿T形外轮廓追踪旋转后的边段，剔除内部拼缝。"
   },
   {
     "id": "7a-enhanced-pdf17-q21",
@@ -58850,7 +58945,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先消去两个相反的二次项，再合并一次项和常数。"
   },
   {
     "id": "7a-enhanced-pdf17-q22",
@@ -59198,7 +59294,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先化简方括号，再将外层减号分配给所有项。"
   },
   {
     "id": "7a-enhanced-pdf17-q23",
@@ -59564,7 +59661,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分开合并a、b²的分数系数并代入分数平方。"
   },
   {
     "id": "7a-enhanced-pdf17-q24",
@@ -59991,7 +60089,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "从同类项求指数，用非负数互为相反数确定大幂底数。"
   },
   {
     "id": "7a-enhanced-pdf18-q25-s1",
@@ -60351,7 +60450,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "逐层去括号，检查m项是否完全抵消。"
   },
   {
     "id": "7a-enhanced-pdf18-q25-s2",
@@ -60753,7 +60853,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将互为倒数转换为mn=1，先解n再反求m。"
   },
   {
     "id": "7a-enhanced-pdf18-q26-s1",
@@ -61190,7 +61291,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "51b3246c0c3949d12202c686a2e03e778c318b8e4689618fb96482b42f7969f8.png"
+    "studentDiagramAsset": "51b3246c0c3949d12202c686a2e03e778c318b8e4689618fb96482b42f7969f8.png",
+    "purpose": "分别扣除两个三角形与一个矩形，核查面积是否重复计算。"
   },
   {
     "id": "7a-enhanced-pdf18-q26-s2",
@@ -61629,7 +61731,8 @@
       }
     ],
     "relations": [],
-    "studentDiagramAsset": "51b3246c0c3949d12202c686a2e03e778c318b8e4689618fb96482b42f7969f8.png"
+    "studentDiagramAsset": "51b3246c0c3949d12202c686a2e03e778c318b8e4689618fb96482b42f7969f8.png",
+    "purpose": "将具体剪切尺寸代入剩余面积式并检查能否无重叠放置。"
   },
   {
     "id": "7a-enhanced-pdf19-q27-s1",
@@ -62005,7 +62108,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先化简M，再由平方与绝对值和为零确定代入值。"
   },
   {
     "id": "7a-enhanced-pdf19-q27-s2",
@@ -62410,7 +62514,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将y看成常数，令M中x的系数为零。"
   },
   {
     "id": "7a-enhanced-pdf19-q27-s3",
@@ -64654,7 +64759,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "区分幂相乘时加指数与异次幂相加不能合并。"
   },
   {
     "id": "7a-enhanced-pdf20-q2",
@@ -65015,7 +65121,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "立方负单项式时同时处理符号和b的嵌套指数。"
   },
   {
     "id": "7a-enhanced-pdf20-q3",
@@ -65360,7 +65467,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "识别含负号的整体底数并据此判别同底数幂。"
   },
   {
     "id": "7a-enhanced-pdf20-q4",
@@ -66608,7 +66716,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "利用偶次幂将三个因子统一成底数−a再合并。"
   },
   {
     "id": "7a-enhanced-pdf20-q8",
@@ -66953,7 +67062,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先处理相乘的两个负号，再累加三个指数。"
   },
   {
     "id": "7a-enhanced-pdf20-q9",
@@ -67316,7 +67426,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别化简两个嵌套幂，核对负底数偶次方的符号。"
   },
   {
     "id": "7a-enhanced-pdf20-q10",
@@ -67679,7 +67790,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "比较外层平方与立方对负号的不同作用再相乘。"
   },
   {
     "id": "7a-enhanced-pdf20-q11",
@@ -68024,7 +68136,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "先计算同底幂乘积，再合并两个三次项。"
   },
   {
     "id": "7a-enhanced-pdf20-q12",
@@ -68387,7 +68500,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "利用偶指数和互逆底数配对，找出多出的一次因子。"
   },
   {
     "id": "7a-enhanced-pdf20-q13",
@@ -68793,7 +68907,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "在幂恒等式语境下比较乘方与乘积的指数求m。"
   },
   {
     "id": "7a-enhanced-pdf20-q14",
@@ -69348,7 +69463,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别将4和27改写成已知底数的幂后整体代换。"
   },
   {
     "id": "7a-enhanced-pdf20-q15",
@@ -69903,7 +70019,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "统一成底数3，使组合指数与已知一次关系一致。"
   },
   {
     "id": "7a-enhanced-pdf20-q16",
@@ -70490,7 +70607,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分离指数中多出的1，用非零底数反求原幂。"
   },
   {
     "id": "7a-enhanced-pdf20-q17",
@@ -71123,7 +71241,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "关于a、b分别合并指数，由两条指数关系求xy。"
   },
   {
     "id": "7a-enhanced-pdf20-q18",
@@ -71726,7 +71845,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "把五个相同幂的和转成5倍该幂，再比较指数。"
   },
   {
     "id": "7a-enhanced-pdf20-q19",
@@ -72113,7 +72233,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将系数与字母同时平方，并识别已知幂的三次方。"
   },
   {
     "id": "7a-enhanced-pdf20-q20",
@@ -72884,7 +73005,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "分别化简两个乘积，检验所得x、y指数能否合并。"
   },
   {
     "id": "7a-enhanced-pdf21-q22",
@@ -73260,7 +73382,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "统一相反的差作底数，并核查两处奇次幂的负号。"
   },
   {
     "id": "7a-enhanced-pdf21-q23",
@@ -73626,6 +73749,7 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "relations": []
+    "relations": [],
+    "purpose": "将带分数化为假分数，拆出公共指数配对简算。"
   }
 ]

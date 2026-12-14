@@ -267,7 +267,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "118fa6197dd7c3a214e06e834557fa00ffbf0a712d05406154a6dee4e3d79ae1.png"
+    "studentDiagramAsset": "118fa6197dd7c3a214e06e834557fa00ffbf0a712d05406154a6dee4e3d79ae1.png",
+    "purpose": "作CE垂线由全等求C与OC斜率。"
   },
   {
     "pdfPage": 69,
@@ -614,7 +615,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "从(2,1)取等长垂直分量。"
   },
   {
     "pdfPage": 69,
@@ -1239,7 +1241,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "e09964af136adfb4f053b9695faba5a8e5288ed37d2e003db3e6ccbe7c8cdf53.png"
+    "studentDiagramAsset": "e09964af136adfb4f053b9695faba5a8e5288ed37d2e003db3e6ccbe7c8cdf53.png",
+    "purpose": "由乙的全程与终点时刻读取总用时。"
   },
   {
     "pdfPage": 69,
@@ -2142,7 +2145,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由质量体积比求单位体积质量。"
   },
   {
     "pdfPage": 70,
@@ -3378,7 +3382,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a32db16ab037b1ce293ff5f8c39013976657f15ca9b8207e5fb7051be14de523.png"
+    "studentDiagramAsset": "a32db16ab037b1ce293ff5f8c39013976657f15ca9b8207e5fb7051be14de523.png",
+    "purpose": "从面积减半找OP正反方向两点。"
   },
   {
     "pdfPage": 71,
@@ -4084,7 +4089,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "17e31510b41208b819368215be91faf683bca9db0d5106b9dbc84927bff41499.png"
+    "studentDiagramAsset": "17e31510b41208b819368215be91faf683bca9db0d5106b9dbc84927bff41499.png",
+    "purpose": "对(3,4)作顺时针四分之一周再合成。"
   },
   {
     "pdfPage": 71,
@@ -8724,7 +8730,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "fa75e69adf688877b9fa5d4a14a188e61a537420b8e176a592df412d918825ca.png"
+    "studentDiagramAsset": "fa75e69adf688877b9fa5d4a14a188e61a537420b8e176a592df412d918825ca.png",
+    "purpose": "以竖直OC为底读P到纵轴的距离。"
   },
   {
     "pdfPage": 75,
@@ -10199,7 +10206,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c6808a9cb1f8543672dcb7927ddeada6aa76de40df7831d359d41edca6992774.png"
+    "studentDiagramAsset": "c6808a9cb1f8543672dcb7927ddeada6aa76de40df7831d359d41edca6992774.png",
+    "purpose": "用等腰直角斜边的中点定位Q。"
   },
   {
     "pdfPage": 76,
@@ -10374,7 +10382,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "85c5b832eb9daedc8ac046020781afc9ef8ef4842782f6bb11f19aadfcdf883b.png"
+    "studentDiagramAsset": "85c5b832eb9daedc8ac046020781afc9ef8ef4842782f6bb11f19aadfcdf883b.png",
+    "purpose": "从交点两侧读出两线相对高低。"
   },
   {
     "pdfPage": 76,
@@ -10983,7 +10992,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "2cf649db87b856807379ee78b6b061020cacdb19fc92ceff9b97f249f1391944.png"
+    "studentDiagramAsset": "2cf649db87b856807379ee78b6b061020cacdb19fc92ceff9b97f249f1391944.png",
+    "purpose": "从交点纵坐标反求横坐标并排等号。"
   },
   {
     "pdfPage": 77,
@@ -12328,7 +12338,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "553db636edcf099185a4aa89243ed49b614c926cd93501842eb2b6de98047860.png"
+    "studentDiagramAsset": "553db636edcf099185a4aa89243ed49b614c926cd93501842eb2b6de98047860.png",
+    "purpose": "从两轴交点提取旋转前方向。"
   },
   {
     "pdfPage": 77,
@@ -17372,7 +17383,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "92f8c4918e77f13982c4ef7eb80dacf1d5f9a8dacddbe677c910e3206057e20d.png"
+    "studentDiagramAsset": "92f8c4918e77f13982c4ef7eb80dacf1d5f9a8dacddbe677c910e3206057e20d.png",
+    "purpose": "把HM与HN方向的单位位移合成为定点。"
   },
   {
     "pdfPage": 81,
@@ -17596,7 +17608,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由固定水池容积解释底面积和高度反比。"
   },
   {
     "pdfPage": 81,
@@ -20218,7 +20231,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "把不足整档的用量写成向上取整。"
   },
   {
     "pdfPage": 83,
@@ -20634,7 +20648,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "739a425f9fda085e83e3cd36b5a8a0bcca71abd784c4e0a7e683afbe15e72815.png"
+    "studentDiagramAsset": "739a425f9fda085e83e3cd36b5a8a0bcca71abd784c4e0a7e683afbe15e72815.png",
+    "purpose": "关于纵轴反射含参点并求光路线。"
   },
   {
     "pdfPage": 83,
@@ -21418,7 +21433,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0b8af099a065ad83717be738c90e7c0ea278be04779402a0f261a80f2b210195.png"
+    "studentDiagramAsset": "0b8af099a065ad83717be738c90e7c0ea278be04779402a0f261a80f2b210195.png",
+    "purpose": "用三类车辆总数与载量压缩整数范围。"
   },
   {
     "pdfPage": 84,
@@ -22791,7 +22807,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "0baaf93042b658b961a8e91614ff3f2299d22333ee7e595812a00190d2de52f7.png"
+    "studentDiagramAsset": "0baaf93042b658b961a8e91614ff3f2299d22333ee7e595812a00190d2de52f7.png",
+    "purpose": "以甲晚出发时刻为界读取两条线。"
   },
   {
     "pdfPage": 86,
@@ -23911,7 +23928,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "由奖品单价求整数搭配。"
   },
   {
     "pdfPage": 87,
@@ -24515,7 +24533,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "017965fd89d2d289f0debb4fe7e45a4bbf4023029e9cd0d8ece1239f01aad5d7.png"
+    "studentDiagramAsset": "017965fd89d2d289f0debb4fe7e45a4bbf4023029e9cd0d8ece1239f01aad5d7.png",
+    "purpose": "从前段价格变化提取单位增量再筛方案。"
   },
   {
     "pdfPage": 88,
@@ -27913,7 +27932,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "c999e2d5aa6bcd28c8bc8b59f5508d93e31d5df7dc11c5785e4bde7f227739c5.png"
+    "studentDiagramAsset": "c999e2d5aa6bcd28c8bc8b59f5508d93e31d5df7dc11c5785e4bde7f227739c5.png",
+    "purpose": "以B为基点旋转BA并恢复截点。"
   },
   {
     "pdfPage": 90,
@@ -30043,7 +30063,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "b5bf81602590ed1bcc20ac090597ef5e1ea90c6200c8fffb8ffa53d725fc1d91.png"
+    "studentDiagramAsset": "b5bf81602590ed1bcc20ac090597ef5e1ea90c6200c8fffb8ffa53d725fc1d91.png",
+    "purpose": "解释起点880对应的实际量。"
   },
   {
     "pdfPage": 92,
@@ -30669,7 +30690,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "分设两种进价并由两笔总量消元。"
   },
   {
     "pdfPage": 92,
@@ -31673,7 +31695,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "404766763e785adf94e84fc2a4ce6b8c3c242d802a8651caf1e78a1b7f62e014.png"
+    "studentDiagramAsset": "404766763e785adf94e84fc2a4ce6b8c3c242d802a8651caf1e78a1b7f62e014.png",
+    "purpose": "由甲的首段速率表达共同时间下的位置。"
   },
   {
     "pdfPage": 93,
@@ -33923,7 +33946,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "f43e753aa2d595c087cc72f11fcc99b19936ecbd0342b1ce0c786aaa9f3b86ed.png"
+    "studentDiagramAsset": "f43e753aa2d595c087cc72f11fcc99b19936ecbd0342b1ce0c786aaa9f3b86ed.png",
+    "purpose": "分算轴两侧面积后换BC作底。"
   },
   {
     "pdfPage": 46,
@@ -39457,7 +39481,8 @@
       }
     ],
     "contractVersion": 2,
-    "relations": []
+    "relations": [],
+    "purpose": "轮换三处相邻边的公共顶点。"
   },
   {
     "pdfPage": 50,
@@ -40351,7 +40376,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "a936332e97708c57d60d727d1f1191f9bcc16bb6d1cb45642610a848fd9bd6a5.png"
+    "studentDiagramAsset": "a936332e97708c57d60d727d1f1191f9bcc16bb6d1cb45642610a848fd9bd6a5.png",
+    "purpose": "用横坐标平均与纵坐标相同求镜像。"
   },
   {
     "pdfPage": 50,
@@ -40589,7 +40615,8 @@
     ],
     "contractVersion": 2,
     "relations": [],
-    "studentDiagramAsset": "7d441be6fbbe8790ed680130b4cd339b65e70d7e3c170cb503da759027fe487d.png"
+    "studentDiagramAsset": "7d441be6fbbe8790ed680130b4cd339b65e70d7e3c170cb503da759027fe487d.png",
+    "purpose": "由BA位移写两种垂直等长方向。"
   },
   {
     "pdfPage": 50,
@@ -41307,7 +41334,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "cc08bc5afa28ebcc56b399bed4c46357e8562342c58a5d70d3b6e932149a0c69.png"
+    "studentDiagramAsset": "cc08bc5afa28ebcc56b399bed4c46357e8562342c58a5d70d3b6e932149a0c69.png",
+    "purpose": "用外接矩形扣除三块直角三角形。"
   },
   {
     "pdfPage": 51,

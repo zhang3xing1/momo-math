@@ -421,7 +421,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "9f2ff0c9c4f443187db1a696487332d4996ea01ce7c9f28ac7a19597b02d9f69.png"
+    "studentDiagramAsset": "9f2ff0c9c4f443187db1a696487332d4996ea01ce7c9f28ac7a19597b02d9f69.png",
+    "purpose": "借DE和CE及对顶角匹配交叉三角形。"
   },
   {
     "pdfPage": 116,
@@ -884,7 +885,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "656416661894ac2646eadf0e96eae92efa3ed24df1be3ef093bba467676617d1.png"
+    "studentDiagramAsset": "656416661894ac2646eadf0e96eae92efa3ed24df1be3ef093bba467676617d1.png",
+    "purpose": "借折叠等角构造两组全等并分拆PQ。"
   },
   {
     "pdfPage": 114,
@@ -1266,7 +1268,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "b3c2a625242645861841bc7bcc2409ae0123513346ed6aa18209611bc673c9c6.png"
+    "studentDiagramAsset": "b3c2a625242645861841bc7bcc2409ae0123513346ed6aa18209611bc673c9c6.png",
+    "purpose": "用高度差2从面积反求BC。"
   },
   {
     "pdfPage": 118,
@@ -1697,7 +1700,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "ec08aa613f397acdb34839d731f586e98cbab0159d747615d5de6c0e54ee4632.png"
+    "studentDiagramAsset": "ec08aa613f397acdb34839d731f586e98cbab0159d747615d5de6c0e54ee4632.png",
+    "purpose": "以3t和4t算面积再换底求C的高度。"
   },
   {
     "pdfPage": 114,
@@ -2106,7 +2110,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "ac2f8152b4d65a72626223a65e137b50ef5747c308c5b950d4c95dac0fb6848a.png"
+    "studentDiagramAsset": "ac2f8152b4d65a72626223a65e137b50ef5747c308c5b950d4c95dac0fb6848a.png",
+    "purpose": "由折叠保长求BF再算AE。"
   },
   {
     "pdfPage": 118,
@@ -2645,7 +2650,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "c29b20e1f5d13c17dfca7e5c89a9fc5db53319a9ff4f4c1c3cbb9c11e82605e7.png"
+    "studentDiagramAsset": "c29b20e1f5d13c17dfca7e5c89a9fc5db53319a9ff4f4c1c3cbb9c11e82605e7.png",
+    "purpose": "以原像两组距离核验AG候选值。"
   },
   {
     "pdfPage": 118,
@@ -3224,7 +3230,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "c29b20e1f5d13c17dfca7e5c89a9fc5db53319a9ff4f4c1c3cbb9c11e82605e7.png"
+    "studentDiagramAsset": "c29b20e1f5d13c17dfca7e5c89a9fc5db53319a9ff4f4c1c3cbb9c11e82605e7.png",
+    "purpose": "用两组距离平方求AG并回验像点。"
   },
   {
     "pdfPage": 9,
@@ -3534,7 +3541,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "c999770e990f99924bee36aae5448384056152871dea391b4d21f0b3f26d3025.png"
+    "studentDiagramAsset": "c999770e990f99924bee36aae5448384056152871dea391b4d21f0b3f26d3025.png",
+    "purpose": "用BE等于DE把周长化为两邻边之和。"
   },
   {
     "pdfPage": 11,
@@ -3918,7 +3926,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "25101ee8f24f8361550897ece7a57d94047180f84d02ff6781da9b6f8431d389.png"
+    "studentDiagramAsset": "25101ee8f24f8361550897ece7a57d94047180f84d02ff6781da9b6f8431d389.png",
+    "purpose": "从等半径作弧得到AE等于BE再验边内位置。"
   },
   {
     "pdfPage": 10,
@@ -4307,7 +4316,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "a64a1c8cf2a5cb8390ac9051dca0ba8ddfcdd149e4f63f4f56f32d38b467c4c5.png"
+    "studentDiagramAsset": "a64a1c8cf2a5cb8390ac9051dca0ba8ddfcdd149e4f63f4f56f32d38b467c4c5.png",
+    "purpose": "以剩余PD匹配BQ并核非退化时间。"
   },
   {
     "pdfPage": 116,
@@ -4657,7 +4667,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "656416661894ac2646eadf0e96eae92efa3ed24df1be3ef093bba467676617d1.png"
+    "studentDiagramAsset": "656416661894ac2646eadf0e96eae92efa3ed24df1be3ef093bba467676617d1.png",
+    "purpose": "从折叠直角和等腰角拼出两侧相等。"
   },
   {
     "pdfPage": 118,
@@ -5100,7 +5111,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "66035dd25e628467606fffea787ac122d36bfa5160872f181ba66eb5f06f6577.png"
+    "studentDiagramAsset": "66035dd25e628467606fffea787ac122d36bfa5160872f181ba66eb5f06f6577.png",
+    "purpose": "比较HA₁与HC后确定相减次序。"
   },
   {
     "pdfPage": 10,
@@ -5468,7 +5480,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "2e69dd150c0f225dae775ef6a927c61858e7d39b7f2767ece9b28a40ddf83b53.png"
+    "studentDiagramAsset": "2e69dd150c0f225dae775ef6a927c61858e7d39b7f2767ece9b28a40ddf83b53.png",
+    "purpose": "用斜边中点等距将63°拆为一份与两份。"
   },
   {
     "pdfPage": 13,
@@ -5901,7 +5914,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "7b729bce1eb063040fe682bde62460cae77eed43e08f7e1b01025e1a205580e1.png"
+    "studentDiagramAsset": "7b729bce1eb063040fe682bde62460cae77eed43e08f7e1b01025e1a205580e1.png",
+    "purpose": "作对角线确定平分线必须经过的中心。"
   },
   {
     "id": "8b-role-bf8b8d87b8fc16796d28",
@@ -6148,7 +6162,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "bb08c103a40c3ad5a7ad234e048eefce175cbe73297e7977f56be6a5f7981ba2.png"
+    "studentDiagramAsset": "bb08c103a40c3ad5a7ad234e048eefce175cbe73297e7977f56be6a5f7981ba2.png",
+    "purpose": "用中心对应解释两侧截段等长。"
   },
   {
     "pdfPage": 117,
@@ -6718,7 +6733,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "1cfe1965a9443c7cb3f8365e17707f191ccfbc1648178ccadc04932c4457841a.png"
+    "studentDiagramAsset": "1cfe1965a9443c7cb3f8365e17707f191ccfbc1648178ccadc04932c4457841a.png",
+    "purpose": "将两部分都非退化转为严格时间范围。"
   },
   {
     "pdfPage": 15,
@@ -7244,7 +7260,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "e2f553654680a87f47d48efa805ef5ecda95352e807d5a319648b1205101296f.png"
+    "studentDiagramAsset": "e2f553654680a87f47d48efa805ef5ecda95352e807d5a319648b1205101296f.png",
+    "purpose": "先转移平行四边形对边再由CE求AB。"
   },
   {
     "pdfPage": 16,
@@ -7859,7 +7876,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "d1cf25517c50186d480010c0ccb0095598f714b675fe9dd8d907a92b5ec50634.png"
+    "studentDiagramAsset": "d1cf25517c50186d480010c0ccb0095598f714b675fe9dd8d907a92b5ec50634.png",
+    "purpose": "由两组平行与30°恢复面积所需边长。"
   },
   {
     "pdfPage": 21,
@@ -8598,7 +8616,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "b5caf304128e419be8e6912d4a1643a6967c52b1fefabba462cf0186cf6ad95e.png"
+    "studentDiagramAsset": "b5caf304128e419be8e6912d4a1643a6967c52b1fefabba462cf0186cf6ad95e.png",
+    "purpose": "把BF最大转成AF最小再核两端点都可折。"
   },
   {
     "pdfPage": 21,
@@ -9337,7 +9356,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "b5caf304128e419be8e6912d4a1643a6967c52b1fefabba462cf0186cf6ad95e.png"
+    "studentDiagramAsset": "b5caf304128e419be8e6912d4a1643a6967c52b1fefabba462cf0186cf6ad95e.png",
+    "purpose": "由菱形边长和高限制折后点位。"
   },
   {
     "pdfPage": 21,
@@ -10076,7 +10096,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "b5caf304128e419be8e6912d4a1643a6967c52b1fefabba462cf0186cf6ad95e.png"
+    "studentDiagramAsset": "b5caf304128e419be8e6912d4a1643a6967c52b1fefabba462cf0186cf6ad95e.png",
+    "purpose": "从60°边长4分解出垂距与水平投影。"
   },
   {
     "id": "8b-role-5837f065dd43e07d8583",
@@ -10450,7 +10471,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "50ab165ed558436907d675f2663af1e0c5ac1ff85fabb8aa3dcc2dbedbada3cf.png"
+    "studentDiagramAsset": "50ab165ed558436907d675f2663af1e0c5ac1ff85fabb8aa3dcc2dbedbada3cf.png",
+    "purpose": "由EF对应BC恢复DE再求交点。"
   },
   {
     "id": "8b-role-f1147dd0712dc0467370",
@@ -10592,7 +10614,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "把x加两倍y的限制与余片面积联立验根。"
   },
   {
     "id": "8b-role-abc1d19301407dc3dbf5",
@@ -10725,7 +10748,8 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "从周长差恢复边差再用乘积求原面积。"
   },
   {
     "pdfPage": 9,
@@ -11075,7 +11099,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "91f88508d0f6c74dcacfa4c885e8e8489acba408fe678c762a1c1977ab56d863.png"
+    "studentDiagramAsset": "91f88508d0f6c74dcacfa4c885e8e8489acba408fe678c762a1c1977ab56d863.png",
+    "purpose": "由中心到AB距离减半确定第一次面积。"
   },
   {
     "pdfPage": 26,
@@ -11632,7 +11657,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "f827e0e5a76c068b499981f0a7ae9f7ff25fc63c9e25b99407bdc9dac6585f72.png"
+    "studentDiagramAsset": "f827e0e5a76c068b499981f0a7ae9f7ff25fc63c9e25b99407bdc9dac6585f72.png",
+    "purpose": "认准EC是斜边再相减求BC平方。"
   },
   {
     "pdfPage": 28,
@@ -12041,7 +12067,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "b81bfdd34b56c6f77212bd36607e1ab252bb604d8e0912d12c7b220e658ff3b5.png"
+    "studentDiagramAsset": "b81bfdd34b56c6f77212bd36607e1ab252bb604d8e0912d12c7b220e658ff3b5.png",
+    "purpose": "用相等邻边与两条半边建立SAS。"
   },
   {
     "pdfPage": 28,
@@ -12423,7 +12450,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "af4e0c7a90e0b61a8f8a4590e0f2ac8df56db2e471cfbbb16535c55968ba7e6e.png"
+    "studentDiagramAsset": "af4e0c7a90e0b61a8f8a4590e0f2ac8df56db2e471cfbbb16535c55968ba7e6e.png",
+    "purpose": "从共边BE和两对角推出矩形邻边等长。"
   },
   {
     "pdfPage": 27,
@@ -13041,7 +13069,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "343faf794c03c81e7220763f8dc0ada78cb7e9af2dd73cfdb6c2ad1c6bc99a18.png"
+    "studentDiagramAsset": "343faf794c03c81e7220763f8dc0ada78cb7e9af2dd73cfdb6c2ad1c6bc99a18.png",
+    "purpose": "由AD扣DF得到AF后定位直角边。"
   },
   {
     "pdfPage": 30,
@@ -13595,7 +13624,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "8af26c29f4a9d223295522b81d04cdb0193aa9c3a03999ff297dbe72e50830b7.png"
+    "studentDiagramAsset": "8af26c29f4a9d223295522b81d04cdb0193aa9c3a03999ff297dbe72e50830b7.png",
+    "purpose": "过E作垂线恢复45°旋转后的高度。"
   },
   {
     "pdfPage": 27,
@@ -14173,7 +14203,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "6a813ce8116b6778d1de6c2b4ba5248af760d747539723c5d96780e14e1575a9.png"
+    "studentDiagramAsset": "6a813ce8116b6778d1de6c2b4ba5248af760d747539723c5d96780e14e1575a9.png",
+    "purpose": "由旋转投影差还原正距离。"
   },
   {
     "id": "8b-role-83efc28bf85273cbde6e",
@@ -14517,7 +14548,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "71d0f90e84bff07b525183bd20095c80a6824c4db61ce36437be7dd66ca4d89f.png"
+    "studentDiagramAsset": "71d0f90e84bff07b525183bd20095c80a6824c4db61ce36437be7dd66ca4d89f.png",
+    "purpose": "在两个矩形中用旋转等长和夹角判全等。"
   },
   {
     "pdfPage": 29,
@@ -15092,7 +15124,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "3872340692887c72dae7f0437420608ccf765b760eea192a5652afb012475b38.png"
+    "studentDiagramAsset": "3872340692887c72dae7f0437420608ccf765b760eea192a5652afb012475b38.png",
+    "purpose": "逐端核准BG到EC的顺时针映射。"
   },
   {
     "pdfPage": 36,
@@ -15435,7 +15468,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "e25bbdf26bfd4e787f8b448fc06b07e8a919a1b14841f20854001c2c80a402d6.png"
+    "studentDiagramAsset": "e25bbdf26bfd4e787f8b448fc06b07e8a919a1b14841f20854001c2c80a402d6.png",
+    "purpose": "以Q到达B为界设共同运动范围。"
   },
   {
     "pdfPage": 27,
@@ -15764,7 +15798,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "db63bdbe45a99fedc5a59e2b8b023bb680bcda5dbe04be9d7cd2b36c9a4b4746.png"
+    "studentDiagramAsset": "db63bdbe45a99fedc5a59e2b8b023bb680bcda5dbe04be9d7cd2b36c9a4b4746.png",
+    "purpose": "由中央小正方形和拼接总长确定小片尺寸。"
   },
   {
     "pdfPage": 39,
@@ -16301,7 +16336,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "c999e5922c19140dec61407d5aea25d51a7bc1a33e16a54bde52682784bf7e45.png"
+    "studentDiagramAsset": "c999e5922c19140dec61407d5aea25d51a7bc1a33e16a54bde52682784bf7e45.png",
+    "purpose": "将CE等于4拆成E的两种位置并求DG。"
   },
   {
     "pdfPage": 36,
@@ -16650,7 +16686,8 @@
       }
     ],
     "contractVersion": 2,
-    "studentDiagramAsset": "c8cde9b507078ab7bdf2ea401fe1c21f9367057c84ffa77bb4241ef1c2cbeaa8.png"
+    "studentDiagramAsset": "c8cde9b507078ab7bdf2ea401fe1c21f9367057c84ffa77bb4241ef1c2cbeaa8.png",
+    "purpose": "从三角形底角还原多边形外角。"
   },
   {
     "id": "8b-role-32b7a48e113f7e6a34ce",
@@ -16895,6 +16932,7 @@
         }
       }
     ],
-    "contractVersion": 2
+    "contractVersion": 2,
+    "purpose": "将内外角四倍关系与平角联立。"
   }
 ]

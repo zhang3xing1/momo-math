@@ -213,7 +213,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：直接代2检查真假，相等不满足严格小于。",
+    "purpose": "逐项写出代2后的比较，特别标出两边相等的一项。"
   },
   {
     "id": "7b-normal-pdf15-q2",
@@ -607,7 +609,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "ad2647a0baed2209b9404e82ac7052701ff87de1c99d9a5408d1195ec7424aa1.svg"
+    "studentDiagramAsset": "ad2647a0baed2209b9404e82ac7052701ff87de1c99d9a5408d1195ec7424aa1.svg",
+    "difficultyReason": "编写判断（未实测）：既要读出左向闭射线，还要把备选式化到同一形式比较。",
+    "purpose": "比较区间端点1在原图和候选式中的归属。"
   },
   {
     "id": "7b-normal-pdf15-q3",
@@ -1042,7 +1046,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：折数以标价为基数，利润率以进价为基数，代式时须区分。",
+    "purpose": "分别写出打折后的售价和利润率要求的最低价。"
   },
   {
     "id": "7b-normal-pdf15-q4",
@@ -1285,7 +1291,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：须先利用正性比较倒数与1，再把小于1的条件接入顺序链。",
+    "purpose": "用1作中间量，解释0与1之间的数和它的倒数的次序。"
   },
   {
     "id": "7b-normal-pdf15-q5",
@@ -1661,7 +1669,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：平方指数条件产生两根，其中一根会让未知项消失。"
   },
   {
     "id": "7b-normal-pdf15-q6",
@@ -2037,7 +2046,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：通分后只需与零比较，尤其注意减去括号后的常数符号。",
+    "purpose": "区分非负与正，核验原分式为零时的取值。"
   },
   {
     "id": "7b-normal-pdf15-q7",
@@ -2445,7 +2456,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：最小整数对应本身可取、前一个整数不可取两个相邻门槛。",
+    "purpose": "同时代入−1与−2确定参数的两端。"
   },
   {
     "id": "7b-normal-pdf15-q8",
@@ -2638,7 +2651,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先从方向读出m的符号，再用端点比例消去另一参数。",
+    "purpose": "依据原射线判断m、n的符号后再除去公共因子。"
   },
   {
     "id": "7b-normal-pdf15-q9",
@@ -3039,7 +3054,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从不亏损换成总票款覆盖成本，等于成本的人数也算。",
+    "purpose": "用恰好收支相抵的人数检查下限能否取到。"
   },
   {
     "id": "7b-normal-pdf15-q10",
@@ -3466,7 +3483,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把降价看作售价减少，取到最低利润要求时降幅最大。",
+    "purpose": "检验按最大降幅销售时的实际利润率。"
   },
   {
     "id": "7b-normal-pdf16-q12",
@@ -3668,7 +3687,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要先从解集中筛出最小正整数，再把它当作方程的已知根反求参数。",
+    "purpose": "在代入方程前解释为何选最小正整数而非最小整数。"
   },
   {
     "id": "7b-normal-pdf16-q13(1)",
@@ -3864,7 +3885,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：总株数固定可消去一种树苗，再按不同单价匹配总费用。",
+    "purpose": "代回总株数及两种苗木的加权费用检查两个数量。"
   },
   {
     "id": "7b-normal-pdf16-q13(2)",
@@ -4266,7 +4289,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：总株数固定使两种数量此消彼长，加权合并后系数为负。",
+    "purpose": "说明多买一株甲会怎样改变加权总量。"
   },
   {
     "id": "7b-normal-pdf16-q14(1)",
@@ -4459,7 +4484,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先将两未知数写成参数式，再把它们代入额外的线性组合反求参数。",
+    "purpose": "将含m的两变量代入附加等式，回验原方程组。"
   },
   {
     "id": "7b-normal-pdf17-q1",
@@ -4843,7 +4870,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：只需核对未知数个数和次数，是否有公共解不影响分类。",
+    "purpose": "用无解的例子区分不等式组的类型与求解结果。"
   },
   {
     "id": "7b-normal-pdf17-q2",
@@ -5246,7 +5275,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "afe72e8c9e6d122b43dded367b8484a82d8fd881696412bc91cd40735372df5e.svg"
+    "studentDiagramAsset": "afe72e8c9e6d122b43dded367b8484a82d8fd881696412bc91cd40735372df5e.svg",
+    "difficultyReason": "编写判断（未实测）：两式分别求界后还要在图上区分左闭右开与相反画法。",
+    "purpose": "按两个端点的开闭和公共方向排除不合图形。"
   },
   {
     "id": "7b-normal-pdf17-q3",
@@ -5665,7 +5696,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同一临界值在有解和无解判断中归属不同，必须逐项核开闭。",
+    "purpose": "将m=2代入各判断，排查漏掉的无解情形。"
   },
   {
     "id": "7b-normal-pdf17-q5",
@@ -6055,7 +6088,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两式都给上界，比较后取小者才满足两个条件。",
+    "purpose": "用介于两上界之间的数检验哪个限制较强。"
   },
   {
     "id": "7b-normal-pdf17-q6",
@@ -6471,7 +6506,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：下界取两者较大值，另一项只须不超过3。",
+    "purpose": "说明下界小于3和等于3时为何都不改变交集。"
   },
   {
     "id": "7b-normal-pdf17-q7",
@@ -6855,7 +6892,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把区间两端拆成独立限制即可构造一组答案。",
+    "purpose": "从给定区间反写两个条件并验算交集。"
   },
   {
     "id": "7b-normal-pdf17-q9",
@@ -7282,7 +7321,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：活动下界越过零会改变整数个数，却不改变其和，须分段核对。",
+    "purpose": "解释下界跨过零时整数个数和整数和为何不同步。"
   },
   {
     "id": "7b-normal-pdf17-q10",
@@ -7465,7 +7506,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：定义直接对应左闭右开的单位区间，负数也按向下取整。",
+    "purpose": "用相邻两个负整数检验向下取整的端点。"
   },
   {
     "id": "7b-normal-pdf18-q11",
@@ -7871,7 +7914,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "901d9c15c3bb1ba61b07906931295089d9bedc01201066e16e708f31f4e7fcf2.svg"
+    "studentDiagramAsset": "901d9c15c3bb1ba61b07906931295089d9bedc01201066e16e708f31f4e7fcf2.svg",
+    "difficultyReason": "编写判断（未实测）：第二式除负数要反向，取交后两端的实心与空心不同。",
+    "purpose": "检查第二式除以−3后得到的射线方向。"
   },
   {
     "id": "7b-normal-pdf18-q12(1)",
@@ -8277,7 +8322,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "ca34c85e150266fc198ac4d4ada669d2ac1cd861f354af59ae420e71eb02c452.svg"
+    "studentDiagramAsset": "ca34c85e150266fc198ac4d4ada669d2ac1cd861f354af59ae420e71eb02c452.svg",
+    "difficultyReason": "编写判断（未实测）：代入负参数后取两式公共部分，再准确标注左右端点。",
+    "purpose": "代入m=−1并解释两端点为何画法不同。"
   },
   {
     "id": "7b-normal-pdf18-q12(2)",
@@ -8497,7 +8544,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：一端可取另一端不可取，两界重合仍无解，需再反推参数符号。",
+    "purpose": "用两个边界重合的情形检验有解的严格条件。"
   },
   {
     "id": "7b-normal-pdf18-q13(1)",
@@ -8915,7 +8964,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：消元后两个变量分别给出参数的不同界，要求同时为正。",
+    "purpose": "将两个根各自的正性要求转换为参数交集。"
   },
   {
     "id": "7b-normal-pdf18-q13(2)",
@@ -9346,7 +9397,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由两解为正夹住参数，再分别判断两个绝对值内部的符号。",
+    "purpose": "由两个根同为正数判定两个绝对值内部各自的符号。"
   },
   {
     "id": "7b-normal-pdf18-q14(1)",
@@ -9538,7 +9591,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：乘积为负要列两种异号条件，分别取交后剔除不可能的一支。",
+    "purpose": "解释异号的两种方案中哪一组没有公共解。"
   },
   {
     "id": "7b-normal-pdf19-q2",
@@ -9923,7 +9978,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同一组中严格的“大于”和允许相等的“不大于”要分别编码。",
+    "purpose": "逐项说明为何第一式左端不能等于1而第二式左端可等于5。"
   },
   {
     "id": "7b-normal-pdf19-q3",
@@ -10328,7 +10385,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两条右射线共同部分不变，需要比较两个下界并保留重合情形。",
+    "purpose": "比较k+1与2，检验重合时能否保留原解集。"
   },
   {
     "id": "7b-normal-pdf19-q4",
@@ -10730,7 +10789,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "5734f39950eee9b5bac39f431271b3dbff5fd66393a846a85802b75129707006.svg"
+    "studentDiagramAsset": "5734f39950eee9b5bac39f431271b3dbff5fd66393a846a85802b75129707006.svg",
+    "difficultyReason": "编写判断（未实测）：由图反推两个严格界，还要保证构造的两式取交恰是原图。",
+    "purpose": "依据图上两个空心点构造一组严格不等式。"
   },
   {
     "id": "7b-normal-pdf19-q6",
@@ -11146,7 +11207,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两端各由一个参数决定，分别对齐后即可求和。",
+    "purpose": "把左右端点分别配到a和b，避免交换。"
   },
   {
     "id": "7b-normal-pdf19-q7",
@@ -11562,7 +11625,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：较强下界为3，另一个下界等于3时也不改变解集。",
+    "purpose": "解释为什么m可以小于3而非只能等于3。"
   },
   {
     "id": "7b-normal-pdf19-q10",
@@ -11852,7 +11917,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "bbbbfa3eb19ee82e4f1f22715c3af02a8afbe8790cfd08d5004d7471ba4b0778.svg"
+    "studentDiagramAsset": "bbbbfa3eb19ee82e4f1f22715c3af02a8afbe8790cfd08d5004d7471ba4b0778.svg",
+    "purpose": "把恰好两轮退出分成第一轮继续与第二轮停止两个条件。"
   },
   {
     "id": "7b-normal-pdf20-q11(1)",
@@ -12244,7 +12310,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：一式给闭下界，另一式去括号后给开上界，需合并为同一区间。",
+    "purpose": "分别求出左右边界再用端点代入检验。"
   },
   {
     "id": "7b-normal-pdf20-q12",
@@ -12725,7 +12793,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先用两项非负且和为零确定参数，才可代回含分母的不等式组。",
+    "purpose": "解释两个非负项和为零如何分别确定参数。"
   },
   {
     "id": "7b-normal-pdf20-q13(1)",
@@ -12944,7 +13014,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：总件数先消元，再用两种不同的单位利润还原产量。",
+    "purpose": "用两类产品件数之和及利润之和分别检验方案。"
   },
   {
     "id": "7b-normal-pdf21-q14(推广)",
@@ -13766,7 +13838,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要求活动下界不改变固定射线，临界重合时要回看两个不等号。",
+    "purpose": "单独检验m=3时两个严格条件的共同部分。"
   },
   {
     "id": "7b-normal-pdf21-q14(应用2)",
@@ -14178,7 +14252,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：固定下界决定首个整数，第四个要保留而第五个须排除。",
+    "purpose": "列出四个整数并证明再下一整数不可取。"
   },
   {
     "id": "7b-normal-pdf22-q1",
@@ -14581,7 +14657,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "6a2f6fa65181fcc325667d9072407efbaa47dbd3ad0a5624861c8f7bcfc74cd8.svg"
+    "studentDiagramAsset": "6a2f6fa65181fcc325667d9072407efbaa47dbd3ad0a5624861c8f7bcfc74cd8.svg",
+    "difficultyReason": "编写判断（未实测）：交集的下界严格而上界可取，读图时须同时核对方向和实空。",
+    "purpose": "比较图中1和2是否属于公共部分。"
   },
   {
     "id": "7b-normal-pdf22-q2",
@@ -14985,7 +15063,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由原区间非空推出端点次序，反号后再判断新区间是否存在。",
+    "purpose": "由原区间存在说明−b与a的先后。"
   },
   {
     "id": "7b-normal-pdf22-q3",
@@ -15494,7 +15574,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要辨认一项随参数变化而另一项固定，再分别核对代值与范围判断。"
   },
   {
     "id": "7b-normal-pdf22-q4",
@@ -15910,7 +15991,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个下界取较大值，再向上找到首个可取整数。",
+    "purpose": "找出比两个下界都不小的首个可取整数。"
   },
   {
     "id": "7b-normal-pdf22-q5",
@@ -16298,7 +16381,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：分别求上界和下界，第二式中负号决定下界方向。",
+    "purpose": "还原1−x的限制，核对负号与下界方向。"
   },
   {
     "id": "7b-normal-pdf22-q6",
@@ -16694,7 +16779,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：开下界严格小于闭上界才有解，重合时直接排除。",
+    "purpose": "解释a=4时为何不能留下单点。"
   },
   {
     "id": "7b-normal-pdf22-q7",
@@ -17111,7 +17198,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：通过加减分别提取两个目标组合，再把各自条件合到同一参数上。",
+    "purpose": "比较方程相加与相减各自能得到哪个目标组合。"
   },
   {
     "id": "7b-normal-pdf22-q8",
@@ -17528,7 +17617,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先扣除前面每人分满的份数，再将最后一份限制在两个严格界之间。",
+    "purpose": "用分完前n−1人后的实际余数核对人数。"
   },
   {
     "id": "7b-normal-pdf23-q9",
@@ -17963,7 +18054,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：交换输入会改变算式，要分别展开后取交并筛整数。",
+    "purpose": "比较交换⊗两输入后的两个一次式。"
   },
   {
     "id": "7b-normal-pdf23-q11(1)",
@@ -18348,7 +18441,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同向的两个上界取较小者，较小者本身能否取到要看原号。",
+    "purpose": "说明较小上界为何可以包含等号。"
   },
   {
     "id": "7b-normal-pdf23-q11(2)",
@@ -18733,7 +18828,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先清除正分母，再把严格下界与闭上界合并。",
+    "purpose": "核查清分母后上下界的严格程度。"
   },
   {
     "id": "7b-normal-pdf23-q12(1)",
@@ -19123,7 +19220,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：参数改变下界，代值后要把不同开闭的两个端点落实到数轴。",
+    "purpose": "标出a代值后真正决定左端点的表达式。"
   },
   {
     "id": "7b-normal-pdf23-q12(2)",
@@ -19532,7 +19631,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从固定上界往回数两个整数，用开下界保留1并排除0。",
+    "purpose": "用1和0检验滑动下界的严格性。"
   },
   {
     "id": "7b-normal-pdf23-q13(1)",
@@ -19917,7 +20018,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：三个条件中先去掉较宽的上界，再保留下界。",
+    "purpose": "从三个限制中指出哪一个被其他条件包含。"
   },
   {
     "id": "7b-normal-pdf23-q13(2)",
@@ -20311,7 +20414,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把固定两式合成区间，再判断新增下界能否留出非空部分。",
+    "purpose": "用固定区间的右端点判断何时新增条件会排除所有解。"
   },
   {
     "id": "7b-normal-pdf24-q14(1)",
@@ -20517,7 +20622,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两类件数一增一减，总价变化由单价差决定，需把件数总量和费用联立。",
+    "purpose": "以甲每增加一件时总价的变化来核查两类件数。"
   },
   {
     "id": "7b-normal-pdf24-q14(2)",
@@ -20946,7 +21053,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把两种数量用一项表示并合并利润，再把双边约束转成整数方案。",
+    "purpose": "把每种进货方案代回总件数和利润范围复核。"
   },
   {
     "id": "7b-normal-pdf25-q1",
@@ -21197,7 +21306,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：负倍数改变方向，另需区分负数与其绝对值的次序。",
+    "purpose": "分别检验负倍变形和负数平方后的次序。"
   },
   {
     "id": "7b-normal-pdf25-q2",
@@ -21413,7 +21524,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：严格不等号能否保留取决于平方因子是否可能为零。",
+    "purpose": "用乘数为零的例子检验严格不等号是否保留。"
   },
   {
     "id": "7b-normal-pdf25-q3",
@@ -21847,7 +21960,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先用新定义重写不等式，再将化得的开射线端点与已知端点匹配。",
+    "purpose": "还原定义中的−2m并按指定端点求m。"
   },
   {
     "id": "7b-normal-pdf25-q4",
@@ -22265,7 +22380,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：无解允许两界相等，还要分清上界过低与下界过低。",
+    "purpose": "举一个上界低于1的例子检验无解的判断方向。"
   },
   {
     "id": "7b-normal-pdf25-q5",
@@ -22682,7 +22799,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：前九盘的严格倍数关系限制胜盘数，再用最终结果反推后段。",
+    "purpose": "将前九盘的整数量限制转成后续胜盘要求。"
   },
   {
     "id": "7b-normal-pdf25-q6",
@@ -22864,7 +22983,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两种不足对应同一总价，列等式消去总价后才能反求人数。",
+    "purpose": "用同一总价核对两种人均出资与不足额。"
   },
   {
     "id": "7b-normal-pdf25-q7",
@@ -23072,7 +23193,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：3倍只作用于x，难点集中在“不大于”含等号。",
+    "purpose": "用等于6的情形核实“不大于”的写法。"
   },
   {
     "id": "7b-normal-pdf25-q8",
@@ -23457,7 +23580,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两句话要各写一个条件，再用“且”取共同约束。",
+    "purpose": "把并列语句写成同一组约束，解释为何同时成立。"
   },
   {
     "id": "7b-normal-pdf25-q9",
@@ -23841,7 +23966,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两式直接给出方向相反的边界，零也在公共区间内。",
+    "purpose": "代入零与左右边界，验证公共区间是否完整。"
   },
   {
     "id": "7b-normal-pdf25-q11",
@@ -24246,7 +24373,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：箭头方向先限定系数为正，随后才可用分式端点反求参数。",
+    "purpose": "用求出的参数复核3a−2的实际符号。"
   },
   {
     "id": "7b-normal-pdf25-q12",
@@ -24630,7 +24759,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由x和y分别限制同一参数，取两者共同允许的部分。",
+    "purpose": "将x和y受限的条件写成关于a的两个约束。"
   },
   {
     "id": "7b-normal-pdf25-q13",
@@ -25038,7 +25169,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：闭下界可以等于最小整数，却必须严格大于它的前一个整数。",
+    "purpose": "用4不入选和5入选描述闭下界位置。"
   },
   {
     "id": "7b-normal-pdf26-q14",
@@ -25462,7 +25595,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：将两个活动端点与给定区间配对求参，再代入所求代数式。",
+    "purpose": "由两端点同时求参后再代入目标式。"
   },
   {
     "id": "7b-normal-pdf26-q15",
@@ -25644,7 +25779,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两种颜色各取一个即可说明两次不足，第三次必然重复。",
+    "purpose": "用红黄各一球说明摸两球不足以保证同类。"
   },
   {
     "id": "7b-normal-pdf26-q16",
@@ -26063,7 +26200,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先扣除损耗再用总成本除以可售质量，关键是分母选择。",
+    "purpose": "用可出售的实际千克数核算保本单价。"
   },
   {
     "id": "7b-normal-pdf26-q17",
@@ -26255,7 +26394,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：数位之差给出一条等式，两个数位的合法范围还要同时满足。",
+    "purpose": "说明个位为零和十位取最大值时能否列入。"
   },
   {
     "id": "7b-normal-pdf26-q18",
@@ -26672,7 +26813,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：加减消元分别求出两变量，两项正性形成相反方向的限制。",
+    "purpose": "验算参数位于两端时哪一个未知数变为零。"
   },
   {
     "id": "7b-normal-pdf26-q20",
@@ -27089,7 +27232,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：分别建立人数总式与最后一间余数，余数须同时大于零且小于容量。",
+    "purpose": "用最后一室人数检验既非空也未满。"
   },
   {
     "id": "7b-normal-pdf26-q21(1)",
@@ -27474,7 +27619,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：下界已超过上界，不能把两数调换后写成区间。",
+    "purpose": "用两个相反方向的射线解释无公共解。"
   },
   {
     "id": "7b-normal-pdf26-q21(2)",
@@ -27859,7 +28006,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先清除正分母，再把闭下界与开上界取交。",
+    "purpose": "把分式条件化成开上界并与第一式核对。"
   },
   {
     "id": "7b-normal-pdf26-q22",
@@ -28303,7 +28452,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从分数下界向上取首个整数，另一端是否计入取决于等号。",
+    "purpose": "列出满足两式的首尾整数，检验端点邻数。"
   },
   {
     "id": "7b-normal-pdf26-q23",
@@ -28711,7 +28862,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从严格下界找到首个整数，再由第二个能取、第三个不能取夹住上界。",
+    "purpose": "说明何时首两个整数保留而第三个被排除。"
   },
   {
     "id": "7b-normal-pdf27-q24",
@@ -29126,7 +29279,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两种商品要按单位利润加权并用总质量消元，实际涉及多步。",
+    "purpose": "说明每千克两种水果的利润差怎样限制酥梨量。"
   },
   {
     "id": "7b-normal-pdf27-q25(1)",
@@ -29544,7 +29699,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两种材料的装载约束必须同时满足，再以车辆总数限定整数方案。",
+    "purpose": "逐项核对车辆总数与两种材料各自的运输能力。"
   },
   {
     "id": "7b-normal-pdf27-q26(1)",
@@ -29737,7 +29894,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：可以先用两条不含参数的关系锁定变量，再回代剩下的式子定参。",
+    "purpose": "指出哪两式可以绕开m先确定x和y，再说明如何定参。"
   },
   {
     "id": "7b-normal-pdf27-q26(2)",
@@ -30168,7 +30327,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把倍数比较化成参数范围，才能为两个绝对值确定去号方向。",
+    "purpose": "先写满足倍数条件的参数范围，再标出两项的正负。"
   },
   {
     "id": "7b-normal-pdf27-q26(3)",
@@ -30679,7 +30840,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：用两变量的固定差消去y并确定x的开区间，才能平移到目标范围。"
   },
   {
     "id": "7b-normal-pdf28-q27(1)",
@@ -31098,7 +31260,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：区间长度按端点作差，整点则要另按开闭和整数性筛选。",
+    "purpose": "区分两端距离与区间内整点的个数。"
   },
   {
     "id": "7b-normal-pdf28-q27(2)",
@@ -31544,7 +31708,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：系数变号时截取方式不同，还须区分截短区间和仅删掉端点，后者不影响长度。",
+    "purpose": "比较[1,3]与[1,3)的长度，说明端点变化是否影响答案。"
   },
   {
     "id": "7b-normal-pdf28-q28(1)",
@@ -32004,7 +32170,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先独立求方程根和公共射线，再按新定义检验成员关系。"
   },
   {
     "id": "7b-normal-pdf28-q28(3)",
@@ -32488,7 +32655,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两根都要代入每个参数条件，乘负根时须特别注意方向。"
   },
   {
     "id": "7b-enhanced-pdf4-q1",
@@ -32720,7 +32888,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：直接看是否有大小关系，等式和孤立代数式都不算。",
+    "purpose": "指出哪些式子缺少表示大小的关系符。"
   },
   {
     "id": "7b-enhanced-pdf4-q2",
@@ -33231,7 +33401,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先证明乘积为正才可用它作共同除数比较两个倒数。",
+    "purpose": "解释同除ab的合法性和所得两个倒数的位置。"
   },
   {
     "id": "7b-enhanced-pdf4-q3",
@@ -33541,7 +33713,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要区分严格前提已排除零因子与乘数仍可为零两种情况。"
   },
   {
     "id": "7b-enhanced-pdf4-q4",
@@ -34008,7 +34181,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：积为负确定异号，和为正确定哪一项绝对值较大，正负角色仍须分支。"
   },
   {
     "id": "7b-enhanced-pdf4-q5",
@@ -34248,7 +34422,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：代入允许的等号端点即可区分负与非正。",
+    "purpose": "用端点2.5验证2x−5能否等于零。"
   },
   {
     "id": "7b-enhanced-pdf4-q6",
@@ -34522,7 +34698,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由和式和不等式确定分母为负，再判断比值的方向和等号可达性。",
+    "purpose": "在比较a/b之前先推出b的符号并检查等号。"
   },
   {
     "id": "7b-enhanced-pdf4-q7",
@@ -34765,7 +34943,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把相反数写成−y，再留意减负数，多一层符号处理。",
+    "purpose": "保留减号后的括号，解释减去相反数的含义。"
   },
   {
     "id": "7b-enhanced-pdf4-q8",
@@ -34998,7 +35178,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个分数倍按原次序放在两侧，不小于含相等。",
+    "purpose": "辨明两个分数倍分别作用在哪个量上。"
   },
   {
     "id": "7b-enhanced-pdf4-q10",
@@ -35238,7 +35420,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：去掉两侧相同常数后，同乘负数才是变向的一步。",
+    "purpose": "指出还原a与b的比较时哪一步改变方向。"
   },
   {
     "id": "7b-enhanced-pdf4-q12",
@@ -35450,7 +35634,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先移项提取公共因子，再借x−y的正性把乘积符号转给参数因子。",
+    "purpose": "用x−y的已知符号解释为何只需判断2−a的符号。"
   },
   {
     "id": "7b-enhanced-pdf4-q13",
@@ -35874,7 +36060,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：绝对值方程的两支都要检查一次项系数，不能只取正向一支。"
   },
   {
     "id": "7b-enhanced-pdf5-q15",
@@ -36362,7 +36549,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先改写等式再代入下界，还要确认反推后每个y都能实现。"
   },
   {
     "id": "7b-enhanced-pdf5-q17",
@@ -36844,7 +37032,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把两组差化成同一式，再配方并排除同时为零，带有迁移要求。"
   },
   {
     "id": "7b-enhanced-pdf5-q18",
@@ -37162,7 +37351,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "912cd50597a7aebdfe60b2502ca6a802c00640989839693afa876801ccc3cad0.svg"
+    "studentDiagramAsset": "912cd50597a7aebdfe60b2502ca6a802c00640989839693afa876801ccc3cad0.svg",
+    "difficultyReason": "编写判断（未实测）：先从两架天平分别读出不等与相等，再消去公共质量。",
+    "purpose": "从两个盘面去掉相同砝码后再串联比较关系。"
   },
   {
     "id": "7b-enhanced-pdf5-q19",
@@ -38146,7 +38337,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：恒成立要寻找平方非负结构，不恒成立只需找到一个反例。",
+    "purpose": "用配方支持恒真判断，用具体代值反驳其余断言。"
   },
   {
     "id": "7b-enhanced-pdf5-q21(1)",
@@ -38422,7 +38615,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：只检验0是否可取，不要求它是唯一解。",
+    "purpose": "给出一个例子并实际代入零验证。"
   },
   {
     "id": "7b-enhanced-pdf5-q21(2)",
@@ -38704,7 +38899,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：四个指定数共用一个上界，写一个覆盖它们的解集即可。",
+    "purpose": "写出同时包含四个指定数的解集并逐个验算。"
   },
   {
     "id": "7b-enhanced-pdf6-q21(4)",
@@ -38998,7 +39195,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：构造新式时要能反向还原整个闭射线，代入一个数不够。",
+    "purpose": "将自拟式化回闭射线，核实所有解都保留。"
   },
   {
     "id": "7b-enhanced-pdf6-q22(1)",
@@ -39399,7 +39598,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把相反数移到同侧即可判定正负。",
+    "purpose": "解释a与−a相比时零为何被排除。"
   },
   {
     "id": "7b-enhanced-pdf6-q22(2)",
@@ -39616,7 +39817,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：移项后须因式分解，再把同正与同负的两个区间合并。",
+    "purpose": "用0和1分段判断两个因式何时同时为负。"
   },
   {
     "id": "7b-enhanced-pdf6-q24",
@@ -40029,7 +40232,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：调换数位改变位权，要先还原两个数再消去同类项。",
+    "purpose": "借位权之差说明交换数位后哪个数字较大。"
   },
   {
     "id": "7b-enhanced-pdf6-q25",
@@ -40672,7 +40877,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：作差后还要通分配方，分母正性决定能否直接判号。"
   },
   {
     "id": "7b-enhanced-pdf7-q26",
@@ -41074,7 +41280,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个式子相等先决定x，再由附加不等关系限制a。",
+    "purpose": "把前一等式确定的x代入后一条件求a。"
   },
   {
     "id": "7b-enhanced-pdf7-q27(1①)",
@@ -41611,7 +41819,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先提取公共因子，再核实含字母的除数非零才能分离m。",
+    "purpose": "写出除以n+2前需要确认的条件。"
   },
   {
     "id": "7b-enhanced-pdf7-q27(1②)",
@@ -42134,7 +42344,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：整数积固定为2，正负因数组合都要列出并回查原来的限制。",
+    "purpose": "按正负因数对逐组列出整数解，并检验n的禁值。"
   },
   {
     "id": "7b-enhanced-pdf7-q28(2)",
@@ -42644,7 +42856,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：和固定使差式中出现负倍数，求界时两端次序随之颠倒。"
   },
   {
     "id": "7b-enhanced-pdf8-q1",
@@ -42883,7 +43096,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：区分先折半再加与整体折半，同时认出零也非负。",
+    "purpose": "区分a的一半加b与a、b之和的一半。"
   },
   {
     "id": "7b-enhanced-pdf8-q2",
@@ -43302,7 +43517,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由2是解反推参数上界，再在严格界内取最大的整数。",
+    "purpose": "解释为什么参数恰为8时不满足题意。"
   },
   {
     "id": "7b-enhanced-pdf8-q3",
@@ -43549,7 +43766,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：同减保向和负倍反向是直接规则，平方为零可破坏严格性。",
+    "purpose": "区分加减常数与乘平方因子对严格性的影响。"
   },
   {
     "id": "7b-enhanced-pdf8-q4",
@@ -43966,7 +44185,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：max的两个输入按定义不能相等，因此另一个输入须严格小于已知最大值。",
+    "purpose": "说明max定义中不同输入的限制如何影响端点。"
   },
   {
     "id": "7b-enhanced-pdf8-q5",
@@ -44385,7 +44606,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：用最小项表示相邻三数，再把严格上界与正整数条件合并计组。",
+    "purpose": "以最小正整数为起点列出连续三数并计组。"
   },
   {
     "id": "7b-enhanced-pdf8-q7",
@@ -44623,7 +44846,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：按四倍、减五、比较的先后顺序翻译即可。",
+    "purpose": "按叙述顺序写出4x与常数的差并保留等号。"
   },
   {
     "id": "7b-enhanced-pdf8-q8",
@@ -45034,7 +45259,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：把数轴左右次序转成两个含参数式的严格比较，再移项求界。",
+    "purpose": "从A在另一点左侧写出关于m的比较式并核查方向。"
   },
   {
     "id": "7b-enhanced-pdf8-q9",
@@ -45591,7 +45818,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两侧相减后要认出共同的x−y，只有确认它为正才能保持参数比较方向。"
   },
   {
     "id": "7b-enhanced-pdf8-q11",
@@ -46008,7 +46236,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：求出含参数的根后只需判断正分母下的分子何时为负。",
+    "purpose": "从根的分子判负并核查根为零的临界情形。"
   },
   {
     "id": "7b-enhanced-pdf8-q12",
@@ -46431,7 +46661,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从方向反转读出系数为负，再据此判断两个绝对值的符号。",
+    "purpose": "从变号方向推回参数条件，逐项还原绝对值。"
   },
   {
     "id": "7b-enhanced-pdf8-q14",
@@ -46842,7 +47074,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先把剩余量表示成初长减去已用长度，再将“不足”转成严格界。",
+    "purpose": "说明为何用剩余长度而非已用长度和15比较。"
   },
   {
     "id": "7b-enhanced-pdf9-q15",
@@ -47282,7 +47516,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由左射线判定参数和的符号，再利用端点关系处理另一式。",
+    "purpose": "标出a+b的符号依据，核查再次求解是否须反向。"
   },
   {
     "id": "7b-enhanced-pdf9-q17",
@@ -47715,7 +47951,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：周末两天都按双倍折算，再把周任务分摊到等效日数。",
+    "purpose": "说明一周的阅读量相当于几个平日的任务。"
   },
   {
     "id": "7b-enhanced-pdf9-q18",
@@ -48166,7 +48404,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要先展开新定义，再以仅含正整数1反推严格上界所处区间。",
+    "purpose": "用正整数1、2回代检验新运算对应的参数界。"
   },
   {
     "id": "7b-enhanced-pdf9-q19",
@@ -48395,7 +48635,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：三组人数分别为整数，总人数先受共同倍数限制，剩余人数再决定具体值。",
+    "purpose": "逐组验证人数的整除要求，并检查足球人数是否不足六人。"
   },
   {
     "id": "7b-enhanced-pdf9-q20",
@@ -48915,7 +49157,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两项和式共用a，正整数要求限制其端点，再比较总和的最大最小值。"
   },
   {
     "id": "7b-enhanced-pdf9-q21(2)",
@@ -49334,7 +49577,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：清除两个分母时两处减号都作用于整组括号。",
+    "purpose": "核查两处分子去括号后的常数符号。"
   },
   {
     "id": "7b-enhanced-pdf10-q22(1)",
@@ -49759,7 +50004,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先代定值，余下只需常规移项比较。",
+    "purpose": "先代入m再比较，解释是否仍需讨论系数符号。"
   },
   {
     "id": "7b-enhanced-pdf10-q24",
@@ -50252,7 +50499,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要依次完成取最小整数、代回方程定参和式值计算。"
   },
   {
     "id": "7b-enhanced-pdf10-q25(1)",
@@ -50549,7 +50797,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：单价差和两种采购总额差的方向不同，要分别列式再消元。"
   },
   {
     "id": "7b-enhanced-pdf10-q25(2)",
@@ -51069,7 +51318,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先联立反求两种单价，再以总台数消去一种台数并检查预算。"
   },
   {
     "id": "7b-enhanced-pdf11-q26(1)",
@@ -51422,7 +51672,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：已知标价直接按两店各自的超额部分折算，未超额部分仍付原价。",
+    "purpose": "分别圈出420元中真正参加两店折扣的部分。"
   },
   {
     "id": "7b-enhanced-pdf11-q26(2)",
@@ -51819,7 +52071,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两家折扣起点不同，须把不打折部分与超额部分分开再分别合并同类项。",
+    "purpose": "用标价x写出甲乙两店不打折和打折的金额并分别合并。"
   },
   {
     "id": "7b-enhanced-pdf11-q27",
@@ -52377,7 +52631,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：多重线性关系须先统一到d，严格比较还要转成可取的整数上界。"
   },
   {
     "id": "7b-enhanced-pdf11-q28(1)",
@@ -52650,7 +52905,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从绝对值到数轴距离，再从距离还原左右两个严格边界。",
+    "purpose": "在数轴上标出与原点距离恰好为2的位置并解释是否取到。"
   },
   {
     "id": "7b-enhanced-pdf12-q1",
@@ -53086,7 +53343,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "a7a04e1e774ad7b955a39db66d3e044123f19d17d9166b96d39c59d9a93351c0.svg"
+    "studentDiagramAsset": "a7a04e1e774ad7b955a39db66d3e044123f19d17d9166b96d39c59d9a93351c0.svg",
+    "difficultyReason": "编写判断（未实测）：第一式除负数改变方向，画两条射线时还要区分端点开闭。",
+    "purpose": "分别画出两式的射线，在交集中标明实心端点。"
   },
   {
     "id": "7b-enhanced-pdf12-q2",
@@ -53511,7 +53770,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先从两个上界中取较紧的一个，再在交集中列整数。",
+    "purpose": "指出三个限制中哪一个不影响整数列表。"
   },
   {
     "id": "7b-enhanced-pdf12-q3",
@@ -53950,7 +54211,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个右射线的交集由较大下界决定，须将界的比较再化成参数条件。",
+    "purpose": "从两条下界中选取较强者并检验临界a。"
   },
   {
     "id": "7b-enhanced-pdf12-q5",
@@ -54385,7 +54648,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：恰好三券需同时达到第三档而未到第四档，再由总价反推单价。",
+    "purpose": "将恰好三券改写为两个消费门槛并核单价范围。"
   },
   {
     "id": "7b-enhanced-pdf12-q7",
@@ -54801,7 +55066,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：直接得到两个严格界，左右端点都不能取。",
+    "purpose": "说明两个边界值为什么都不能补入解集。"
   },
   {
     "id": "7b-enhanced-pdf13-q8",
@@ -55217,7 +55484,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：连不等式的三部分须同步平移再同步放大，不能只改中间。",
+    "purpose": "将加法与正倍变换同步写在三部分上。"
   },
   {
     "id": "7b-enhanced-pdf13-q9",
@@ -55633,7 +55902,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：去括号得到闭上界，再与严格下界相交。",
+    "purpose": "检验两端−1与4各自是否满足原组。"
   },
   {
     "id": "7b-enhanced-pdf13-q10",
@@ -56069,7 +56340,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "44d1e43e3d2dab3b58600fb6e0ea21936643e81c463c03753c9457356fa2ab0b.svg"
+    "studentDiagramAsset": "44d1e43e3d2dab3b58600fb6e0ea21936643e81c463c03753c9457356fa2ab0b.svg",
+    "difficultyReason": "编写判断（未实测）：从图上读出参数小于2，才能确定哪个下界更严格。",
+    "purpose": "根据图示比较m与固定下界，判断哪条射线更短。"
   },
   {
     "id": "7b-enhanced-pdf13-q11",
@@ -56507,7 +56780,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两式已同向且都是开端点，只需比较两个下界。",
+    "purpose": "用方向和开闭相同说明只需对齐下界。"
   },
   {
     "id": "7b-enhanced-pdf13-q12",
@@ -56935,7 +57210,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由两式得出一开一闭的公共区间，再筛整数并保留零。",
+    "purpose": "逐个检验含零的候选整数及其相邻整数。"
   },
   {
     "id": "7b-enhanced-pdf13-q13",
@@ -57365,7 +57642,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先化出活动下界，再把区间非空条件转成参数的严格上界。",
+    "purpose": "将有解译成a−1与3的严格大小关系。"
   },
   {
     "id": "7b-enhanced-pdf13-q14",
@@ -57861,7 +58140,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两变量一正一负产生严格的上下界，消元后须按各自符号取交。"
   },
   {
     "id": "7b-enhanced-pdf13-q15",
@@ -58304,7 +58584,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：从闭下界开始数四个整数，开上界允许等于第五个整数。",
+    "purpose": "从−1起连续列四个整数再核对下一整数。"
   },
   {
     "id": "7b-enhanced-pdf13-q16",
@@ -58714,7 +58996,8 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "e725c83013bf3bc3240d0cabc10c5c8d081642071a489488a380eb3183b75052.svg"
+    "studentDiagramAsset": "e725c83013bf3bc3240d0cabc10c5c8d081642071a489488a380eb3183b75052.svg",
+    "difficultyReason": "编写判断（未实测）：墙替代一边改变用料式，一边增大时另一边按一半的速度缩短。"
   },
   {
     "id": "7b-enhanced-pdf13-q17",
@@ -59173,7 +59456,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先从总棵数扣去已分满部分，再将最后的不足量限制为正整数。",
+    "purpose": "将最后一人可分到的棵数写成整数限制。"
   },
   {
     "id": "7b-enhanced-pdf13-q18",
@@ -59609,7 +59894,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "228f3b588b8637f0e19148129edc76b6957493889ab7246a089c2b3239889e45.svg"
+    "studentDiagramAsset": "228f3b588b8637f0e19148129edc76b6957493889ab7246a089c2b3239889e45.svg",
+    "difficultyReason": "编写判断（未实测）：两架天平倾斜方向对应不同约束，需要统一到一个物体的质量上。",
+    "purpose": "从盘面还原一个与两个立方体各自的质量限制。"
   },
   {
     "id": "7b-enhanced-pdf13-q20",
@@ -60130,7 +60417,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：消去b和c后要同时满足非负性，再用端点求极差。"
   },
   {
     "id": "7b-enhanced-pdf14-q21",
@@ -60554,7 +60842,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两个上界一严一宽，选较小者后须按该式决定端点是否实心。",
+    "purpose": "解释为什么图上只需保留较紧的闭上界。"
   },
   {
     "id": "7b-enhanced-pdf14-q22",
@@ -60971,7 +61261,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两式分母不同，要分别清分母并核对负系数变形后的取交方向。",
+    "purpose": "核查同乘12时括号内各项与两侧各项的系数。"
   },
   {
     "id": "7b-enhanced-pdf14-q23",
@@ -61395,7 +61687,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：分式不等式分别给界，取交后还须完整列出整数再求和。",
+    "purpose": "列全交集中的整数后再计算总和。"
   },
   {
     "id": "7b-enhanced-pdf14-q24(1)",
@@ -61616,7 +61910,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：直接相加可整体提取x+y，须识别附加条件针对的是这个整体。",
+    "purpose": "说明两式相加后为何可以把x+y作为一个整体。"
   },
   {
     "id": "7b-enhanced-pdf14-q24(2)",
@@ -62127,7 +62423,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：两式作差可直接得到所需组合，代入双边限制时三部分要同步变形。"
   },
   {
     "id": "7b-enhanced-pdf14-q24(3)",
@@ -62650,7 +62947,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由方程作差获得参数范围，再用两个相反的符号展开绝对值。"
   },
   {
     "id": "7b-enhanced-pdf15-q25(1)",
@@ -62992,7 +63290,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "629634dbecaad65403631b0224c2f14322fd7c7740570aaa09cbfd7a09430110.svg"
+    "studentDiagramAsset": "629634dbecaad65403631b0224c2f14322fd7c7740570aaa09cbfd7a09430110.svg",
+    "difficultyReason": "编写判断（未实测）：首次计算未达阈值，须将结果回送输入并在下一轮重新判断是否停止。",
+    "purpose": "写出第一次输出为何回送，第二次为何停止。"
   },
   {
     "id": "7b-enhanced-pdf15-q25(2)",
@@ -63432,7 +63732,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "629634dbecaad65403631b0224c2f14322fd7c7740570aaa09cbfd7a09430110.svg"
+    "studentDiagramAsset": "629634dbecaad65403631b0224c2f14322fd7c7740570aaa09cbfd7a09430110.svg",
+    "difficultyReason": "编写判断（未实测）：首次就能输出要求第一轮达到阈值，求下界后还须检验相等时会否停止。",
+    "purpose": "代入所得最小输入，核查等于55是否首轮即可输出。"
   },
   {
     "id": "7b-enhanced-pdf15-q26(1)",
@@ -63859,7 +64161,8 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：总件数与总利润对应不同权重，须联立后分别还原两类数量。"
   },
   {
     "id": "7b-enhanced-pdf16-q27(1)",
@@ -64297,7 +64600,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由两式求公共区间再数整数，不能把是否有整数解与恰好两个混为一谈。",
+    "purpose": "逐个列出公共区间中的整数再按“双整”定义判定。"
   },
   {
     "id": "7b-enhanced-pdf16-q27(2)",
@@ -64751,7 +65056,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先还原“双整”的公共区间，排除第四个正整数的条件决定参数最大值。",
+    "purpose": "检验参数取最大值时是否恰有两个公共整数。"
   },
   {
     "id": "7b-enhanced-pdf16-q28(1)",
@@ -65209,7 +65516,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先求出一开一闭的区间，再核对多个根在两个端点的归属。",
+    "purpose": "逐个核实方程根能否落在2与5之间，特别检查端点。"
   },
   {
     "id": "7b-enhanced-pdf16-q28(2)",
@@ -65695,7 +66004,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：含参根须落入窄区间，左端排除而右端保留。",
+    "purpose": "把含参根代入区间并检查两端的等号。"
   },
   {
     "id": "7b-enhanced-pdf17-q1",
@@ -65936,7 +66247,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：平方加一恒正，单独的平方却可为零，区别在严格性。",
+    "purpose": "对比平方与平方加一，指出各自何时能除。"
   },
   {
     "id": "7b-enhanced-pdf17-q2",
@@ -66336,7 +66649,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：只检查同乘6这一步，右侧常数也要同步放大。",
+    "purpose": "逐项追踪公分母6与原式每一项相乘的结果。"
   },
   {
     "id": "7b-enhanced-pdf17-q3",
@@ -66770,7 +67085,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：非空区间确定左右端点，右端含负号，反求参数时容易换错次序。",
+    "purpose": "分别还原(n+2)/2与−m对应的端点。"
   },
   {
     "id": "7b-enhanced-pdf17-q4",
@@ -67191,7 +67508,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：要同步放大三部分，扣除常数后只数严格区间内的自然数。",
+    "purpose": "从双边限制找首末自然数，排除严格端点。"
   },
   {
     "id": "7b-enhanced-pdf17-q5",
@@ -67431,7 +67750,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "a2562b34ffbdfe15c3f0b587ece280d6a36403231db7b2b1c0de83065324f2bf.svg"
+    "studentDiagramAsset": "a2562b34ffbdfe15c3f0b587ece280d6a36403231db7b2b1c0de83065324f2bf.svg",
+    "difficultyReason": "编写判断（未实测）：图上只有顺序可靠，要把累计距离换成圈数与余程再限制整圈数。",
+    "purpose": "用圈内余程的次序说明为何不能直接量图估算。"
   },
   {
     "id": "7b-enhanced-pdf17-q6",
@@ -67650,7 +67971,9 @@
         "scope": "逐条核验细项；未审继承题不在此表"
       }
     ],
-    "studentDiagramAsset": "47ef2d4850b1b8cf55e370ec241cc0b0c7e7df9c4972a332252a15039cda6d24.svg"
+    "studentDiagramAsset": "47ef2d4850b1b8cf55e370ec241cc0b0c7e7df9c4972a332252a15039cda6d24.svg",
+    "difficultyReason": "编写判断（未实测）：最大交点数来自每对线恰有一个不同交点，按无序对计数即可。",
+    "purpose": "从每对线只贡献一个交点解释达到最大数的构形。"
   },
   {
     "id": "7b-enhanced-pdf17-q7",
@@ -67883,7 +68206,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：比较两侧分别是差与和，关键词决定是否含等号。",
+    "purpose": "将左侧的差与右侧的和分别列出再定方向。"
   },
   {
     "id": "7b-enhanced-pdf17-q8",
@@ -68484,7 +68809,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：由方向反转直接判系数为负，系数为零不会得到指定射线。",
+    "purpose": "单独代入m=2，说明零系数为何不产生题给射线。"
   },
   {
     "id": "7b-enhanced-pdf18-q9",
@@ -68904,7 +69231,9 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：非负整数从零起数，闭上界也要计入。",
+    "purpose": "从零开始列举并核对最大可取整数。"
   },
   {
     "id": "7b-enhanced-pdf18-q10",
@@ -69384,6 +69713,7 @@
         "reviewVersion": "grade7-20261201-b20-r4",
         "scope": "逐条核验细项；未审继承题不在此表"
       }
-    ]
+    ],
+    "difficultyReason": "编写判断（未实测）：先由次数反推分数参数，再核系数并解出真正的不等式。"
   }
 ]
