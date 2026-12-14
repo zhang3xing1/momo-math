@@ -1,0 +1,2583 @@
+{
+  "methods": {},
+  "questions": {
+    "7a-normal-pdf26-q1": {
+      "difficultyReason": "编写判断（未实测）：同样的字母连写成幂，运算符却决定能否相加指数。",
+      "purpose": "辨清幂的乘积与同类项相加。"
+    },
+    "7a-normal-pdf26-q2": {
+      "difficultyReason": "编写判断（未实测）：须把单独的2计作一次幂，才能补足到指数8。"
+    },
+    "7a-normal-pdf26-q3": {
+      "difficultyReason": "编写判断（未实测）：负号在幂外时不随奇偶改变，判断需覆盖任意底数。",
+      "purpose": "借奇偶性比较−aⁿ和(−a)ⁿ。"
+    },
+    "7a-normal-pdf26-q7": {
+      "difficultyReason": "编写判断（未实测）：合并三段指数后仍须辨清恒等与特定底数下等值的差别。"
+    },
+    "7a-normal-pdf26-q8": {
+      "difficultyReason": "编写判断（未实测）：大指数不宜展开，两个相邻幂相加时需先处理负底数的符号。",
+      "purpose": "提取共同的99次幂并辨别两项正负。"
+    },
+    "7a-normal-pdf26-q9": {
+      "difficultyReason": "编写判断（未实测）：两边已有的9和4会占去部分指数，余下还要分别解一次方程。",
+      "purpose": "先约去数值因子再由同底幂求a、b。"
+    },
+    "7a-normal-pdf26-q10": {
+      "difficultyReason": "编写判断（未实测）：30除了含3和5还多一个底数2，漏掉它会使指数少1。",
+      "purpose": "由因数分解写出c与a、b的关系。"
+    },
+    "7a-normal-pdf26-q11": {
+      "difficultyReason": "编写判断（未实测）：各项内部先相加指数，跨项却只能合并同次项。",
+      "purpose": "分辨乘积化简后的九次项与七次项。"
+    },
+    "7a-normal-pdf26-q12": {
+      "difficultyReason": "编写判断（未实测）：幂的奇偶与项前减号叠加，三项次数相同容易误判符号。",
+      "purpose": "逐项确定带括号负底数的乘积符号。"
+    },
+    "7a-normal-pdf27-q13": {
+      "difficultyReason": "编写判断（未实测）：指数和对应乘积，所求却是两幂之和，须先由35反求缺少的因子。"
+    },
+    "7a-normal-pdf28-q1": {
+      "difficultyReason": "编写判断（未实测）：干扰项混用加法、乘法和乘方，且负号也在平方范围内。",
+      "purpose": "判别幂的乘方时指数如何变化。"
+    },
+    "7a-normal-pdf28-q2": {
+      "difficultyReason": "编写判断（未实测）：先算嵌套幂，再乘同底幂，两种指数运算在一式中切换。",
+      "purpose": "区分指数2与3相乘及所得指数再加5。"
+    },
+    "7a-normal-pdf28-q3": {
+      "difficultyReason": "编写判断（未实测）：外层指数决定负号，而底数为零时无法靠约去幂来判断奇偶。"
+    },
+    "7a-normal-pdf28-q7": {
+      "difficultyReason": "编写判断（未实测）：指数2m要读作整体的平方，不能把已知值乘2。",
+      "purpose": "把3²ᵐ还原成已知幂的平方。"
+    },
+    "7a-normal-pdf28-q8": {
+      "difficultyReason": "编写判断（未实测）：2x与y的和要先拆成乘积，再识别其中的平方。",
+      "purpose": "将目标幂拆成只含2ˣ与2ʸ的式子。"
+    },
+    "7a-normal-pdf28-q9": {
+      "difficultyReason": "编写判断（未实测）：两项都能用同一已知幂代换，但相加时不能合并指数。"
+    },
+    "7a-normal-pdf28-q10": {
+      "difficultyReason": "编写判断（未实测）：指数很大且底数不同，找到公共指数25后才能直接比较正底数。"
+    },
+    "7a-normal-pdf28-q11": {
+      "difficultyReason": "编写判断（未实测）：三处负号的作用范围不同，末项还要处理括号外的减号。",
+      "purpose": "分别核查十二次项和六次项的符号与合并。"
+    },
+    "7a-normal-pdf28-q12": {
+      "difficultyReason": "编写判断（未实测）：两种相反的差要先统一方向，五次幂还会保留负号。",
+      "purpose": "将b−a改写成−(a−b)再合并含m的指数。"
+    },
+    "7a-normal-pdf29-q13": {
+      "difficultyReason": "编写判断（未实测）：末项的同底因子被打散，重组后才能识别两个已知幂。",
+      "purpose": "将混合乘积改写为a³ᵐ的平方乘b³ⁿ。"
+    },
+    "7a-normal-pdf29-q14-s1": {
+      "difficultyReason": "编写判断（未实测）：四组底数形式不同，负数与二项式均须整体保留再乘指数。",
+      "purpose": "比较成对嵌套幂互换指数后的结果。"
+    },
+    "7a-normal-pdf29-q14-s2": {
+      "difficultyReason": "编写判断（未实测）：需从成对算例抽取一般式，还要交代正整数指数的范围。",
+      "purpose": "用指数乘法交换律解释观察到的相等关系。"
+    },
+    "7a-normal-pdf29-q14-s3": {
+      "difficultyReason": "编写判断（未实测）：算例只涉及整数次幂，此问多出二分之一次幂的正根含义。"
+    },
+    "7a-normal-pdf44-q1": {
+      "difficultyReason": "编写判断（未实测）：各式外形相近，判错时要同时核对系数平方、字母次数与符号。",
+      "purpose": "核对平方差中两项是否都完整平方。"
+    },
+    "7a-normal-pdf44-q2": {
+      "difficultyReason": "编写判断（未实测）：只看首项会留下正负两解，交叉项才能确定m的符号。"
+    },
+    "7a-normal-pdf44-q3": {
+      "difficultyReason": "编写判断（未实测）：周长给出的是边长和的两倍，须与两个正方形面积之和联用。",
+      "purpose": "由半周长与平方和反求矩形面积。"
+    },
+    "7a-normal-pdf44-q4": {
+      "difficultyReason": "编写判断（未实测）：两因式互为相反数而非一对和差，负号应覆盖整个平方。",
+      "purpose": "辨认可化为负的完全平方的乘积。"
+    },
+    "7a-normal-pdf44-q5": {
+      "difficultyReason": "编写判断（未实测）：三个字母产生三对交叉项，尤其两个减项相乘要变正。",
+      "purpose": "用b+c分组展开并检查bc项符号。"
+    },
+    "7a-normal-pdf44-q6": {
+      "difficultyReason": "编写判断（未实测）：三项式先要认成差的平方，再把条件移项才能整体代入。"
+    },
+    "7a-normal-pdf44-q7": {
+      "difficultyReason": "编写判断（未实测）：已知和与积，转为差的平方时两个交叉项的差为4ab。"
+    },
+    "7a-normal-pdf44-q8": {
+      "difficultyReason": "编写判断（未实测）：首尾项只固定了平方根的绝对值，中项正负均须考虑。",
+      "purpose": "列全完全平方式中一次项系数的两种取值。"
+    },
+    "7a-normal-pdf44-q9": {
+      "difficultyReason": "编写判断（未实测）：两次平方差分解都会产生14，约去公共因子时需保留多出的一份。",
+      "purpose": "利用相邻偶数分解分子并反求非零分母。"
+    },
+    "7a-normal-pdf44-q10": {
+      "difficultyReason": "编写判断（未实测）：阴影分散在两块正方形内，先要确定跨两块的三角形底和高再扣除。",
+      "purpose": "按面积加减重组阴影并化简含a、b的式子。"
+    },
+    "7a-normal-pdf44-q11-s1": {
+      "difficultyReason": "编写判断（未实测）：首个乘积可用平方差，后两项分别带减号，须防展开后漏变号。",
+      "purpose": "提取公因数2并比较两平方展开后的交叉项。"
+    },
+    "7a-normal-pdf44-q11-s2": {
+      "difficultyReason": "编写判断（未实测）：先以100为中心配对，所得差还能与10009再配成平方差。",
+      "purpose": "连续两次选取简算所需的共同中心数。"
+    },
+    "7a-normal-pdf45-q12-s1": {
+      "difficultyReason": "编写判断（未实测）：乘积展开后须把x与y项重新合成已知的和才能求积。",
+      "purpose": "把(x+2)(y+2)整理为含和与积的式子。"
+    },
+    "7a-normal-pdf45-q12-s2": {
+      "difficultyReason": "编写判断（未实测）：除从条件恢复xy外，目标中6xy还要分出2xy才能凑平方。",
+      "purpose": "用和的平方与剩余交叉项求值。"
+    },
+    "7a-normal-pdf45-q13": {
+      "difficultyReason": "编写判断（未实测）：平方差分解只给出两因子，还需用连续奇数的通式显出8的整数倍。"
+    },
+    "7a-normal-pdf45-q14-s1-i": {
+      "difficultyReason": "编写判断（未实测）：从低次例子过渡到一般次幂时，要追踪混合项成对相消及首尾保留。"
+    },
+    "7a-normal-pdf45-q14-s1-ii": {
+      "difficultyReason": "编写判断（未实测）：把立方差对应到有限幂和，先要识别隐含的底数1。"
+    },
+    "7a-normal-pdf45-q14-s1-iii": {
+      "difficultyReason": "编写判断（未实测）：一般式中首项指数比项数少1，还须利用2−1消去外因子。"
+    },
+    "7a-normal-pdf45-q14-s2": {
+      "difficultyReason": "编写判断（未实测）：项数较大，须由末项的指数确定差式的幂次，不能逐项累加。"
+    },
+    "7a-normal-pdf45-q14-s3": {
+      "difficultyReason": "编写判断（未实测）：正负交替使常规作差失效，错位后应相加并检查两端符号。"
+    },
+    "7a-normal-pdf46-q1": {
+      "difficultyReason": "编写判断（未实测）：平方差结构有时被项的顺序和负号遮住，须先找不变项与变号项。"
+    },
+    "7a-normal-pdf46-q2": {
+      "difficultyReason": "编写判断（未实测）：常数项只给出b与a²的联系，还要先用一次项锁定a。",
+      "purpose": "从恒等式分两步比较一次项和常数项。"
+    },
+    "7a-normal-pdf46-q3": {
+      "difficultyReason": "编写判断（未实测）：剪拼前后边长单位发生变化，空白面积须从外框扣掉四块而非一块。",
+      "purpose": "由四块m×n矩形解释中央正方形的面积。"
+    },
+    "7a-normal-pdf46-q4": {
+      "difficultyReason": "编写判断（未实测）：两个负首项保持不变，平方后符号变正，不能误判成整体取负。",
+      "purpose": "把−2a视作平方差公式中的共同项。"
+    },
+    "7a-normal-pdf46-q5": {
+      "difficultyReason": "编写判断（未实测）：中间项同时包含两系数、倍数2与减号，漏一项就会改变结果。",
+      "purpose": "完整写出2a与−4b的二倍积。"
+    },
+    "7a-normal-pdf46-q6": {
+      "difficultyReason": "编写判断（未实测）：两个带分数表面不对称，须把后者改写成30减去分数。",
+      "purpose": "围绕30配出和差再简算。"
+    },
+    "7a-normal-pdf46-q7": {
+      "difficultyReason": "编写判断（未实测）：一次项的系数要先减半再平方，不能直接把3平方。",
+      "purpose": "从交叉项倒推缺少的常数项。"
+    },
+    "7a-normal-pdf46-q8": {
+      "difficultyReason": "编写判断（未实测）：和的平方与差的平方需组合使用，尤其要分清作差得到的是4xy。"
+    },
+    "7a-normal-pdf46-q9": {
+      "difficultyReason": "编写判断（未实测）：三个因式缺少最初的差因子，补乘后连续抵消还要除回。",
+      "purpose": "补出2²−1并追踪连续平方差的指数。"
+    },
+    "7a-normal-pdf46-q10": {
+      "difficultyReason": "编写判断（未实测）：增加的面积是新旧平方之差，不能只把边长增量平方。",
+      "purpose": "以原边长为未知数建立面积增量等式。"
+    },
+    "7a-normal-pdf46-q11-s1": {
+      "difficultyReason": "编写判断（未实测）：两组乘积的共同项均不在同一位置，第二组还受外层减号影响。",
+      "purpose": "重排因式识别两组平方差并正确相减。"
+    },
+    "7a-normal-pdf46-q11-s2": {
+      "difficultyReason": "编写判断（未实测）：相邻整数的积与中间数平方只差1，关键是反向识别平方差。"
+    },
+    "7a-normal-pdf47-q12": {
+      "difficultyReason": "编写判断（未实测）：展开后需发现二次项与一次项系数成比例，才能整体利用已知方程。"
+    },
+    "7a-normal-pdf47-q13-s1": {
+      "difficultyReason": "编写判断（未实测）：展开乘积时一次项组合为y−x，乘积项却带负号。",
+      "purpose": "由已知差和乘积展开式解出xy。"
+    },
+    "7a-normal-pdf47-q13-s2": {
+      "difficultyReason": "编写判断（未实测）：目标的两个平方均带负号，凑负的差平方后还余一部分交叉项。",
+      "purpose": "把目标改写为−(y−x)²与xy的组合。"
+    },
+    "7a-normal-pdf47-q14-s1": {
+      "difficultyReason": "编写判断（未实测）：已知两数之和并非平方和，需扣除两份乘积。",
+      "purpose": "利用给出的和、积求两数平方和。"
+    },
+    "7a-normal-pdf47-q14-s2": {
+      "difficultyReason": "编写判断（未实测）：二项式公式要递用两次，展开时须确保三对乘积各出现两次。",
+      "purpose": "从(a+b)+c分组推导三项和的平方。"
+    },
+    "7a-normal-pdf47-q14-s3": {
+      "difficultyReason": "编写判断（未实测）：需先求两两乘积之和，再平方它并借和为零消去混合项，才能转回四次和。",
+      "purpose": "将四次和转成平方和的平方扣去两两平方积。"
+    },
+    "7a-normal-pdf48-q1": {
+      "difficultyReason": "编写判断（未实测）：两个已知因子已占去部分次数，待填的是幂而非指数。",
+      "purpose": "按恒等式补齐三因子乘积的缺失幂。"
+    },
+    "7a-normal-pdf48-q2": {
+      "difficultyReason": "编写判断（未实测）：连续判错需兼顾负底数奇偶与非零数的零次幂。",
+      "purpose": "逐式核查商的指数差及符号。"
+    },
+    "7a-normal-pdf48-q3": {
+      "difficultyReason": "编写判断（未实测）：指数里既有减法又有倍数，分母要用整个已知幂的平方。"
+    },
+    "7a-normal-pdf48-q5": {
+      "difficultyReason": "编写判断（未实测）：题目要求恒等填式，单取a为零无法确定所缺因子。",
+      "purpose": "由目标次数与已有次数之差补出幂。"
+    },
+    "7a-normal-pdf48-q7": {
+      "difficultyReason": "编写判断（未实测）：底数含系数2，作商保留的指数仍作用于系数。",
+      "purpose": "先把2a作为整体相除再展开乘方。"
+    },
+    "7a-normal-pdf48-q8": {
+      "difficultyReason": "编写判断（未实测）：先乘方再连续相除，最后的奇次幂会改变商的符号。",
+      "purpose": "按从左到右的顺序处理两个除数。"
+    },
+    "7a-normal-pdf48-q9": {
+      "difficultyReason": "编写判断（未实测）：条件经移项才显出两指数相同，直接求x和y并无必要。",
+      "purpose": "依据指数相等判断两个正数幂的商。"
+    },
+    "7a-normal-pdf48-q10": {
+      "difficultyReason": "编写判断（未实测）：所求的幂在拆分后位于分母，需从商与被除数反推。",
+      "purpose": "将2n−m写成平方幂与未知幂的商所对应的指数。"
+    },
+    "7a-normal-pdf48-q12-s1": {
+      "difficultyReason": "编写判断（未实测）：指数含一减一加，只有减去的b对应分母因子。",
+      "purpose": "用三个已知幂表示3的a−b+c次幂。"
+    },
+    "7a-normal-pdf48-q12-s2": {
+      "difficultyReason": "编写判断（未实测）：80中因子4重复两次，须转成指数中b的两倍。",
+      "purpose": "从5、4与80的乘法关系反推指数关系。"
+    },
+    "7a-normal-pdf48-q13": {
+      "difficultyReason": "编写判断（未实测）：两边指数都含n，化简后还要检查底数是否允许由幂相等推出指数相等。"
+    },
+    "7a-normal-pdf48-q14": {
+      "difficultyReason": "编写判断（未实测）：先统一成底数2，目标所含的指数差却与求出的差方向相反。",
+      "purpose": "用3m−2n的值化简负底数上的指数。"
+    },
+    "7a-normal-pdf49-q1": {
+      "difficultyReason": "编写判断（未实测）：逐项除法需同步处理系数、各字母指数及约尽的因子。",
+      "purpose": "核对单项式的商是否遗漏或多留字母。"
+    },
+    "7a-normal-pdf49-q2": {
+      "difficultyReason": "编写判断（未实测）：由积反求因式时，两负系数相除且b恰好约尽。",
+      "purpose": "核对分数系数的商与剩余字母。"
+    },
+    "7a-normal-pdf49-q3": {
+      "difficultyReason": "编写判断（未实测）：式中有两层乘方，面积除以底后还差一个倍数2。",
+      "purpose": "先展开积的乘方再由三角形面积反求高。"
+    },
+    "7a-normal-pdf49-q6": {
+      "difficultyReason": "编写判断（未实测）：科学记数法的两部分用不同运算，系数作商而指数作差。",
+      "purpose": "分开处理数值系数与10的幂。"
+    },
+    "7a-normal-pdf49-q7": {
+      "difficultyReason": "编写判断（未实测）：已知因子带负号且含全部b的幂，需同时处理变号和约尽。",
+      "purpose": "从单项式乘积还原缺少的M。"
+    },
+    "7a-normal-pdf49-q8": {
+      "difficultyReason": "编写判断（未实测）：除数的指数是整个和的两倍，作差时容易漏减2n。",
+      "purpose": "展开分母指数后对带括号的指数作差。"
+    },
+    "7a-normal-pdf49-q9": {
+      "difficultyReason": "编写判断（未实测）：先平方再相除，化简后还要把剩余指数识别为已知指数的两倍。",
+      "purpose": "把所得x的幂整体换成已知数的平方。"
+    },
+    "7a-normal-pdf49-q10": {
+      "difficultyReason": "编写判断（未实测）：右侧没有a意味着其指数为零，比较所得n非整数还需考虑底数范围。"
+    },
+    "7a-normal-pdf49-q12": {
+      "difficultyReason": "编写判断（未实测）：连续两次除法都涉及x和y，最后只约尽其中一个字母。",
+      "purpose": "按次序记录两次作商后各字母的剩余指数。"
+    },
+    "7a-normal-pdf49-q13": {
+      "difficultyReason": "编写判断（未实测）：立方和平方对负号影响不同，最后除分数又要取倒数。",
+      "purpose": "处理带符号的幂和分数除数。"
+    },
+    "7a-normal-pdf49-q14": {
+      "difficultyReason": "编写判断（未实测）：恒等条件同时约束系数与两组指数，需逐项匹配后联立处理。",
+      "purpose": "利用任取非零变量均成立的条件比较系数和次数。"
+    },
+    "7a-normal-pdf50-q1": {
+      "difficultyReason": "编写判断（未实测）：负除数作用于差的两项，第二项的符号要翻转。",
+      "purpose": "将多项式每项分别除以−5xy。"
+    },
+    "7a-normal-pdf50-q2": {
+      "difficultyReason": "编写判断（未实测）：矩形的宽需由面积反求，末项2a除以长后仍要留下1。"
+    },
+    "7a-normal-pdf50-q3": {
+      "difficultyReason": "编写判断（未实测）：同一除数能分配给被除式各项，但不能任意拆开除数。",
+      "purpose": "判断哪些拆分保留原商。"
+    },
+    "7a-normal-pdf50-q6": {
+      "difficultyReason": "编写判断（未实测）：两项都以差为底，直接展开会增加运算量，整体验算更简短。",
+      "purpose": "把x−y当作一个底数逐项约幂。"
+    },
+    "7a-normal-pdf50-q8": {
+      "difficultyReason": "编写判断（未实测）：从积恢复整式涉及三项变号，还要保留只在一项出现的y。",
+      "purpose": "逐项逆算与−5x相乘的多项式。"
+    },
+    "7a-normal-pdf50-q9": {
+      "difficultyReason": "编写判断（未实测）：除以负分数相当于乘负倒数，比较系数时中间项另有负号。"
+    },
+    "7a-normal-pdf50-q10": {
+      "difficultyReason": "编写判断（未实测）：错误结果是商，须先逆推B才能回到题目所求的和。",
+      "purpose": "根据误做的除法恢复被除式再加A。"
+    },
+    "7a-normal-pdf50-q11": {
+      "difficultyReason": "编写判断（未实测）：三项中a、b次数不同，第一项的c在除数中没有对应因子。",
+      "purpose": "逐项约去3ab并保留未参与相除的因子。"
+    },
+    "7a-normal-pdf51-q12": {
+      "difficultyReason": "编写判断（未实测）：分数项需除以负系数，第三项则出现负负得正。",
+      "purpose": "核查三个商的分数系数与符号。"
+    },
+    "7a-normal-pdf51-q14-s1": {
+      "difficultyReason": "编写判断（未实测）：由乘积逆读商时须分清所除的是哪一个因式，并排除除数为零。"
+    },
+    "7a-normal-pdf52-q1": {
+      "difficultyReason": "编写判断（未实测）：选项混入零次幂和积的乘方，不能只核指数差。",
+      "purpose": "依次检查非零底数、系数乘方和字母约分。"
+    },
+    "7a-normal-pdf52-q2": {
+      "difficultyReason": "编写判断（未实测）：反乘得到的是带符号的整项，遮挡位置前已写有减号。",
+      "purpose": "从商中对应项反推被遮挡的单项式。"
+    },
+    "7a-normal-pdf52-q3": {
+      "difficultyReason": "编写判断（未实测）：幂的乘方与除法各用一条指数规则，还须检查零次幂的底数。",
+      "purpose": "逐式检验幂的运算并辨认错误结论。"
+    },
+    "7a-normal-pdf52-q4": {
+      "difficultyReason": "编写判断（未实测）：先辨清分母平方消去负号，再相减指数。",
+      "purpose": "判断偶次幂对负底数的影响。"
+    },
+    "7a-normal-pdf52-q5": {
+      "difficultyReason": "编写判断（未实测）：x只剩一次而y恰好约尽，不能把零次幂写成零。",
+      "purpose": "按字母分别计算指数差。"
+    },
+    "7a-normal-pdf52-q6": {
+      "difficultyReason": "编写判断（未实测）：除法要分到两项，首项的系数还须化成分数。",
+      "purpose": "约简二项式除以8x的商。"
+    },
+    "7a-normal-pdf52-q7": {
+      "difficultyReason": "编写判断（未实测）：指数2m−n同时编码平方和除法，不能将给定值直接相减。",
+      "purpose": "由xᵐ与xⁿ求组合指数的幂。"
+    },
+    "7a-normal-pdf52-q8": {
+      "difficultyReason": "编写判断（未实测）：换底后常数1也要乘2，遗漏它会少一个因子9。",
+      "purpose": "将9的幂拆为两个已知幂的商再乘常数。"
+    },
+    "7a-normal-pdf52-q10": {
+      "difficultyReason": "编写判断（未实测）：新符号先要翻译成除法，负数平方后才是实际除数。",
+      "purpose": "按定义代入−y并逐项相除。"
+    },
+    "7a-normal-pdf53-q13": {
+      "difficultyReason": "编写判断（未实测）：需先把三种底数统一求出m，再判断负平方的立方符号。",
+      "purpose": "从同底幂等式确定指数并化简商。"
+    },
+    "7a-normal-pdf53-q14": {
+      "difficultyReason": "编写判断（未实测）：既要构造反例否定分拆除数，又要在两式非零时用倒数关系恢复正确的商。"
+    },
+    "7a-normal-pdf54-q1": {
+      "difficultyReason": "编写判断（未实测）：多个选项中的指数可凑成7，但只有同底幂相乘才允许相加。",
+      "purpose": "辨别x⁷的等价乘积。"
+    },
+    "7a-normal-pdf54-q2": {
+      "difficultyReason": "编写判断（未实测）：需在不同选项间切换同类项、负号平方和嵌套幂规则。",
+      "purpose": "用相应法则排查整式运算错误。"
+    },
+    "7a-normal-pdf54-q3": {
+      "difficultyReason": "编写判断（未实测）：M也能成为最高次项，若只把它当一次项就会漏掉四次式。",
+      "purpose": "检验补项后能否构成不同次数的平方。"
+    },
+    "7a-normal-pdf54-q4": {
+      "difficultyReason": "编写判断（未实测）：图中既可分块又可看成整体，少计交叉面积会把和的平方误作平方和。",
+      "purpose": "比较各面积表达式与外正方形面积是否相等。"
+    },
+    "7a-normal-pdf54-q5": {
+      "difficultyReason": "编写判断（未实测）：题面给出两个大数，关键是看出它们与2023相差相反数。",
+      "purpose": "围绕x−2023换元并消去一次项。"
+    },
+    "7a-normal-pdf54-q6": {
+      "difficultyReason": "编写判断（未实测）：容积只给出底边的间接信息，反求另一边后还要区分半周长与周长。",
+      "purpose": "由盒高和容积恢复底面尺寸并算周长。"
+    },
+    "7a-normal-pdf54-q7": {
+      "difficultyReason": "编写判断（未实测）：数值系数和同底幂同时相除，指数不能照搬系数的除法。",
+      "purpose": "分步处理20与5的商和m的指数差。"
+    },
+    "7a-normal-pdf54-q8": {
+      "difficultyReason": "编写判断（未实测）：括号前的负单项式须乘遍两项，第二项有两个负号。",
+      "purpose": "逐项分配−3x并核对符号。"
+    },
+    "7a-normal-pdf54-q9": {
+      "difficultyReason": "编写判断（未实测）：常数排在前且为负，平方项转正而交叉项仍负。",
+      "purpose": "写全负常数与3a的完全平方展开式。"
+    },
+    "7a-normal-pdf54-q10": {
+      "difficultyReason": "编写判断（未实测）：前两个因式的乘积恰能与第三个再构成一组和差。",
+      "purpose": "连续两次识别平方差结构。"
+    },
+    "7a-normal-pdf54-q11": {
+      "difficultyReason": "编写判断（未实测）：底数与指数均含未知数，要分清底为1、底为−1且指数为偶数及指数为零等路径。"
+    },
+    "7a-normal-pdf54-q12": {
+      "difficultyReason": "编写判断（未实测）：指数中只有x带倍数2，拆幂后不能连同另一因子一起平方。",
+      "purpose": "按指数2x+y把两个给定幂组合起来。"
+    },
+    "7a-normal-pdf55-q13": {
+      "difficultyReason": "编写判断（未实测）：展开两式后一次项相同，需作差并借平方非负才能判断恒定顺序。"
+    },
+    "7a-normal-pdf55-q14": {
+      "difficultyReason": "编写判断（未实测）：条件直接给出和的平方，若再开方会增加不必要的符号处理。",
+      "purpose": "扣除两倍积求平方和。"
+    },
+    "7a-normal-pdf55-q15": {
+      "difficultyReason": "编写判断（未实测）：几何公式中的二分之一恰与底边公因数抵消，随后才能看出和差。",
+      "purpose": "把三角形面积化成平方差。"
+    },
+    "7a-normal-pdf55-q16": {
+      "difficultyReason": "编写判断（未实测）：展开后两项混合积相消，还要识别余式是已知量的三倍。",
+      "purpose": "重组为含3a−4b的整体再求值。"
+    },
+    "7a-normal-pdf55-q17": {
+      "difficultyReason": "编写判断（未实测）：两因式相加时常数抵消，相减时却要累加两份2。",
+      "purpose": "按平方差公式分别利用a+b和a−b。"
+    },
+    "7a-normal-pdf55-q18": {
+      "difficultyReason": "编写判断（未实测）：积中的一次项来自两次交叉相乘，需把系数之和设为零。",
+      "purpose": "找全产生一次项的乘积并确定b。"
+    },
+    "7a-normal-pdf55-q19": {
+      "difficultyReason": "编写判断（未实测）：需从4、6、9的乘积关系提取指数约束，再结合底数6的等式求目标指数。",
+      "purpose": "把目标写成3的幂并联用两条指数关系。"
+    },
+    "7a-normal-pdf55-q20": {
+      "difficultyReason": "编写判断（未实测）：大整数相邻，改用中间数展开后一次项相消，分母的−2也能抵消。",
+      "purpose": "以分子底数为整体简化分母。"
+    },
+    "7a-normal-pdf55-q21": {
+      "difficultyReason": "编写判断（未实测）：三种乘方和相乘写法最终同次，合并前须先核负系数的奇次幂。",
+      "purpose": "化为六次同类项后合并系数。"
+    },
+    "7a-normal-pdf55-q22": {
+      "difficultyReason": "编写判断（未实测）：第二个乘积的混合项先需合并，再受外层减号影响。",
+      "purpose": "比较平方展开式与普通乘积并正确作差。"
+    },
+    "7a-normal-pdf55-q23": {
+      "difficultyReason": "编写判断（未实测）：两个负除数使结果为正，n、p要经过两次相除才完全约去。",
+      "purpose": "检查连续除法的符号和剩余字母。"
+    },
+    "7a-normal-pdf56-q24": {
+      "difficultyReason": "编写判断（未实测）：末项和除数完全相同，约尽后仍须保留常数项。",
+      "purpose": "逐项除以−12mn并核对常数项。"
+    },
+    "7a-normal-pdf56-q25": {
+      "difficultyReason": "编写判断（未实测）：平方差与逐项相除并列，商外还有减号，代入负值前需先合并。",
+      "purpose": "先化简含商的差式再代入带符号的数。"
+    },
+    "7a-normal-pdf56-q26": {
+      "difficultyReason": "编写判断（未实测）：多出的y项要先相消，随后才能提取已知二次式的倍数。",
+      "purpose": "通过平方差和完全平方还原x²−4x。"
+    },
+    "7a-normal-pdf56-q27": {
+      "difficultyReason": "编写判断（未实测）：指数合并时b消去，须区分关于x的恒等与特殊值等式，再处理大幂相减。"
+    },
+    "7a-normal-pdf56-q28-s1": {
+      "difficultyReason": "编写判断（未实测）：两个给定平方相减时交叉项相加，系数从2变成4。",
+      "purpose": "由和差的平方之差恢复mn。"
+    },
+    "7a-normal-pdf56-q28-s2": {
+      "difficultyReason": "编写判断（未实测）：同时需要平方和与积，给定两式作和、作差后的倍数不同。",
+      "purpose": "组合两个平方关系求平方和减积。"
+    },
+    "7a-normal-pdf57-q29-s1": {
+      "difficultyReason": "编写判断（未实测）：两条通道交叉，分别扣除会把交叉处重复计算一次。",
+      "purpose": "用加回重叠部分的方法表示绿化面积。"
+    },
+    "7a-normal-pdf57-q29-s2": {
+      "difficultyReason": "编写判断（未实测）：数值代入依赖前一步面积表达式，需保留含两变量的乘积项。",
+      "purpose": "将实测参数代入已扣除通道的面积式。"
+    },
+    "7a-normal-pdf57-q30-s2": {
+      "difficultyReason": "编写判断（未实测）：多项式长除法中系数未定，除尽要求余式的一次项与常数项同时为零。"
+    },
+    "7a-normal-pdf107-q1": {
+      "difficultyReason": "编写判断（未实测）：须限定在传送带的直线段观察箱体各点，不能只看物体是否前进。"
+    },
+    "7a-normal-pdf107-q2": {
+      "difficultyReason": "编写判断（未实测）：鱼头朝向相同还不够，眼和尾在上下方向也不能翻转。"
+    },
+    "7a-normal-pdf107-q3": {
+      "difficultyReason": "编写判断（未实测）：要从复杂字形抽出重复部件，并核对两部件方向完全相同。"
+    },
+    "7a-normal-pdf107-q4": {
+      "difficultyReason": "编写判断（未实测）：图中有原线段长度和对应点距离两种数据，只有后者描述位移。"
+    },
+    "7a-normal-pdf107-q5": {
+      "difficultyReason": "编写判断（未实测）：须先把圆重合换成圆心重合，再累加三个共线的小段。"
+    },
+    "7a-normal-pdf107-q6": {
+      "difficultyReason": "编写判断（未实测）：EC只是重合的部分，还要补上B到E的位移才能得到对应边长。"
+    },
+    "7a-normal-pdf108-q7": {
+      "difficultyReason": "编写判断（未实测）：两次平移分别缩短重合区域的长和宽，不能只扣去一个方向。"
+    },
+    "7a-normal-pdf108-q8": {
+      "difficultyReason": "编写判断（未实测）：已知移动的是A，找C的像需把原来C相对A的位置转移到P旁。"
+    },
+    "7a-normal-pdf108-q9": {
+      "difficultyReason": "编写判断（未实测）：要先由对应边补出OE，再以两大三角形等积扣去公共区域换算阴影。"
+    },
+    "7a-normal-pdf108-q10": {
+      "difficultyReason": "编写判断（未实测）：同样宽的交叠会在进入和离开时各出现一次，不能只求首次位移。"
+    },
+    "7a-normal-pdf108-q11-s1": {
+      "difficultyReason": "编写判断（未实测）：既要统一移动三个顶点，又要区分斜向距离和水平、竖直两个分量。"
+    },
+    "7a-normal-pdf108-q11-s2": {
+      "difficultyReason": "编写判断（未实测）：扇形除了圆心还需移动两端点，保留半径和原弧的朝向。"
+    },
+    "7a-normal-pdf109-q12-s1": {
+      "difficultyReason": "编写判断（未实测）：射线给方向而非长度，需另量实际2厘米并对三个点保持一致。"
+    },
+    "7a-normal-pdf109-q12-s2": {
+      "difficultyReason": "编写判断（未实测）：任取的P也要沿相同方向移动2厘米，只落在像边上不足以定位。"
+    },
+    "7a-normal-pdf109-q13-s1": {
+      "difficultyReason": "编写判断（未实测）：从B到B′要同时读出横纵两个分量，再复制到其余顶点。"
+    },
+    "7a-normal-pdf109-q13-s2": {
+      "difficultyReason": "编写判断（未实测）：要先认出线段扫过的平行四边形，再在斜边网格上用外框补面积。"
+    },
+    "7a-normal-pdf110-q14": {
+      "difficultyReason": "编写判断（未实测）：路径弯曲无法直接套矩形公式，须说明每一高度的水平占宽不变。"
+    },
+    "7a-normal-pdf111-q1": {
+      "difficultyReason": "编写判断（未实测）：问的是不能平移拼出的图形，须从多个全等块里找方向改变的那块。"
+    },
+    "7a-normal-pdf111-q2": {
+      "difficultyReason": "编写判断（未实测）：分步平移顺序可换，但用对应点描述方向时起终点不能对调。"
+    },
+    "7a-normal-pdf111-q3": {
+      "difficultyReason": "编写判断（未实测）：需综合核查对应边、位移与扣除共同三角形后的面积关系。"
+    },
+    "7a-normal-pdf111-q4": {
+      "difficultyReason": "编写判断（未实测）：A与H并非对应点，须按共线次序把位移和正方形边长相加。"
+    },
+    "7a-normal-pdf111-q5": {
+      "difficultyReason": "编写判断（未实测）：总长BF含位移和整条像边，先求位移再扣出重合段。"
+    },
+    "7a-normal-pdf112-q6": {
+      "difficultyReason": "编写判断（未实测）：新周界中一个边段加长且多一条位移边，不能只沿用原三角形周长。"
+    },
+    "7a-normal-pdf112-q7": {
+      "difficultyReason": "编写判断（未实测）：折带的水平宽度不是斜段的垂直宽度，须沿水平方向剪拼。"
+    },
+    "7a-normal-pdf112-q8": {
+      "difficultyReason": "编写判断（未实测）：三条路分属两个方向，拼草坪时要按各方向分别扣减以免重复去交叉处。"
+    },
+    "7a-normal-pdf112-q9": {
+      "difficultyReason": "编写判断（未实测）：重叠六边形各边长未知，需借平移后的平行线与60°角转移边长。"
+    },
+    "7a-normal-pdf112-q10": {
+      "difficultyReason": "编写判断（未实测）：三条线段既要首尾相接又要步数最少，须比较不同端点对接的格数。"
+    },
+    "7a-normal-pdf112-q11": {
+      "difficultyReason": "编写判断（未实测）：从像还原原图须把A到D的位移反向，照原方向平移会离目标更远。"
+    },
+    "7a-normal-pdf113-q12-s1": {
+      "difficultyReason": "编写判断（未实测）：逐个平移易漏数，须把固定点在像内改写为原三角形内部格点的计数。"
+    },
+    "7a-normal-pdf113-q12-s2": {
+      "difficultyReason": "编写判断（未实测）：对应线段方向相同并不保证在不同直线上，须补查位移沿原边的情况。"
+    },
+    "7a-normal-pdf113-q12-s3": {
+      "difficultyReason": "编写判断（未实测）：作图要把面积相等转换为同高等底，从而锁定一边中点。"
+    },
+    "7a-normal-pdf113-q13-s1": {
+      "difficultyReason": "编写判断（未实测）：须从C出发读到B，横向向左记负而纵向向上记正。"
+    },
+    "7a-normal-pdf113-q13-s2": {
+      "difficultyReason": "编写判断（未实测）：有序数对两个分量方向不同，三顶点都须先解读同一符号约定。"
+    },
+    "7a-normal-pdf114-q14": {
+      "difficultyReason": "编写判断（未实测）：已知的是有次序的面积差，转成目标乘积时要追踪a−b的正负。"
+    },
+    "7a-normal-pdf115-q1": {
+      "difficultyReason": "编写判断（未实测）：要找固定转动中心，不能只凭标枪等物体在空中改变朝向判定。"
+    },
+    "7a-normal-pdf115-q2": {
+      "difficultyReason": "编写判断（未实测）：固定点是B，直角顶点和另一端点都须按顺时针转过同一个直角。"
+    },
+    "7a-normal-pdf115-q3": {
+      "difficultyReason": "编写判断（未实测）：要区分能绕同一中心转动的图和沿公共边翻折的镜像。"
+    },
+    "7a-normal-pdf115-q4": {
+      "difficultyReason": "编写判断（未实测）：已知角包含在对应射线的旋转角内，须按射线顺序做减法。"
+    },
+    "7a-normal-pdf115-q5": {
+      "difficultyReason": "编写判断（未实测）：两次同向旋转的累计角只是120°的一部分，还要扣出原夹角。"
+    },
+    "7a-normal-pdf115-q6": {
+      "difficultyReason": "编写判断（未实测）：先把AE、AB转到同一直线上的对应半径，再由延长关系相减。"
+    },
+    "7a-normal-pdf116-q7": {
+      "difficultyReason": "编写判断（未实测）：共线的是不同组的射线，须找准对应射线再利用平角补足转角。"
+    },
+    "7a-normal-pdf116-q9": {
+      "difficultyReason": "编写判断（未实测）：一个顶点等距不足以选中心，还要核对其余点的半径与有向角。"
+    },
+    "7a-normal-pdf116-q10": {
+      "difficultyReason": "编写判断（未实测）：需把像上的角转回原图，再借垂线构造的直角三角形求差。"
+    },
+    "7a-normal-pdf116-q11": {
+      "difficultyReason": "编写判断（未实测）：同一原图需分别作四分之一转和半周转，不能把后者接在前一次像上。"
+    },
+    "7a-normal-pdf117-q12": {
+      "difficultyReason": "编写判断（未实测）：120°偏离网格常见直角，须逐点同时保持到O的距离与转角方向。"
+    },
+    "7a-normal-pdf117-q13": {
+      "difficultyReason": "编写判断（未实测）：题中只给一对像点，先从PC与PC′读出有向角再转其余射线。"
+    },
+    "7a-normal-pdf118-q14-si": {
+      "difficultyReason": "编写判断（未实测）：多图之间夹角位置改变，须分别利用45°平分与直角互余关系。"
+    },
+    "7a-normal-pdf118-q14-sii": {
+      "difficultyReason": "编写判断（未实测）：需先合成135°角，再区分图中不同位置但度数相同的补角。"
+    },
+    "7a-normal-pdf119-q1": {
+      "difficultyReason": "编写判断（未实测）：局部往返摆动也可绕定点旋转，不必完成整圈才计数。"
+    },
+    "7a-normal-pdf119-q2": {
+      "difficultyReason": "编写判断（未实测）：先由L形凸出处确定旋转方向，再按缺口位置决定左右平移。"
+    },
+    "7a-normal-pdf119-q3": {
+      "difficultyReason": "编写判断（未实测）：会徽中多组顶点易混，既要核转动方向又要从不同分割核对面积恒等式。"
+    },
+    "7a-normal-pdf119-q4": {
+      "difficultyReason": "编写判断（未实测）：像点在BA反向延长线上，所求转角是给定60°的补角。"
+    },
+    "7a-normal-pdf119-q5": {
+      "difficultyReason": "编写判断（未实测）：要求四分之一转重合，仅有半周对称的装饰图案不能计入。"
+    },
+    "7a-normal-pdf120-q6": {
+      "difficultyReason": "编写判断（未实测）：外周界包含两份平移距离，须把新增长度与原周长联系起来。"
+    },
+    "7a-normal-pdf120-q7": {
+      "difficultyReason": "编写判断（未实测）：同一转角一方面是被平分角的一半，另一方面受三点共线的平角约束。"
+    },
+    "7a-normal-pdf120-q8": {
+      "difficultyReason": "编写判断（未实测）：求的是两块非重叠区域，两个原面积中都需扣去交集。"
+    },
+    "7a-normal-pdf120-q9": {
+      "difficultyReason": "编写判断（未实测）：两条斜路用水平间距，横路用竖直间距，需分两次拼合六块草坪。"
+    },
+    "7a-normal-pdf120-q10": {
+      "difficultyReason": "编写判断（未实测）：旋转射线可在直角两侧，较小夹角要写成绝对值再分类求转角。"
+    },
+    "7a-normal-pdf121-q11": {
+      "difficultyReason": "编写判断（未实测）：两次变换有顺序，第二次绕第一次得到的像点而非原顶点旋转。"
+    },
+    "7a-normal-pdf121-q12-s1": {
+      "difficultyReason": "编写判断（未实测）：共用位置须与顶点对应关系一起核对，才能认定A为不动点。"
+    },
+    "7a-normal-pdf121-q12-s2": {
+      "difficultyReason": "编写判断（未实测）：需依照AD到AB的对应顺序读顺时针角，不能任取两条边量角。"
+    },
+    "7a-normal-pdf121-q12-s3": {
+      "difficultyReason": "编写判断（未实测）：要同时用半径不变和直角转动，才能确定三角形的边角类别。"
+    },
+    "7a-normal-pdf121-q12-s4": {
+      "difficultyReason": "编写判断（未实测）：先转移四分之一边长并补出外延段，再按分区计算目标三角形面积。"
+    },
+    "7a-normal-pdf121-q13": {
+      "difficultyReason": "编写判断（未实测）：既要反驳错误的重合方案，又要逐端点验证旋转再平移的复合操作。"
+    },
+    "7a-normal-pdf122-q14-s1": {
+      "difficultyReason": "编写判断（未实测）：点P位置变化时须沿用同一旋转，并核对延长后交点是否落在指定射线上。"
+    },
+    "7a-normal-pdf122-q14-s2": {
+      "difficultyReason": "编写判断（未实测）：对应角相等后还要看M在CD内部还是延长线上，决定使用等角还是补角。"
+    },
+    "7a-normal-pdf123-q1": {
+      "difficultyReason": "编写判断（未实测）：外形对称不代表棋局对称，反射对应的棋子还要同色。"
+    },
+    "7a-normal-pdf123-q2": {
+      "difficultyReason": "编写判断（未实测）：全等块拼出的普通平行四边形能半周重合，却未必有对折轴。"
+    },
+    "7a-normal-pdf123-q3": {
+      "difficultyReason": "编写判断（未实测）：阴阳图的半周重合容易混作反射重合，需连内部小圆一起检查。"
+    },
+    "7a-normal-pdf123-q4": {
+      "difficultyReason": "编写判断（未实测）：既要找出从各顶点到对边中点的直线，又要防止把同一轴反向重复计数。"
+    },
+    "7a-normal-pdf123-q5": {
+      "difficultyReason": "编写判断（未实测）：外框之外还要核对分割线和阴影三角形能否关于同一条轴配对。"
+    },
+    "7a-normal-pdf124-q6": {
+      "difficultyReason": "编写判断（未实测）：题目按轴数分组，须检查水平反射会不会改变箭头方向。"
+    },
+    "7a-normal-pdf124-q7": {
+      "difficultyReason": "编写判断（未实测）：线段、角和封闭图形需分别核对能否对折，并区分一般图形与特殊情形。"
+    },
+    "7a-normal-pdf124-q8": {
+      "difficultyReason": "编写判断（未实测）：曲边展板须先辨认两块四分之一圆与中间挖空的面积抵消关系。"
+    },
+    "7a-normal-pdf124-q9": {
+      "difficultyReason": "编写判断（未实测）：只准新增一格，需按不同候选轴寻找唯一缺口并对相同涂法去重。"
+    },
+    "7a-normal-pdf124-q10": {
+      "difficultyReason": "编写判断（未实测）：折叠给出两块等面积，先从总面积比例还原单块，再用同高关系换算边长。"
+    },
+    "7a-normal-pdf124-q11": {
+      "difficultyReason": "编写判断（未实测）：奇数边与偶数边正多边形的轴经过不同位置，偶数边还需画齐两类轴。"
+    },
+    "7a-normal-pdf125-q12-sfig1": {
+      "difficultyReason": "编写判断（未实测）：候选轴为斜向时行列要互换并反向，且新增两格必须都是空格。"
+    },
+    "7a-normal-pdf125-q12-sfig2": {
+      "difficultyReason": "编写判断（未实测）：补三格产生奇数个涂色格，除成对补足外还须安排落在斜轴上的自对称格。"
+    },
+    "7a-normal-pdf125-q12-sfig3": {
+      "difficultyReason": "编写判断（未实测）：补齐原两格的镜像后仍有配额，剩余位置也必须整体关于斜轴封闭。"
+    },
+    "7a-normal-pdf125-q12-sfig4": {
+      "difficultyReason": "编写判断（未实测）：五个新增格与原格组成奇数总量，要同时配置轴上格、镜像配对与空格数量。"
+    },
+    "7a-normal-pdf125-q13": {
+      "difficultyReason": "编写判断（未实测）：四种补法都要与原图相接，须更换候选轴并排除重复的完成图。"
+    },
+    "7a-normal-pdf125-q14-s1": {
+      "difficultyReason": "编写判断（未实测）：两折痕各等分一对角，按图①次序还要把重叠的α计入两倍角之和。"
+    },
+    "7a-normal-pdf125-q14-s2": {
+      "difficultyReason": "编写判断（未实测）：图②折后射线次序已换，平角中要为α预留位置再将剩余角平分。"
+    },
+    "7a-normal-pdf126-q1": {
+      "difficultyReason": "编写判断（未实测）：每对对应点不仅要等距，还要在同一条过轴的垂线上。"
+    },
+    "7a-normal-pdf126-q2": {
+      "difficultyReason": "编写判断（未实测）：须分清一个图形自身有轴、两个图形互为镜像和两个图形全等三种说法。"
+    },
+    "7a-normal-pdf126-q3": {
+      "difficultyReason": "编写判断（未实测）：台边夹角与法线夹角互余，来回转换后才能沿反射路线追角。"
+    },
+    "7a-normal-pdf126-q4": {
+      "difficultyReason": "编写判断（未实测）：长度与角度同时给出，先按顶点顺序匹配对应边和角再读数。"
+    },
+    "7a-normal-pdf126-q5": {
+      "difficultyReason": "编写判断（未实测）：先从矩形直角中扣去60°，折痕平分的是剩下的角。"
+    },
+    "7a-normal-pdf126-q6": {
+      "difficultyReason": "编写判断（未实测）：同一折痕既给垂直关系又给中点关系，两问要分别使用。"
+    },
+    "7a-normal-pdf127-q7": {
+      "difficultyReason": "编写判断（未实测）：折叠复制的是直角中扣除18°后的角，求目标还要核对BA的位置。"
+    },
+    "7a-normal-pdf127-q8": {
+      "difficultyReason": "编写判断（未实测）：需用角平分线和成对垂线确定各顶点的像，再按三角形配对去重。"
+    },
+    "7a-normal-pdf127-q9": {
+      "difficultyReason": "编写判断（未实测）：格点限制与同一反射轴必须同时成立，枚举时还要剔除越界像点。"
+    },
+    "7a-normal-pdf127-q10": {
+      "difficultyReason": "编写判断（未实测）：边长相同只能筛出全等候选，还须逐一排除只能平移或旋转到达者。"
+    },
+    "7a-normal-pdf127-q11": {
+      "difficultyReason": "编写判断（未实测）：补图要逐点作垂线取等距像，轴上点不重复，原有线段也须保留。"
+    },
+    "7a-normal-pdf127-q12-sfig1": {
+      "difficultyReason": "编写判断（未实测）：图①需先认准对应位置，作一对对应点连线的中垂线后还要用全图核验。"
+    },
+    "7a-normal-pdf127-q12-sfig2": {
+      "difficultyReason": "编写判断（未实测）：图②若把邻近但不对应的点连起来也能作出中垂线，须核查其余点是否共用该轴。"
+    },
+    "7a-normal-pdf128-q13": {
+      "difficultyReason": "编写判断（未实测）：只给一对像点，须先恢复未知反射轴再构造其余顶点。"
+    },
+    "7a-normal-pdf128-q14-stask1": {
+      "difficultyReason": "编写判断（未实测）：风筝主体和装饰必须共用对称轴，局部左右相似不足以判定。"
+    },
+    "7a-normal-pdf128-q14-stask2": {
+      "difficultyReason": "编写判断（未实测）：骨架有多个转折点，轴上点固定，其余点水平离轴格数须逐一复制。"
+    },
+    "7a-normal-pdf128-q14-stask3": {
+      "difficultyReason": "编写判断（未实测）：已知竹条只到中点，需由轴对称关系将半段还原为全长。"
+    },
+    "7a-normal-pdf128-q14-sreflection": {
+      "difficultyReason": "编写判断（未实测）：开放作答须把对称性质对应到取点或量长的一步具体制作操作。"
+    },
+    "7a-normal-pdf130-q1": {
+      "difficultyReason": "编写判断（未实测）：半周重合要连同内凹弧与阴影检查，不能只看外边界。"
+    },
+    "7a-normal-pdf130-q2": {
+      "difficultyReason": "编写判断（未实测）：求中心要先配对跨图顶点，原图任意一边的中点并不一定合适。"
+    },
+    "7a-normal-pdf130-q3": {
+      "difficultyReason": "编写判断（未实测）：已知顶点的半周对应还要延伸到过中心直线与边的交点，才能逐句判定。"
+    },
+    "7a-normal-pdf130-q4": {
+      "difficultyReason": "编写判断（未实测）：线段和圆都要纳入判断，三角形有轴也不代表半周能重合。"
+    },
+    "7a-normal-pdf130-q5": {
+      "difficultyReason": "编写判断（未实测）：两问采用不同中心，先后要把C和B分别当作对应点连线的中点。"
+    },
+    "7a-normal-pdf130-q6": {
+      "difficultyReason": "编写判断（未实测）：除了包含中心的小三角形还要检查大三角形，互换顺序不另计一对。"
+    },
+    "7a-normal-pdf131-q7": {
+      "difficultyReason": "编写判断（未实测）：每删一格都可能改变对称中心，须重新检验其余四格能否绕同一点配对。"
+    },
+    "7a-normal-pdf131-q8": {
+      "difficultyReason": "编写判断（未实测）：先由中心对称转移面积和底长，再用面积公式反求像三角形的高。"
+    },
+    "7a-normal-pdf131-q9": {
+      "difficultyReason": "编写判断（未实测）：曲线本身难量，需连AB并借半周对称将两侧弓形面积相抵。"
+    },
+    "7a-normal-pdf131-q10": {
+      "difficultyReason": "编写判断（未实测）：补一格后要使六格分成三对，每一对的中点必须相同。"
+    },
+    "7a-normal-pdf131-q11-s1-fig1": {
+      "difficultyReason": "编写判断（未实测）：图①不能任连两点取中点，先看边的连接关系辨认对应位置。"
+    },
+    "7a-normal-pdf131-q11-s1-fig2": {
+      "difficultyReason": "编写判断（未实测）：图②需在多个候选连线中核查共同中点，单组等距无法保证全图重合。"
+    },
+    "7a-normal-pdf131-q11-s2-fig3": {
+      "difficultyReason": "编写判断（未实测）：D兼作顶点与中心，只有其余三点需越过D延长等距并保持连接顺序。"
+    },
+    "7a-normal-pdf131-q11-s2-fig4": {
+      "difficultyReason": "编写判断（未实测）：中心落在四边形外，四条射线都要穿过O取像，不能就近连成错误边界。"
+    },
+    "7a-normal-pdf132-q12": {
+      "difficultyReason": "编写判断（未实测）：两图各缺一部分，先用共同给出的B和B₁定中心，再分两个方向补点。"
+    },
+    "7a-normal-pdf132-q13-s1": {
+      "difficultyReason": "编写判断（未实测）：任意过中心直线未必是反射轴，要用半周旋转交换两个半平面解释全等。"
+    },
+    "7a-normal-pdf132-q13-s2": {
+      "difficultyReason": "编写判断（未实测）：L形没有现成共同中心，须先拆成两个矩形并让分割线同时通过两中心。"
+    },
+    "7a-normal-pdf132-q13-s3": {
+      "difficultyReason": "编写判断（未实测）：补成矩形后还须平分补入的缺角，才能由两份面积之差保证平分原图。"
+    },
+    "7a-normal-pdf133-q1": {
+      "difficultyReason": "编写判断（未实测）：转过半周的牌面可能看不出变化，须同时检查点阵与角标。"
+    },
+    "7a-normal-pdf133-q2": {
+      "difficultyReason": "编写判断（未实测）：外框能对折，内部直角三角形却可能只满足半周重合，两个性质须分开判断。"
+    },
+    "7a-normal-pdf133-q3": {
+      "difficultyReason": "编写判断（未实测）：两个等边三角形共用B，要逐端点核对同向60°转动而非误用半周转动。"
+    },
+    "7a-normal-pdf133-q4": {
+      "difficultyReason": "编写判断（未实测）：折痕复制了一个角，平角扣除58°后还要分成两份。"
+    },
+    "7a-normal-pdf133-q5": {
+      "difficultyReason": "编写判断（未实测）：给出的35°以台边为参照，等角反射前须换算为与法线的夹角。"
+    },
+    "7a-normal-pdf133-q6": {
+      "difficultyReason": "编写判断（未实测）：对应角先由反射得到，目标角还跨过中间15°的扇区。"
+    },
+    "7a-normal-pdf134-q7": {
+      "difficultyReason": "编写判断（未实测）：除转移AD的长度外，还要用垂直平分关系将OC恢复为整条CD。"
+    },
+    "7a-normal-pdf134-q8": {
+      "difficultyReason": "编写判断（未实测）：只能补一个空格，须检验五个原格对每条候选轴共有几个未配对位置。"
+    },
+    "7a-normal-pdf134-q9": {
+      "difficultyReason": "编写判断（未实测）：把一侧阴影绕O转到另一侧，需先确定垂足的对应位置才能拼成可算区域。"
+    },
+    "7a-normal-pdf134-q10": {
+      "difficultyReason": "编写判断（未实测）：旋转给出一组等长，反射另给一组，先凑出两段之和才能合并面积。"
+    },
+    "7a-normal-pdf134-q11": {
+      "difficultyReason": "编写判断（未实测）：须由两对像点复核共同中点，再沿第三条过中心的直线补全三角形。"
+    },
+    "7a-normal-pdf134-q12-sfig1": {
+      "difficultyReason": "编写判断（未实测）：图1的A与D重合，不能直接作它们连线的中垂线，应另选分离的像点。"
+    },
+    "7a-normal-pdf134-q12-sfig2": {
+      "difficultyReason": "编写判断（未实测）：图2的B与E为固定点，需借C与F定轴再核查该轴是否经过固定点。"
+    },
+    "7a-normal-pdf135-q13-s1": {
+      "difficultyReason": "编写判断（未实测）：同心圆与三辐图的反射性质相近，半周转动却不同，须分别检验两类对称。"
+    },
+    "7a-normal-pdf135-q13-s2": {
+      "difficultyReason": "编写判断（未实测）：要设计两种性质组合，内部图案除保留轴外，还要分别破坏和保留半周对称。"
+    },
+    "7a-normal-pdf135-q14-s1": {
+      "difficultyReason": "编写判断（未实测）：先由A折到C确定垂直平分线，再以所得折痕为轴求另一个点的像。"
+    },
+    "7a-normal-pdf135-q14-s2": {
+      "difficultyReason": "编写判断（未实测）：折痕两侧角相等，但48°只占其中一部分，还须结合共线平角建立关系。"
+    },
+    "7a-normal-pdf135-q14-s3": {
+      "difficultyReason": "编写判断（未实测）：反射只能先转移一块面积，再用同高底比和中点关系恢复整个三角形。"
+    },
+    "7a-normal-pdf136-q1": {
+      "difficultyReason": "编写判断（未实测）：须把同心圆过共同圆心的任意直线与其他图案有限条轴比较。"
+    },
+    "7a-normal-pdf136-q2": {
+      "difficultyReason": "编写判断（未实测）：两圆半径相等仍不够，指定直线还要垂直平分圆心连线。"
+    },
+    "7a-normal-pdf136-q3": {
+      "difficultyReason": "编写判断（未实测）：凹形图案容易数错格，须选同一凹顶点作参照再核查第二点。"
+    },
+    "7a-normal-pdf136-q4": {
+      "difficultyReason": "编写判断（未实测）：补完为奇数个格，须找到中心自配格并核对另外两对的中点。"
+    },
+    "7a-normal-pdf136-q6": {
+      "difficultyReason": "编写判断（未实测）：多次碰边后应只反转垂直于桌边的方向分量，还须检查途中先遇到哪个球洞。"
+    },
+    "7a-normal-pdf137-q7": {
+      "difficultyReason": "编写判断（未实测）：四个标志外框相同，区别在于内部图样是否也保留竖直对称轴。"
+    },
+    "7a-normal-pdf137-q8": {
+      "difficultyReason": "编写判断（未实测）：两个相邻正方形共用一边，半周旋转时共边端点要互换而非各自固定。"
+    },
+    "7a-normal-pdf137-q9": {
+      "difficultyReason": "编写判断（未实测）：外段BE和重合段FC分别是底边与位移的和与差，需联立求位移。"
+    },
+    "7a-normal-pdf137-q10": {
+      "difficultyReason": "编写判断（未实测）：先在像图借垂线与55°转角求锐角，再按对应关系换回原角。"
+    },
+    "7a-normal-pdf137-q11": {
+      "difficultyReason": "编写判断（未实测）：候选格点需对三对顶点给出相等半径和统一转角，不能只查最近的点。"
+    },
+    "7a-normal-pdf137-q12": {
+      "difficultyReason": "编写判断（未实测）：两幅间先读平移分量，下一步又要改用不动点与顺时针转角描述。"
+    },
+    "7a-normal-pdf137-q13": {
+      "difficultyReason": "编写判断（未实测）：量角器两条射线均不从零起读，须先求刻度差再由角平分线加倍。"
+    },
+    "7a-normal-pdf138-q14": {
+      "difficultyReason": "编写判断（未实测）：最长半径的扇形没有覆盖全部扫过区域，还需找出边界外的一块直角三角形。"
+    },
+    "7a-normal-pdf138-q15": {
+      "difficultyReason": "编写判断（未实测）：斜边方向改变后仍须按顶点对应确认AE与CF来自同一条边。"
+    },
+    "7a-normal-pdf138-q16": {
+      "difficultyReason": "编写判断（未实测）：三块阴影分散在不同位置，须将两三角板未着色区域拼接后再作面积差。"
+    },
+    "7a-normal-pdf138-q17": {
+      "difficultyReason": "编写判断（未实测）：三次反射的轴不同，需把三个外角分别转回P周围才能凑成周角。"
+    },
+    "7a-normal-pdf138-q18": {
+      "difficultyReason": "编写判断（未实测）：两次折叠产生不同的等长关系，需沿指定射线排列各段再利用三倍条件。"
+    },
+    "7a-normal-pdf138-q19": {
+      "difficultyReason": "编写判断（未实测）：三个离轴顶点要分别等距反射，而位于轴上的D必须留在原位。"
+    },
+    "7a-normal-pdf139-q20": {
+      "difficultyReason": "编写判断（未实测）：两圆未直接标出对称中心，先找圆心连线中点再作A的半周像。"
+    },
+    "7a-normal-pdf139-q21": {
+      "difficultyReason": "编写判断（未实测）：A与B既确定中心又互为像，余下两点须延长过中心取等距点。"
+    },
+    "7a-normal-pdf139-q22-s1": {
+      "difficultyReason": "编写判断（未实测）：半径不变只确定圆，直线BC还给出两个交点，须排除未转动的位置。"
+    },
+    "7a-normal-pdf139-q22-s2": {
+      "difficultyReason": "编写判断（未实测）：双圆定长会产生两个交点，还需用第一问的转动方向排除镜像。"
+    },
+    "7a-normal-pdf140-q23-s1": {
+      "difficultyReason": "编写判断（未实测）：三点的横坐标都增加6，不能把边长或顶点之间的距离当作位移。"
+    },
+    "7a-normal-pdf140-q23-s2": {
+      "difficultyReason": "编写判断（未实测）：本问以新顶点B₁为中心，须从平移后的图读出两个相对位移再转直角。"
+    },
+    "7a-normal-pdf140-q23-s3": {
+      "difficultyReason": "编写判断（未实测）：折痕BC倾斜，需同时改变横纵坐标并核查垂直平分，不能只翻转一个分量。"
+    },
+    "7a-normal-pdf140-q23-s4": {
+      "difficultyReason": "编写判断（未实测）：从两次运动反求一次旋转，须确定复合变换的不动点并核对所有顶点。"
+    },
+    "7a-normal-pdf140-q24-s1": {
+      "difficultyReason": "编写判断（未实测）：每段弧更换圆心，前一段的终点是下一段的起点，且有270°优弧。"
+    },
+    "7a-normal-pdf140-q24-s2": {
+      "difficultyReason": "编写判断（未实测）：各段弧长可按总角度相加，面积却需区分凸出与凹入的扇形。"
+    },
+    "7a-normal-pdf141-q25-s1": {
+      "difficultyReason": "编写判断（未实测）：竖轴在网格内部，像点横坐标要按离轴距离反向取得，纵坐标不变。"
+    },
+    "7a-normal-pdf141-q25-s2": {
+      "difficultyReason": "编写判断（未实测）：可先借反射等积回到原图，再从外接矩形扣掉三块直角三角形。"
+    },
+    "7a-normal-pdf141-q25-s3-fig2": {
+      "difficultyReason": "编写判断（未实测）：图2选轴上格点作半周中心时，三个像点都须留在给定边界内。"
+    },
+    "7a-normal-pdf141-q25-s3-fig3": {
+      "difficultyReason": "编写判断（未实测）：图3另选轴端格点作四分之一转，既要满足与前图不同又要检验全部坐标。"
+    },
+    "7a-normal-pdf141-q26-s1": {
+      "difficultyReason": "编写判断（未实测）：斜向对应线段的中垂线须借网格定位，并用另外两对顶点验证。"
+    },
+    "7a-normal-pdf141-q26-s2": {
+      "difficultyReason": "编写判断（未实测）：要把PA借反射换成PD，使折线拉直，还须核查交点落在线段DC上。"
+    },
+    "7a-normal-pdf141-q26-s3": {
+      "difficultyReason": "编写判断（未实测）：外框面积容易取得，但剩余三个角区底高各异，要分别扣减。"
+    },
+    "G7-20261202-12-14-teach": {
+      "difficultyReason": "编写判断（未实测）：体积随棱长取三次方，须用立方差而非棱长差的立方。"
+    },
+    "G7-20261202-12-18-delayed": {
+      "difficultyReason": "编写判断（未实测）：面积与周长相加后须补常数凑积，再按正整数因子对排除不合法尺寸。"
+    },
+    "G7-20261202-12-22-delayed": {
+      "difficultyReason": "编写判断（未实测）：既需用整数根的范围排除其余参数，又要比较系数恢复二次因式。"
+    },
+    "G7-20261202-13-14-practice": {
+      "difficultyReason": "编写判断（未实测）：奇数分母相隔2，裂项时需保留二分之一并由末项反推项数。"
+    },
+    "G7-20261202-13-25-delayed": {
+      "difficultyReason": "编写判断（未实测）：去回坡向互换，须把两程同类坡段合并再按不同速度算时间。"
+    },
+    "G7-20261202-13-28-practice": {
+      "difficultyReason": "编写判断（未实测）：由和的平方先还原积，目标再转成倒数对称式才能解释交换不变。"
+    },
+    "G7-20261202-13-36-delayed": {
+      "difficultyReason": "编写判断（未实测）：混合合格率以产量为权重，作差后须结合产量差与合格率差判断符号。"
+    },
+    "G7A-FULL-10-01-construct": {
+      "difficultyReason": "编写判断（未实测）：构造三种例子都须同时含两个字母，还要排除分母可约尽的假分式。"
+    },
+    "G7A-FULL-10-bounded-integer-coefficients-weight": {
+      "difficultyReason": "编写判断（未实测）：代入负数得系数关系后，要用另一系数的上下界筛整数解。"
+    },
+    "G7A-FULL-10-bounded-integer-coefficients-digit": {
+      "difficultyReason": "编写判断（未实测）：需比较低次项能达到的最大余量，不能直接把目标数每一位当作系数。"
+    },
+    "G7A-FULL-10-cube-net-opposites-net": {
+      "difficultyReason": "编写判断（未实测）：一排四格折成侧面后，上下异位的两格也须跟踪到各自的面。"
+    },
+    "G7A-FULL-10-cube-net-opposites-missing": {
+      "difficultyReason": "编写判断（未实测）：两个候选格看似都能封口，需检查折起后是否与已有侧面重合。"
+    },
+    "G7A-FULL-10-program-state-iteration-stop": {
+      "difficultyReason": "编写判断（未实测）：要区分到1终止与回到起点，证明循环还要说明每个状态后继唯一。"
+    },
+    "G7A-FULL-10-row-grid-window-calendar": {
+      "difficultyReason": "编写判断（未实测）：用左上日期表达其余三格后，还要回到日历检查是否跨行。"
+    },
+    "G7A-FULL-10-row-grid-window-grid": {
+      "difficultyReason": "编写判断（未实测）：按编号加1或加5前须核查行尾和下边界，不能仅看算出的数。"
+    },
+    "G7A-FULL-10-square-parameter-branches-counter": {
+      "difficultyReason": "编写判断（未实测）：平方还原有两支，找反例后还须重新施加非正限制筛解。"
+    },
+    "G7A-FULL-11-17-gap": {
+      "difficultyReason": "编写判断（未实测）：漏掉第4个因子使连乘抵消断开，须分别保留两段的端点。"
+    },
+    "G7A-FULL-11-17-inverse": {
+      "difficultyReason": "编写判断（未实测）：分解后相隔两项才约分，首尾各多留一因子且须单查短乘积。"
+    },
+    "G7A-FULL-11-19-paramroot": {
+      "difficultyReason": "编写判断（未实测）：两个一次因式要求同一个参数同时满足两次代入检验。"
+    },
+    "G7A-FULL-11-arithmetic-sum-pairing-row": {
+      "difficultyReason": "编写判断（未实测）：首尾配对要求说明前排增加量与后排减少量相抵，并数对配对数。"
+    },
+    "G7A-FULL-11-bivariate-linear-factor-substitution-line": {
+      "difficultyReason": "编写判断（未实测）：沿直线代入要对所有y成立，只用原点不能确定系数。"
+    },
+    "G7A-FULL-11-bivariate-linear-factor-substitution-point": {
+      "difficultyReason": "编写判断（未实测）：单点可否定整条直线恒为零，但要确认修正式含因式还须给出分解。"
+    },
+    "G7A-FULL-11-coefficient-sum-at-one-parameter": {
+      "difficultyReason": "编写判断（未实测）：目标含常数项，需想到取x为1让各次贡献同时变为对应系数。"
+    },
+    "G7A-FULL-11-cubic-product-identity-cubeproduct": {
+      "difficultyReason": "编写判断（未实测）：立方和的第二因子比和的平方少三倍积，直接套完全平方会少扣一份。"
+    },
+    "G7A-FULL-11-cubic-product-identity-volume": {
+      "difficultyReason": "编写判断（未实测）：已知高度限制底面多项式的交叉项符号，纠错后还须乘回验证体积。"
+    },
+    "G7A-FULL-11-equal-base-exponents-quantifier": {
+      "difficultyReason": "编写判断（未实测）：底数1让指数信息消失，须区别单次相等和对每个正底数都成立。"
+    },
+    "G7A-FULL-11-indexed-polynomial-sum-coefficients-coefficient": {
+      "difficultyReason": "编写判断（未实测）：常数项实际上在数求和项数，确定起始下标时两端都要计入。"
+    },
+    "G7A-FULL-11-pascal-coefficient-recurrence-pascal": {
+      "difficultyReason": "编写判断（未实测）：先追踪低一行的两个来源，再把−2随y一同平方计入系数。"
+    },
+    "G7A-FULL-11-pascal-coefficient-recurrence-error": {
+      "difficultyReason": "编写判断（未实测）：中心项由两条不同的乘法路径汇合，不能直接抄上一行中央的10。"
+    },
+    "G7A-FULL-11-polynomial-difference-telescoping-squarestep": {
+      "difficultyReason": "编写判断（未实测）：每圈取相邻平方差，连加时要看清最初内边与最终外边。"
+    },
+    "G7A-FULL-11-polynomial-difference-telescoping-consecutive": {
+      "difficultyReason": "编写判断（未实测）：先证明相邻三因子积之差，再调整倍数与求和端点才能抵消。"
+    },
+    "G7A-FULL-11-polynomial-identity-cancellation-cancel": {
+      "difficultyReason": "编写判断（未实测）：在x为2时公共因子为零，须区分逐点约分与非零多项式的消去。"
+    },
+    "G7A-FULL-11-polynomial-identity-cancellation-identity": {
+      "difficultyReason": "编写判断（未实测）：一点代入给出空等式，唯一性却要从整个多项式乘积恒等为零来证明。"
+    },
+    "G7A-FULL-11-power-one-base-cases-domain": {
+      "difficultyReason": "编写判断（未实测）：底数0、1和−1对零指数及负指数的表现不同，必须分底数和奇偶。"
+    },
+    "7a-full-12-12-teach": {
+      "difficultyReason": "编写判断（未实测）：首项非首一，常数因子的符号和排列都要与交叉和−5匹配。"
+    },
+    "7a-full-12-12-delayed": {
+      "difficultyReason": "编写判断（未实测）：整数乘积为1只留下两对，仍须按不同的首项权重合并交叉项。"
+    },
+    "7a-full-12-13-practice": {
+      "difficultyReason": "编写判断（未实测）：两个相邻二项式要先各看成整体，再借和与积降低二次因子的运算量。"
+    },
+    "7a-full-12-13-delayed": {
+      "difficultyReason": "编写判断（未实测）：没有单独的a、b值，须把立方和分解后再将剩余二次式转成和与积。"
+    },
+    "7a-full-12-14-practice": {
+      "difficultyReason": "编写判断（未实测）：立方差先只显出因子3，余下二次因子还需再提出一个3。"
+    },
+    "7a-full-12-14-delayed": {
+      "difficultyReason": "编写判断（未实测）：先把体积差除以非零棱长差，再比较所得式与平方和之间的增量。"
+    },
+    "7a-full-12-15-practice": {
+      "difficultyReason": "编写判断（未实测）：六次式需先按平方差分层，再分别处理立方和与差并对准给定因子。"
+    },
+    "7a-full-12-15-delayed": {
+      "difficultyReason": "编写判断（未实测）：同一整数要拆成四个低次因子，判断各整除关系时须追踪因子来源。"
+    },
+    "7a-full-12-17-delayed": {
+      "difficultyReason": "编写判断（未实测）：两种连续数的平方差同为偶数，须继续比较除以8的余数才可区分。"
+    },
+    "7a-full-12-19-practice": {
+      "difficultyReason": "编写判断（未实测）：补1变成64的因子对后，既要排除还原出零也要排除两数相等。"
+    },
+    "7a-full-12-19-delayed": {
+      "difficultyReason": "编写判断（未实测）：由质数平方的因子结构反推拆分，须同时使用正整数和互不相等两个条件。"
+    },
+    "7a-full-12-20-practice": {
+      "difficultyReason": "编写判断（未实测）：面积固定时要从较小边的平方界限列全因子对，再比较边差。"
+    },
+    "7a-full-12-20-delayed": {
+      "difficultyReason": "编写判断（未实测）：三个整数的候选因子对不同，须先论证选取的较小因子使目标最优。"
+    },
+    "7a-full-12-22-practice": {
+      "difficultyReason": "编写判断（未实测）：试根只确定一个一次因式，比较缺失项系数后还需继续分解二次式。"
+    },
+    "7a-full-12-23-practice": {
+      "difficultyReason": "编写判断（未实测）：原式中两个平方共享b，须正确拆分b²的系数才能用非负性判边相等。"
+    },
+    "7a-full-12-23-delayed": {
+      "difficultyReason": "编写判断（未实测）：配方只能锁定两边相等，反例还要同时满足周长与三角形不等式。"
+    },
+    "7a-full-12-algebra-tile-grid-construction-delayed": {
+      "difficultyReason": "编写判断（未实测）：卡片旋转会改变行列排法，需同时核对库存数量和拼成矩形的总面积。"
+    },
+    "7a-full-12-equal-height-rectangle-ratio-practice": {
+      "difficultyReason": "编写判断（未实测）：同高使面积比转为宽比，分完总宽还须用面积差恢复公共高。"
+    },
+    "7a-full-12-equal-height-rectangle-ratio-delayed": {
+      "difficultyReason": "编写判断（未实测）：先扣掉通道再按面积比分宽，判断放置还要逐侧核对两个尺寸。"
+    },
+    "7a-full-12-integer-power-remainders-delayed": {
+      "difficultyReason": "编写判断（未实测）：负底数须先转成非负余数，再按13的幂次拆分逐步取余。"
+    },
+    "7a-full-12-quadratic-definition-symmetry-practice": {
+      "difficultyReason": "编写判断（未实测）：配方能给出候选中心，证明没有别的中心还需对任意偏移比较两侧函数值。"
+    },
+    "7a-full-12-quadratic-definition-symmetry-delayed": {
+      "difficultyReason": "编写判断（未实测）：相对两点的函数值作差后，含k的系数可能消失，不能统一除以k。"
+    },
+    "7a-full-12-rational-square-obstruction-practice": {
+      "difficultyReason": "编写判断（未实测）：两式都要求有理系数分解，但需分别辨认负数与非有理平方这两种障碍。"
+    },
+    "7a-full-12-rational-square-obstruction-delayed": {
+      "difficultyReason": "编写判断（未实测）：先提出非单位首项系数，再由两因子常数之差的平方检验有理性。"
+    },
+    "7a-full-12-rational-two-squares-mod3-teach": {
+      "difficultyReason": "编写判断（未实测）：要将有理数化成最简公共分母，利用平方模3的余数反推三数有公因子。"
+    },
+    "7a-full-12-rational-two-squares-mod3-practice": {
+      "difficultyReason": "编写判断（未实测）：先由模3推出两分子都含3，再利用最简条件保证分母不会约去因子9。"
+    },
+    "7a-full-12-rational-two-squares-mod3-delayed": {
+      "difficultyReason": "编写判断（未实测）：清分母后还保留交叉项pq，须先判两分子同被3整除再反推分母。"
+    },
+    "7a-full-12-real-sum-product-by-square-teach": {
+      "difficultyReason": "编写判断（未实测）：积为负允许异号，需用均值两侧的偏移构造并检验精确实数解。"
+    },
+    "7a-full-12-real-sum-product-by-square-practice": {
+      "difficultyReason": "编写判断（未实测）：不仅要用差平方非负排除较大积，还要构造取到上界的相等两数。"
+    },
+    "7a-full-12-real-sum-product-by-square-delayed": {
+      "difficultyReason": "编写判断（未实测）：固定周长限定了面积上界，可行值还需还原出两条均为正数的精确边长。"
+    },
+    "7a-full-12-zero-product-linear-branches-delayed": {
+      "difficultyReason": "编写判断（未实测）：参数为1使整式恒为零，若先约去参数因子会漏掉所有实数均可的分支。"
+    },
+    "G7A-13full-04-practice": {
+      "difficultyReason": "编写判断（未实测）：公分母兼顾x的最高次数与反向因式，第二个分子需随变号调整。"
+    },
+    "G7A-13full-04-delayed": {
+      "difficultyReason": "编写判断（未实测）：反向平方差分解后有重复因式，须说明删去哪一份仍可保持整式分子。"
+    },
+    "G7A-13full-14-delayed": {
+      "difficultyReason": "编写判断（未实测）：连续三个因子的倒数要拆成相邻两项之差，通分产生的2还要抵消。"
+    },
+    "G7A-13full-15-practice": {
+      "difficultyReason": "编写判断（未实测）：负公比使错位相减变为三倍原和，反求项数时还要核对末幂奇偶。"
+    },
+    "G7A-13full-15-delayed": {
+      "difficultyReason": "编写判断（未实测）：加权幂和错位后还剩普通幂和，需再次消项且保留最高端的额外项。"
+    },
+    "G7A-13full-19-delayed": {
+      "difficultyReason": "编写判断（未实测）：零解不能约去，另一候选根既可能与它重合也可能落在分母禁值。"
+    },
+    "G7A-13full-20-practice": {
+      "difficultyReason": "编写判断（未实测）：两个分母根要分别检验，恰好约去一个还要求排除同时消去并保留原禁值。"
+    },
+    "G7A-13full-20-delayed": {
+      "difficultyReason": "编写判断（未实测）：先将有理根条件收紧为整数因子对，再逐个检验断言的结论。"
+    },
+    "G7A-13full-21-practice": {
+      "difficultyReason": "编写判断（未实测）：两次负倒数能复原，还要排除一步复原的实数，再按101的奇偶反求初值。"
+    },
+    "G7A-13full-21-delayed": {
+      "difficultyReason": "编写判断（未实测）：逆推时有新的禁值，须先定位周期中的第2026项再验证全过程能持续递推。"
+    },
+    "G7A-13full-24-practice": {
+      "difficultyReason": "编写判断（未实测）：时间随速度的倒数线性变化，要先用每千米耗时联立再取倒数还原速度。"
+    },
+    "G7A-13full-24-delayed": {
+      "difficultyReason": "编写判断（未实测）：倒数换元所得两未知量都不能为零，参数使其中任一为零都会导致无解。"
+    },
+    "G7A-13full-26-practice": {
+      "difficultyReason": "编写判断（未实测）：四项一周期，积与和的整周期贡献不同，要靠余段的积筛出可行项数。"
+    },
+    "G7A-13full-26-delayed": {
+      "difficultyReason": "编写判断（未实测）：相邻两项积固定，奇数项乘积多出的首项可确定整列并排除另一初值。"
+    },
+    "G7A-13full-27-practice": {
+      "difficultyReason": "编写判断（未实测）：约去公共因子后求整数因子对，仍须剔除原分母为零的候选。"
+    },
+    "G7A-13full-27-delayed": {
+      "difficultyReason": "编写判断（未实测）：把m+1当作12的因子缩小枚举范围，再用x大于m筛选。"
+    },
+    "G7A-13full-29-practice": {
+      "difficultyReason": "编写判断（未实测）：比较各项权重后借裂项求和夹逼，还要说明两端为何都不取等。"
+    },
+    "G7A-13full-29-delayed": {
+      "difficultyReason": "编写判断（未实测）：相邻函数值的差随平移量改变，须先比较差的大小再抵消求界。"
+    },
+    "G7A-13full-30-practice": {
+      "difficultyReason": "编写判断（未实测）：图形拼接时每步只净增五边，所得相邻边数之差决定裂项形式。"
+    },
+    "G7A-13full-30-delayed": {
+      "difficultyReason": "编写判断（未实测）：线段计数需去掉两端重复，转成倒数后再由部分和倒推起始编号。"
+    },
+    "G7A-13full-31-practice": {
+      "difficultyReason": "编写判断（未实测）：按字母而非按原式分组能配出两个1，还需用不满足uv为1的例子否定必要性。"
+    },
+    "G7A-13full-31-delayed": {
+      "difficultyReason": "编写判断（未实测）：两个代入点恰使余项为零，须在共同定义域另选一点检验恒等断言。"
+    },
+    "G7A-13full-32-practice": {
+      "difficultyReason": "编写判断（未实测）：相反自变量相加使奇次项消失，余下系数还要借单独给出的函数值恢复。"
+    },
+    "G7A-13full-32-delayed": {
+      "difficultyReason": "编写判断（未实测）：清分母后待定整数也参与系数比较，须保证所得式在整个共同域内成立。"
+    },
+    "G7A-13full-33-delayed": {
+      "difficultyReason": "编写判断（未实测）：重因式通分后有两个待定量，一个代入值一般只能给一条约束。"
+    },
+    "G7A-13full-34-practice": {
+      "difficultyReason": "编写判断（未实测）：相同分子若直接约去会漏根，须保留公共因式并核对两个禁值。"
+    },
+    "G7A-13full-34-delayed": {
+      "difficultyReason": "编写判断（未实测）：始终有零根，余下二次因式还涉及重合、无实根及原分母禁值三种筛选。"
+    },
+    "G7A-13full-35-delayed": {
+      "difficultyReason": "编写判断（未实测）：十二项要按互换下标配成六对，先从总和恢复删项再辨清所求比的方向。"
+    },
+    "G7A-13full-37-practice": {
+      "difficultyReason": "编写判断（未实测）：固定面积的正方形不在限制内，需要在允许区间另证端点下界能取到。"
+    },
+    "G7A-13full-37-delayed": {
+      "difficultyReason": "编写判断（未实测）：总费用含正比与反比项，通分配成平方后还要核对取等时间。"
+    },
+    "G7A-13full-38-delayed": {
+      "difficultyReason": "编写判断（未实测）：分离常数后要由值域反推参数，再证明开区间每一点都有合规原像。"
+    },
+    "G7A-13full-signed-solution-domain-delayed": {
+      "difficultyReason": "编写判断（未实测）：解的半开区间转为参数范围时不等号反向，另须删去导致分母为零的整数。"
+    },
+    "G7A-13full-cuboid-face-area-model-practice": {
+      "difficultyReason": "编写判断（未实测）：原板尺寸与盒底尺寸不同，扣边后还要另计盒盖和两对不同侧面。"
+    },
+    "G7A-13full-cuboid-face-area-model-delayed": {
+      "difficultyReason": "编写判断（未实测）：算出三对面的总面积后还须联立三个乘积，验证正棱长能同时实现。"
+    },
+    "G7A-13full-real-quadratic-feasibility-teach": {
+      "difficultyReason": "编写判断（未实测）：配方产生两支平方根，每一支都要再检查附带的非零条件。"
+    },
+    "G7A-13full-real-quadratic-feasibility-practice": {
+      "difficultyReason": "编写判断（未实测）：配方后右端随参数越过零，等于零时两个形式解恰好重合。"
+    },
+    "G7A-13full-real-quadratic-feasibility-delayed": {
+      "difficultyReason": "编写判断（未实测）：固定和转成乘积的平方上界，既要排除指定积又要给出取等的两数。"
+    },
+    "G7A-13full-polynomial-root-existence-bridge-teach": {
+      "difficultyReason": "编写判断（未实测）：消元要除以非零量，转成三次式后须验证异号区间与回代均合法。"
+    },
+    "G7A-13full-polynomial-root-existence-bridge-practice": {
+      "difficultyReason": "编写判断（未实测）：须分别在两段验证端点异号，再排查所得零点是否触及另一式的禁值。"
+    },
+    "G7A-13full-polynomial-root-existence-bridge-delayed": {
+      "difficultyReason": "编写判断（未实测）：同样是两端异号，分式中途有断点而多项式连续，使用零点结论前须区分。"
+    },
+    "ADP-7a-full-14-grid-translation-enumerate-delayed": {
+      "difficultyReason": "编写判断（未实测）：两个端点都要留在指定范围，须对横纵分量分别取交集再最小化步数。"
+    },
+    "ADP-7a-full-14-grid-vector-route-practice": {
+      "difficultyReason": "编写判断（未实测）：路程计入折返而位移抵消反向步，回程下界要由两个净分量共同给出。"
+    },
+    "ADP-7a-full-14-grid-vector-route-delayed": {
+      "difficultyReason": "编写判断（未实测）：最少步数只给下界，还需用往返成对的奇偶性排除6步并构造7步路线。"
+    },
+    "ADP-7a-full-14-reflection-shortest-path-delayed": {
+      "difficultyReason": "编写判断（未实测）：反射拉直的交点超出允许区段，须另比较区段内的路径而不能直接取交点。"
+    },
+    "ADP-7a-full-14-iterated-square-cut-practice": {
+      "difficultyReason": "编写判断（未实测）：每次去方后长短边可能交换，最后剩下正方形是停止状态并未再切割。"
+    },
+    "ADP-7a-full-14-iterated-square-cut-delayed": {
+      "difficultyReason": "编写判断（未实测）：反推时需枚举沿不同边补方的可能，再将仅差转向的起始尺寸合并。"
+    },
+    "ADP-7a-full-14-set-distance-practice": {
+      "difficultyReason": "编写判断（未实测）：到直线的垂足在线段外，需在横坐标闭区间内比较距离平方。"
+    },
+    "ADP-7a-full-14-set-distance-delayed": {
+      "difficultyReason": "编写判断（未实测）：竖直距离只是下界，横向投影相交才可取等，分离时另算端点距离。"
+    },
+    "ADP-7a-full-14-grid-translation-median-minimum-practice": {
+      "difficultyReason": "编写判断（未实测）：三支箭头的目标起点彼此约束，要先归到同一参考点再分别优化横纵步数。"
+    },
+    "ADP-7a-full-14-grid-translation-median-minimum-delayed": {
+      "difficultyReason": "编写判断（未实测）：须证明六步不可达，除找到放置方案外还要给出各方向距离和的下界。"
+    },
+    "ADP-7a-full-14-regular-polygon-axes-delayed": {
+      "difficultyReason": "编写判断（未实测）：需从轴穿过顶点或边中点的可能性解释奇偶分类，并排除重复计数。"
+    },
+    "ADP-7a-full-14-drawn-triangle-pair-enumerate-delayed": {
+      "difficultyReason": "编写判断（未实测）：镜像固定轴上点，要排除自映、共线或缺边的组合再按无序对计数。"
+    },
+    "ADP-7a-full-14-grid-billiard-reflection-route-practice": {
+      "difficultyReason": "编写判断（未实测）：每次碰边只改一个方向分量，连续追踪三段还要检查是否中途碰角。"
+    },
+    "ADP-7a-full-14-grid-billiard-reflection-route-delayed": {
+      "difficultyReason": "编写判断（未实测）：先逆向恢复发球点，再正向跟踪两次反射，横竖边改变的分量不同。"
+    },
+    "ADP-7a-full-14-coordinate-metric-proof-teach": {
+      "difficultyReason": "编写判断（未实测）：两边平方相等只说明等腰，还要用第三边平方核实直角及其位置。"
+    },
+    "ADP-7a-full-14-coordinate-metric-proof-practice": {
+      "difficultyReason": "编写判断（未实测）：先将垂直转成含参数的数量关系，再用三边平方独立反验。"
+    },
+    "ADP-7a-full-14-coordinate-metric-proof-delayed": {
+      "difficultyReason": "编写判断（未实测）：等长与垂直无法区分两个相反的四分之一转，还需核对像所在象限。"
+    },
+    "ADP-7a-full-14-coordinate-area-orientation-proof-teach": {
+      "difficultyReason": "编写判断（未实测）：交换两顶点会使有向面积变号，普通面积却须取绝对值再减半。"
+    },
+    "ADP-7a-full-14-coordinate-area-orientation-proof-practice": {
+      "difficultyReason": "编写判断（未实测）：普通面积给出两个相反参数，需借顺时针的符号条件筛去一支。"
+    },
+    "ADP-7a-full-14-coordinate-area-orientation-proof-delayed": {
+      "difficultyReason": "编写判断（未实测）：多边形沿边累加要包含闭合边，反射改变有向面积符号却保留普通面积。"
+    },
+    "ADP-7a-full-14-trigonometric-feasibility-proof-teach": {
+      "difficultyReason": "编写判断（未实测）：给出的边比要与对角正确配对，不能按相邻的角直接套正弦值。"
+    },
+    "ADP-7a-full-14-trigonometric-feasibility-proof-practice": {
+      "difficultyReason": "编写判断（未实测）：高度与跨度对应不同锐角，需分别换算再用勾股关系核查数据。"
+    },
+    "ADP-7a-full-14-trigonometric-feasibility-proof-delayed": {
+      "difficultyReason": "编写判断（未实测）：同一正弦值可对应互补两角，须用三角形内角和检验每个候选。"
+    },
+    "ADP-7a-full-14-reflection-prescribed-bounce-path-practice": {
+      "difficultyReason": "编写判断（未实测）：两次反射要求倒序展开终点，回折时须检验碰边先后与交点范围。"
+    },
+    "ADP-7a-full-14-reflection-prescribed-bounce-path-delayed": {
+      "difficultyReason": "编写判断（未实测）：展开后的直线若恰过角点就无法分成两次合法反弹，不能只看终点像。"
+    },
+    "ADP-7a-full-14-rotation-arc-length-practice": {
+      "difficultyReason": "编写判断（未实测）：门板各点转角相等但弧长不同，先由P求圈数再按Q的半径换算。"
+    },
+    "ADP-7a-full-14-rotation-center-delayed": {
+      "difficultyReason": "编写判断（未实测）：先用两条中垂线定位未知中心，再据半径方向辨认转角并复核第二对像点。"
+    },
+    "7a-integrated-10-12-practice": {
+      "difficultyReason": "编写判断（未实测）：标签数量、幂次和正负各有规律，写一般项时须对齐从1开始的奇偶编号。"
+    },
+    "7a-integrated-10-12-delayed": {
+      "difficultyReason": "编写判断（未实测）：第六项的符号和分母都对，需单独核查奇数指数与项号的对应关系。"
+    },
+    "7a-integrated-11-16-delayed": {
+      "difficultyReason": "编写判断（未实测）：每轮人数与累计人数不同，错位相减要保留首尾两项再反求轮数。"
+    },
+    "7a-integrated-11-positive-integer-power-order-delayed": {
+      "difficultyReason": "编写判断（未实测）：比较前系数与10的幂都须立方，再将共同正因子消去求整数上界。"
+    },
+    "7a-integrated-12-16-practice": {
+      "difficultyReason": "编写判断（未实测）：配方后须在给定整数范围筛出有理平方，还需排除使两因式相同的越界参数。"
+    },
+    "7a-integrated-12-16-delayed": {
+      "difficultyReason": "编写判断（未实测）：整数因子枚举之外，还要证明首一整系数式允许有理系数时没有新增根。"
+    },
+    "7a-integrated-12-17-practice": {
+      "difficultyReason": "编写判断（未实测）：相邻偶边长的面积差有固定除8余数，可同时反求原边和排除改值。"
+    },
+    "7a-integrated-12-22-delayed": {
+      "difficultyReason": "编写判断（未实测）：已知根不保证商式没有同根，须对照各次系数恢复二次式再检查重复因子。"
+    },
+    "7a-normal-pdf7-q4": {
+      "purpose": "排除分数系数，按字母指数之和与项数给单项式分类。"
+    },
+    "7a-normal-pdf7-q11": {
+      "purpose": "由绝对值求出两个指数参数后，排除使首项系数为零的一支。"
+    },
+    "7a-normal-pdf8-q13": {
+      "purpose": "依字母优先次序逐级比较指数，正确放置不含x的项。"
+    },
+    "7a-normal-pdf8-q14-s1": {
+      "purpose": "按日历行列差写四格日期并验证对角和相等。"
+    },
+    "7a-normal-pdf8-q14-s2": {
+      "purpose": "以中心日期为基准配对九宫格中相对的数。"
+    },
+    "7a-normal-pdf9-q2": {
+      "purpose": "辨认交换字母顺序后的同类项，并保留合并后的字母部分。"
+    },
+    "7a-normal-pdf9-q3": {
+      "purpose": "从纵横两处表示阴影边长，消元后判断桌面长宽差只依赖哪张卡片的边长。"
+    },
+    "7a-normal-pdf9-q4": {
+      "purpose": "由非零两项相加仍是单项式反求对应指数。"
+    },
+    "7a-normal-pdf9-q9": {
+      "purpose": "用同类条件求两个参数，处理减去负单项式的符号。"
+    },
+    "7a-normal-pdf9-q10": {
+      "purpose": "区分降到的单价与降价幅度，按三天销量和收入列式。"
+    },
+    "7a-normal-pdf10-q12": {
+      "purpose": "把缺少三次项和二次项转为两个系数为零的条件。"
+    },
+    "7a-normal-pdf10-q14-s1": {
+      "purpose": "将户型分成矩形，依图确定各部分边长再合计地面面积。"
+    },
+    "7a-normal-pdf10-q14-s2": {
+      "purpose": "核对边长允许范围并用铺砖面积与单位价格计算费用。"
+    },
+    "7a-normal-pdf11-q1": {
+      "purpose": "比较多元项的总次数，连同符号写出最高次项。"
+    },
+    "7a-normal-pdf11-q2": {
+      "purpose": "同时利用二项式的项数和次数约束筛选参数。"
+    },
+    "7a-normal-pdf11-q3": {
+      "purpose": "区分含常数分母的整式、二次项和二次项系数。"
+    },
+    "7a-normal-pdf11-q5": {
+      "purpose": "只按n的指数降幂重排并保留每项的符号。"
+    },
+    "7a-normal-pdf11-q6": {
+      "purpose": "列全所有并列达到最高总次数的项。"
+    },
+    "7a-normal-pdf11-q7": {
+      "purpose": "先限定指数为非负整数，再分别检查两项何时给出五次。"
+    },
+    "7a-normal-pdf11-q8": {
+      "purpose": "由二项式要求排除零系数，再限制另一项的总次数。"
+    },
+    "7a-normal-pdf11-q10": {
+      "purpose": "把严格降幂次序转成中间指数的整数范围。"
+    },
+    "7a-normal-pdf11-q11": {
+      "purpose": "按两字母分别列指数相等条件，再代入合并后的多项式。"
+    },
+    "7a-normal-pdf12-q12-s1": {
+      "purpose": "令二次系数为零后确认一次项仍在，并还原常数。"
+    },
+    "7a-normal-pdf12-q12-s2": {
+      "purpose": "保留非零二次项和一次项，利用常数消失确定参数。"
+    },
+    "7a-normal-pdf12-q12-s3": {
+      "purpose": "用最高次项系数非零描述二次式的参数范围。"
+    },
+    "7a-normal-pdf12-q13": {
+      "purpose": "比较剪角和开槽替换的边段，求两图周长差。"
+    },
+    "7a-normal-pdf13-q3": {
+      "purpose": "识别多项式中必须连同负号读出的项。"
+    },
+    "7a-normal-pdf13-q4": {
+      "purpose": "合并左侧二次项后比较恒等式的系数。"
+    },
+    "7a-normal-pdf13-q5": {
+      "purpose": "区分多元项总次数与单个字母的最高指数。"
+    },
+    "7a-normal-pdf13-q6": {
+      "purpose": "用两组对应指数的相等关系列方程求参数积。"
+    },
+    "7a-normal-pdf13-q7": {
+      "purpose": "把奇次项和常数分开，推断换成相反数代入后的值。"
+    },
+    "7a-normal-pdf13-q9": {
+      "purpose": "由两条件作差求a−b，整体合并相同的平方因子。"
+    },
+    "7a-normal-pdf13-q10": {
+      "purpose": "利用异号条件判断两个绝对值内部的正负再化简。"
+    },
+    "7a-normal-pdf13-q11": {
+      "purpose": "由绝对值和为零确定字母值，按指数分类合并后求值。"
+    },
+    "7a-normal-pdf14-q12-s1": {
+      "purpose": "让指定幂次系数同时为零并核查常数项随参数的变化。"
+    },
+    "7a-normal-pdf14-q12-s2": {
+      "purpose": "在消项后的四次式中代入2并按顺序计算。"
+    },
+    "7a-normal-pdf14-q13": {
+      "purpose": "按数位权展开三位数，利用各位只能取0到9筛选。"
+    },
+    "7a-normal-pdf14-q14-s1": {
+      "purpose": "从窗宽确定半径，合计两个四分之一圆的面积。"
+    },
+    "7a-normal-pdf14-q14-s2": {
+      "purpose": "以整窗面积扣除扇形装饰，表示透光面积。"
+    },
+    "7a-normal-pdf14-q14-s3": {
+      "purpose": "在透光面积式中代入分数宽与指定圆周率近似值。"
+    },
+    "7a-enhanced-pdf45-q3": {
+      "purpose": "按两端平方的二倍积核对中间项是否吻合。"
+    },
+    "7a-enhanced-pdf45-q5": {
+      "purpose": "分别分解后辨认整体差一个负号的公共因式。"
+    },
+    "7a-enhanced-pdf46-q21": {
+      "purpose": "提出负公因式并保留最后一项的商1。"
+    },
+    "7a-enhanced-pdf46-q22": {
+      "purpose": "先提出带符号的xy，再对剩余部分作平方差分解。"
+    },
+    "7a-enhanced-pdf46-q23": {
+      "purpose": "把二项式当整体套平方差，并继续提取两因式中的数因子。"
+    },
+    "7a-enhanced-pdf46-q24": {
+      "purpose": "以x²为整体认出完全平方后继续拆分平方差。"
+    },
+    "7a-enhanced-pdf47-q25": {
+      "purpose": "提取51后利用两数和为100的结构简算。"
+    },
+    "7a-enhanced-pdf47-q26": {
+      "purpose": "将中间的平方差还原为首尾底数之积，凑完全平方。"
+    },
+    "7a-enhanced-pdf49-q1": {
+      "purpose": "以代入1筛查是否含x−1，再用分解式核验。"
+    },
+    "7a-enhanced-pdf49-q2": {
+      "purpose": "由两个一次因式的交叉项和常数项依次反推参数。"
+    },
+    "7a-enhanced-pdf49-q4": {
+      "purpose": "以x+y为整体核对两因式的交叉项和末项符号。"
+    },
+    "7a-enhanced-pdf49-q8": {
+      "purpose": "选取积为−12、和为−1的整数配出两个一次因式。"
+    },
+    "7a-enhanced-pdf49-q11": {
+      "purpose": "把后三项整体提负号凑平方，再与x²作差。"
+    },
+    "7a-enhanced-pdf49-q12": {
+      "purpose": "比较常数项确定a的符号，再核对一次项系数。"
+    },
+    "7a-enhanced-pdf49-q13": {
+      "purpose": "先用一次系数恢复缺失的因式，再补乘积常数。"
+    },
+    "7a-enhanced-pdf49-q15": {
+      "purpose": "将含a和3b的三项识别为负平方再分解。"
+    },
+    "7a-enhanced-pdf50-q23": {
+      "purpose": "以a+b换元，将含积的式子转为二次式再分解。"
+    },
+    "7a-enhanced-pdf50-q24": {
+      "purpose": "按是否含c分组，并将剩余四项继续拆成乘积。"
+    },
+    "7a-enhanced-pdf51-q25": {
+      "purpose": "以x²+x为整体分解后，再逐个分解所得二次因式。"
+    },
+    "7a-enhanced-pdf51-q27": {
+      "purpose": "由零乘积和边长为正排除和为零，确定长宽关系。"
+    },
+    "7a-enhanced-pdf51-q28": {
+      "purpose": "由最高次齐次项确定两因式结构，比较一次项与常数筛整数参数。"
+    },
+    "7a-enhanced-pdf53-q1": {
+      "purpose": "检查补入项既可作中间项也可作最高次项的情形。"
+    },
+    "7a-enhanced-pdf53-q3": {
+      "purpose": "由三次项消失确定待填数，再用平方差核对常数。"
+    },
+    "7a-enhanced-pdf53-q4": {
+      "purpose": "把前三项凑成平方，并区分分解过程与最终乘积。"
+    },
+    "7a-enhanced-pdf53-q8": {
+      "purpose": "提出y²后继续分解剩余的平方差。"
+    },
+    "7a-enhanced-pdf53-q10": {
+      "purpose": "比较(x+4)²的交叉项系数确定m。"
+    },
+    "7a-enhanced-pdf53-q11": {
+      "purpose": "由常数项保留正负两支，再分别确定m+n。"
+    },
+    "7a-enhanced-pdf53-q12": {
+      "purpose": "从平方差与已知和恢复差，再相加消去倒数项。"
+    },
+    "7a-enhanced-pdf53-q13": {
+      "purpose": "平方倒数和后扣除两倍的互逆乘积。"
+    },
+    "7a-enhanced-pdf54-q15": {
+      "purpose": "将面积写成完全平方，并用正边长排除负根。"
+    },
+    "7a-enhanced-pdf54-q17": {
+      "purpose": "分别提取两份错误分解中仍可信的一次系数和常数。"
+    },
+    "7a-enhanced-pdf54-q18": {
+      "purpose": "根据两种交叉项符号列全使三项式成平方的参数。"
+    },
+    "7a-enhanced-pdf54-q19": {
+      "purpose": "按三个字母分别配方，利用非负项之和为零求积。"
+    },
+    "7a-enhanced-pdf54-q23": {
+      "purpose": "核查三对二倍积，逆用三项和的平方公式。"
+    },
+    "7a-enhanced-pdf54-q24": {
+      "purpose": "为两个含x、y的一次因式补常数，并检验所有低次项。"
+    },
+    "7a-enhanced-pdf55-q26": {
+      "purpose": "展开两平方抵消混合项，再提取共同的平方和。"
+    },
+    "7a-enhanced-pdf55-q27-s1": {
+      "purpose": "通过分组显出两处相同的y+1因式。"
+    },
+    "7a-enhanced-pdf57-q1": {
+      "purpose": "由常数乘积恢复缺失数，再检验交叉系数。"
+    },
+    "7a-enhanced-pdf57-q2": {
+      "purpose": "提出2xy，使余因子与给出的差相匹配。"
+    },
+    "7a-enhanced-pdf57-q3": {
+      "purpose": "用代入−1或直接分解找出不含a+1的式子。"
+    },
+    "7a-enhanced-pdf57-q4": {
+      "purpose": "用配方确定非负性，并以等号实例区分非负与恒正。"
+    },
+    "7a-enhanced-pdf57-q5": {
+      "purpose": "把相邻两差看作整体，用完全平方为零得到等差关系。"
+    },
+    "7a-enhanced-pdf57-q6": {
+      "purpose": "合计拼片面积并由完全平方式恢复正的边长。"
+    },
+    "7a-enhanced-pdf57-q7": {
+      "purpose": "分别求系数公约数和a、a−3的最低公共次数。"
+    },
+    "7a-enhanced-pdf57-q8": {
+      "purpose": "提取3ab并检查两项相除后剩余的字母。"
+    },
+    "7a-enhanced-pdf57-q10": {
+      "purpose": "把4x²还原为(2x)²再用平方差分解。"
+    },
+    "7a-enhanced-pdf57-q12": {
+      "purpose": "将含b的三项写成负的完全平方再分解。"
+    },
+    "7a-enhanced-pdf57-q13": {
+      "purpose": "按共同的差a−b分组，使两个已知条件都能整体代入。"
+    },
+    "7a-enhanced-pdf57-q14": {
+      "purpose": "由一次系数的一半求完全平方式的常数项。"
+    },
+    "7a-enhanced-pdf57-q15": {
+      "purpose": "分配常数50配成两个平方，利用零和确定x、y。"
+    },
+    "7a-enhanced-pdf58-q18": {
+      "purpose": "从两份各错一项的结果恢复正确系数再重新分解。"
+    },
+    "7a-enhanced-pdf58-q21": {
+      "purpose": "将a−1整体配方，再化简平方内的线性式。"
+    },
+    "7a-enhanced-pdf58-q23": {
+      "purpose": "重排a的各项组成负的差平方，再与b²合并分解。"
+    },
+    "7a-enhanced-pdf59-q24": {
+      "purpose": "提取重复结构x²−x换元，还原后继续拆分两个二次式。"
+    },
+    "7a-enhanced-pdf6-q2": {
+      "purpose": "同时满足五次项消失、四次项保留两个条件。"
+    },
+    "7a-enhanced-pdf6-q3": {
+      "purpose": "在两个字母都必须出现的条件下分配总次数2。"
+    },
+    "7a-enhanced-pdf6-q6": {
+      "purpose": "写出两种摆放的高度关系，作差消去大卡高度。"
+    },
+    "7a-enhanced-pdf6-q7": {
+      "purpose": "将π计入带负号的数值系数，按r的指数定次数。"
+    },
+    "7a-enhanced-pdf6-q8": {
+      "purpose": "依指定系数和两个字母指数构造单项式。"
+    },
+    "7a-enhanced-pdf6-q9": {
+      "purpose": "识别各项都含字母时的零常数项。"
+    },
+    "7a-enhanced-pdf6-q10": {
+      "purpose": "逐项计算总次数并把最高次数与项数分开填写。"
+    },
+    "7a-enhanced-pdf7-q11": {
+      "purpose": "按x升幂排列，把只含y的项放在最前。"
+    },
+    "7a-enhanced-pdf7-q12": {
+      "purpose": "按y降幂排列，把不含y的项放在最后。"
+    },
+    "7a-enhanced-pdf7-q13": {
+      "purpose": "从同类项条件求出负底数和指数，再算其奇次幂。"
+    },
+    "7a-enhanced-pdf7-q14": {
+      "purpose": "提取−2，保持m−2n整体代入。"
+    },
+    "7a-enhanced-pdf7-q15": {
+      "purpose": "将相反数、互为倒数及负数绝对值转成系数条件。"
+    },
+    "7a-enhanced-pdf7-q16": {
+      "purpose": "将x−2y视为同一因子合并分数系数后代值。"
+    },
+    "7a-enhanced-pdf7-q17": {
+      "purpose": "把目标拆为第一条件的两倍加第二条件。"
+    },
+    "7a-enhanced-pdf7-q18": {
+      "purpose": "用两条件的倍数作差并核对c的系数。"
+    },
+    "7a-enhanced-pdf7-q21": {
+      "purpose": "分别合并xy²和x²y，再处理分数与负值代入。"
+    },
+    "7a-enhanced-pdf7-q22": {
+      "purpose": "由和仍是单项式反求指数参数，再代入多项式。"
+    },
+    "7a-enhanced-pdf8-q23": {
+      "purpose": "由三次与一次系数为零定参并处理偶次大幂。"
+    },
+    "7a-enhanced-pdf8-q24-s1": {
+      "purpose": "利用零代入隔离常数项c。"
+    },
+    "7a-enhanced-pdf8-q24-s2": {
+      "purpose": "代入1后扣除已知一次项贡献，求其余系数之和。"
+    },
+    "7a-enhanced-pdf8-q24-s3": {
+      "purpose": "利用奇次部分在相反数处变号、常数不变推算函数值。"
+    },
+    "7a-enhanced-pdf8-q24-s4": {
+      "purpose": "联用x=3时的代入条件和系数比例比较a+b与c。"
+    },
+    "7a-enhanced-pdf8-q25": {
+      "purpose": "按非负整数指数、非零项数与最高总次数逐项筛选a、b。"
+    },
+    "7a-enhanced-pdf9-q27-s1": {
+      "purpose": "从矩形面积中扣除两个半径3的四分之一圆。"
+    },
+    "7a-enhanced-pdf9-q27-s2": {
+      "purpose": "分别计算两侧扇形与中央半圆面积，再算透光部分。"
+    },
+    "7a-enhanced-pdf9-q28-s1": {
+      "purpose": "由常数项和最高次数定位数轴两点并求绝对距离。"
+    },
+    "7a-enhanced-pdf10-q1": {
+      "purpose": "核查添括号时正负号对被括各项的影响。"
+    },
+    "7a-enhanced-pdf10-q2": {
+      "purpose": "将目标的−x+y还原为已知差的相反数。"
+    },
+    "7a-enhanced-pdf10-q3": {
+      "purpose": "由展开后的二次系数−8+2m消失求m。"
+    },
+    "7a-enhanced-pdf10-q4": {
+      "purpose": "整体减去B后再代入负数a。"
+    },
+    "7a-enhanced-pdf10-q5": {
+      "purpose": "分别追踪符号交替、系数等差增长与指数递增。"
+    },
+    "7a-enhanced-pdf10-q7": {
+      "purpose": "构造加上x后不合并也不抵消的二次三项式。"
+    },
+    "7a-enhanced-pdf10-q8": {
+      "purpose": "用被减式减已知差，反求括号中的整式。"
+    },
+    "7a-enhanced-pdf10-q9": {
+      "purpose": "去掉双层括号后按指定分组重新提取负号。"
+    },
+    "7a-enhanced-pdf10-q10": {
+      "purpose": "从已知和中减去多项式3x²+9x并合并同类项。"
+    },
+    "7a-enhanced-pdf10-q11": {
+      "purpose": "联用x²项相消和y的幂次匹配确定参数。"
+    },
+    "7a-enhanced-pdf10-q13": {
+      "purpose": "将−2乘到A的每一项再与B合并。"
+    },
+    "7a-enhanced-pdf10-q14": {
+      "purpose": "按实际误写的加法反推原多项式M。"
+    },
+    "7a-enhanced-pdf10-q15": {
+      "purpose": "找全两式中贡献二次项的三部分系数并令和为零。"
+    },
+    "7a-enhanced-pdf11-q16": {
+      "purpose": "重组为x−xy的倍数，避免分别求x和y。"
+    },
+    "7a-enhanced-pdf11-q17": {
+      "purpose": "用两个给定二次式作线性组合并核查混合项系数。"
+    },
+    "7a-enhanced-pdf11-q21": {
+      "purpose": "逐项分配括号前的倍数，先合并再代入带符号分数。"
+    },
+    "7a-enhanced-pdf11-q22": {
+      "purpose": "按x²、xy、y²三类分别比较系数后求组合值。"
+    },
+    "7a-enhanced-pdf12-q23": {
+      "purpose": "由与x无关令两项系数为零，再化简参数多项式的差。"
+    },
+    "7a-enhanced-pdf12-q24-s1": {
+      "purpose": "计算2A−3B+C时检查负倍数与分数系数相乘的符号。"
+    },
+    "7a-enhanced-pdf12-q24-s2": {
+      "purpose": "在化简所得二次式中区分平方项与负的混合积。"
+    },
+    "7a-enhanced-pdf13-q27-s1": {
+      "purpose": "分清直径和半径，分别表示半圆与矩形区域面积。"
+    },
+    "7a-enhanced-pdf15-q2": {
+      "purpose": "借代入−1构造交错系数和，并核对目标的首项符号。"
+    },
+    "7a-enhanced-pdf15-q3": {
+      "purpose": "从两字母对应指数求出m、n并计算线性组合。"
+    },
+    "7a-enhanced-pdf15-q4": {
+      "purpose": "把x²−4x看成整体合并后再用已知等式。"
+    },
+    "7a-enhanced-pdf15-q5": {
+      "purpose": "找出二次项的总系数6−3a并令其消失。"
+    },
+    "7a-enhanced-pdf15-q7": {
+      "purpose": "构造与2a字母及指数相同而系数可异的项。"
+    },
+    "7a-enhanced-pdf15-q8": {
+      "purpose": "由各项最高次数判断三个一次项之和的次数。"
+    },
+    "7a-enhanced-pdf15-q9": {
+      "purpose": "去负括号后保留a−d，重组余下两项。"
+    },
+    "7a-enhanced-pdf15-q10": {
+      "purpose": "由两组指数相等先求参数，再相加同类项的系数。"
+    },
+    "7a-enhanced-pdf15-q11": {
+      "purpose": "按x的次数而非各项总次数降幂排列。"
+    },
+    "7a-enhanced-pdf15-q12": {
+      "purpose": "把−a+b作为给定差的相反数整体代入。"
+    },
+    "7a-enhanced-pdf15-q13": {
+      "purpose": "用零值和反例检查绝对值、同号与整式定义的边界。"
+    },
+    "7a-enhanced-pdf16-q14": {
+      "purpose": "展开2A−B时将B中的两个负项同时改号。"
+    },
+    "7a-enhanced-pdf16-q15": {
+      "purpose": "分类检查中间项能与哪一项相消，并列全绝对值指数的分支。"
+    },
+    "7a-enhanced-pdf16-q17": {
+      "purpose": "把已知等式倍乘得到x−2y，再统一表达一次与二次部分。"
+    },
+    "7a-enhanced-pdf16-q20": {
+      "purpose": "沿T形外轮廓追踪旋转后的边段，剔除内部拼缝。"
+    },
+    "7a-enhanced-pdf17-q21": {
+      "purpose": "先消去两个相反的二次项，再合并一次项和常数。"
+    },
+    "7a-enhanced-pdf17-q22": {
+      "purpose": "先化简方括号，再将外层减号分配给所有项。"
+    },
+    "7a-enhanced-pdf17-q23": {
+      "purpose": "分开合并a、b²的分数系数并代入分数平方。"
+    },
+    "7a-enhanced-pdf17-q24": {
+      "purpose": "从同类项求指数，用非负数互为相反数确定大幂底数。"
+    },
+    "7a-enhanced-pdf18-q25-s1": {
+      "purpose": "逐层去括号，检查m项是否完全抵消。"
+    },
+    "7a-enhanced-pdf18-q25-s2": {
+      "purpose": "将互为倒数转换为mn=1，先解n再反求m。"
+    },
+    "7a-enhanced-pdf18-q26-s1": {
+      "purpose": "分别扣除两个三角形与一个矩形，核查面积是否重复计算。"
+    },
+    "7a-enhanced-pdf18-q26-s2": {
+      "purpose": "将具体剪切尺寸代入剩余面积式并检查能否无重叠放置。"
+    },
+    "7a-enhanced-pdf19-q27-s1": {
+      "purpose": "先化简M，再由平方与绝对值和为零确定代入值。"
+    },
+    "7a-enhanced-pdf19-q27-s2": {
+      "purpose": "将y看成常数，令M中x的系数为零。"
+    },
+    "7a-enhanced-pdf20-q1": {
+      "purpose": "区分幂相乘时加指数与异次幂相加不能合并。"
+    },
+    "7a-enhanced-pdf20-q2": {
+      "purpose": "立方负单项式时同时处理符号和b的嵌套指数。"
+    },
+    "7a-enhanced-pdf20-q3": {
+      "purpose": "识别含负号的整体底数并据此判别同底数幂。"
+    },
+    "7a-enhanced-pdf20-q7": {
+      "purpose": "利用偶次幂将三个因子统一成底数−a再合并。"
+    },
+    "7a-enhanced-pdf20-q8": {
+      "purpose": "先处理相乘的两个负号，再累加三个指数。"
+    },
+    "7a-enhanced-pdf20-q9": {
+      "purpose": "分别化简两个嵌套幂，核对负底数偶次方的符号。"
+    },
+    "7a-enhanced-pdf20-q10": {
+      "purpose": "比较外层平方与立方对负号的不同作用再相乘。"
+    },
+    "7a-enhanced-pdf20-q11": {
+      "purpose": "先计算同底幂乘积，再合并两个三次项。"
+    },
+    "7a-enhanced-pdf20-q12": {
+      "purpose": "利用偶指数和互逆底数配对，找出多出的一次因子。"
+    },
+    "7a-enhanced-pdf20-q13": {
+      "purpose": "在幂恒等式语境下比较乘方与乘积的指数求m。"
+    },
+    "7a-enhanced-pdf20-q14": {
+      "purpose": "分别将4和27改写成已知底数的幂后整体代换。"
+    },
+    "7a-enhanced-pdf20-q15": {
+      "purpose": "统一成底数3，使组合指数与已知一次关系一致。"
+    },
+    "7a-enhanced-pdf20-q16": {
+      "purpose": "分离指数中多出的1，用非零底数反求原幂。"
+    },
+    "7a-enhanced-pdf20-q17": {
+      "purpose": "关于a、b分别合并指数，由两条指数关系求xy。"
+    },
+    "7a-enhanced-pdf20-q18": {
+      "purpose": "把五个相同幂的和转成5倍该幂，再比较指数。"
+    },
+    "7a-enhanced-pdf20-q19": {
+      "purpose": "将系数与字母同时平方，并识别已知幂的三次方。"
+    },
+    "7a-enhanced-pdf21-q21": {
+      "purpose": "分别化简两个乘积，检验所得x、y指数能否合并。"
+    },
+    "7a-enhanced-pdf21-q22": {
+      "purpose": "统一相反的差作底数，并核查两处奇次幂的负号。"
+    },
+    "7a-enhanced-pdf21-q23": {
+      "purpose": "将带分数化为假分数，拆出公共指数配对简算。"
+    },
+    "7a-enhanced-pdf21-q24-s1": {
+      "purpose": "分别统一为底数2和3，联立两条指数方程并回代。"
+    },
+    "7a-enhanced-pdf21-q24-s2": {
+      "purpose": "利用指数方程求出的负数计算和与差的乘积。"
+    },
+    "7a-enhanced-pdf21-q25": {
+      "purpose": "从两个含指数的乘积中提出6的共同幂再比较指数。"
+    },
+    "7a-enhanced-pdf22-q27-s1": {
+      "purpose": "根据2与5可合成10的关系猜测指数和与积的大小。"
+    },
+    "7a-enhanced-pdf22-q27-s2": {
+      "purpose": "将两已知式交叉乘方并相乘，以同底幂证明指数关系。"
+    },
+    "7a-enhanced-pdf22-q28-s1": {
+      "purpose": "将4的m次幂换成x−2的平方以消去m。"
+    },
+    "7a-enhanced-pdf22-q28-s2": {
+      "purpose": "由指定x反推2的m次幂，再求相应的y。"
+    },
+    "7a-enhanced-pdf24-q1": {
+      "purpose": "先乘三个带符号系数，再分别相加a与b的指数。"
+    },
+    "7a-enhanced-pdf24-q2": {
+      "purpose": "辨别积的乘方是否作用到各因子，检查分配是否完整。"
+    },
+    "7a-enhanced-pdf24-q3": {
+      "purpose": "核查分配到常数−8时符号与字母是否保留。"
+    },
+    "7a-enhanced-pdf24-q4": {
+      "purpose": "从前提还原x²−2x并代入其两倍加常数的式子。"
+    },
+    "7a-enhanced-pdf24-q5": {
+      "purpose": "按同类条件求出指数，再区分两项的乘积与和。"
+    },
+    "7a-enhanced-pdf24-q7": {
+      "purpose": "相乘带符号的分数系数并保留只出现一次的z。"
+    },
+    "7a-enhanced-pdf24-q8": {
+      "purpose": "将−3x分配给三项，检查两个负项相乘后的符号。"
+    },
+    "7a-enhanced-pdf24-q9": {
+      "purpose": "先算负系数的立方与分数的平方，再合并单项式乘积。"
+    },
+    "7a-enhanced-pdf24-q10": {
+      "purpose": "分别展开两个二项式乘积，相减时让第二式逐项变号。"
+    },
+    "7a-enhanced-pdf24-q11": {
+      "purpose": "从三项中提出负分数公因式并用乘回法核对。"
+    },
+    "7a-enhanced-pdf24-q12": {
+      "purpose": "用常数项确定n，再由交叉项恢复一次系数m。"
+    },
+    "7a-enhanced-pdf24-q13": {
+      "purpose": "展开两因式，整体替换已知的x²+x。"
+    },
+    "7a-enhanced-pdf24-q14": {
+      "purpose": "通过抵消异号混合项提取3a−4b的倍数。"
+    },
+    "7a-enhanced-pdf24-q15": {
+      "purpose": "令交叉项的系数和1−2m为零求参。"
+    },
+    "7a-enhanced-pdf24-q16": {
+      "purpose": "以面积不变建立边长方程，核查缩短后为正并求原面积。"
+    },
+    "7a-enhanced-pdf24-q17": {
+      "purpose": "先比较系数确定b、c，再辨清新因式中−c的符号。"
+    },
+    "7a-enhanced-pdf25-q19": {
+      "purpose": "用面积展开式的ab系数预测卡片数，并用分格拼法核实。"
+    },
+    "7a-enhanced-pdf25-q21": {
+      "purpose": "分别组合不变的2x+5与变号的y−z再作平方差。"
+    },
+    "7a-enhanced-pdf25-q22": {
+      "purpose": "比较两组三因式展开结果，解释奇次项为何抵消。"
+    },
+    "7a-enhanced-pdf25-q23": {
+      "purpose": "按三次、二次项依次列出消项条件求两个参数。"
+    },
+    "7a-enhanced-pdf25-q24-s1": {
+      "purpose": "从已知积提出−xy/2，恢复整式P并乘回检查。"
+    },
+    "7a-enhanced-pdf25-q24-s2": {
+      "purpose": "将分数代入恢复出的P，核对常数项的负号。"
+    },
+    "7a-enhanced-pdf26-q25-s1": {
+      "purpose": "按照抄错后的负号建立恒等式反求a和b。"
+    },
+    "7a-enhanced-pdf26-q25-s2": {
+      "purpose": "恢复正确加号后重新计算交叉项及常数项。"
+    },
+    "7a-enhanced-pdf26-q26": {
+      "purpose": "辨明剪去四角后底面两边均减少2a，以折起高度求体积。"
+    },
+    "7a-enhanced-pdf27-q28-s2": {
+      "purpose": "用逐项相乘与两组混合项相消说明立方和公式。"
+    },
+    "7a-enhanced-pdf28-q1": {
+      "purpose": "把4b²还原成整体平方，补出平方差的配对因子。"
+    },
+    "7a-enhanced-pdf28-q2": {
+      "purpose": "辨认整体互为相反数的两因式与平方差结构的区别。"
+    },
+    "7a-enhanced-pdf28-q3": {
+      "purpose": "按首尾平方和二倍积逐个订正完全平方的误算。"
+    },
+    "7a-enhanced-pdf28-q4": {
+      "purpose": "先比较常数和一次系数，再用和差乘积求值。"
+    },
+    "7a-enhanced-pdf28-q5": {
+      "purpose": "逆用积的平方将两因式重组成已知平方差的平方。"
+    },
+    "7a-enhanced-pdf28-q6": {
+      "purpose": "由连续奇数的通式推出平方差的整除条件并筛选。"
+    },
+    "7a-enhanced-pdf28-q7": {
+      "purpose": "展开(3a−2b)²时写对交叉项的倍数与符号。"
+    },
+    "7a-enhanced-pdf28-q8": {
+      "purpose": "将两个负项的和整体平方，核对交叉项的正号。"
+    },
+    "7a-enhanced-pdf28-q9": {
+      "purpose": "先提取负号，再把两因式的积化为平方差。"
+    },
+    "7a-enhanced-pdf28-q10": {
+      "purpose": "用前两项的积与第三因式再配成一组平方差。"
+    },
+    "7a-enhanced-pdf28-q11": {
+      "purpose": "按所需交叉项与现有项之差构造可行补项。"
+    },
+    "7a-enhanced-pdf28-q12": {
+      "purpose": "由正方形周长恢复二项式边长并展开面积。"
+    },
+    "7a-enhanced-pdf28-q13": {
+      "purpose": "找出4x与−mx参与的两项交叉乘积并令一次项消失。"
+    },
+    "7a-enhanced-pdf28-q14": {
+      "purpose": "分别按一次系数为正负10解出全部参数。"
+    },
+    "7a-enhanced-pdf28-q15": {
+      "purpose": "将两差的积改写为只含m+n与mn的式子。"
+    },
+    "7a-enhanced-pdf28-q16": {
+      "purpose": "从和的平方与平方和之差求交叉项，再转成差的平方。"
+    },
+    "7a-enhanced-pdf28-q17": {
+      "purpose": "把已知和平方后减去平方和，再除以2求积。"
+    },
+    "7a-enhanced-pdf29-q20": {
+      "purpose": "由外边和中央三层拼片推出长宽和与差，再求单片面积。"
+    },
+    "7a-enhanced-pdf29-q21": {
+      "purpose": "重排两组和差因式并注意第二个乘积前的减号。"
+    },
+    "7a-enhanced-pdf29-q22": {
+      "purpose": "识别2a−c和b−3d两个整体，对第二个平方完整变号。"
+    },
+    "7a-enhanced-pdf29-q23": {
+      "purpose": "化简三组乘积后整体代入已知的x²+4x。"
+    },
+    "7a-enhanced-pdf30-q24": {
+      "purpose": "由三次恒等式的二次项和常数反求参数，并核对一次项。"
+    },
+    "7a-enhanced-pdf30-q26-s1": {
+      "purpose": "用总长补足另一段边长，解释两个班的矩形为何等积。"
+    },
+    "7a-enhanced-pdf30-q26-s2": {
+      "purpose": "根据两块正方形的边长求面积差并核对相减顺序。"
+    },
+    "7a-enhanced-pdf31-q28-s2-i": {
+      "purpose": "从和7与平方和29恢复两数乘积并说明倍数来源。"
+    },
+    "7a-enhanced-pdf31-q28-s2-ii": {
+      "purpose": "识别两边和与x无关，利用平方和求矩形面积。"
+    },
+    "7a-enhanced-pdf31-q29-s1": {
+      "purpose": "从2x和5两端平方列出一次项系数的两种符号。"
+    },
+    "7a-enhanced-pdf31-q29-s2": {
+      "purpose": "展开嵌套的和平方，写齐三项平方与三对交叉项。"
+    },
+    "7a-enhanced-pdf31-q29-s3": {
+      "purpose": "由两组已知差恢复第三组差，再用三组差平方表示目标。"
+    },
+    "7a-enhanced-pdf32-q1": {
+      "purpose": "用已知的和与差直接计算平方差。"
+    },
+    "7a-enhanced-pdf32-q2": {
+      "purpose": "在合并、分配与乘法公式中辨认成立的恒等式。"
+    },
+    "7a-enhanced-pdf32-q3": {
+      "purpose": "按一次项系数m的一半补足平方中的常数项。"
+    },
+    "7a-enhanced-pdf32-q7": {
+      "purpose": "展开和的平方再扣去原平方，保留二倍积与常数。"
+    },
+    "7a-enhanced-pdf32-q8": {
+      "purpose": "把负小数写成负倒数，合并相同偶指数的幂。"
+    },
+    "7a-enhanced-pdf32-q9": {
+      "purpose": "围绕200配出相等偏差，利用平方差简算。"
+    },
+    "7a-enhanced-pdf32-q10": {
+      "purpose": "先平方第二个科学记数再相乘，核对最终系数范围。"
+    },
+    "7a-enhanced-pdf32-q11": {
+      "purpose": "由完全平方的两种一次系数反解带外负号的参数。"
+    },
+    "7a-enhanced-pdf32-q12": {
+      "purpose": "将逆序排列的三项式认成差的平方并用绝对值求值。"
+    },
+    "7a-enhanced-pdf32-q14": {
+      "purpose": "通过指数加1对应乘2，把y写成x的一次式。"
+    },
+    "7a-enhanced-pdf32-q16": {
+      "purpose": "联用完全平方与消去一次项两个条件，列出负底数幂的所有值。"
+    },
+    "7a-enhanced-pdf33-q17": {
+      "purpose": "将平方差拆开后再次提取x−y并利用已知差。"
+    },
+    "7a-enhanced-pdf33-q21": {
+      "purpose": "以3x+7为不变部分、2y−z为变号部分展开平方差。"
+    },
+    "7a-enhanced-pdf34-q23": {
+      "purpose": "把两个乘积合并为已知二次组合加常数。"
+    },
+    "7a-enhanced-pdf34-q24": {
+      "purpose": "同步增加底与高，用新旧三角形面积之差代入指定边长。"
+    },
+    "7a-enhanced-pdf34-q25-s1": {
+      "purpose": "由平方和与积合成和的平方，核对分数交叉项。"
+    },
+    "7a-enhanced-pdf34-q25-s2": {
+      "purpose": "把x²、y²看作两数，扣除两倍积的平方求四次和。"
+    },
+    "7a-enhanced-pdf34-q25-s3": {
+      "purpose": "先算平方差的平方，再判断交换x、y时符号是否唯一。"
+    },
+    "7a-enhanced-pdf35-q28-s1": {
+      "purpose": "用完全平方预测边长，按a、b、b分段验证各类卡片张数。"
+    },
+    "7a-enhanced-pdf37-q1": {
+      "purpose": "比较幂的乘法、乘方与除法能否产生九次幂。"
+    },
+    "7a-enhanced-pdf37-q2": {
+      "purpose": "以已知负单项式反求另一因子，并乘回核对字母指数。"
+    },
+    "7a-enhanced-pdf37-q3": {
+      "purpose": "核查积与商中的系数、负底数和剩余字母因子。"
+    },
+    "7a-enhanced-pdf37-q4": {
+      "purpose": "逐字母比较商的指数，依次解出n和m。"
+    },
+    "7a-enhanced-pdf37-q5": {
+      "purpose": "先作差抵消共同高次项，再除以4ab核对符号。"
+    },
+    "7a-enhanced-pdf37-q6": {
+      "purpose": "用正方形横竖边等长确定小矩形长宽比并按行计数。"
+    },
+    "7a-enhanced-pdf37-q7": {
+      "purpose": "约去共同的a并核对负除数与b的剩余次数。"
+    },
+    "7a-enhanced-pdf37-q8": {
+      "purpose": "按从左到右的次序连续扣减两个除数指数。"
+    },
+    "7a-enhanced-pdf37-q9": {
+      "purpose": "先平方负分数单项式，再从n的指数中扣除2。"
+    },
+    "7a-enhanced-pdf37-q10": {
+      "purpose": "利用偶次幂统一两种相反的差，再按连除规则减指数。"
+    },
+    "7a-enhanced-pdf37-q12": {
+      "purpose": "将3m−2n对应的幂改写成已知幂的立方与平方之商。"
+    },
+    "7a-enhanced-pdf37-q13": {
+      "purpose": "把幂的商转成指数差并利用5x−3y的已知值。"
+    },
+    "7a-enhanced-pdf37-q14": {
+      "purpose": "以面积逐项除宽求长，再由长宽和求整周长度。"
+    },
+    "7a-enhanced-pdf37-q15": {
+      "purpose": "将四次差认成两个二次式的乘积并约去非零除式。"
+    },
+    "7a-enhanced-pdf37-q16": {
+      "purpose": "分层拆开四次差，辨认第一次相除后仍需去掉的因式。"
+    },
+    "7a-enhanced-pdf37-q17": {
+      "purpose": "区分误抄减号前后的商，再用平方差计算两结果的积。"
+    },
+    "7a-enhanced-pdf37-q18": {
+      "purpose": "化简含积的乘方与商，识别所得幂是给定幂的平方。"
+    },
+    "7a-enhanced-pdf38-q19": {
+      "purpose": "拆开15的四次幂判断m与n相等，再应用非零数零次幂。"
+    },
+    "7a-enhanced-pdf38-q21": {
+      "purpose": "连续约去三种字母的幂，检查最后只剩带符号常数。"
+    },
+    "7a-enhanced-pdf38-q22": {
+      "purpose": "分别处理多项式乘x与除以x²，再对整个商变号。"
+    },
+    "7a-enhanced-pdf38-q23": {
+      "purpose": "先求大括号内的商，把它整体作为外层除数。"
+    },
+    "7a-enhanced-pdf38-q24": {
+      "purpose": "先合并分子中的三个展开式，约去负单项式后代值。"
+    },
+    "7a-enhanced-pdf39-q25": {
+      "purpose": "由商的指数反求m、n，再代入含分数系数的单项式之商。"
+    },
+    "7a-enhanced-pdf39-q26": {
+      "purpose": "用科学记数法比较同单位质量，按要求取整数倍近似值。"
+    },
+    "7a-enhanced-pdf39-q27": {
+      "purpose": "按除式乘商再加余式恢复被除式，并核对余式次数。"
+    },
+    "7a-enhanced-pdf39-q28-s1": {
+      "purpose": "把组合指数分成两个乘方因子和一个除数。"
+    },
+    "7a-enhanced-pdf39-q28-s2": {
+      "purpose": "用已知数值构造相等的两幂，核查底数后比较指数。"
+    },
+    "7a-enhanced-pdf41-q1": {
+      "purpose": "区分相反数平方相等与和、差的平方一般不等。"
+    },
+    "7a-enhanced-pdf41-q2": {
+      "purpose": "对照分配律与积的乘方逐项核对符号和指数。"
+    },
+    "7a-enhanced-pdf41-q3": {
+      "purpose": "先化简再按项数分类，识别非零数自除得到的常数单项式。"
+    },
+    "7a-enhanced-pdf41-q4": {
+      "purpose": "借4乘6的平方等于12的平方建立同底幂的指数关系。"
+    },
+    "7a-enhanced-pdf41-q5": {
+      "purpose": "列全积为−6的整数对，以其和排除不可能的一次系数。"
+    },
+    "7a-enhanced-pdf41-q8": {
+      "purpose": "以−3a为共同项使用平方差并核查平方符号。"
+    },
+    "7a-enhanced-pdf41-q9": {
+      "purpose": "展开首项系数不同的两因式，合并异号交叉项。"
+    },
+    "7a-enhanced-pdf41-q10": {
+      "purpose": "对比负单项式立方与平方后的符号，再做连续除法。"
+    },
+    "7a-enhanced-pdf41-q11": {
+      "purpose": "保持奇次幂的负号，将9的幂换成底数3约分。"
+    },
+    "7a-enhanced-pdf41-q12": {
+      "purpose": "将单独的2和16也计入总指数，建立一次方程。"
+    },
+    "7a-enhanced-pdf42-q13": {
+      "purpose": "由指数和对应的幂除以已知因子，再求两幂之和。"
+    },
+    "7a-enhanced-pdf42-q14": {
+      "purpose": "分别比较商的系数和x次数确定幂的底数与指数。"
+    },
+    "7a-enhanced-pdf42-q15": {
+      "purpose": "比较和平方与差平方，解释相减后交叉项为何加倍。"
+    },
+    "7a-enhanced-pdf42-q16": {
+      "purpose": "展开两差乘积，再用给定的和与积整体替换。"
+    },
+    "7a-enhanced-pdf42-q17": {
+      "purpose": "用两个相差2的整体与其乘积恢复平方和。"
+    },
+    "7a-enhanced-pdf42-q18": {
+      "purpose": "利用两块阴影共底，把面积和转成正方形面积差的一部分。"
+    },
+    "7a-enhanced-pdf42-q21": {
+      "purpose": "先分别计算系数幂，再按字母核对商的指数。"
+    },
+    "7a-enhanced-pdf42-q22": {
+      "purpose": "逐项除以负分数单项式，检查常数项与分数项。"
+    },
+    "7a-enhanced-pdf43-q23": {
+      "purpose": "在含平方差的分子中消去y²项，化简后再代入大负数。"
+    },
+    "7a-enhanced-pdf43-q24-s1": {
+      "purpose": "展开已知乘积，用两倍的差反求xy。"
+    },
+    "7a-enhanced-pdf43-q24-s2": {
+      "purpose": "把二次式写成差的平方减去由条件求得的积。"
+    },
+    "7a-enhanced-pdf43-q25": {
+      "purpose": "先由缺少三次项求m，再由缺少二次项求n并计算平方差。"
+    },
+    "7a-enhanced-pdf43-q26-s1": {
+      "purpose": "合并等式右边后移项恢复M，核查混合项是否相消。"
+    },
+    "7a-enhanced-pdf43-q26-s2": {
+      "purpose": "由和与积求M对应的平方和并检查原除式不为零。"
+    },
+    "7a-enhanced-pdf44-q28-s2": {
+      "purpose": "逐段统计两图外边和凹入边，用周长差检验参数能否消去。"
+    },
+    "7a-enhanced-pdf61-q1": {
+      "purpose": "先合并负乘积再除以负分数单项式，核查最终符号。"
+    },
+    "7a-enhanced-pdf61-q2": {
+      "purpose": "同时核对分子为零与分母非零，区分零值和无意义。"
+    },
+    "7a-enhanced-pdf61-q3": {
+      "purpose": "同步放大x、y并检查分子分母能否约去同一常数。"
+    },
+    "7a-enhanced-pdf61-q5": {
+      "purpose": "从无意义点、已知函数值与零值分别核查表中参数。"
+    },
+    "7a-enhanced-pdf62-q12": {
+      "purpose": "用倒数和条件改写a+b，验证化简后的分母非零。"
+    },
+    "7a-enhanced-pdf62-q17": {
+      "purpose": "配成两平方之和求x和y，再逐层核查复合分母。"
+    },
+    "7a-enhanced-pdf62-q18": {
+      "purpose": "分别求上下坡耗时，以总路程除总时间求平均速度。"
+    },
+    "7a-enhanced-pdf62-q20": {
+      "purpose": "拆成常数加倒数，分正负区间讨论变化趋势与能否取到1。"
+    },
+    "7a-enhanced-pdf64-q25": {
+      "purpose": "分解两分母中的a+b，再按分式相除规则约去公共幂。"
+    },
+    "7a-enhanced-pdf64-q26": {
+      "purpose": "用三个偏差的和为零建立平方和与两两乘积的关系。"
+    },
+    "7a-enhanced-pdf64-q27-s1": {
+      "purpose": "从连续项的商读出符号交替和分子分母指数变化。"
+    },
+    "7a-enhanced-pdf66-q2": {
+      "purpose": "保持反向因式的负号，逐步核对分式运算中的填空。"
+    },
+    "7a-enhanced-pdf66-q4": {
+      "purpose": "把负指数改写为倒数并用两组数据复核代数式。"
+    },
+    "7a-enhanced-pdf66-q6": {
+      "purpose": "对M、N通分作差，结合分母和差式符号核验两个结论。"
+    },
+    "7a-enhanced-pdf66-q8": {
+      "purpose": "由内向外处理两层负指数，明确取倒数的范围。"
+    },
+    "7a-enhanced-pdf66-q9": {
+      "purpose": "分别消去零指数与负指数，再比较正分数大小。"
+    },
+    "7a-enhanced-pdf67-q10": {
+      "purpose": "先在底数10下确定指数差，再转求底数3的商。"
+    },
+    "7a-enhanced-pdf67-q15": {
+      "purpose": "约去非零的ab+1，找出目标分式与给定比值的幂关系。"
+    },
+    "7a-enhanced-pdf67-q16": {
+      "purpose": "通过相反指数的倒数关系消去a、b，并保留1−x非零。"
+    },
+    "7a-enhanced-pdf67-q17": {
+      "purpose": "化简m后单独整理am−b，再通分相减。"
+    },
+    "7a-enhanced-pdf68-q21": {
+      "purpose": "先通分括号内的和，再分解平方差与外部因子约分。"
+    },
+    "7a-enhanced-pdf68-q22": {
+      "purpose": "通分时保留被减式括号，再乘除式的倒数约分。"
+    },
+    "7a-enhanced-pdf68-q24-s1": {
+      "purpose": "先提取括号中共有的x−1，再与除式约分并代入3。"
+    },
+    "7a-enhanced-pdf70-q28": {
+      "purpose": "借abc=1将三个循环分式变成同分母，并核对非零条件。"
+    },
+    "7a-enhanced-pdf70-q29-s2": {
+      "purpose": "把大数分式概括为两组相差1与2的数，利用交叉乘积比较。"
+    },
+    "7a-enhanced-pdf70-q29-s3": {
+      "purpose": "交叉相乘后消去xy，并回代检验所得关系是否充分。"
+    },
+    "7a-enhanced-pdf72-q1": {
+      "purpose": "辨别分母中出现的是未知数x还是参数。"
+    },
+    "7a-enhanced-pdf72-q6": {
+      "purpose": "从日产量差和两段时间的相减顺序判断提前或延期。"
+    },
+    "7a-enhanced-pdf73-q11": {
+      "purpose": "以第一式的分母禁值作为共同增根候选，检验第二式的绝对值参数。"
+    },
+    "7a-enhanced-pdf74-q23": {
+      "purpose": "拆出各分式的常数1，配对作差降低方程次数并验根。"
+    },
+    "7a-enhanced-pdf74-q24": {
+      "purpose": "提取共同的常数项与分子4，在分母非零前提下比较两分母。"
+    },
+    "7a-enhanced-pdf74-q25-s2": {
+      "purpose": "从工期差恢复日产量，再按人员调动后的生产率列式。"
+    },
+    "7a-enhanced-pdf78-q1": {
+      "purpose": "核对分子分母是否同步乘同一非零数及负号是否一致。"
+    },
+    "7a-enhanced-pdf78-q2": {
+      "purpose": "从分子零点排除使分母也为零的值，再代入目标式。"
+    },
+    "7a-enhanced-pdf78-q3": {
+      "purpose": "通分相减时保留整个第二分子，检查平方差与反向因子的符号。"
+    },
+    "7a-enhanced-pdf78-q5": {
+      "purpose": "由速度倍数与用时差推断出发和到达时刻的关系。"
+    },
+    "7a-enhanced-pdf79-q7": {
+      "purpose": "合并零次幂底数、分母及整个除数的非零限制。"
+    },
+    "7a-enhanced-pdf79-q9": {
+      "purpose": "比较减法与除法得到同一简式时对x为零的不同限制。"
+    },
+    "7a-enhanced-pdf79-q10": {
+      "purpose": "先把十的负次幂化为分数，再处理负底数的负奇次幂。"
+    },
+    "7a-enhanced-pdf79-q11": {
+      "purpose": "区分零次幂与负一次幂，保留负底数取倒数后的符号。"
+    },
+    "7a-enhanced-pdf79-q14": {
+      "purpose": "分解平方差后识别相反因式，再利用给定二次关系求值。"
+    },
+    "7a-enhanced-pdf79-q16": {
+      "purpose": "按新运算的定义换元，解分子为零并检验原分母。"
+    },
+    "7a-enhanced-pdf79-q17": {
+      "purpose": "分别把两个禁值代入去分母后的方程，筛出能产生增根的参数。"
+    },
+    "7a-enhanced-pdf79-q20": {
+      "purpose": "由第k个因式的规律相消，保留首尾错开两位的因子。"
+    },
+    "7a-enhanced-pdf80-q21": {
+      "purpose": "分解完全平方与平方差，先乘倒数约分再减同分母分式。"
+    },
+    "7a-enhanced-pdf80-q22": {
+      "purpose": "约去括号中的公因式并通分，检查相除前后原禁值不丢失。"
+    },
+    "7a-enhanced-pdf80-q23": {
+      "purpose": "配方求出两个变量，再分层分解四次差并检查各分母。"
+    },
+    "7a-enhanced-pdf80-q24": {
+      "purpose": "乘最简公分母后对括号完整变号，求根并代回验禁值。"
+    },
+    "7a-enhanced-pdf81-q25-s2": {
+      "purpose": "区分成套与单卖的桌椅数量，按各自售价和进价核算总利润。"
+    },
+    "7a-enhanced-pdf81-q26": {
+      "purpose": "将被除部分配成平方，约分后代入负一次幂的值。"
+    },
+    "7a-enhanced-pdf81-q27": {
+      "purpose": "分别化简A与B，验证在共同定义域内乘积是否恒定。"
+    },
+    "7a-enhanced-pdf82-q28-s3": {
+      "purpose": "将倒数差的分子分母同乘a，匹配已知的m、n。"
+    },
+    "7a-normal-pdf83-q6": {
+      "purpose": "在可逆条件下以目标除已知分式反求因子，并核对原式的限制。"
+    },
+    "7a-normal-pdf84-q12": {
+      "purpose": "先分解二次式并提取负因子，再按运算顺序乘倒数约分。"
+    },
+    "7a-normal-pdf92-q7": {
+      "purpose": "将整数项1也扩成同分母，核查一次项相消后的分子。"
+    },
+    "7a-normal-pdf153-q18": {
+      "purpose": "将幂和乘3后错位相减，保留最高幂与常数端点。"
+    }
+  }
+}

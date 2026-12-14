@@ -1,0 +1,2375 @@
+{
+  "methods": {},
+  "questions": {
+    "7b-normal-pdf10-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：要把“全部解满足”转成半直线包含，开区间端点仍可相等，原1级可能低估参数推理。"
+    },
+    "7b-normal-pdf29-q2": {
+      "difficultyReason": "编写判断（未实测）：先找对顶锐角，再选量角器左侧零刻度，反读会得补角。"
+    },
+    "7b-normal-pdf29-q3": {
+      "difficultyReason": "编写判断（未实测）：多项辨析中须分清线段与长度，还要核对两点相异。"
+    },
+    "7b-normal-pdf30-q8": {
+      "difficultyReason": "编写判断（未实测）：把35°换到对顶位置后只需与75°拼角。"
+    },
+    "7b-normal-pdf30-q9": {
+      "difficultyReason": "编写判断（未实测）：倍数本身不给角度，需认出两角邻补才能定出一份。"
+    },
+    "7b-normal-pdf30-q10": {
+      "difficultyReason": "编写判断（未实测）：先取70°的一半，再从平分线一侧转到对顶角。"
+    },
+    "7b-normal-pdf30-q11": {
+      "difficultyReason": "编写判断（未实测）：作入射线的同向延长线后，两角都从法线量起，取差即可。"
+    },
+    "7b-normal-pdf30-q12": {
+      "difficultyReason": "编写判断（未实测）：要把对顶角设成同一个未知数，再把“小16°”倒写成较大角。"
+    },
+    "7b-normal-pdf31-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先由反向射线确定总量180°，再按十二份分角并定位所求角。"
+    },
+    "7b-normal-pdf31-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：只需将四角隔一个配对，互换次序不重复计数。"
+    },
+    "7b-normal-pdf32-q1": {
+      "difficultyReason": "编写判断（未实测）：直接用同一平面内过给定点的垂线唯一性。"
+    },
+    "7b-normal-pdf32-q4": {
+      "difficultyReason": "编写判断（未实测）：把跳远成绩对应到垂足C，排除斜线段即可。"
+    },
+    "7b-normal-pdf32-q6": {
+      "difficultyReason": "编写判断（未实测）：从垂直读出直角，再按OC在角内确定取差。"
+    },
+    "7b-normal-pdf32-q8": {
+      "difficultyReason": "编写判断（未实测）：先转130°的邻补角，再与40°合成直角以判垂直。"
+    },
+    "7b-normal-pdf33-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：要同时满足过P和垂直OB，还需区分与OA的交点和垂足。"
+    },
+    "7b-normal-pdf33-q11(3)": {
+      "difficultyReason": "编写判断（未实测）：垂足不在线段内，先延长DC再定位直角边。"
+    },
+    "7b-normal-pdf33-q13": {
+      "difficultyReason": "编写判断（未实测）：对顶角与角平分线先后确定35°，还要在直角内取余角。"
+    },
+    "7b-normal-pdf33-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：把比例的两份与七份移到同一平角，需处理平分线引出的相等份数。"
+    },
+    "7b-normal-pdf33-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：垂直限定直线却未定射线方向，易漏另一支的补角。"
+    },
+    "7b-normal-pdf34-q1": {
+      "difficultyReason": "编写判断（未实测）：只认直边的平行关系，排除弯曲的彩虹即可。"
+    },
+    "7b-normal-pdf34-q2": {
+      "difficultyReason": "编写判断（未实测）：需按三次折叠方向还原折痕，既有同向也有转直角的线。"
+    },
+    "7b-normal-pdf34-q3": {
+      "difficultyReason": "编写判断（未实测）：必须找到两条直线共同平行的第三条线，不能把无条件的d并入。"
+    },
+    "7b-normal-pdf34-q4": {
+      "difficultyReason": "编写判断（未实测）：逐条补回同平面、点的位置和距离的量纲才能排除似是而非的说法。"
+    },
+    "7b-normal-pdf34-q5": {
+      "difficultyReason": "编写判断（未实测）：同平面不重合已给定，只按有无交点二分。"
+    },
+    "7b-normal-pdf34-q8": {
+      "difficultyReason": "编写判断（未实测）：两条平行线都过P，直接用唯一性判为同一直线。"
+    },
+    "7b-normal-pdf35-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：需固定导向尺，移动到P时还要保持贴OB的边方向不变。"
+    },
+    "7b-normal-pdf35-q11(3)": {
+      "difficultyReason": "编写判断（未实测）：平移保方向却不保证所选射线同向，需分原角和补角。"
+    },
+    "7b-normal-pdf35-q12": {
+      "difficultyReason": "编写判断（未实测）：从N作两条平行线后，要分别找与另一条道路的交点。"
+    },
+    "7b-normal-pdf35-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：先传递平行，再以过M的平行线唯一性排除d与c平行。"
+    },
+    "7b-normal-pdf36-q1": {
+      "difficultyReason": "编写判断（未实测）：逐图固定一条截线，对照两个顶点的相对位置即可。"
+    },
+    "7b-normal-pdf36-q2": {
+      "difficultyReason": "编写判断（未实测）：找准下方横边为截线，就能直接匹配同侧同位置的角。"
+    },
+    "7b-normal-pdf36-q3": {
+      "difficultyReason": "编写判断（未实测）：延长线会改变角的朝向，须沿BCE逐一核对同位角。"
+    },
+    "7b-normal-pdf36-q4": {
+      "difficultyReason": "编写判断（未实测）：下方给角不能直接配对，需先换成对顶角才能判平行。"
+    },
+    "7b-normal-pdf36-q6": {
+      "difficultyReason": "编写判断（未实测）：单对辨认直接，多条截线逐对计数容易遗漏，原1级待核。"
+    },
+    "7b-normal-pdf37-q7": {
+      "difficultyReason": "编写判断（未实测）：需把尺的平移解释成同位角保持相等，再选择判定定理。"
+    },
+    "7b-normal-pdf37-q9": {
+      "difficultyReason": "编写判断（未实测）：图中133°不能直接传递，先取与它邻补的同位角。"
+    },
+    "7b-normal-pdf37-q10": {
+      "difficultyReason": "编写判断（未实测）：完整同位角由两个小角拼成，须消去已相等的部分。"
+    },
+    "7b-normal-pdf37-q12": {
+      "difficultyReason": "编写判断（未实测）：把两个大角的相等传给半角，再利用另一个等式串接平行判据。"
+    },
+    "7b-normal-pdf38-q13": {
+      "difficultyReason": "编写判断（未实测）：平分线给出的半角须借∠1作中介，才能对应到∠B。"
+    },
+    "7b-normal-pdf39-q1": {
+      "difficultyReason": "编写判断（未实测）：平行只能先传递50°，所问在相邻位置还要取补角。"
+    },
+    "7b-normal-pdf39-q2": {
+      "difficultyReason": "编写判断（未实测）：需同时识别三角板直角和直尺平行边，避免把钝角读成45°。"
+    },
+    "7b-normal-pdf39-q4": {
+      "difficultyReason": "编写判断（未实测）：要过折点E补平行线，并依据两射线在同侧选择作差。"
+    },
+    "7b-normal-pdf39-q6": {
+      "difficultyReason": "编写判断（未实测）：先用同位角和对顶角建立等量，再解两个一次式的方程。"
+    },
+    "7b-normal-pdf39-q7": {
+      "difficultyReason": "编写判断（未实测）：58°是相邻外角，须先取补再平分，最后借平行传角。"
+    },
+    "7b-normal-pdf40-q8": {
+      "difficultyReason": "编写判断（未实测）：反证要解释新旧直线为何不同，才能与平行线唯一性矛盾。"
+    },
+    "7b-normal-pdf40-q10": {
+      "difficultyReason": "编写判断（未实测）：需在直角内扣除20°，再把余下角用于三角形内角和。"
+    },
+    "7b-normal-pdf41-q13": {
+      "difficultyReason": "编写判断（未实测）：先把互补转成等角判平行，再传递半角证明另一条线平分。"
+    },
+    "7b-normal-pdf41-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：要看出虚线将60°拆成两部分，分别借平行对应才能相减。"
+    },
+    "7b-normal-pdf42-q2": {
+      "difficultyReason": "编写判断（未实测）：逐个组合找共用截线，角度相等还要符合内错等位置条件。"
+    },
+    "7b-normal-pdf42-q3": {
+      "difficultyReason": "编写判断（未实测）：两组平行分步使用，先把67°移入137°大角再求差。"
+    },
+    "7b-normal-pdf42-q4": {
+      "difficultyReason": "编写判断（未实测）：排序需分清反设、构造等内错角和用唯一性导出矛盾。"
+    },
+    "7b-normal-pdf43-q6": {
+      "difficultyReason": "编写判断（未实测）：固定截线只配异侧内角，换截线时防重数。"
+    },
+    "7b-normal-pdf43-q8": {
+      "difficultyReason": "编写判断（未实测）：以秤杆为截线移角后还要取102°的补角。"
+    },
+    "7b-normal-pdf44-q11": {
+      "difficultyReason": "编写判断（未实测）：须先从AC截出的等角判平行，再借第二组等角推进。"
+    },
+    "7b-normal-pdf44-q13": {
+      "difficultyReason": "编写判断（未实测）：要把O处复合角拆开配对，才能把光线路径转成平行判据。"
+    },
+    "7b-normal-pdf44-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：把EM产生的半角和三角形中两个等角连成等式链。"
+    },
+    "7b-normal-pdf44-q14(2①)": {
+      "difficultyReason": "编写判断（未实测）：承接前问平行结论，还须根据G在右侧重判角的位置。"
+    },
+    "7b-normal-pdf45-q1": {
+      "difficultyReason": "编写判断（未实测）：找出机翼上缘这条截线后只辨同侧内角。"
+    },
+    "7b-normal-pdf45-q2": {
+      "difficultyReason": "编写判断（未实测）：∠B的两边均可能作截线，五个配对有漏数风险，原1级待核。"
+    },
+    "7b-normal-pdf45-q3": {
+      "difficultyReason": "编写判断（未实测）：四个条件要逐一确认被截的是AD和BC。"
+    },
+    "7b-normal-pdf45-q4": {
+      "difficultyReason": "编写判断（未实测）：需先拼出50°和直角，再借平行、平分传到目标角。"
+    },
+    "7b-normal-pdf45-q6": {
+      "difficultyReason": "编写判断（未实测）：按截线分组，在内错与同旁中只数后者。"
+    },
+    "7b-normal-pdf46-q8": {
+      "difficultyReason": "编写判断（未实测）：先用对顶角把倍数关系接到互补关系上。"
+    },
+    "7b-normal-pdf46-q10": {
+      "difficultyReason": "编写判断（未实测）：两平台间没有直接截线，要过折点作水平辅助线。"
+    },
+    "7b-normal-pdf46-q11(方法一)": {
+      "difficultyReason": "编写判断（未实测）：要把两个钝角分别换为补角，再说明过P的平行依据。"
+    },
+    "7b-normal-pdf46-q11(方法二)": {
+      "difficultyReason": "编写判断（未实测）：作延长线后要分清M的位置和AP的反向射线。"
+    },
+    "7b-normal-pdf47-q12": {
+      "difficultyReason": "编写判断（未实测）：先在直角三角形求半角，再由平分反推整角。"
+    },
+    "7b-normal-pdf47-q14(1①)": {
+      "difficultyReason": "编写判断（未实测）：定义已给出固定差，只需把60°加20°。"
+    },
+    "7b-normal-pdf47-q14(1②)": {
+      "difficultyReason": "编写判断（未实测）：需把新定义的角差与平行所得的角和联立。"
+    },
+    "7b-normal-pdf48-q1": {
+      "difficultyReason": "编写判断（未实测）：结论中的直线容易错配，需逐对反查同旁内角的截线。"
+    },
+    "7b-normal-pdf48-q3": {
+      "difficultyReason": "编写判断（未实测）：要区分折前、折后相等的角与平行边传来的角。"
+    },
+    "7b-normal-pdf48-q4": {
+      "difficultyReason": "编写判断（未实测）：三条水平线之间需转移角度，再拆解129°的和。"
+    },
+    "7b-normal-pdf48-q5": {
+      "difficultyReason": "编写判断（未实测）：两个互补式须先消掉∠2，才得到判平行所需等角。"
+    },
+    "7b-normal-pdf48-q6": {
+      "difficultyReason": "编写判断（未实测）：一组等角与一组互补分别判平行，还要合并三线关系。"
+    },
+    "7b-normal-pdf49-q12": {
+      "difficultyReason": "编写判断（未实测）：编号角需先各换成对顶角，再衔接∠C与∠D的等量。"
+    },
+    "7b-normal-pdf50-q13": {
+      "difficultyReason": "编写判断（未实测）：将B、D移到E处分解整角，才能利用角和与角差。"
+    },
+    "7b-normal-pdf50-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：须将航向与共线延长方向统一，再判断轨迹平行。"
+    },
+    "7b-normal-pdf51-q1": {
+      "difficultyReason": "编写判断（未实测）：需区分射线不交和所在直线不交，并审查垂线唯一的前提。"
+    },
+    "7b-normal-pdf51-q2": {
+      "difficultyReason": "编写判断（未实测）：要分别核对同位、内错和同旁判据，找出不充分条件。"
+    },
+    "7b-normal-pdf51-q3": {
+      "difficultyReason": "编写判断（未实测）：把同旁互补和已知角和对照后还要处理AC平分的角。"
+    },
+    "7b-normal-pdf52-q5": {
+      "difficultyReason": "编写判断（未实测）：每个空要重新固定截线，不能沿用上一对的顶点。"
+    },
+    "7b-normal-pdf52-q6": {
+      "difficultyReason": "编写判断（未实测）：需从全等三角板的拼法中辨认相等的内错角。"
+    },
+    "7b-normal-pdf52-q7(2)": {
+      "difficultyReason": "编写判断（未实测）：由36°逆推整角，须把∠AOC换成对顶角参与运算。"
+    },
+    "7b-normal-pdf52-q8": {
+      "difficultyReason": "编写判断（未实测）：反求平行条件时需先取140°的补角，再在直角中取余。"
+    },
+    "7b-normal-pdf52-q9": {
+      "difficultyReason": "编写判断（未实测）：两组平行分次传递60°和25°，末步要辨认钝角。"
+    },
+    "7b-normal-pdf52-q11(1①)": {
+      "difficultyReason": "编写判断（未实测）：用直角边对齐AB，另一边过C即可定垂足。"
+    },
+    "7b-normal-pdf53-q11(1②)": {
+      "difficultyReason": "编写判断（未实测）：作图依赖上一步的D，还要让平行线与AC准确相交。"
+    },
+    "7b-normal-pdf53-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：须把距离理解成CD的长度，再结合平行与垂直求余角。"
+    },
+    "7b-normal-pdf53-q12": {
+      "difficultyReason": "编写判断（未实测）：已知平行先把∠A移到AC截线处，再用编号等角接续。"
+    },
+    "7b-normal-pdf53-q13": {
+      "difficultyReason": "编写判断（未实测）：篮球架中需过D补水平线，将地面垂直关系移到折点。"
+    },
+    "7b-normal-pdf54-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：现有互补角位置不直接适用，需换成对顶角再判平行。"
+    },
+    "7b-normal-pdf54-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：先由互补推出半角和90°，再利用两线同垂判平行。"
+    },
+    "7b-normal-pdf55-q2": {
+      "difficultyReason": "编写判断（未实测）：要区分“有判断”和“判断为真”，并检查平行前提。"
+    },
+    "7b-normal-pdf55-q5": {
+      "difficultyReason": "编写判断（未实测）：要辨别同减3与乘负数对不等号方向的不同影响。"
+    },
+    "7b-normal-pdf55-q7": {
+      "difficultyReason": "编写判断（未实测）：需将共同截线的语境与命题的平行假设分开。"
+    },
+    "7b-normal-pdf55-q8": {
+      "difficultyReason": "编写判断（未实测）：交换条件结论后，还要用180°减去相等角验证。"
+    },
+    "7b-normal-pdf55-q9": {
+      "difficultyReason": "编写判断（未实测）：要为缺平行条件或射线反向的陈述检验反例。"
+    },
+    "7b-normal-pdf55-q10": {
+      "difficultyReason": "编写判断（未实测）：三种条件组合都需验证，不能因原命题真就接受逆推。"
+    },
+    "7b-normal-pdf56-q11(3)": {
+      "difficultyReason": "编写判断（未实测）：把两个余角都表示为90°减同一角度才能说明恒等。"
+    },
+    "7b-normal-pdf56-q12(1)": {
+      "difficultyReason": "编写判断（未实测）：要先借BD得到整角互补，再检验两个半角之和。"
+    },
+    "7b-normal-pdf56-q12(2)": {
+      "difficultyReason": "编写判断（未实测）：证明需把平行所得的180°按两条平分线分别折半。"
+    },
+    "7b-normal-pdf57-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：设交点X作中介，需先后运用两组平行传角。"
+    },
+    "7b-normal-pdf57-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：交点X仍可传角，但要识别射线反向导致结论变为互补。"
+    },
+    "7b-normal-pdf57-q14(3)": {
+      "difficultyReason": "编写判断（未实测）：沿用两图结论时须同时保留相等和互补两种可能。"
+    },
+    "7b-normal-pdf58-q1": {
+      "difficultyReason": "编写判断（未实测）：跨越平行判据、距离定义和乘法变号，需逐项限定条件。"
+    },
+    "7b-normal-pdf58-q2": {
+      "difficultyReason": "编写判断（未实测）：从互余定义直接拆出条件与直角结论。"
+    },
+    "7b-normal-pdf58-q5": {
+      "difficultyReason": "编写判断（未实测）：需主动选钝角，使补角成为较小的锐角来反驳全称判断。"
+    },
+    "7b-normal-pdf58-q6": {
+      "difficultyReason": "编写判断（未实测）：六项陈述要逐条查线外点与同平面等隐含前提。"
+    },
+    "7b-normal-pdf58-q7": {
+      "difficultyReason": "编写判断（未实测）：选两个锐角使和超过90°即可给出反例。"
+    },
+    "7b-normal-pdf59-q8(1)": {
+      "difficultyReason": "编写判断（未实测）：AC为共同截线，等内错角可直接判平行。"
+    },
+    "7b-normal-pdf59-q8(2)": {
+      "difficultyReason": "编写判断（未实测）：以DB为截线，直接识别相等的内错角。"
+    },
+    "7b-normal-pdf59-q8(3)": {
+      "difficultyReason": "编写判断（未实测）：沿AB追踪∠5与∠DAB的同位关系即可。"
+    },
+    "7b-normal-pdf59-q8(4)": {
+      "difficultyReason": "编写判断（未实测）：只需在AB另一端找与∠DAB同旁的内角。"
+    },
+    "7b-normal-pdf59-q8(5)": {
+      "difficultyReason": "编写判断（未实测）：任选AD等截线，写出一对同旁内角互补即可。"
+    },
+    "7b-normal-pdf59-q9": {
+      "difficultyReason": "编写判断（未实测）：要用A处两个直角拆角，并分别核对四个结论。"
+    },
+    "7b-normal-pdf59-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：需分乘数正、负、零三类，反例不只来自负数。"
+    },
+    "7b-normal-pdf60-q13": {
+      "difficultyReason": "编写判断（未实测）：自选条件后要借平行把∠C转移到E处衔接另一等角。"
+    },
+    "7b-normal-pdf60-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：两空都用∠BAM作中介，但平分与平行给出的理由不同。"
+    },
+    "7b-normal-pdf60-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：先借平分得到一对内错角相等，还需连接∠AEF与∠C。"
+    },
+    "7b-normal-pdf60-q14(3)": {
+      "difficultyReason": "编写判断（未实测）：F改在延长线上，需先把57°按三倍关系还原再重新拼角。"
+    },
+    "7b-normal-pdf61-q2": {
+      "difficultyReason": "编写判断（未实测）：需分清同旁角相等与互补同时成立才迫使两角为直角。"
+    },
+    "7b-normal-pdf61-q3": {
+      "difficultyReason": "编写判断（未实测）：四个命题都要先交换条件结论再判真伪，不能照抄原判断。"
+    },
+    "7b-normal-pdf61-q4": {
+      "difficultyReason": "编写判断（未实测）：选的是不能反驳的例子，30°的余角确实更大。"
+    },
+    "7b-normal-pdf61-q5": {
+      "difficultyReason": "编写判断（未实测）：把相反数放入假设、和为零放入结论即可。"
+    },
+    "7b-normal-pdf61-q6": {
+      "difficultyReason": "编写判断（未实测）：只交换绝对值相等与两数相等的位置。"
+    },
+    "7b-normal-pdf61-q7": {
+      "difficultyReason": "编写判断（未实测）：构造反例时既要满足a>b又要破坏严格大于，零乘数容易遗漏。"
+    },
+    "7b-normal-pdf61-q8": {
+      "difficultyReason": "编写判断（未实测）：由目标平行反找等角条件，还要把EF与AB的平行用上。"
+    },
+    "7b-normal-pdf61-q9": {
+      "difficultyReason": "编写判断（未实测）：先由同位角判GH的方向，再将垂直和编号等角传到同一图形。"
+    },
+    "7b-normal-pdf62-q10": {
+      "difficultyReason": "编写判断（未实测）：要把光线与水平、竖直的夹角统一，并按逆时针确定转量。"
+    },
+    "7b-normal-pdf62-q11(小明命题)": {
+      "difficultyReason": "编写判断（未实测）：三条平行线需引入公共截线，才能用同位角传递完成证明。"
+    },
+    "7b-normal-pdf62-q11(小丽命题)": {
+      "difficultyReason": "编写判断（未实测）：要在不同垂足作两条垂线，使条件成立而结论明显不成立。"
+    },
+    "7b-normal-pdf63-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：需先把直角传给编号角，才能和55°配合取余。"
+    },
+    "7b-normal-pdf63-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：要选AE为截线转移角度，再用题给等角换成目标直线的判据。"
+    },
+    "7b-normal-pdf63-q14(2①)": {
+      "difficultyReason": "编写判断（未实测）：先将70°折半，还要辨清15°在三角形外角关系中的位置。"
+    },
+    "7b-normal-pdf63-q14(2②)": {
+      "difficultyReason": "编写判断（未实测）：N的位置改变角的拼法，需分支核对90°和130°。"
+    },
+    "7b-normal-pdf64-q1": {
+      "difficultyReason": "编写判断（未实测）：要区分平行的判定与性质，还须核对垂直和距离断言的适用范围。"
+    },
+    "7b-normal-pdf64-q2": {
+      "difficultyReason": "编写判断（未实测）：各图的公共截线不同，须以角的两边反查位置关系。"
+    },
+    "7b-normal-pdf64-q4": {
+      "difficultyReason": "编写判断（未实测）：已知平行只约束一组方向，须发现另一个角仍有自由度。"
+    },
+    "7b-normal-pdf64-q5": {
+      "difficultyReason": "编写判断（未实测）：图中需同时核对两个出发点、两条目标边与各自的垂足。"
+    },
+    "7b-normal-pdf64-q6": {
+      "difficultyReason": "编写判断（未实测）：过B补水平线后才能把活动角消去，保留不变的角和。"
+    },
+    "7b-normal-pdf65-q8": {
+      "difficultyReason": "编写判断（未实测）：60°先经对顶和平分变成30°，还需根据垂线方向选角。"
+    },
+    "7b-normal-pdf65-q10": {
+      "difficultyReason": "编写判断（未实测）：将1比3设成份数后还要纳入角平分带来的倍数。"
+    },
+    "7b-normal-pdf65-q11": {
+      "difficultyReason": "编写判断（未实测）：四段斜向的角在交替和中逐项抵消，辅助线与符号较多，原1级待核。"
+    },
+    "7b-normal-pdf65-q12": {
+      "difficultyReason": "编写判断（未实测）：要过折点作平行线，把两边的小角和与两个半角联系起来。"
+    },
+    "7b-normal-pdf65-q13": {
+      "difficultyReason": "编写判断（未实测）：先由平行求72°的补角，再借平分和传角求目标。"
+    },
+    "7b-normal-pdf65-q15": {
+      "difficultyReason": "编写判断（未实测）：需从四个论断中配对充分条件和结论，截线必须一致。"
+    },
+    "7b-normal-pdf65-q17": {
+      "difficultyReason": "编写判断（未实测）：要结合B、D两个直角与共线次序，分别验证各个结论。"
+    },
+    "7b-normal-pdf66-q21": {
+      "difficultyReason": "编写判断（未实测）：连接BE后须从相等的大角中扣掉平行给出的等角。"
+    },
+    "7b-normal-pdf66-q22(1)": {
+      "difficultyReason": "编写判断（未实测）：三种推向都需利用F处邻补，交换条件后理由也要改变。"
+    },
+    "7b-normal-pdf67-q23": {
+      "difficultyReason": "编写判断（未实测）：先算三角形第三角，再通过平分和CF平行转移半角。"
+    },
+    "7b-normal-pdf67-q24": {
+      "difficultyReason": "编写判断（未实测）：折叠前须先从平行得到两底角，折后再分清重叠部分。"
+    },
+    "7b-normal-pdf67-q25(1)": {
+      "difficultyReason": "编写判断（未实测）：P在FC时要按M、F、E的方向把两内角和换成外角。"
+    },
+    "7b-normal-pdf67-q25(2)": {
+      "difficultyReason": "编写判断（未实测）：P换到FD后要重新画射线，不能沿用FC一侧的内外角关系。"
+    },
+    "7b-normal-pdf68-q26(1②)": {
+      "difficultyReason": "编写判断（未实测）：要把两处反射角成对表示，借平行得到半角互余。"
+    },
+    "7b-normal-pdf68-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：延长BC引入交点M后还要处理15°与半角的组合。"
+    },
+    "7b-normal-pdf69-q1": {
+      "difficultyReason": "编写判断（未实测）：各组只比较两短边和与最长边，等号也不能成形。"
+    },
+    "7b-normal-pdf69-q4": {
+      "difficultyReason": "编写判断（未实测）：同一线段在不同三角形中身份不同，必须核对顶点和对边。"
+    },
+    "7b-normal-pdf69-q5": {
+      "difficultyReason": "编写判断（未实测）：限定第三边在3和7之间，再枚举偶数即可。"
+    },
+    "7b-normal-pdf69-q6": {
+      "difficultyReason": "编写判断（未实测）：列四种无序取法，各验两短边之和即可。"
+    },
+    "7b-normal-pdf69-q7": {
+      "difficultyReason": "编写判断（未实测）：要将实际路径抽象为不共线三点，明确比较的是一边和另两边之和。"
+    },
+    "7b-normal-pdf70-q13": {
+      "difficultyReason": "编写判断（未实测）：先用高和面积反推BD，再借中点把半底还原为整底。"
+    },
+    "7b-normal-pdf70-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：严格范围只给候选整数，仍需分2x在三边中的排序讨论。"
+    },
+    "7b-normal-pdf71-q1": {
+      "difficultyReason": "编写判断（未实测）：一个锐角不能限制其余两角，直接排除唯一分类。"
+    },
+    "7b-normal-pdf71-q2": {
+      "difficultyReason": "编写判断（未实测）：需从垂心与顶点重合反推两条边本身就是高。"
+    },
+    "7b-normal-pdf71-q6": {
+      "difficultyReason": "编写判断（未实测）：两种等腰配对都要尝试，再用严格三边关系排除退化情形。"
+    },
+    "7b-normal-pdf71-q7": {
+      "difficultyReason": "编写判断（未实测）：给出的6可能是腰也可能是底，须按周长分别求解并验边。"
+    },
+    "7b-normal-pdf71-q8": {
+      "difficultyReason": "编写判断（未实测）：以腰为未知量表示底，再把正性和三角不等式与整数条件合并。"
+    },
+    "7b-normal-pdf72-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：含x的两边要先保正，再用边差和边和同时约束7。"
+    },
+    "7b-normal-pdf72-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先用中线定位半底，再选与这段底对应的高。"
+    },
+    "7b-normal-pdf73-q1": {
+      "difficultyReason": "编写判断（未实测）：算出第三角后还要核对最大角，不能只凭两个已知锐角分类。"
+    },
+    "7b-normal-pdf73-q3": {
+      "difficultyReason": "编写判断（未实测）：图中EP在角内决定加90°，再用平行与角平分换到所求角。"
+    },
+    "7b-normal-pdf73-q4": {
+      "difficultyReason": "编写判断（未实测）：需先由三角形求M处角，再处理折后射线与原边的夹角。"
+    },
+    "7b-normal-pdf73-q7": {
+      "difficultyReason": "编写判断（未实测）：把两次四倍都计入内角和，避免把总份数误算成五。"
+    },
+    "7b-normal-pdf73-q10": {
+      "difficultyReason": "编写判断（未实测）：先把60°沿平行边转移，再用折叠保持角度重建角关系。"
+    },
+    "7b-normal-pdf74-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：要由第一组同位角相等判平行，再让第二组等角接入目标。"
+    },
+    "7b-normal-pdf74-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：E在AB上，100°要先转成补角，再结合55°和平分线推角。"
+    },
+    "7b-normal-pdf74-q14(感知)": {
+      "difficultyReason": "编写判断（未实测）：平分线与高分别给出一半顶角和直角三角形锐角，须作差。"
+    },
+    "7b-normal-pdf74-q14(探究)": {
+      "difficultyReason": "编写判断（未实测）：F在延长线上，要把垂线与平分线的夹角转移到F处。"
+    },
+    "7b-normal-pdf75-q1": {
+      "difficultyReason": "编写判断（未实测）：从相邻内外角相等且互补推出直角，再给三角形分类。"
+    },
+    "7b-normal-pdf75-q2": {
+      "difficultyReason": "编写判断（未实测）：四个数量判断都受内角和约束，需区分至多一个钝角和至少两个锐角。"
+    },
+    "7b-normal-pdf75-q6": {
+      "difficultyReason": "编写判断（未实测）：须先在△ABC补出∠B，再沿平行线转到∠DCE。"
+    },
+    "7b-normal-pdf75-q7": {
+      "difficultyReason": "编写判断（未实测）：两对等角分处两个三角形，需联用内角和消去重复角。"
+    },
+    "7b-normal-pdf75-q8": {
+      "difficultyReason": "编写判断（未实测）：交点O同时落在两条已知直线上，要把垂直给出的角转入目标三角形。"
+    },
+    "7b-normal-pdf76-q11": {
+      "difficultyReason": "编写判断（未实测）：由直角和20°先求锐角，再与40°按射线位置合成钝角。"
+    },
+    "7b-normal-pdf76-q12": {
+      "difficultyReason": "编写判断（未实测）：把∠3看作外角才能把两组等角和63°放进一个方程。"
+    },
+    "7b-normal-pdf76-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先用外角相加得56°，再将半角与垂直条件结合。"
+    },
+    "7b-normal-pdf77-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：需从两个内半角之和消去B、C，才能由数值推广到任意顶角。"
+    },
+    "7b-normal-pdf77-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：内外平分混用，外角含∠B，取半再相减才会消去∠B。"
+    },
+    "7b-normal-pdf77-q14(3)": {
+      "difficultyReason": "编写判断（未实测）：两个外角都需先取补再取半，不能沿用内心的角公式。"
+    },
+    "7b-normal-pdf78-q2": {
+      "difficultyReason": "编写判断（未实测）：连等式须反解为一、二、三份，再由最大份判断类型。"
+    },
+    "7b-normal-pdf78-q3": {
+      "difficultyReason": "编写判断（未实测）：需用∠ADC的外角身份把半角关系改写成含三个符号的等式。"
+    },
+    "7b-normal-pdf78-q4": {
+      "difficultyReason": "编写判断（未实测）：两个半角和一条平行线交织，要利用两锐角互余逐个验式。"
+    },
+    "7b-normal-pdf78-q5": {
+      "difficultyReason": "编写判断（未实测）：从180°直接减去64°和31°即可。"
+    },
+    "7b-normal-pdf78-q6": {
+      "difficultyReason": "编写判断（未实测）：先用直角定出∠B，取半后还需在小三角形求角。"
+    },
+    "7b-normal-pdf78-q8": {
+      "difficultyReason": "编写判断（未实测）：高和角平分线分别确定40°与30°，所问是两者之差。"
+    },
+    "7b-normal-pdf79-q11": {
+      "difficultyReason": "编写判断（未实测）：须用外角和表示C处半角，才可与B处半角相消。"
+    },
+    "7b-normal-pdf80-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：B与D重合后要重新辨认内射线，拼出判平行的角。"
+    },
+    "7b-normal-pdf80-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：先排除132°参与倍角的两种情形，才能分配剩余48°。"
+    },
+    "7b-normal-pdf80-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：66°可能是倍角中的大角或第三角，各支还要比较最大角。"
+    },
+    "7b-enhanced-pdf116-q1": {
+      "difficultyReason": "编写判断（未实测）：四式运算相近，须根据乘除数的符号分别决定方向。"
+    },
+    "7b-enhanced-pdf116-q2": {
+      "difficultyReason": "编写判断（未实测）：要对每一对角重定位截线，尤其要排除两角都在外侧的误判。"
+    },
+    "7b-enhanced-pdf116-q3": {
+      "difficultyReason": "编写判断（未实测）：需辨别等角能否反推对顶，及同位角相等是否有平行前提。"
+    },
+    "7b-enhanced-pdf116-q4": {
+      "difficultyReason": "编写判断（未实测）：先展开自定义运算，再由解集端点倒推参数，负号易漏。"
+    },
+    "7b-enhanced-pdf116-q5": {
+      "difficultyReason": "编写判断（未实测）：由平行得到一对补角后需分别取半并逐项核对。"
+    },
+    "7b-enhanced-pdf116-q6": {
+      "difficultyReason": "编写判断（未实测）：用β和余角追踪平行角，还要识别只在特殊β下成立的式子。"
+    },
+    "7b-enhanced-pdf116-q7": {
+      "difficultyReason": "编写判断（未实测）：需同时译准差的次序和“不大于”包含等号。"
+    },
+    "7b-enhanced-pdf116-q8": {
+      "difficultyReason": "编写判断（未实测）：必须分1−a正负与零三支，除法前不能跳过零系数。"
+    },
+    "7b-enhanced-pdf117-q9": {
+      "difficultyReason": "编写判断（未实测）：干扰线多，需固定左斜边为截线再认顶角的相对位置。"
+    },
+    "7b-enhanced-pdf117-q10": {
+      "difficultyReason": "编写判断（未实测）：同次两脚印要选最近脚跟的垂距，不能按最远点读数。"
+    },
+    "7b-enhanced-pdf117-q12": {
+      "difficultyReason": "编写判断（未实测）：直角扣去74°后所得角还要经对顶关系转移。"
+    },
+    "7b-enhanced-pdf117-q13": {
+      "difficultyReason": "编写判断（未实测）：先读数轴开端点，再对含负系数的连不等式同时反向。"
+    },
+    "7b-enhanced-pdf117-q14": {
+      "difficultyReason": "编写判断（未实测）：去分母得固定上界后，须用开区间非空条件限制移动下界。"
+    },
+    "7b-enhanced-pdf117-q15": {
+      "difficultyReason": "编写判断（未实测）：过折点补平行线，还需把150°换成与折线同侧的锐角。"
+    },
+    "7b-enhanced-pdf117-q16": {
+      "difficultyReason": "编写判断（未实测）：60°先从总量扣除，余下两角才按一比二分配。"
+    },
+    "7b-enhanced-pdf117-q17": {
+      "difficultyReason": "编写判断（未实测）：平行传角依赖D、E、C点序，延长方向易误读。"
+    },
+    "7b-enhanced-pdf117-q18": {
+      "difficultyReason": "编写判断（未实测）：先以成本为基数限定单价，再把售价条件转成总额。"
+    },
+    "7b-enhanced-pdf118-q19": {
+      "difficultyReason": "编写判断（未实测）：平行传递后仍需结合半角与余角，才可验证含两倍角的式子。"
+    },
+    "7b-enhanced-pdf118-q20": {
+      "difficultyReason": "编写判断（未实测）：逆时针100°要从原20°方向起算，再配合旋转对应角。"
+    },
+    "7b-enhanced-pdf118-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：去分母须保留整个括号，合并出负系数后还需翻转不等号。"
+    },
+    "7b-enhanced-pdf118-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：两式分别求解后，画交集时须保留一开一闭的端点。"
+    },
+    "7b-enhanced-pdf118-q22(1)": {
+      "difficultyReason": "编写判断（未实测）：“联点”要求同时满足，半开区间内还得筛出整数。"
+    },
+    "7b-enhanced-pdf118-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：上界须让1进入而2不进入，开端点恰等于2时仍合格。"
+    },
+    "7b-enhanced-pdf118-q22(3)": {
+      "difficultyReason": "编写判断（未实测）：两端点到1等距，但排除0与2时须分别处理开闭。"
+    },
+    "7b-enhanced-pdf119-q23": {
+      "difficultyReason": "编写判断（未实测）：可用天数要扣除已做和提前的天数，再与剩余里程配对。"
+    },
+    "7b-enhanced-pdf119-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：同垂先得平行，再以BD转角，为另一组平行创造条件。"
+    },
+    "7b-enhanced-pdf119-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：不能直接搬70°，需先证CF平行BD，再叠加平分关系。"
+    },
+    "7b-enhanced-pdf119-q25": {
+      "difficultyReason": "编写判断（未实测）：先把∠2换成对顶角，才能比较不同假设组合的推理方向。"
+    },
+    "7b-enhanced-pdf120-q26(任务2)": {
+      "difficultyReason": "编写判断（未实测）：要过F取向左的辅助射线，统一两副三角板标角的方向。"
+    },
+    "7b-enhanced-pdf120-q26(任务3)": {
+      "difficultyReason": "编写判断（未实测）：三条动边与三条定边须逐对比较方向，还要排除90°时的共线重合，原2级待核。"
+    },
+    "7b-enhanced-pdf120-q27(1)": {
+      "difficultyReason": "编写判断（未实测）：两组平行先后移角，还要扣除公共角并识别同垂关系。"
+    },
+    "7b-enhanced-pdf120-q27(2)": {
+      "difficultyReason": "编写判断（未实测）：先从两个直角扣同角求25°，转移后还要辨认所问补角。"
+    },
+    "7b-enhanced-pdf120-q27(3)": {
+      "difficultyReason": "编写判断（未实测）：AF的方向随C与H的次序改变，须保留一锐一钝两解。"
+    },
+    "7b-normal-pdf81-q1": {
+      "difficultyReason": "编写判断（未实测）：缺失的顶角可直接由另两角与内角和恢复。"
+    },
+    "7b-normal-pdf81-q3": {
+      "difficultyReason": "编写判断（未实测）：有刻度的水平边实际是斜边，要先定45°的位置再用垂直。"
+    },
+    "7b-normal-pdf81-q5": {
+      "difficultyReason": "编写判断（未实测）：给定边均可能为腰，须以三角不等式排除两腰为4。"
+    },
+    "7b-normal-pdf81-q7": {
+      "difficultyReason": "编写判断（未实测）：先排除120°作底角，再根据钝角三角形高的位置取余角。"
+    },
+    "7b-normal-pdf82-q8": {
+      "difficultyReason": "编写判断（未实测）：要把20°还原为顶点B的整角，再与C处条件联用。"
+    },
+    "7b-normal-pdf82-q12": {
+      "difficultyReason": "编写判断（未实测）：两组等角需分别设元，通过平行与三角形角和消元。"
+    },
+    "7b-normal-pdf82-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：先找公共对顶角，再在两个三角形中扣除相等角。"
+    },
+    "7b-normal-pdf82-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先把110°移到交点O，再按内外角位置反求底角。"
+    },
+    "7b-enhanced-pdf121-q1": {
+      "difficultyReason": "编写判断（未实测）：需分清恒正的平方加一与可能取零的平方对严格不等式的影响。"
+    },
+    "7b-enhanced-pdf121-q2": {
+      "difficultyReason": "编写判断（未实测）：逐图在AB与AD间切换截线，检验同位与内错的位置。"
+    },
+    "7b-enhanced-pdf121-q5": {
+      "difficultyReason": "编写判断（未实测）：把两组平行和垂直转成余角等于两倍角，再逐项判断。"
+    },
+    "7b-enhanced-pdf122-q7": {
+      "difficultyReason": "编写判断（未实测）：双向误差要分上下界，两个极限尺寸都算合格。"
+    },
+    "7b-enhanced-pdf122-q8": {
+      "difficultyReason": "编写判断（未实测）：消去y后要说明严格下界不可达，且没有额外上限。"
+    },
+    "7b-enhanced-pdf122-q10": {
+      "difficultyReason": "编写判断（未实测）：需从两直角边的积换到以斜边为底的同面积表达式。"
+    },
+    "7b-enhanced-pdf122-q12": {
+      "difficultyReason": "编写判断（未实测）：两次运算要嵌套，第一次不停止含等号，第二次停止用严格关系。"
+    },
+    "7b-enhanced-pdf122-q13": {
+      "difficultyReason": "编写判断（未实测）：平分所得两个δ需按图与垂直给出的余角分别配对。"
+    },
+    "7b-enhanced-pdf122-q14": {
+      "difficultyReason": "编写判断（未实测）：要分别处理正整数和相反数作输入，再由整数个数限制参数端点。"
+    },
+    "7b-enhanced-pdf123-q15": {
+      "difficultyReason": "编写判断（未实测）：谱线本身可充当辅助平行线，其中一个角须先换成补角。"
+    },
+    "7b-enhanced-pdf123-q16": {
+      "difficultyReason": "编写判断（未实测）：需把∠BFA看成外角，并用FA拆开的两部分建立等量。"
+    },
+    "7b-enhanced-pdf123-q17": {
+      "difficultyReason": "编写判断（未实测）：先由太阳光的垂线换算水平夹角，才能与下倾48°比较。"
+    },
+    "7b-enhanced-pdf124-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：去分母要保留整项，整理后还须因−27翻转不等号。"
+    },
+    "7b-enhanced-pdf124-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：先求一闭一开两个边界，再在交集里筛整数。"
+    },
+    "7b-enhanced-pdf124-q22(1)": {
+      "difficultyReason": "编写判断（未实测）：须把三个范围各自与下界2相交，单点交集也非空。"
+    },
+    "7b-enhanced-pdf124-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：下界等于严格上界时也无解，参数临界值不能漏。"
+    },
+    "7b-enhanced-pdf124-q22(3)": {
+      "difficultyReason": "编写判断（未实测）：已排除a=−1，但除以a+1仍须分正负，再核对各支公共解是否存在，原2级待核。"
+    },
+    "7b-enhanced-pdf124-q23": {
+      "difficultyReason": "编写判断（未实测）：总袋数先消元，预算上界还需向下取整。"
+    },
+    "7b-enhanced-pdf125-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：平行只能先把∠1换到C点，还需借∠3把垂直传给FG。"
+    },
+    "7b-enhanced-pdf125-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：交换指定前件后要保留公共条件，由同垂先恢复平行。"
+    },
+    "7b-enhanced-pdf125-q25(2)": {
+      "difficultyReason": "编写判断（未实测）：需先重建前问的平行关系，再把E、B两处的角放到同一侧。"
+    },
+    "7b-enhanced-pdf125-q26(1)": {
+      "difficultyReason": "编写判断（未实测）：要过C补一条共用平行线，才能把两个半角相加表示α。"
+    },
+    "7b-enhanced-pdf125-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：连接AB后比较两个三角形的内角和，须找出相消的公共部分。"
+    },
+    "7b-enhanced-pdf126-q27(操作发现)": {
+      "difficultyReason": "编写判断（未实测）：三角板缺角先由内角和补齐，再沿直尺边转成补角。"
+    },
+    "7b-enhanced-pdf126-q27(问题解决)": {
+      "difficultyReason": "编写判断（未实测）：转动改变边的方向但不改变60°，须在平角里另扣转角n。"
+    },
+    "7b-enhanced-pdf126-q27(延伸探究)": {
+      "difficultyReason": "编写判断（未实测）：三条边初始方向不同，需分别加转角并检验垂直关系。"
+    },
+    "7b-normal-pdf84-q3": {
+      "difficultyReason": "编写判断（未实测）：重叠图中要先按全等对应把65°移给∠A，才能求余角。"
+    },
+    "7b-normal-pdf84-q4": {
+      "difficultyReason": "编写判断（未实测）：先从对应关系转移110°，再按10°小角的位置拼角。"
+    },
+    "7b-normal-pdf84-q5": {
+      "difficultyReason": "编写判断（未实测）：依全等顺序逐个配同角同边即可，字母不同不能错配。"
+    },
+    "7b-normal-pdf84-q6": {
+      "difficultyReason": "编写判断（未实测）：对应边先确定AC，D在段内决定AD取差而非和。"
+    },
+    "7b-normal-pdf84-q8": {
+      "difficultyReason": "编写判断（未实测）：剪拼后需追踪113°大角的对应位置，再看重叠部分。"
+    },
+    "7b-normal-pdf85-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：要先用72°和30°补出∠A，再找重合图中的对应角D。"
+    },
+    "7b-normal-pdf85-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：需把BD换为AE并按D的位置拆段，再用AD与CE对应。"
+    },
+    "7b-normal-pdf85-q14": {
+      "difficultyReason": "编写判断（未实测）：∠EAD和∠CAB有公共部分，须扣去重叠角再向交点追角。"
+    },
+    "7b-normal-pdf86-q2": {
+      "difficultyReason": "编写判断（未实测）：公共CD凑齐三边后，还要分辨哪些关系超出对应结论。"
+    },
+    "7b-normal-pdf86-q3": {
+      "difficultyReason": "编写判断（未实测）：要先添对角线BD构造全等，再检查四边形中哪些性质未获保证。"
+    },
+    "7b-normal-pdf86-q4": {
+      "difficultyReason": "编写判断（未实测）：先用BD公共证全等，再把编号角转移到同一三角形。"
+    },
+    "7b-normal-pdf86-q5": {
+      "difficultyReason": "编写判断（未实测）：必须按C、F、E、B次序加入公共段FE才能凑齐第三边。"
+    },
+    "7b-normal-pdf86-q7": {
+      "difficultyReason": "编写判断（未实测）：D、A、E、B的点序决定要补AE，不能直接错配短边。"
+    },
+    "7b-normal-pdf87-q9": {
+      "difficultyReason": "编写判断（未实测）：三边确定全等后，仍需把三角形对应角和图中小角分开。"
+    },
+    "7b-normal-pdf87-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：第三组边相等藏在共线点的线段和里，要同加DB。"
+    },
+    "7b-normal-pdf87-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：先补公共段构成相等边，再将交点的110°与对应角联系。"
+    },
+    "7b-normal-pdf87-q12(1)": {
+      "difficultyReason": "编写判断（未实测）：正方形只提供一对等边，须与两组已知长度按顺序匹配。"
+    },
+    "7b-normal-pdf87-q12(2)": {
+      "difficultyReason": "编写判断（未实测）：证全等只是中间步骤，还要把对应角放回正方形直角。"
+    },
+    "7b-normal-pdf88-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：要识别共用AC构成三边全等，再将对应角翻译成平分。"
+    },
+    "7b-normal-pdf88-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：需将吊线抽象为对称位置的连线，由等角互补推出垂直。"
+    },
+    "7b-normal-pdf89-q4": {
+      "difficultyReason": "编写判断（未实测）：要从等半径与等弦还原实际证明，反查哪条依据未用。"
+    },
+    "7b-normal-pdf89-q5": {
+      "difficultyReason": "编写判断（未实测）：两轮圆弧作用不同，第一轮定半径，第二轮补齐第三边。"
+    },
+    "7b-normal-pdf89-q6": {
+      "difficultyReason": "编写判断（未实测）：复制角时要选外角内部的交弧点，再借外角关系求差。"
+    },
+    "7b-normal-pdf90-q9": {
+      "difficultyReason": "编写判断（未实测）：方格作图须同时保持三边长度、指定顶点并排除重合位置。"
+    },
+    "7b-normal-pdf91-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：始边PB已定，需把原角截得的弦长移到新弧确定另一边。"
+    },
+    "7b-normal-pdf91-q12(2)": {
+      "difficultyReason": "编写判断（未实测）：须从长方形对边平行沿BD移角，再对应到待证的两条直线。"
+    },
+    "7b-enhanced-pdf50-q1": {
+      "difficultyReason": "编写判断（未实测）：把两角之和整体替换为第三角，才看出它占内角和一半。"
+    },
+    "7b-enhanced-pdf50-q2": {
+      "difficultyReason": "编写判断（未实测）：距离既受边差下界又受边和上界约束，两端均不可取。"
+    },
+    "7b-enhanced-pdf51-q7": {
+      "difficultyReason": "编写判断（未实测）：先将半度换成30′，再按六十进制借位求剩余角。"
+    },
+    "7b-enhanced-pdf51-q8": {
+      "difficultyReason": "编写判断（未实测）：两个四倍要同时计入，内角和共分九份。"
+    },
+    "7b-enhanced-pdf51-q9": {
+      "difficultyReason": "编写判断（未实测）：用同一基准角表示六分之五倍及少7°的角，避免基准混淆。"
+    },
+    "7b-enhanced-pdf51-q10": {
+      "difficultyReason": "编写判断（未实测）：周长按十一份分配后还须核实两短边和足够大。"
+    },
+    "7b-enhanced-pdf51-q11": {
+      "difficultyReason": "编写判断（未实测）：先排除边差与边和两个端点，再筛奇数并转回周长。"
+    },
+    "7b-enhanced-pdf51-q12": {
+      "difficultyReason": "编写判断（未实测）：非负和为零先定两边，再分腰底并排除不成形的组合。"
+    },
+    "7b-enhanced-pdf51-q15": {
+      "difficultyReason": "编写判断（未实测）：须分别由顶角的一半和高所成直角求两条射线方向。"
+    },
+    "7b-enhanced-pdf51-q17": {
+      "difficultyReason": "编写判断（未实测）：固定BC后先按第三顶点列全图形，再两两配对。"
+    },
+    "7b-enhanced-pdf52-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：固定一边和固定一点的枚举范围不同，须排除共线组合。"
+    },
+    "7b-enhanced-pdf52-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：要把高理解为到直线AB的垂距，底边不必含垂足。"
+    },
+    "7b-enhanced-pdf54-q28": {
+      "difficultyReason": "编写判断（未实测）：需枚举三条候选平行边并核实点E位置，原2级待核。"
+    },
+    "7b-enhanced-pdf54-q29(1)": {
+      "difficultyReason": "编写判断（未实测）：由垂直和60°补出第三角后，还需按新定义检验角间关系。"
+    },
+    "7b-enhanced-pdf54-q29(2)": {
+      "difficultyReason": "编写判断（未实测）：须先从直角中扣除70°，再检验新定义对△AOC是否成立。"
+    },
+    "7b-enhanced-pdf127-q1": {
+      "difficultyReason": "编写判断（未实测）：角比共十分，需先求最大角再核对三角形类型。"
+    },
+    "7b-enhanced-pdf127-q2": {
+      "difficultyReason": "编写判断（未实测）：即使内错角相等，也只能判定以CB为截线的那对直线平行。"
+    },
+    "7b-enhanced-pdf127-q3": {
+      "difficultyReason": "编写判断（未实测）：要沿每人收到的上一步分别查错，特别是右侧常数也须乘12。"
+    },
+    "7b-enhanced-pdf127-q4": {
+      "difficultyReason": "编写判断（未实测）：要截取EH造全等，再由垂线唯一性认定H与C重合，原2级待核。"
+    },
+    "7b-enhanced-pdf127-q6": {
+      "difficultyReason": "编写判断（未实测）：需把同速同时转为等距，结合60°证明运动过程中的角不变。"
+    },
+    "7b-enhanced-pdf128-q7": {
+      "difficultyReason": "编写判断（未实测）：乘3保向，移项时须把两边的x系数正确合并。"
+    },
+    "7b-enhanced-pdf128-q8": {
+      "difficultyReason": "编写判断（未实测）：要先用反向射线取140°的补角，再从直角扣掉它。"
+    },
+    "7b-enhanced-pdf128-q10": {
+      "difficultyReason": "编写判断（未实测）：先把70°搬到M处，再按外角定理求另一个内角。"
+    },
+    "7b-enhanced-pdf128-q12": {
+      "difficultyReason": "编写判断（未实测）：要借等边的60°，把分布在不同顶点的等角统一成一个未知量。"
+    },
+    "7b-enhanced-pdf128-q13": {
+      "difficultyReason": "编写判断（未实测）：两次取补分别依赖A、E、C与B、D、E的点序。"
+    },
+    "7b-enhanced-pdf128-q14": {
+      "difficultyReason": "编写判断（未实测）：等腰先定120°顶角，再依题给分角关系还原所求部分。"
+    },
+    "7b-enhanced-pdf129-q16": {
+      "difficultyReason": "编写判断（未实测）：答错数须写成总数减答对数，再将得分下限转成整数下限。"
+    },
+    "7b-enhanced-pdf129-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：合并后系数为负，除以−3时须翻向且不含临界点。"
+    },
+    "7b-enhanced-pdf129-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：两个条件都给上界，取较小的1且保留等号。"
+    },
+    "7b-enhanced-pdf130-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：从平行移来的角还要按作图后GC、GD的实际方向组合。"
+    },
+    "7b-enhanced-pdf130-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：先扣公共角，再通过交叉图的外角关系构造全等。"
+    },
+    "7b-enhanced-pdf130-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：须把全等转为等面积，并从整段8中扣2确定所用线段。"
+    },
+    "7b-enhanced-pdf131-q25(1)": {
+      "difficultyReason": "编写判断（未实测）：三条方程分别求根，还要逐根检验是否严格位于开区间。"
+    },
+    "7b-enhanced-pdf131-q25(2)": {
+      "difficultyReason": "编写判断（未实测）：用含k的根替换x后，必须保持左开右闭两种约束。"
+    },
+    "7b-enhanced-pdf131-q25(3)": {
+      "difficultyReason": "编写判断（未实测）：两个根都要满足原组，四个条件相交时端点开闭不同。"
+    },
+    "7b-enhanced-pdf131-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：以总车数消元后须同时满足运力和整车数约束。"
+    },
+    "7b-enhanced-pdf132-q27(1)": {
+      "difficultyReason": "编写判断（未实测）：截取等长段构造全等，再借平行转移角，需识别辅助点的作用。"
+    },
+    "7b-enhanced-pdf132-q27(3)": {
+      "difficultyReason": "编写判断（未实测）：倍长过中点的线段造全等，还要利用平行保持垂直来比较长度。"
+    },
+    "7b-enhanced-pdf133-q2": {
+      "difficultyReason": "编写判断（未实测）：需把折痕识别成平分线，再区分可由同旁互补直接判定的选项。"
+    },
+    "7b-enhanced-pdf133-q4": {
+      "difficultyReason": "编写判断（未实测）：要从外角平分与垂足分别取得等角，识别公共夹边CE。"
+    },
+    "7b-enhanced-pdf134-q7": {
+      "difficultyReason": "编写判断（未实测）：负系数翻向后得到负分数上界，最大整数不能向零取整。"
+    },
+    "7b-enhanced-pdf134-q8": {
+      "difficultyReason": "编写判断（未实测）：先按年龄确定基数205，再分别求上下限并保留等号。"
+    },
+    "7b-enhanced-pdf134-q10": {
+      "difficultyReason": "编写判断（未实测）：须由两处共线点序识别小三角形C角就是大三角形的内角。"
+    },
+    "7b-enhanced-pdf134-q11": {
+      "difficultyReason": "编写判断（未实测）：沿OD移来60°后，还要辨清它与直角的重叠部分。"
+    },
+    "7b-enhanced-pdf134-q12": {
+      "difficultyReason": "编写判断（未实测）：两处垂直给同角的余角相等，这是对应直角三角形的关键。"
+    },
+    "7b-enhanced-pdf134-q13": {
+      "difficultyReason": "编写判断（未实测）：高先确定等腰直角构形，再用三线合一取半角，出现半度数。"
+    },
+    "7b-enhanced-pdf134-q14": {
+      "difficultyReason": "编写判断（未实测）：先从整边扣掉BE得EC，再由等角对等边换长度。"
+    },
+    "7b-enhanced-pdf134-q15": {
+      "difficultyReason": "编写判断（未实测）：中垂线给另一组等腰关系，须把12°的角差纳入角和方程。"
+    },
+    "7b-enhanced-pdf135-q17": {
+      "difficultyReason": "编写判断（未实测）：两个平分角需分别设元，借Q处对顶角消去中间量。"
+    },
+    "7b-enhanced-pdf135-q19": {
+      "difficultyReason": "编写判断（未实测）：除垂足唯一外还要检查P与B重合时角是否有定义。"
+    },
+    "7b-enhanced-pdf135-q20": {
+      "difficultyReason": "编写判断（未实测）：两次翻折须依先后次序确定像射线，再逐个检验等角关系。"
+    },
+    "7b-enhanced-pdf135-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：合并整系数与分数系数后，要除以正分数并保留等号。"
+    },
+    "7b-enhanced-pdf135-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：分别解出上下界后只取公共部分，两个严格端点都舍去。"
+    },
+    "7b-enhanced-pdf136-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：先平分∠ACB，再辨清DE和BC截出的哪一角对应22°。"
+    },
+    "7b-enhanced-pdf136-q23(1)": {
+      "difficultyReason": "编写判断（未实测）：由中垂线转为等腰底角，再借顶角平分凑成平行判据。"
+    },
+    "7b-enhanced-pdf136-q23(2)": {
+      "difficultyReason": "编写判断（未实测）：中垂线给出的等角须与∠ADE的外角展开式联合消项。"
+    },
+    "7b-enhanced-pdf136-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：交叉图须按A对C、E对F配角，核实AD和CD是夹边。"
+    },
+    "7b-enhanced-pdf136-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：先由全等得到DF的分数长度，再补平行线把它转到FM。"
+    },
+    "7b-enhanced-pdf137-q25(任务2)": {
+      "difficultyReason": "编写判断（未实测）：两种方案总人数相同，要区分车数与人数，解出车数还需回代。"
+    },
+    "7b-enhanced-pdf137-q26(1)": {
+      "difficultyReason": "编写判断（未实测）：从同角的余角取得另一对等角，还需排除D与C重合的退化图形。"
+    },
+    "7b-enhanced-pdf137-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：要延长AC作垂线，先用一对直角三角形全等为后续比较提供长度。"
+    },
+    "7b-enhanced-pdf137-q26(3)": {
+      "difficultyReason": "编写判断（未实测）：坐标旋转须按动点位置分支，比例存在两个可行值，原2级待核。"
+    },
+    "7b-enhanced-pdf138-q27(1①)": {
+      "difficultyReason": "编写判断（未实测）：两处半角分别含加γ与减γ，需统一到BC方向才可判平行。"
+    },
+    "7b-enhanced-pdf138-q27(1②)": {
+      "difficultyReason": "编写判断（未实测）：图形改变后须重新确定垂线EG方向，再消去中间角γ。"
+    },
+    "7b-normal-pdf92-q1": {
+      "difficultyReason": "编写判断（未实测）：补条件前须把对顶角和OA、OD的对应位置固定，防误用两边一非夹角。"
+    },
+    "7b-normal-pdf92-q2": {
+      "difficultyReason": "编写判断（未实测）：先按B、D、E、C次序把110°转成邻补角，再用等长条件。"
+    },
+    "7b-normal-pdf92-q3": {
+      "difficultyReason": "编写判断（未实测）：要从平分和公共AD证全等，再区分可推结论与额外假设。"
+    },
+    "7b-normal-pdf92-q4": {
+      "difficultyReason": "编写判断（未实测）：直接找保留两条完整边和它们夹角的碎片。"
+    },
+    "7b-normal-pdf92-q7": {
+      "difficultyReason": "编写判断（未实测）：两对等边必须与B、C处夹角配合，再追踪∠FDE所在位置。"
+    },
+    "7b-normal-pdf92-q8": {
+      "difficultyReason": "编写判断（未实测）：两线段互平分先给两对半段相等，还要用对顶角把长度转移。"
+    },
+    "7b-normal-pdf93-q9": {
+      "difficultyReason": "编写判断（未实测）：从夹角与公共边证全等，再把半底还原并计算周长。"
+    },
+    "7b-normal-pdf93-q10(2)": {
+      "difficultyReason": "编写判断（未实测）：证明顺序要先由三边建立全等，再推向A处等角，不能预用结论。"
+    },
+    "7b-normal-pdf93-q11": {
+      "difficultyReason": "编写判断（未实测）：先用AD与BC平行构造夹角，再用全等对应角反推另一组平行。"
+    },
+    "7b-normal-pdf93-q12": {
+      "difficultyReason": "编写判断（未实测）：两处中点使短段可同时翻倍，需把相等关系转为全边相等。"
+    },
+    "7b-normal-pdf94-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：两个直角要同加公共角，才得到所需夹角相等。"
+    },
+    "7b-normal-pdf94-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：全等给长度相等，垂直还须用对应角与原直角另证。"
+    },
+    "7b-normal-pdf94-q15(尝试应用)": {
+      "difficultyReason": "编写判断（未实测）：先按1秒换出位移，再由余长建立全等，同时判断长度与方向。"
+    },
+    "7b-normal-pdf95-q1": {
+      "difficultyReason": "编写判断（未实测）：两组等角已给，限制用角边角时只能补两角间的边。"
+    },
+    "7b-normal-pdf95-q2": {
+      "difficultyReason": "编写判断（未实测）：要从先画AB再定两端角的痕迹识别哪一边被夹住。"
+    },
+    "7b-normal-pdf95-q3": {
+      "difficultyReason": "编写判断（未实测）：直角与底角先定对应关系，再逐项检查哪些线段确实对应。"
+    },
+    "7b-normal-pdf95-q4(1)": {
+      "difficultyReason": "编写判断（未实测）：公共AC和一端角已知，补另一端角即可用角边角。"
+    },
+    "7b-normal-pdf95-q6": {
+      "difficultyReason": "编写判断（未实测）：直接辨认保留完整底边及两端角的碎片。"
+    },
+    "7b-normal-pdf96-q8": {
+      "difficultyReason": "编写判断（未实测）：中点与平行先给全等，求长还须核实D、E所在位置。"
+    },
+    "7b-normal-pdf96-q12(1)": {
+      "difficultyReason": "编写判断（未实测）：需将平行线的内错角与中点E处对顶角配成夹边两端角。"
+    },
+    "7b-normal-pdf96-q12(2)": {
+      "difficultyReason": "编写判断（未实测）：沿用中点处全等后，新增垂直条件才可把两段长度并入AB。"
+    },
+    "7b-normal-pdf97-q13": {
+      "difficultyReason": "编写判断（未实测）：需延长CD到AB上造对称三角形，再把角差改写成外角和。"
+    },
+    "7b-normal-pdf97-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：两组图形中都需先转移中线相关长度，才能用三边全等比较角。"
+    },
+    "7b-enhanced-pdf55-q1": {
+      "difficultyReason": "编写判断（未实测）：对应顶角有重叠，需扣公共角才能辨别图上要选的小角。"
+    },
+    "7b-enhanced-pdf55-q2": {
+      "difficultyReason": "编写判断（未实测）：一角锐不能保证三角形为锐角，需逐一检验其余两角。"
+    },
+    "7b-enhanced-pdf55-q3": {
+      "difficultyReason": "编写判断（未实测）：水平斜边决定45°的位置，再将另一块板的30°转到同一顶点。"
+    },
+    "7b-enhanced-pdf55-q4": {
+      "difficultyReason": "编写判断（未实测）：需用变化量表示底角和外角，区分角的最终值与增加量。"
+    },
+    "7b-enhanced-pdf55-q5": {
+      "difficultyReason": "编写判断（未实测）：要把三个希腊字母都还原成内角表达式，再用总和消元。"
+    },
+    "7b-enhanced-pdf56-q7": {
+      "difficultyReason": "编写判断（未实测）：60°先给另两角的和，再与已知角差联立。"
+    },
+    "7b-enhanced-pdf56-q8": {
+      "difficultyReason": "编写判断（未实测）：相等的是相邻内外角，须先用互补得到90°才能分类。"
+    },
+    "7b-enhanced-pdf56-q9": {
+      "difficultyReason": "编写判断（未实测）：相等的两段重叠CB，计算总长时要扣除重复部分。"
+    },
+    "7b-enhanced-pdf56-q10": {
+      "difficultyReason": "编写判断（未实测）：全等字母顺序不是按图从左到右，须先确认D与A配对。"
+    },
+    "7b-enhanced-pdf56-q11": {
+      "difficultyReason": "编写判断（未实测）：由AB和AE对应锁定B与E，再检查其余各项有无错配。"
+    },
+    "7b-enhanced-pdf56-q12": {
+      "difficultyReason": "编写判断（未实测）：先用外角定理合并50°和28°，再确认平分的是外角。"
+    },
+    "7b-enhanced-pdf56-q13": {
+      "difficultyReason": "编写判断（未实测）：两个切口角都是外角，合计230°中要分离出一个平角。"
+    },
+    "7b-enhanced-pdf56-q14": {
+      "difficultyReason": "编写判断（未实测）：先由内角和还原顶角，再把半角放到所求角所在三角形。"
+    },
+    "7b-enhanced-pdf56-q15": {
+      "difficultyReason": "编写判断（未实测）：需从D处直角中扣出20°，再把所得角用于E处关系。"
+    },
+    "7b-enhanced-pdf57-q17": {
+      "difficultyReason": "编写判断（未实测）：折叠先保留原B角，再借像边与AC平行将角移回原图。"
+    },
+    "7b-enhanced-pdf57-q18": {
+      "difficultyReason": "编写判断（未实测）：已知的是两个半角构成的夹角，要逆推B、C整角的和。"
+    },
+    "7b-enhanced-pdf57-q19": {
+      "difficultyReason": "编写判断（未实测）：两处外角各自先取补角，才能放进同一内角和。"
+    },
+    "7b-enhanced-pdf57-q20": {
+      "difficultyReason": "编写判断（未实测）：两本书的边同垂于MN给平行，延长旋转前后的边才能比较方向变化。"
+    },
+    "7b-enhanced-pdf57-q21": {
+      "difficultyReason": "编写判断（未实测）：D在AB上使∠BDC成为外角，求出后还须衔接B处角关系。"
+    },
+    "7b-enhanced-pdf58-q22": {
+      "difficultyReason": "编写判断（未实测）：先转60°为邻补角，再把倍角条件和BF垂直结合，防取错补角。"
+    },
+    "7b-enhanced-pdf58-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：需先按对应顺序把10和4转到同一直线上再相减。"
+    },
+    "7b-enhanced-pdf58-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：对应角分别在不同三角形，需先补出整角再扣去70°。"
+    },
+    "7b-enhanced-pdf59-q25(1)": {
+      "difficultyReason": "编写判断（未实测）：全等只能先给AB，D在段内决定还需减去BD。"
+    },
+    "7b-enhanced-pdf59-q25(2)": {
+      "difficultyReason": "编写判断（未实测）：先把E处30°移到A，再辨所求是外角才能与48°相加。"
+    },
+    "7b-enhanced-pdf59-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：从117°逆求三分之一后，须在交叉三角形中重辨内外角。"
+    },
+    "7b-enhanced-pdf59-q27(1)": {
+      "difficultyReason": "编写判断（未实测）：把∠EFD展开成两内角之和，再用等角替换对齐∠ADC。"
+    },
+    "7b-enhanced-pdf59-q27(2)": {
+      "difficultyReason": "编写判断（未实测）：平分线改在外部后要核实两对反向射线，重建内角与外角关系。"
+    },
+    "7b-enhanced-pdf60-q28(1)": {
+      "difficultyReason": "编写判断（未实测）：60°三等分后还要看出所问跨了两份。"
+    },
+    "7b-enhanced-pdf60-q28(2)": {
+      "difficultyReason": "编写判断（未实测）：BD靠近哪条边未固定，分两种顺序才不会漏解。"
+    },
+    "7b-enhanced-pdf60-q29(1)": {
+      "difficultyReason": "编写判断（未实测）：要分直角参与倍角与仅两锐角成倍两类，分别用互余求解。"
+    },
+    "7b-enhanced-pdf60-q29(2)": {
+      "difficultyReason": "编写判断（未实测）：40°在倍角关系中有三种身份，需逐一求余角并去重。"
+    },
+    "7b-enhanced-pdf60-q29(3)": {
+      "difficultyReason": "编写判断（未实测）：要由两组平行转移72°，再用BF垂直AD核对各角。"
+    },
+    "7b-enhanced-pdf61-q3": {
+      "difficultyReason": "编写判断（未实测）：固定AB后须比较格点到两端的距离，还要允许端点对应互换。"
+    },
+    "7b-enhanced-pdf61-q5": {
+      "difficultyReason": "编写判断（未实测）：两种作法一个靠量角器定向，一个靠复制角，要分别检查射线。"
+    },
+    "7b-enhanced-pdf62-q7": {
+      "difficultyReason": "编写判断（未实测）：先在重叠线段上同加DB，再判断补边或补角能否确定全等。"
+    },
+    "7b-enhanced-pdf62-q8": {
+      "difficultyReason": "编写判断（未实测）：两组等长要与O处公共角配对，再向较小图形传角。"
+    },
+    "7b-enhanced-pdf62-q9": {
+      "difficultyReason": "编写判断（未实测）：四个直角分属不同三角形，需分次匹配夹边与等边。"
+    },
+    "7b-enhanced-pdf62-q10": {
+      "difficultyReason": "编写判断（未实测）：周长相等只给候选x，还要代回核对两条边是否分别匹配。"
+    },
+    "7b-enhanced-pdf62-q11": {
+      "difficultyReason": "编写判断（未实测）：公共BD先证全等，需再从等角判平行并分别求角和长度。"
+    },
+    "7b-enhanced-pdf62-q12": {
+      "difficultyReason": "编写判断（未实测）：两条中垂线产生三条等长半径，要在两个等腰三角形中拆角。"
+    },
+    "7b-enhanced-pdf63-q13": {
+      "difficultyReason": "编写判断（未实测）：由C处平分与公共CA证全等，再把对应角移到所求位置。"
+    },
+    "7b-enhanced-pdf63-q16": {
+      "difficultyReason": "编写判断（未实测）：需同时跟踪旋转量52°与保持不变的30°，并辨认交点外角。"
+    },
+    "7b-enhanced-pdf63-q17": {
+      "difficultyReason": "编写判断（未实测）：三组全等须按字母顺序把角集中到D处再分配总量。"
+    },
+    "7b-enhanced-pdf63-q19": {
+      "difficultyReason": "编写判断（未实测）：先解释等弧半径与弦如何复制角，才可判平行并核对各项。"
+    },
+    "7b-enhanced-pdf64-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：两直角夹在已知等边间，证全等后须另找判平行的等角。"
+    },
+    "7b-enhanced-pdf64-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：需在多条垂线中锁定含25°的直角三角形，才能取余。"
+    },
+    "7b-enhanced-pdf64-q23(1)": {
+      "difficultyReason": "编写判断（未实测）：两条高在M交叉，须凭共线方向从两处直角得到对应夹角。"
+    },
+    "7b-enhanced-pdf64-q23(2)": {
+      "difficultyReason": "编写判断（未实测）：由前问全等换角后，还须说明∠MAN的两部分互余。"
+    },
+    "7b-enhanced-pdf65-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：AB、AE对应之外还要认出AD公共，平分所得才是夹角。"
+    },
+    "7b-enhanced-pdf65-q25(1②)": {
+      "difficultyReason": "编写判断（未实测）：由全等转移P附近的角，再借B、P、C共线消掉邻角。"
+    },
+    "7b-normal-pdf98-q1": {
+      "difficultyReason": "编写判断（未实测）：平行先给一组等角，要反查哪个补充条件仍只给非夹角。"
+    },
+    "7b-normal-pdf98-q3": {
+      "difficultyReason": "编写判断（未实测）：双直角先定平行，两条平分线再引出半角，五项须分别核实。"
+    },
+    "7b-normal-pdf98-q4": {
+      "difficultyReason": "编写判断（未实测）：AC和DF的相等隐藏在公共DC中，补角时还须按B对E配对。"
+    },
+    "7b-normal-pdf98-q5": {
+      "difficultyReason": "编写判断（未实测）：格点射线斜率不同，需借格距重组角，不能凭外观量取。"
+    },
+    "7b-normal-pdf98-q6": {
+      "difficultyReason": "编写判断（未实测）：要把正方形的等边直角与两条垂线配对，再换算阴影面积。"
+    },
+    "7b-normal-pdf98-q7": {
+      "difficultyReason": "编写判断（未实测）：中点与对顶角先建立对应，求差前还要按图判断哪段更长。"
+    },
+    "7b-normal-pdf98-q8": {
+      "difficultyReason": "编写判断（未实测）：需延长CD造全等，把内点附近的折线长度转为整段。"
+    },
+    "7b-normal-pdf98-q9": {
+      "difficultyReason": "编写判断（未实测）：两处直角和AB、AD相等分散在不同图形，需找另一组对应角。"
+    },
+    "7b-normal-pdf99-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：中点先给半段相等，两组直角还须转化为锐角相等。"
+    },
+    "7b-normal-pdf99-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：前问等长只定出整段，求AC还要用中点关系折半。"
+    },
+    "7b-normal-pdf99-q12": {
+      "difficultyReason": "编写判断（未实测）：平分线给两垂距相等，再用AE与CD等长说明F平分整段。"
+    },
+    "7b-normal-pdf99-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：要从作图条件中提取等量，结合平行给出的角比较AE和BF。"
+    },
+    "7b-normal-pdf100-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：三个角改为60°后须用等边性质重新建立线段和，不能沿用直角。"
+    },
+    "7b-normal-pdf100-q14(3)": {
+      "difficultyReason": "编写判断（未实测）：从数值推广到α时，等角条件还须配合点序保证所得为和而非差。"
+    },
+    "7b-normal-pdf101-q1": {
+      "difficultyReason": "编写判断（未实测）：先按射线次序扣公共角，再查追加条件能否与BC、EC配对。"
+    },
+    "7b-normal-pdf101-q2": {
+      "difficultyReason": "编写判断（未实测）：四项都要核实已知角是否夹在两条已知边间，排除边边角。"
+    },
+    "7b-normal-pdf101-q3": {
+      "difficultyReason": "编写判断（未实测）：小角相等先补成整角相等，才能逐项统计可用的全等条件。"
+    },
+    "7b-normal-pdf101-q4": {
+      "difficultyReason": "编写判断（未实测）：需把∠ABD与∠CBE认作夹角，再给出另一对相邻等边。"
+    },
+    "7b-normal-pdf101-q5": {
+      "difficultyReason": "编写判断（未实测）：要利用方格补出可比较的直角三角形，把两斜角转为互余。"
+    },
+    "7b-normal-pdf101-q6": {
+      "difficultyReason": "编写判断（未实测）：过支点作水平线，把一端下降量转成另一端上升量，再加支点高度。"
+    },
+    "7b-normal-pdf101-q7": {
+      "difficultyReason": "编写判断（未实测）：需区分沿BP截取的一边与双圆确定的另两边，才能认出三边判定。"
+    },
+    "7b-normal-pdf101-q8": {
+      "difficultyReason": "编写判断（未实测）：中点、对顶角与平行先把CN移到AB上，再按点序合并MB。"
+    },
+    "7b-normal-pdf102-q9": {
+      "difficultyReason": "编写判断（未实测）：要把平分线两侧的直角三角形配对，并结合等腰直角条件求长。"
+    },
+    "7b-normal-pdf102-q10": {
+      "difficultyReason": "编写判断（未实测）：中点和对顶角先把分割部分对应起来，求面积还要选垂直底高。"
+    },
+    "7b-normal-pdf102-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：以BD为同一截线从两组平行各取一对内错角，拼成角边角。"
+    },
+    "7b-normal-pdf102-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：先用大三角形全等取等量，再结合BE与DF构造判平行的角。"
+    },
+    "7b-normal-pdf102-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：需过E向AD作垂线，把两条平分线给出的距离放到同一构形。"
+    },
+    "7b-normal-pdf102-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先把AD截出的同旁内角相加，再取两个半角的和证明垂直。"
+    },
+    "7b-normal-pdf102-q14": {
+      "difficultyReason": "编写判断（未实测）：旋转方向决定等长边的位置，不能只留30°这一支。"
+    },
+    "7b-normal-pdf103-q2": {
+      "difficultyReason": "编写判断（未实测）：两处直角与公共A角先定对应，后续各对三角形需另查等边。"
+    },
+    "7b-normal-pdf103-q3": {
+      "difficultyReason": "编写判断（未实测）：A、D、B的点序决定平行角方向，还须按∠C对应∠ABE找边。"
+    },
+    "7b-normal-pdf103-q4(1)": {
+      "difficultyReason": "编写判断（未实测）：指定边角边时，所补边必须分别与AB、DE夹住B、E角。"
+    },
+    "7b-normal-pdf103-q4(3)": {
+      "difficultyReason": "编写判断（未实测）：同样已给AB、DE，这次要补其所对的角，避免变成角边角。"
+    },
+    "7b-normal-pdf103-q5": {
+      "difficultyReason": "编写判断（未实测）：先沿BD分成两组三边对应的三角形，再按编号拆角。"
+    },
+    "7b-normal-pdf103-q6": {
+      "difficultyReason": "编写判断（未实测）：公共AD与角平分先把AC转到AE一侧，再结合三边长度求差。"
+    },
+    "7b-normal-pdf103-q7": {
+      "difficultyReason": "编写判断（未实测）：70°是H处整角，要先由公共DH证全等才能折半。"
+    },
+    "7b-normal-pdf104-q9": {
+      "difficultyReason": "编写判断（未实测）：两组短边须与65°的夹角按顺序对应，再移出目标角。"
+    },
+    "7b-normal-pdf104-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：两整段相等须同减FE，得到的等边用于证全等后判平行。"
+    },
+    "7b-normal-pdf104-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：从AE和CF扣掉重叠段，再把对应长度拼回BE与DF。"
+    },
+    "7b-normal-pdf104-q12": {
+      "difficultyReason": "编写判断（未实测）：平分与等边先把C处直角移到E，才能用同垂判平行。"
+    },
+    "7b-normal-pdf105-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：同一条高构成两个直角，须按AB对DB、EB对CB排列顶点。"
+    },
+    "7b-normal-pdf105-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：在前一对全等之外还要使用AM与DN相等，长度与垂直需分别说明。"
+    },
+    "7b-normal-pdf105-q14(实际应用)": {
+      "difficultyReason": "编写判断（未实测）：延长CD截取等长段，把互补转成夹角相等才能计算实际距离。"
+    },
+    "7b-normal-pdf106-q2": {
+      "difficultyReason": "编写判断（未实测）：两角及非夹边能定全等，但要排除并非对应的线段结论。"
+    },
+    "7b-normal-pdf106-q3": {
+      "difficultyReason": "编写判断（未实测）：公共BD可证全等，判断垂直或平分还须分别追踪两条对角线。"
+    },
+    "7b-normal-pdf106-q4": {
+      "difficultyReason": "编写判断（未实测）：两组三边列序不同，须按长度配对并检查重复的2。"
+    },
+    "7b-normal-pdf106-q5": {
+      "difficultyReason": "编写判断（未实测）：以BD为公共边先转移80°，再辨所求与它是否邻补。"
+    },
+    "7b-normal-pdf106-q6": {
+      "difficultyReason": "编写判断（未实测）：三边全等先移来70°，还需与C处50°按内外角关系组合。"
+    },
+    "7b-normal-pdf106-q7": {
+      "difficultyReason": "编写判断（未实测）：三条内平分线与延长线上的等长同时出现，需辨别内角和外角。"
+    },
+    "7b-normal-pdf106-q8": {
+      "difficultyReason": "编写判断（未实测）：中线只给底边两半相等，还要用D处对顶角将延长段纳入全等。"
+    },
+    "7b-normal-pdf107-q9": {
+      "difficultyReason": "编写判断（未实测）：O处夹角与两对等边定全等，目标整角须由对应小角拼出。"
+    },
+    "7b-normal-pdf107-q10": {
+      "difficultyReason": "编写判断（未实测）：要先把两腰上的中点转成两组等长半边，再匹配公共顶角。"
+    },
+    "7b-normal-pdf107-q11": {
+      "difficultyReason": "编写判断（未实测）：距离必须用两条垂线段表示，平分线上的公共斜边是全等关键。"
+    },
+    "7b-normal-pdf107-q12": {
+      "difficultyReason": "编写判断（未实测）：∠1与∠2并非现成夹角，要同加∠CAD再用两边及夹角。"
+    },
+    "7b-normal-pdf108-q13": {
+      "difficultyReason": "编写判断（未实测）：AC的二倍关系与中点合用才产生等边，等腰和直角还须分别证明。"
+    },
+    "7b-normal-pdf108-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：45°与垂直先定AC等于BC，再结合等长条件转移线段。"
+    },
+    "7b-normal-pdf108-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：已证等长不能单独推出垂直，仍需用对应角拼成直角。"
+    },
+    "7b-normal-pdf108-q14(3)": {
+      "difficultyReason": "编写判断（未实测）：旋转后旧位置的AB与AE等长不可照搬，要用绕C保持的直角和等长。"
+    },
+    "7b-normal-pdf109-q1": {
+      "difficultyReason": "编写判断（未实测）：只给AB与DE相等，需逐项核实所补的角是否为夹角。"
+    },
+    "7b-normal-pdf109-q3": {
+      "difficultyReason": "编写判断（未实测）：格点三边要按无序长度匹配，旋转翻转去重后还须剔除原图。"
+    },
+    "7b-normal-pdf109-q4": {
+      "difficultyReason": "编写判断（未实测）：等边条件与O处60°先定对应，再将25°移入同一角和。"
+    },
+    "7b-normal-pdf109-q5": {
+      "difficultyReason": "编写判断（未实测）：共用A角与编号等角先锁定对应，再用5和2求剩余段。"
+    },
+    "7b-normal-pdf109-q6": {
+      "difficultyReason": "编写判断（未实测）：全等同时转移底边和面积，反求高时要还原面积公式中的二分之一。"
+    },
+    "7b-normal-pdf109-q7": {
+      "difficultyReason": "编写判断（未实测）：由全等先得AC与AE等长，再按B、C、E共线关系辨底角。"
+    },
+    "7b-normal-pdf110-q9(1)": {
+      "difficultyReason": "编写判断（未实测）：需按O处对顶角两侧配对等边，保证顶点顺序正确。"
+    },
+    "7b-normal-pdf110-q9(2)": {
+      "difficultyReason": "编写判断（未实测）：要先证交叉三角形全等，再将编号等角换成判平行的角。"
+    },
+    "7b-normal-pdf110-q10": {
+      "difficultyReason": "编写判断（未实测）：公共DE和两个直角先给全等，还须结合B处平分追角。"
+    },
+    "7b-normal-pdf110-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：把A拆成α、β，需用相等的外角反推出对应内角。"
+    },
+    "7b-normal-pdf110-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：外角先取补并证全等，最后根据EF所在位置判断长度是和还是差。"
+    },
+    "7b-normal-pdf110-q12": {
+      "difficultyReason": "编写判断（未实测）：中线定半底，两处垂直给全等，延长方向决定两段相加时抵消。"
+    },
+    "7b-normal-pdf111-q13": {
+      "difficultyReason": "编写判断（未实测）：中点与垂直先给等距，再利用平行把两段拼成AB。"
+    },
+    "7b-normal-pdf111-q14(初步探索)": {
+      "difficultyReason": "编写判断（未实测）：要按F、D、G次序引入延长段，将120°与直角转成所需夹角。"
+    },
+    "7b-normal-pdf111-q14(探索延伸)": {
+      "difficultyReason": "编写判断（未实测）：不再依靠两个直角，须用B、D互补并延长FD截取BE。"
+    },
+    "7b-normal-pdf111-q14(结论运用)": {
+      "difficultyReason": "编写判断（未实测）：先把相同时间转为两段不同航程，再由图形关系判定可相加。"
+    },
+    "7b-normal-pdf112-q3": {
+      "difficultyReason": "编写判断（未实测）：隔河距离不能直接测，须用两端角与公共BC将其换成本岸MB。"
+    },
+    "7b-normal-pdf112-q4": {
+      "difficultyReason": "编写判断（未实测）：先从BF和EC同减CF，再看哪个角能和所得边配套。"
+    },
+    "7b-normal-pdf112-q5": {
+      "difficultyReason": "编写判断（未实测）：由45°再平分得到半度角，还需分别检验五个位置与数量结论。"
+    },
+    "7b-normal-pdf112-q6": {
+      "difficultyReason": "编写判断（未实测）：要把两处平分且垂直转成等长，才能从周长中消掉未知段。"
+    },
+    "7b-normal-pdf112-q8": {
+      "difficultyReason": "编写判断（未实测）：先合并两侧的C，再利用内角为正判定B严格大于90°。"
+    },
+    "7b-normal-pdf113-q10": {
+      "difficultyReason": "编写判断（未实测）：D在B与C之间，须先认出ADC为外角再平分。"
+    },
+    "7b-normal-pdf113-q12": {
+      "difficultyReason": "编写判断（未实测）：十块木块需按两墙分组计高，再利用图形把两段高度转到DE。"
+    },
+    "7b-normal-pdf113-q13": {
+      "difficultyReason": "编写判断（未实测）：先用50°求等底角，才能配合两对等边作夹角判定。"
+    },
+    "7b-normal-pdf113-q14": {
+      "difficultyReason": "编写判断（未实测）：等腰直角给相等斜边，还须在小直角三角形中配锐角并比较长度。"
+    },
+    "7b-normal-pdf113-q16": {
+      "difficultyReason": "编写判断（未实测）：要过D作平行线并延长BC，把四边形面积转到可计算的图形。"
+    },
+    "7b-normal-pdf113-q17": {
+      "difficultyReason": "编写判断（未实测）：连续翻折要从第二次的像角逆追原角，再用30°求B。"
+    },
+    "7b-normal-pdf114-q19": {
+      "difficultyReason": "编写判断（未实测）：需借EG平行AD把远处等角传到顶点，再结合共边和直角。"
+    },
+    "7b-normal-pdf114-q20": {
+      "difficultyReason": "编写判断（未实测）：先用平行把∠CAB移到C，再利用已知等角与直角建立等距。"
+    },
+    "7b-normal-pdf114-q21": {
+      "difficultyReason": "编写判断（未实测）：先按十六份分配32，所求是靠C的七份，不能倒置比值。"
+    },
+    "7b-normal-pdf114-q22(1)": {
+      "difficultyReason": "编写判断（未实测）：三个小角的位置不同，须补公共角形成全等所需的整角。"
+    },
+    "7b-normal-pdf114-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：要先恢复前问对应关系，再区分50°和15°是相加还是相减。"
+    },
+    "7b-normal-pdf115-q23": {
+      "difficultyReason": "编写判断（未实测）：两条高给分散的直角，需结合交点处等角与两对等长证明垂直。"
+    },
+    "7b-normal-pdf115-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：等腰直角先给45°，还要把高与投影关系转成可配对的边角。"
+    },
+    "7b-normal-pdf115-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：DF和DG相等只保证等腰，需再把对应锐角拼为直角。"
+    },
+    "7b-normal-pdf115-q25(1①)": {
+      "difficultyReason": "编写判断（未实测）：须比较两部分的底与共用高，辨别等角或垂直为何不能保证等面积。"
+    },
+    "7b-normal-pdf115-q25(1②)": {
+      "difficultyReason": "编写判断（未实测）：先用中线二分原面积，再从两侧扣除已知等积小三角形。"
+    },
+    "7b-normal-pdf115-q25(2)": {
+      "difficultyReason": "编写判断（未实测）：平行与中点在G处构造全等，随后要将局部等积换成四边形二分。"
+    },
+    "7b-normal-pdf115-q25(3)": {
+      "difficultyReason": "编写判断（未实测）：要把外角等式与面积二分联用，不能只凭三条等长边猜一半。"
+    },
+    "7b-normal-pdf116-q1": {
+      "difficultyReason": "编写判断（未实测）：两种腰底安排中5加5恰为10，等号导致退化。"
+    },
+    "7b-normal-pdf116-q2": {
+      "difficultyReason": "编写判断（未实测）：4比1没有指定顶角是哪一份，要分两种比例列角和。"
+    },
+    "7b-normal-pdf116-q3": {
+      "difficultyReason": "编写判断（未实测）：需辨别三边全等、直角三角形判定与共高等积各自足够的条件。"
+    },
+    "7b-normal-pdf116-q4": {
+      "difficultyReason": "编写判断（未实测）：先试5为腰会得到过长底边，排除后才能将剩余周长平分。"
+    },
+    "7b-normal-pdf116-q5": {
+      "difficultyReason": "编写判断（未实测）：底为20−2x，正性给上界，两腰和严格大于底给下界。"
+    },
+    "7b-normal-pdf116-q6": {
+      "difficultyReason": "编写判断（未实测）：由40°底角补顶角后，还要用底边中线平分顶角。"
+    },
+    "7b-normal-pdf116-q7": {
+      "difficultyReason": "编写判断（未实测）：要先从等腰关系认出底AC，再把底边中线当作高代入面积式。"
+    },
+    "7b-normal-pdf116-q8": {
+      "difficultyReason": "编写判断（未实测）：高可能落在腰的延长线上，35°对应锐、钝两个顶角。"
+    },
+    "7b-normal-pdf116-q9": {
+      "difficultyReason": "编写判断（未实测）：D、E处都要按共线次序取补，再把A处三部分合并。"
+    },
+    "7b-normal-pdf117-q11": {
+      "difficultyReason": "编写判断（未实测）：需先用角角边证两腰相等，再用边角边说明相邻两角均为直角。"
+    },
+    "7b-normal-pdf117-q12": {
+      "difficultyReason": "编写判断（未实测）：先从小三角形三边相等取得半角，才能在大图中证垂直。"
+    },
+    "7b-normal-pdf118-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：底边中线兼高和平分线，再同小等腰的70°配合取余。"
+    },
+    "7b-normal-pdf118-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先分清70°顶角属于哪个三角形，再从所得55°底角追角。"
+    },
+    "7b-normal-pdf118-q13(3)": {
+      "difficultyReason": "编写判断（未实测）：截取等长段前要说明斜边足够长，再用等腰与中点证明倍角关系。"
+    },
+    "7b-normal-pdf118-q14": {
+      "difficultyReason": "编写判断（未实测）：两条平分线先转成角的倍数，三种等腰配对还须排除不相容分支。"
+    },
+    "7b-normal-pdf119-q1": {
+      "difficultyReason": "编写判断（未实测）：腰取2会使两腰和不足5，要先检验边长可行性。"
+    },
+    "7b-normal-pdf119-q4": {
+      "difficultyReason": "编写判断（未实测）：由等腰得75°后还需认出所求是外角，才能与35°合并。"
+    },
+    "7b-normal-pdf119-q8": {
+      "difficultyReason": "编写判断（未实测）：80°可能为顶角也可能为底角，两种角组须分别代入新定义。"
+    },
+    "7b-normal-pdf119-q9": {
+      "difficultyReason": "编写判断（未实测）：先由40°底角追角，再用BD和CE作夹边证全等，转出AD与DE等长后再求角。"
+    },
+    "7b-normal-pdf120-q10": {
+      "difficultyReason": "编写判断（未实测）：旋转既给等腰又保留原顶角，须和补角关系联合求解。"
+    },
+    "7b-normal-pdf120-q11": {
+      "difficultyReason": "编写判断（未实测）：外角等于两底角之和，取半后还须识别同位角位置。"
+    },
+    "7b-normal-pdf120-q12": {
+      "difficultyReason": "编写判断（未实测）：连到底边中点引出直角和半角，再向图外的两条射线传角。"
+    },
+    "7b-normal-pdf120-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：先由两等腰算出相等的整角，再扣公共部分，不能假定平分。"
+    },
+    "7b-normal-pdf120-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：先证全等把等角移给CF，才能使用等腰顶角平分线兼中线。"
+    },
+    "7b-normal-pdf120-q13(3)": {
+      "difficultyReason": "编写判断（未实测）：新等腰三角形的顶角未定，需分三种角色求解并筛除不合图形者。"
+    },
+    "7b-normal-pdf135-q8": {
+      "difficultyReason": "编写判断（未实测）：中垂线造出两组等腰，要分别平分外角再从平角扣去两小角。"
+    },
+    "7b-normal-pdf135-q10": {
+      "difficultyReason": "编写判断（未实测）：需从30°半角与两处等距推到小等边三角形，再分段还原BC。"
+    },
+    "7b-normal-pdf135-q11": {
+      "difficultyReason": "编写判断（未实测）：先正用中垂线性质取得两组等距，再逆用判定点E的位置。"
+    },
+    "7b-normal-pdf135-q12": {
+      "difficultyReason": "编写判断（未实测）：要把底边中垂线当作角平分线，再借平行换出相等底角。"
+    },
+    "7b-normal-pdf136-q13": {
+      "difficultyReason": "编写判断（未实测）：需向BD补垂线，在等腰三角形中平分顶角，再用同垂判平行。"
+    },
+    "7b-normal-pdf136-q14(1)": {
+      "difficultyReason": "编写判断（未实测）：中垂线给相等两腰，结合直角才能将两个锐角均分。"
+    },
+    "7b-normal-pdf136-q14(2)": {
+      "difficultyReason": "编写判断（未实测）：要用两处直角推出同角的余角相等，补齐角边角的条件。"
+    },
+    "7b-normal-pdf136-q14(3)": {
+      "difficultyReason": "编写判断（未实测）：中垂线只给起始等边，还须两次用边角边把两段拼成目标长度。"
+    },
+    "7b-normal-pdf137-q2": {
+      "difficultyReason": "编写判断（未实测）：中点先还原整边6，中垂线再把折线路径换成可求的周长。"
+    },
+    "7b-normal-pdf137-q3": {
+      "difficultyReason": "编写判断（未实测）：需从两处等半径认出中垂线，再由三边全等验证平分关系。"
+    },
+    "7b-normal-pdf137-q4": {
+      "difficultyReason": "编写判断（未实测）：两条中垂关系分别产生等腰，须把两组底角带回总角和。"
+    },
+    "7b-normal-pdf137-q5": {
+      "difficultyReason": "编写判断（未实测）：先把总长9按二比一分段，再借等距换到目标线段。"
+    },
+    "7b-normal-pdf137-q6": {
+      "difficultyReason": "编写判断（未实测）：要区分中垂线定义与仅满足一项等距，错误选项需构造反例。"
+    },
+    "7b-normal-pdf137-q8": {
+      "difficultyReason": "编写判断（未实测）：两条中垂线先定等边，换角后须把两个等腰底角合并列式。"
+    },
+    "7b-normal-pdf138-q9": {
+      "difficultyReason": "编写判断（未实测）：直线夹角仅给锐角40°，对应图形还可能取140°的补角。"
+    },
+    "7b-normal-pdf138-q10": {
+      "difficultyReason": "编写判断（未实测）：顶角对称轴先给OB与OC相等，再叠加中垂线的等距条件。"
+    },
+    "7b-normal-pdf138-q11": {
+      "difficultyReason": "编写判断（未实测）：要先证两直角三角形全等，取得两个不同等距点才能反判整条中垂线。"
+    },
+    "7b-normal-pdf138-q12(1)": {
+      "difficultyReason": "编写判断（未实测）：尺规作线后还须区分与指定直线相交、平行或重合三种解数。"
+    },
+    "7b-normal-pdf138-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：两条中垂线先把长度移到同一构形，再用中点把半段变为整段。"
+    },
+    "7b-normal-pdf138-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：两条中垂线先给等腰，须将60°外角分步转入两个等边构形。"
+    },
+    "7b-normal-pdf139-q14(任务一)": {
+      "difficultyReason": "编写判断（未实测）：要确认P确在AB的中垂线上，填的是两端等距而非中点等分。"
+    },
+    "7b-normal-pdf139-q14(任务二)": {
+      "difficultyReason": "编写判断（未实测）：圆规留下的等半径须和72°底角配合，逐块核实分割后的角。"
+    },
+    "7b-normal-pdf151-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：去括号后两侧都有未知项，需移项合并并保留等号。"
+    },
+    "7b-normal-pdf151-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：乘6时整数项也要扩大，解出的5是严格下界。"
+    },
+    "7b-normal-pdf151-q22": {
+      "difficultyReason": "编写判断（未实测）：上下界来自不同式子，数轴上左端空心而3处实心。"
+    },
+    "7b-normal-pdf151-q23(1)": {
+      "difficultyReason": "编写判断（未实测）：直角边须沿BC所在直线放置，垂足可落到延长线上。"
+    },
+    "7b-normal-pdf151-q23(2)": {
+      "difficultyReason": "编写判断（未实测）：D、E位置不同，要借平行线间垂距不变确认可共用的底。"
+    },
+    "7b-normal-pdf152-q24": {
+      "difficultyReason": "编写判断（未实测）：需先借直角判平行，再由同旁互补转成等角，最后改用内错角。"
+    },
+    "7b-normal-pdf152-q25": {
+      "difficultyReason": "编写判断（未实测）：共线先给邻补，须分别建立EF与AB、DE与BC平行后才能换角。"
+    },
+    "7b-normal-pdf152-q26(3)": {
+      "difficultyReason": "编写判断（未实测）：两个两位数的十位都不能为零，须先取各数位允许范围的交集。"
+    },
+    "7b-normal-pdf153-q27(2)": {
+      "difficultyReason": "编写判断（未实测）：过F作平行线将夹角拆开，才能把两端的等分角合成总角的几分之一。"
+    },
+    "7b-normal-pdf153-q27(3)": {
+      "difficultyReason": "编写判断（未实测）：外角要先写成两内角和，再结合两处平分与平行转角。"
+    },
+    "7b-normal-pdf140-q1": {
+      "difficultyReason": "编写判断（未实测）：要从等腰的对称轴核实各点对应，区分轴上不动点与互换点。"
+    },
+    "7b-normal-pdf140-q2": {
+      "difficultyReason": "编写判断（未实测）：角度关系只给候选，仍须检查ABC、ABD、BCD是否由实画边围成。"
+    },
+    "7b-normal-pdf140-q3": {
+      "difficultyReason": "编写判断（未实测）：复制角须匹配弦EF，不能把半径当弦，还需区分平移和中垂作法。"
+    },
+    "7b-normal-pdf141-q4": {
+      "difficultyReason": "编写判断（未实测）：两组等距先给两对底角，再按图从平角扣除已知部分。"
+    },
+    "7b-normal-pdf141-q5": {
+      "difficultyReason": "编写判断（未实测）：须连AO形成等腰三角形，并区分所求小角与周角的剩余部分。"
+    },
+    "7b-normal-pdf141-q6": {
+      "difficultyReason": "编写判断（未实测）：由A、C两个等距点反推对角线垂直，才可把两块面积相加。"
+    },
+    "7b-normal-pdf141-q7": {
+      "difficultyReason": "编写判断（未实测）：作弧与中垂线先构造等边，再由CG与FG等长引出半角。"
+    },
+    "7b-normal-pdf141-q9": {
+      "difficultyReason": "编写判断（未实测）：需先由两组等距取得等腰，扣公共角证全等后再用周角求解。"
+    },
+    "7b-normal-pdf141-q10": {
+      "difficultyReason": "编写判断（未实测）：等腰和半角给出局部等量，还须逐一核对图中实际存在的三角形。"
+    },
+    "7b-normal-pdf142-q11": {
+      "difficultyReason": "编写判断（未实测）：先连BE构造等腰，再把四比三的角分配与垂直给出的余角联立。"
+    },
+    "7b-normal-pdf143-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：需限定两动点所在边段并枚举直角顶点，防止保留越界时刻，原2级待核。"
+    },
+    "7b-normal-pdf154-q1": {
+      "difficultyReason": "编写判断（未实测）：同加减与乘负数混列，要按运算区分何时反向。"
+    },
+    "7b-normal-pdf154-q2": {
+      "difficultyReason": "编写判断（未实测）：候选边须严格大于3且小于7，等号对应共线不能选。"
+    },
+    "7b-normal-pdf154-q3": {
+      "difficultyReason": "编写判断（未实测）：两地北向平行，但从张看李要反转原射线，再取100°的补角。"
+    },
+    "7b-normal-pdf154-q4": {
+      "difficultyReason": "编写判断（未实测）：要检验非零乘除的前提，并区分平行判定与性质的逆向使用。"
+    },
+    "7b-normal-pdf154-q5": {
+      "difficultyReason": "编写判断（未实测）：须将各个角关系代入内角和，辨清恰为90°与大于90°。"
+    },
+    "7b-normal-pdf154-q6": {
+      "difficultyReason": "编写判断（未实测）：开下界排除1，上界要含2又排3，参数范围因此一闭一开。"
+    },
+    "7b-normal-pdf154-q7": {
+      "difficultyReason": "编写判断（未实测）：“一半”仅作用于x，差的顺序与“不小于”的等号都要保留。"
+    },
+    "7b-normal-pdf154-q8": {
+      "difficultyReason": "编写判断（未实测）：连不等式三部分必须同步乘3、减1和除2，两端仍严格。"
+    },
+    "7b-normal-pdf154-q9": {
+      "difficultyReason": "编写判断（未实测）：解出负下界后，还须根据等号判断−2本身就是最小整数。"
+    },
+    "7b-normal-pdf154-q10": {
+      "difficultyReason": "编写判断（未实测）：OC在哪侧未定，30°与直角可能相加也可能相减。"
+    },
+    "7b-normal-pdf154-q11": {
+      "difficultyReason": "编写判断（未实测）：总份数取十，求最大角要再乘六，不能把一份作答。"
+    },
+    "7b-normal-pdf154-q12": {
+      "difficultyReason": "编写判断（未实测）：长度2作腰时另两腰之和不足底，须换成作底重算。"
+    },
+    "7b-normal-pdf155-q13": {
+      "difficultyReason": "编写判断（未实测）：两边分别平行的角可能相等也可能互补，两式都须求解。"
+    },
+    "7b-normal-pdf155-q14": {
+      "difficultyReason": "编写判断（未实测）：需逐项改换截线，判断三种不同角关系能否指向同一对平行线。"
+    },
+    "7b-normal-pdf155-q15": {
+      "difficultyReason": "编写判断（未实测）：辅助线两角在同侧，应取121°与87°的差而非和。"
+    },
+    "7b-normal-pdf155-q16": {
+      "difficultyReason": "编写判断（未实测）：反向射线先给补角，角平分垂直、平行判据和等腰关系须分开核对。"
+    },
+    "7b-normal-pdf155-q17": {
+      "difficultyReason": "编写判断（未实测）：先按三角尺实际朝向拼出75°，再通过平行的内错角转移。"
+    },
+    "7b-normal-pdf155-q18": {
+      "difficultyReason": "编写判断（未实测）：中线使两周长差只剩边差，未指定谁长就要保留两种符号。"
+    },
+    "7b-normal-pdf155-q19": {
+      "difficultyReason": "编写判断（未实测）：先还原新运算为一次式，再从数轴的临界点反求参数。"
+    },
+    "7b-normal-pdf155-q21": {
+      "difficultyReason": "编写判断（未实测）：乘12时括号外的负号须分配到整项，最后除负数反向。"
+    },
+    "7b-normal-pdf156-q22": {
+      "difficultyReason": "编写判断（未实测）：求交集后还要同步呈现−1的空心点与2的实心点。"
+    },
+    "7b-normal-pdf156-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：停止要求严格为正，输入2产生零后仍要再执行一次。"
+    },
+    "7b-normal-pdf157-q25(2)": {
+      "difficultyReason": "编写判断（未实测）：百分比先确定两种成分的质量，余量才按一比四分配。"
+    },
+    "7b-normal-pdf157-q25(3)": {
+      "difficultyReason": "编写判断（未实测）：比例给出成分间关系，85%限制之外还须保证剩余质量非负。"
+    },
+    "7b-normal-pdf157-q26(1)": {
+      "difficultyReason": "编写判断（未实测）：先从平行得到同旁互补，再用同补相等凑出判平行的内错角。"
+    },
+    "7b-normal-pdf157-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：前问平行先传66°，取半得到的33°仍是目标角的补角。"
+    },
+    "7b-normal-pdf158-q27(1)": {
+      "difficultyReason": "编写判断（未实测）：平分线只给相邻两角相等，须借另一等角转换成内错判据。"
+    },
+    "7b-normal-pdf158-q27(2)": {
+      "difficultyReason": "编写判断（未实测）：须由平行列角方程，再确认直角位置，最后按角的大小比较对边。"
+    },
+    "7b-normal-pdf158-q28(2)": {
+      "difficultyReason": "编写判断（未实测）：由30°与等腰先定角和，再枚举含倍角的不同配对，原2级待核。"
+    },
+    "7b-normal-pdf121-q1": {
+      "difficultyReason": "编写判断（未实测）：须补出第三角与55°对照，其余条件要用不等边的构形排除。"
+    },
+    "7b-normal-pdf121-q2": {
+      "difficultyReason": "编写判断（未实测）：先由等角获等边再证全等，仍须区分可消去的共线段与未经证明的等长。"
+    },
+    "7b-normal-pdf121-q3": {
+      "difficultyReason": "编写判断（未实测）：A只是顶点名称，未必是等腰顶角，要用底角为70°的构形检验。"
+    },
+    "7b-normal-pdf121-q5": {
+      "difficultyReason": "编写判断（未实测）：先由两个40°换出第一组等边，再通过补角与角和找第二组。"
+    },
+    "7b-normal-pdf121-q7": {
+      "difficultyReason": "编写判断（未实测）：等角给BD和AD相等，将其代入周长才可合并成整边。"
+    },
+    "7b-normal-pdf121-q8": {
+      "difficultyReason": "编写判断（未实测）：需用DF平行BC转角，与BF平分所得半角配成等腰。"
+    },
+    "7b-normal-pdf122-q9": {
+      "difficultyReason": "编写判断（未实测）：两处等腰先定110°，还要核实它确是两已知边的夹角。"
+    },
+    "7b-normal-pdf122-q10": {
+      "difficultyReason": "编写判断（未实测）：倍角关系未指定谁大，分别设顶角或底角为两倍才不会漏解。"
+    },
+    "7b-normal-pdf122-q11(1)": {
+      "difficultyReason": "编写判断（未实测）：公共B角与另一对等角已知，须确认BD和BE是对应非夹边。"
+    },
+    "7b-normal-pdf122-q11(2)": {
+      "difficultyReason": "编写判断（未实测）：先由全等得到BA与BC等长，再从相等底角中扣除相等部分。"
+    },
+    "7b-normal-pdf122-q12": {
+      "difficultyReason": "编写判断（未实测）：须在两个直角三角形间用互余和对顶角换角，才能反推等边。"
+    },
+    "7b-normal-pdf123-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：两组等腰共享角，需设B为未知量并借外角建立倍数关系。"
+    },
+    "7b-normal-pdf123-q13(2①)": {
+      "difficultyReason": "编写判断（未实测）：先由两处等腰追角证明AD平分，再在两个直角三角形中证全等。"
+    },
+    "7b-normal-pdf123-q13(2②)": {
+      "difficultyReason": "编写判断（未实测）：前问AN等于AE只给替换条件，须按共线次序把差转成两段和。"
+    },
+    "7b-normal-pdf124-q1": {
+      "difficultyReason": "编写判断（未实测）：两处平分与平行配合，把周长里的斜边换成底边上的连续线段。"
+    },
+    "7b-normal-pdf124-q2": {
+      "difficultyReason": "编写判断（未实测）：D到三顶点等距并不能确定两条原边相等，须检验反例。"
+    },
+    "7b-normal-pdf124-q3": {
+      "difficultyReason": "编写判断（未实测）：三组等腰底角互相关联，需统一设元才能列出独立方程。"
+    },
+    "7b-normal-pdf124-q5": {
+      "difficultyReason": "编写判断（未实测）：两组等腰所得的角不在同一三角形，要按三处邻补逐次转移。"
+    },
+    "7b-normal-pdf124-q6": {
+      "difficultyReason": "编写判断（未实测）：折叠保角与矩形平行先给BE与DE相等，再选对应底高算面积。"
+    },
+    "7b-normal-pdf124-q7": {
+      "difficultyReason": "编写判断（未实测）：须按实画三边列全八个三角形，再逐个比较内角是否重复。"
+    },
+    "7b-normal-pdf125-q8": {
+      "difficultyReason": "编写判断（未实测）：先证P还在B的平分线上，余下断言须区分恒成立与特殊角度。"
+    },
+    "7b-normal-pdf125-q9": {
+      "difficultyReason": "编写判断（未实测）：两处等腰在延长线两侧，须把外角也用α、β表示才能消元。"
+    },
+    "7b-normal-pdf125-q10": {
+      "difficultyReason": "编写判断（未实测）：以AB为固定边有两圆和一条中垂线，须逐一数交点并去退化，原2级待核。"
+    },
+    "7b-normal-pdf125-q11": {
+      "difficultyReason": "编写判断（未实测）：从两个直角和对顶角先证AD与AF相等，才能用底边中线判垂直。"
+    },
+    "7b-normal-pdf126-q12": {
+      "difficultyReason": "编写判断（未实测）：要过D补平行线造全等，将CE转成DG后再证等腰。"
+    },
+    "7b-normal-pdf126-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：三图要分别选分割顶点与射线方向，并核实分出的两个三角形各有等角。"
+    },
+    "7b-normal-pdf127-q13(3)": {
+      "difficultyReason": "编写判断（未实测）：否定可分性须穷尽三个顶点及两侧等腰角色，仅试一条分割线不够，原2级待核。"
+    },
+    "7b-normal-pdf127-q13(4表(1))": {
+      "difficultyReason": "编写判断（未实测）：要先把顶角按两份计入角和，再从直角顶点选择等分构造。"
+    },
+    "7b-normal-pdf127-q13(4表(2))": {
+      "difficultyReason": "编写判断（未实测）：先由五份求出36°，再把108°按两种不同大小分开以造等腰。"
+    },
+    "7b-normal-pdf127-q13(4表(3))": {
+      "difficultyReason": "编写判断（未实测）：这次两份角在底部，须从72°底角分割并逐一检查等腰。"
+    },
+    "7b-normal-pdf127-q13(4表(4))": {
+      "difficultyReason": "编写判断（未实测）：两底角各占三份，须保留七分数角度再选择分割方向。"
+    },
+    "7b-normal-pdf128-q1": {
+      "difficultyReason": "编写判断（未实测）：需区别三个角相等、已知两个60°及等腰含60°各自为何充分。"
+    },
+    "7b-normal-pdf128-q2": {
+      "difficultyReason": "编写判断（未实测）：先用等边外角得到相等夹角，再由全等和角和求交角。"
+    },
+    "7b-normal-pdf128-q3": {
+      "difficultyReason": "编写判断（未实测）：要从作弧读出OD等于OP，再与PD等长合成等边。"
+    },
+    "7b-normal-pdf128-q4": {
+      "difficultyReason": "编写判断（未实测）：由等边的60°和直角求小角后，还要按射线次序取余。"
+    },
+    "7b-normal-pdf128-q6": {
+      "difficultyReason": "编写判断（未实测）：平行生成两个小等边三角形，要把PR和PQ换成底边的两段。"
+    },
+    "7b-normal-pdf129-q7": {
+      "difficultyReason": "编写判断（未实测）：中线兼高和平分线先给30°，再结合小等腰取角差。"
+    },
+    "7b-normal-pdf129-q8": {
+      "difficultyReason": "编写判断（未实测）：先证夹角对应的两三角形全等，再把移来的角与120°及邻补关系合用。"
+    },
+    "7b-normal-pdf129-q9": {
+      "difficultyReason": "编写判断（未实测）：60°旋转先造等边OPD，还需另一对全等才能转移目标长度。"
+    },
+    "7b-normal-pdf129-q10": {
+      "difficultyReason": "编写判断（未实测）：D在BC下方而非垂足，须区分整段AD与高，再追踪外角。"
+    },
+    "7b-normal-pdf129-q11": {
+      "difficultyReason": "编写判断（未实测）：两等边提供相等夹角，证AD与CE相等后还需按点序拼段。"
+    },
+    "7b-normal-pdf129-q12": {
+      "difficultyReason": "编写判断（未实测）：由全等移角后须两次展开外角，才能确定三个角都为60°。"
+    },
+    "7b-normal-pdf130-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：旋转先给AD与BE等长，求角还要利用中线平分等边顶角。"
+    },
+    "7b-normal-pdf130-q13(2(i))": {
+      "difficultyReason": "编写判断（未实测）：D在整条直线上时要始终选定同一旋转方向，才能对应A与B、D与E。"
+    },
+    "7b-normal-pdf130-q13(2(ii))": {
+      "difficultyReason": "编写判断（未实测）：需区分旋转保持的60°与交线夹角，并排除交角无定义的位置。"
+    },
+    "7b-normal-pdf131-q2": {
+      "difficultyReason": "编写判断（未实测）：要把100°旋转量认作等腰顶角，再将余下角度平分。"
+    },
+    "7b-normal-pdf131-q3": {
+      "difficultyReason": "编写判断（未实测）：须从120°角平分构造等边，进而说明动点有连续取法而非几个特例。"
+    },
+    "7b-normal-pdf131-q4": {
+      "difficultyReason": "编写判断（未实测）：两组等腰引出两个变量，需将拆开的角合成60°才能消元。"
+    },
+    "7b-normal-pdf131-q5": {
+      "difficultyReason": "编写判断（未实测）：先沿平行线搬70°，再用等腰底角和直角互余追角。"
+    },
+    "7b-normal-pdf131-q7": {
+      "difficultyReason": "编写判断（未实测）：全等先确定等腰与底边中点，再结合平行和半角把长度转到所求段。"
+    },
+    "7b-normal-pdf131-q8": {
+      "difficultyReason": "编写判断（未实测）：要把圆规给的等长转为底角相等，再用平行性质衔接判据。"
+    },
+    "7b-normal-pdf132-q10": {
+      "difficultyReason": "编写判断（未实测）：两等边构形内既要比较对应边，还要用角的大小判断边的大小。"
+    },
+    "7b-normal-pdf132-q11": {
+      "difficultyReason": "编写判断（未实测）：由共边和半角证全等，所得等角须配合外角关系才可判等腰。"
+    },
+    "7b-normal-pdf132-q12(1)": {
+      "difficultyReason": "编写判断（未实测）：D在内部，三边全等平分的是扣除60°后的300°大角。"
+    },
+    "7b-normal-pdf132-q12(2)": {
+      "difficultyReason": "编写判断（未实测）：继承150°后仍须扣公共角，再由角边角得到新的一对等边。"
+    },
+    "7b-normal-pdf133-q13(1)": {
+      "difficultyReason": "编写判断（未实测）：要过E作平行线，将目标长度放到小等边三角形与全等三角形中。"
+    },
+    "7b-normal-pdf133-q13(2)": {
+      "difficultyReason": "编写判断（未实测）：辅助平行线先给小等边，再用夹角全等转移DB，须核对E的位置。"
+    },
+    "7b-normal-pdf134-q1": {
+      "difficultyReason": "编写判断（未实测）：由中垂线得到等腰，20°与80°落在重叠角内须作差。"
+    },
+    "7b-normal-pdf134-q2": {
+      "difficultyReason": "编写判断（未实测）：两次圆弧分别固定AD和一对等距线段，要据此消去未知长度。"
+    },
+    "7b-normal-pdf134-q3": {
+      "difficultyReason": "编写判断（未实测）：等距先给底角相等，再把50°半角还原成整角参与角和。"
+    },
+    "7b-normal-pdf134-q4": {
+      "difficultyReason": "编写判断（未实测）：等角与中垂线分别给AD的两种等长替换，需串联后列长度式。"
+    },
+    "7b-normal-pdf134-q5": {
+      "difficultyReason": "编写判断（未实测）：等距给底角相等，须把三比四拆成3x和4x再用互余。"
+    },
+    "7b-normal-pdf134-q6": {
+      "difficultyReason": "编写判断（未实测）：由中垂线等距和半角凑出二倍关系，再在直角中分配三份。"
+    },
+    "7b-normal-pdf134-q7": {
+      "difficultyReason": "编写判断（未实测）：要把DC换成DB，并按A、D、B点序合并周长。"
+    },
+    "7b-normal-pdf149-q1": {
+      "difficultyReason": "编写判断（未实测）：先求含参方程的根，再把负数要求转为严格上界。"
+    },
+    "7b-normal-pdf149-q2": {
+      "difficultyReason": "编写判断（未实测）：上端1不取，下端即使闭合也不能等于1。"
+    },
+    "7b-normal-pdf149-q3": {
+      "difficultyReason": "编写判断（未实测）：须固定下方水平线为截线，分清同侧且位于两斜线之间的角。"
+    },
+    "7b-normal-pdf149-q4": {
+      "difficultyReason": "编写判断（未实测）：各项都要完整交换条件与结论，涉及正负时还要检验逆向是否成立。"
+    },
+    "7b-normal-pdf149-q6": {
+      "difficultyReason": "编写判断（未实测）：需过折点作平行线，先把∠1转成补角再加∠3。"
+    },
+    "7b-normal-pdf149-q7": {
+      "difficultyReason": "编写判断（未实测）：右侧是先取一半再减1，不能连同1一起除以2。"
+    },
+    "7b-normal-pdf149-q8": {
+      "difficultyReason": "编写判断（未实测）：分别取得两条严格半轴后只保留重合部分，端点都不取。"
+    },
+    "7b-normal-pdf149-q9": {
+      "difficultyReason": "编写判断（未实测）：由解集方向反推a为负，再用边界求参数关系，第二次除负仍须翻向。"
+    },
+    "7b-normal-pdf149-q10": {
+      "difficultyReason": "编写判断（未实测）：需按B射线位置把直角嵌入平角，再求剩余部分。"
+    },
+    "7b-normal-pdf150-q11": {
+      "difficultyReason": "编写判断（未实测）：边差5和边和11分别作下限和上限，两个退化情形都要去掉。"
+    },
+    "7b-normal-pdf150-q12": {
+      "difficultyReason": "编写判断（未实测）：同位角先沿平行线转移，所问位置还需与它邻补。"
+    },
+    "7b-normal-pdf150-q13": {
+      "difficultyReason": "编写判断（未实测）：要把同一个参照角写进条件，不能把两个余角相等倒写为假设。"
+    },
+    "7b-normal-pdf150-q14": {
+      "difficultyReason": "编写判断（未实测）：先用对顶角确定原方向，再叠加16°偏转并沿内错角转移。"
+    },
+    "7b-normal-pdf150-q16": {
+      "difficultyReason": "编写判断（未实测）：先加减消元分别求x和y，代入后才能判断参数上界。"
+    },
+    "7b-normal-pdf150-q17": {
+      "difficultyReason": "编写判断（未实测）：九个额外计费单位对应超过八但不超过九，最后还要补回起步距离。"
+    },
+    "7b-normal-pdf150-q20": {
+      "difficultyReason": "编写判断（未实测）：折后方向带负号，逆时针转动可能出现两种对齐方式，须分别核角。"
+    },
+    "7b-normal-pdf159-q1": {
+      "difficultyReason": "编写判断（未实测）：平方不保负数间的大小顺序，须与同加和正倍乘区分。"
+    },
+    "7b-normal-pdf159-q2": {
+      "difficultyReason": "编写判断（未实测）：要按长度排序再验两短边之和，1加3等于4也不能成形。"
+    },
+    "7b-normal-pdf159-q3": {
+      "difficultyReason": "编写判断（未实测）：要核查同位角性质的平行前提，并识别把必要条件倒推的说法。"
+    },
+    "7b-normal-pdf159-q4": {
+      "difficultyReason": "编写判断（未实测）：右转和左转符号不同，先由最终同向定转量，再换成道路内角。"
+    },
+    "7b-normal-pdf159-q5": {
+      "difficultyReason": "编写判断（未实测）：须从末次输出范围反推整数输入，区分哪些数能作为最后一步的结果。"
+    },
+    "7b-normal-pdf159-q6": {
+      "difficultyReason": "编写判断（未实测）：几个结论需分别通过角和与不同全等判据检验，不能共用未经证明的等边。"
+    },
+    "7b-normal-pdf159-q7": {
+      "difficultyReason": "编写判断（未实测）：移项后除以−2须反向，负分数端点仍可取。"
+    },
+    "7b-normal-pdf160-q8": {
+      "difficultyReason": "编写判断（未实测）：两个分数界之间须找全整数，负下界右边的第一个整数为零。"
+    },
+    "7b-normal-pdf160-q9": {
+      "difficultyReason": "编写判断（未实测）：要让含x的指数恰为1，同时确认系数非零，解参数后还须代回。"
+    },
+    "7b-normal-pdf160-q10": {
+      "difficultyReason": "编写判断（未实测）：平行先给同旁互补，平分所得35°仍须再取一次补角。"
+    },
+    "7b-normal-pdf160-q12": {
+      "difficultyReason": "编写判断（未实测）：把反向射线构成的两角写为x和180°减x，倍数要对应正确。"
+    },
+    "7b-normal-pdf160-q13": {
+      "difficultyReason": "编写判断（未实测）：交换边等与角等时须保留同一三角形及对边关系。"
+    },
+    "7b-normal-pdf160-q15": {
+      "difficultyReason": "编写判断（未实测）：腰上的高可能落在延长线上，锐顶角与钝顶角都要检查。"
+    },
+    "7b-normal-pdf160-q16": {
+      "difficultyReason": "编写判断（未实测）：30本触发折扣，要用折后总价反推另一价格档的整数边界。"
+    },
+    "7b-normal-pdf160-q17": {
+      "difficultyReason": "编写判断（未实测）：两处垂直先换成余角相等，再用DF与DC作夹边转移长度。"
+    },
+    "7b-normal-pdf160-q19": {
+      "difficultyReason": "编写判断（未实测）：四舍五入区间左闭右开，还要限制输出是非负整数并回代，原2级待核。"
+    },
+    "7b-normal-pdf161-q20": {
+      "difficultyReason": "编写判断（未实测）：两次反射后须重排射线，辨认平角中应扣除的三个α。"
+    },
+    "7b-normal-pdf161-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：两式都限制上界，只取更紧的2且不能添等号。"
+    },
+    "7b-normal-pdf161-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：去分母后交集的两端来自不同条件，−1可取而分数上界不可取。"
+    },
+    "7b-normal-pdf161-q22(1)": {
+      "difficultyReason": "编写判断（未实测）：先区分固定下界与由k决定的上界，再由指定端点3反求k。"
+    },
+    "7b-normal-pdf161-q22(2)": {
+      "difficultyReason": "编写判断（未实测）：须让闭上界含2排3，反求k时负号会交换上下限。"
+    },
+    "7b-normal-pdf162-q23(2)": {
+      "difficultyReason": "编写判断（未实测）：过两点分别作平行线后，需按两边同时反向的情况核角。"
+    },
+    "7b-normal-pdf162-q24": {
+      "difficultyReason": "编写判断（未实测）：先在小等腰中换角，再拼整角得到大等腰，为夹角全等提供边。"
+    },
+    "7b-normal-pdf162-q25": {
+      "difficultyReason": "编写判断（未实测）：要先拆整角并利用对顶角补出第三对等角，再按非夹边判全等。"
+    },
+    "7b-normal-pdf163-q26(1)": {
+      "difficultyReason": "编写判断（未实测）：平分给B处等角，平行再给F、C处等角，须辨明对应线段。"
+    },
+    "7b-normal-pdf163-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：全等给两个110°，E处应从周角扣除它们再取补。"
+    },
+    "7b-normal-pdf164-q28(1)": {
+      "difficultyReason": "编写判断（未实测）：β小于α时交点在内，须选对两个底角及它们之间的AB。"
+    },
+    "7b-normal-pdf164-q28(2)": {
+      "difficultyReason": "编写判断（未实测）：越过α后交点转到延长线上，原来的线段加法要改成差。"
+    },
+    "7b-normal-pdf164-q28(3)": {
+      "difficultyReason": "编写判断（未实测）：两侧情形虽都有AE与AF相等，仍需单验β恰等于α的分界。"
+    },
+    "7b-normal-pdf165-q1": {
+      "difficultyReason": "编写判断（未实测）：同减任意数总保序，乘数未定时则要查负数与零。"
+    },
+    "7b-normal-pdf165-q2": {
+      "difficultyReason": "编写判断（未实测）：两角都在外侧且同旁不能视作同位，须逐图固定截线。"
+    },
+    "7b-normal-pdf165-q3": {
+      "difficultyReason": "编写判断（未实测）：要区分严格大于与刚好相等，3、3、6只能排成直线。"
+    },
+    "7b-normal-pdf165-q5": {
+      "difficultyReason": "编写判断（未实测）：“一定锐角”须约束全部内角，等边能保证三个角均为60°。"
+    },
+    "7b-normal-pdf165-q6": {
+      "difficultyReason": "编写判断（未实测）：先后判定两组平行，须用40°和剩余角和逐项检验。"
+    },
+    "7b-normal-pdf165-q7": {
+      "difficultyReason": "编写判断（未实测）：与负五求和要写成减五，大于零不能包含等号。"
+    },
+    "7b-normal-pdf165-q8": {
+      "difficultyReason": "编写判断（未实测）：展开括号求出负下界后，须判断临界整数本身能否取到。"
+    },
+    "7b-normal-pdf165-q9": {
+      "difficultyReason": "编写判断（未实测）：要把两种古角度单位逐级换成度，再比较相差的角量。"
+    },
+    "7b-normal-pdf166-q10": {
+      "difficultyReason": "编写判断（未实测）：对顶后转同旁补角、取半再反向，易将64°误当终值。"
+    },
+    "7b-normal-pdf166-q11": {
+      "difficultyReason": "编写判断（未实测）：垂直关系先借平行传给AB，再过折点补线才能合并两角。"
+    },
+    "7b-normal-pdf166-q12": {
+      "difficultyReason": "编写判断（未实测）：对顶角与已知边并非一组夹边条件，须补正确的对应角。"
+    },
+    "7b-normal-pdf166-q13": {
+      "difficultyReason": "编写判断（未实测）：两直角三角形共享AD，借平分证全等后再用AC替换AE。"
+    },
+    "7b-normal-pdf166-q14": {
+      "difficultyReason": "编写判断（未实测）：三次中点都只平分上一级三角形面积，要跟住嵌套范围。"
+    },
+    "7b-normal-pdf166-q15": {
+      "difficultyReason": "编写判断（未实测）：先按二比一分出AE，再识别中垂线将其转为BE。"
+    },
+    "7b-normal-pdf167-q16": {
+      "difficultyReason": "编写判断（未实测）：错误题也扣分，要把30减答对数计入，并取可行最小整数。"
+    },
+    "7b-normal-pdf167-q17": {
+      "difficultyReason": "编写判断（未实测）：若底为腰的三倍即不能成形，须换成腰为底三倍再分周长。"
+    },
+    "7b-normal-pdf167-q18": {
+      "difficultyReason": "编写判断（未实测）：逐条检验过线上点的反例，还须按原文判断与三角形一边平行的条件。"
+    },
+    "7b-normal-pdf167-q19": {
+      "difficultyReason": "编写判断（未实测）：两严格边界在3处重合也无公共解，参数范围反而含等号。"
+    },
+    "7b-normal-pdf167-q21": {
+      "difficultyReason": "编写判断（未实测）：乘6保向，减去括号时常数须变号，最终保留1。"
+    },
+    "7b-normal-pdf167-q22": {
+      "difficultyReason": "编写判断（未实测）：两个下界取较大的−1，数轴实心点由较强条件决定。"
+    },
+    "7b-normal-pdf168-q23": {
+      "difficultyReason": "编写判断（未实测）：先从总计划中扣去已用时间，再用正速度处理剩余里程的时间限制。"
+    },
+    "7b-normal-pdf168-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：两弧要取同一大于半边的半径，保证两侧有交点可连线。"
+    },
+    "7b-normal-pdf168-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：先由直角三角形求65°，再借中垂线等距与等腰关系求半度角。"
+    },
+    "7b-normal-pdf168-q25": {
+      "difficultyReason": "编写判断（未实测）：平行与对顶角先构成全等，再由等长和平分关系补齐后续理由。"
+    },
+    "7b-normal-pdf169-q26(1)": {
+      "difficultyReason": "编写判断（未实测）：把伞骨等长与公共AD组合，还需确认平分线给的是夹角。"
+    },
+    "7b-normal-pdf169-q26(2)": {
+      "difficultyReason": "编写判断（未实测）：先将150°平分，所得75°要从120°外角中扣除。"
+    },
+    "7b-normal-pdf169-q27(1)": {
+      "difficultyReason": "编写判断（未实测）：等边先给60°，移到平行线后才能在直角三角形求余角。"
+    },
+    "7b-normal-pdf169-q27(2)": {
+      "difficultyReason": "编写判断（未实测）：平行造小等边只定一部分长度，还须用两个30°判等腰再拼段。"
+    },
+    "7b-normal-pdf170-q28(1)": {
+      "difficultyReason": "编写判断（未实测）：新定义给等腰，须结合60°升为等边，再用中点和平角恢复整段。"
+    },
+    "7b-normal-pdf170-q28(2)": {
+      "difficultyReason": "编写判断（未实测）：连AP后两次折叠分别生成等腰，须把两个外角写成半角的两倍。"
+    },
+    "7b-normal-pdf170-q28(3)": {
+      "difficultyReason": "编写判断（未实测）：等腰顶点已指定，需在P处平角中比较两个外角与各自半角。"
+    },
+    "7b-normal-pdf144-q1": {
+      "difficultyReason": "编写判断（未实测）：等边中线给30°，还要与延长线形成的等腰底角对照。"
+    },
+    "7b-normal-pdf144-q2": {
+      "difficultyReason": "编写判断（未实测）：两处等腰的顶角位置不同，须先补出80°再拆分。"
+    },
+    "7b-normal-pdf144-q3": {
+      "difficultyReason": "编写判断（未实测）：先由D到三个顶点等距辨外心，再按平角与等腰底角核算选项。"
+    },
+    "7b-normal-pdf144-q4": {
+      "difficultyReason": "编写判断（未实测）：平行和半角可化周长，但大小关系还要排除反向假设。"
+    },
+    "7b-normal-pdf144-q5": {
+      "difficultyReason": "编写判断（未实测）：需过Q向延长线作垂线，两次全等换出高度后再合成EF。"
+    },
+    "7b-normal-pdf145-q7": {
+      "difficultyReason": "编写判断（未实测）：短边4作腰无法成形，须试10作腰才可算周长。"
+    },
+    "7b-normal-pdf145-q8": {
+      "difficultyReason": "编写判断（未实测）：先由两腰相等定50°底角，再在直角三角形中求余角。"
+    },
+    "7b-normal-pdf145-q9": {
+      "difficultyReason": "编写判断（未实测）：平角中两处相同未知角须配合等边60°消元，不能直接平分。"
+    },
+    "7b-normal-pdf145-q10": {
+      "difficultyReason": "编写判断（未实测）：两组腰相等可将顶角拆成另两角与40°，再与总和联立。"
+    },
+    "7b-normal-pdf145-q11": {
+      "difficultyReason": "编写判断（未实测）：先用两处60°构造全等换出AD与CE，再按A、D、E点序拼长。"
+    },
+    "7b-normal-pdf145-q12": {
+      "difficultyReason": "编写判断（未实测）：全等平分的是270°外侧角，须再用邻补换回锐角。"
+    },
+    "7b-normal-pdf145-q13": {
+      "difficultyReason": "编写判断（未实测）：三角板的45°要先通过平行变为等腰顶角，剩余角度再平分。"
+    },
+    "7b-normal-pdf145-q14": {
+      "difficultyReason": "编写判断（未实测）：先由全等定DB与DC等长，再把旋转90°给出的等量纳入追角。"
+    },
+    "7b-normal-pdf146-q15": {
+      "difficultyReason": "编写判断（未实测）：从全等转平行，再证中点并按线段次序作差，不能直接平分8。"
+    },
+    "7b-normal-pdf146-q16": {
+      "difficultyReason": "编写判断（未实测）：延长BE后需在延长线上辨明F的位置，再由全等和等腰换算长度。"
+    },
+    "7b-normal-pdf146-q17": {
+      "difficultyReason": "编写判断（未实测）：旋转先保证两腰相等，平行移来的70°是底角，转量为顶角。"
+    },
+    "7b-normal-pdf146-q18": {
+      "difficultyReason": "编写判断（未实测）：先由等角得到AF和AE等长，再利用圆规截取的等边条件证全等。"
+    },
+    "7b-normal-pdf146-q19": {
+      "difficultyReason": "编写判断（未实测）：要补两条垂线并分次判全等，才能把E转成等距点，原2级待核。"
+    },
+    "7b-normal-pdf146-q20": {
+      "difficultyReason": "编写判断（未实测）：三个断言理由不同，除全等外还要用同射线上定长取点唯一。"
+    },
+    "7b-normal-pdf147-q21(1)": {
+      "difficultyReason": "编写判断（未实测）：先沿两条中垂线传递等距，再用等腰底边中线得到垂直与平分。"
+    },
+    "7b-normal-pdf147-q21(2)": {
+      "difficultyReason": "编写判断（未实测）：承接等距结论后还需把半顶角、垂直和邻补关系接到同一角上。"
+    },
+    "7b-normal-pdf147-q22": {
+      "difficultyReason": "编写判断（未实测）：图中D与B在AC同侧决定旋转方向，须将两条线段的中点一同对应，原2级待核。"
+    },
+    "7b-normal-pdf147-q23": {
+      "difficultyReason": "编写判断（未实测）：截取等长段前须确认垂足位置和线段容纳条件，再用外角比较大小。"
+    },
+    "7b-normal-pdf148-q24(1)": {
+      "difficultyReason": "编写判断（未实测）：全等先给等腰和对应角，扣除重叠部分才看出顶角为60°。"
+    },
+    "7b-normal-pdf148-q24(2)": {
+      "difficultyReason": "编写判断（未实测）：周角限制下要枚举三种等腰顶点，逐支检验角度是否落在范围内。"
+    },
+    "7b-normal-pdf148-q25(问题2(1))": {
+      "difficultyReason": "编写判断（未实测）：两种循环方向的等角关系不同，须分别表示∠AMB再比较，原2级待核。"
+    },
+    "7b-normal-pdf148-q25(问题2(2))": {
+      "difficultyReason": "编写判断（未实测）：先按第二种方向确定直角，再从C作垂线把距离换到可计算的三角形。"
+    }
+  }
+}
