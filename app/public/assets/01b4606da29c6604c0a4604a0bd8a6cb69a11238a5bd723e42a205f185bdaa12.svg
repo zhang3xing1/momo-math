@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="正方形剪去小正方形，将底部条块旋转拼到右侧的示意图">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#333"/></marker></defs>
+<rect width="640" height="420" fill="white"/>
+<g stroke="#202020" stroke-width="2.5" fill="#d9e6f4"><rect x="160" y="105" width="240" height="160"/><rect x="400" y="105" width="80" height="160" fill="#c1d8ed"/></g>
+<rect x="160" y="265" width="80" height="80" fill="white" stroke="#333" stroke-width="2.5"/>
+<path d="M240 265V345H400V265" fill="none" stroke="#333" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M350 320Q460 330 455 281" fill="none" stroke="#444" stroke-width="2.5" marker-end="url(#arr)"/>
+<g stroke="#333" stroke-width="1.5" fill="none"><path d="M160 70H400" marker-start="url(#arr)" marker-end="url(#arr)"/><path d="M400 70H480" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M128 105V345" marker-start="url(#arr)" marker-end="url(#arr)"/><path d="M112 265V345" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M160 360H240" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<path d="M160 62V100M400 62V100M480 62V100M120 105H155M104 265H155M104 345H155"/>
+</g>
+<g font-family="serif" font-size="26" text-anchor="middle" fill="#111"><text x="280" y="57">x+2</text><text x="440" y="57">x</text><text x="91" y="215">x+2</text><text x="75" y="314">x</text><text x="200" y="390">x</text></g>
+<text x="320" y="417" font-family="sans-serif" font-size="14" text-anchor="middle" fill="#555">示意图，长度以标注为准；虚线表示搬移前的条块边界</text></svg>
