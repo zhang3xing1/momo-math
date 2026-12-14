@@ -1,3 +1,4 @@
+import { linkedQuestion } from './flow-content.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { inventoryPageView } from './public/flow-inventory-status.js';
@@ -25,14 +26,11 @@ function catalogPayload(term, bank, linked) {
     'image/gif': '.gif',
   };
   payload.questions = bank.questions.map((question) => {
-    if (
-      question.baselineSourceRecord ||
-      ['6a', '6b'].includes(term) ||
-      typeof question.diagram !== 'string' ||
-      !question.diagram.startsWith('data:') ||
-      isBaselineQuestion(question, term)
-    )
+    if (question.baselineSourceRecord || ['6a', '6b'].includes(term) || isBaselineQuestion(question, term))
       return question;
+    const asset = linkedQuestion(question);
+    if (asset) return asset;
+    if (typeof question.diagram !== 'string' || !question.diagram.startsWith('data:')) return question;
     const [header, body] = question.diagram.split(',', 2),
       ext = mimeExt[header.slice(5, -7)];
     if (!ext || !body) return question;
