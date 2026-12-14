@@ -5,38 +5,79 @@ import os from 'node:os';
 import path from 'node:path';
 import {content,buildPaper,studentView,normalizeOptions,strategy} from '../flow.mjs';
 import {createApp} from '../server.mjs';
-import {quotaPreview,selectionPreview,missingPrerequisites,exposureHistory,questionSeen} from '../public/flow-selection.js';
+import {isDeepStrictEqual} from 'node:util';
+import {questionPublishable,stableJSON,sha256} from '../public/flow-contract.js';
+import {independentQuestionKeys,quotaPreview,selectionPreview,missingPrerequisites,exposureHistory,questionSeen} from '../public/flow-selection.js';
 import {source,sourcePageImages} from '../public/flow-common.js';
 
-const state=()=>({taught:Object.fromEntries(Object.entries(content.terms).map(([term,t])=>['2026:'+term,t.methods.map(m=>m.id)])),papers:[],results:{},imports:[]});
+import {taughtProfile} from './teaching-fixture.mjs';
+const state=(c=content.terms)=>taughtProfile(c);
 const options=(term='7a',methodIds=['10-01'],count=1)=>({year:'2026',purpose:'check',maxLevel:4,repeatPolicy:'new-only',checkStage:'immediate',quotaRows:[{term,chapterIds:[Number(methodIds[0].split('-')[0])],methodIds,version:'mixed',count}]});
 
-test('grade-seven release preserves inherited question objects and fixed route, with no source-review inflation',()=>{
+test('grade-seven release preserves inherited question objects and fixed route, with no source-review inflation',context=>{
  const baseline=JSON.parse(fs.readFileSync(new URL('./fixtures/pre-grade7-content.json',import.meta.url)));
- assert.deepEqual(content.terms['6a'],baseline.terms['6a']);
- for(const q of baseline.terms['6b'].questions)assert.deepEqual(content.terms['6b'].questions.find(item=>item.id===q.id),q);
+ assert.deepEqual(content.terms['6a'].questions,baseline.terms['6a'].questions);
+ // The full edition carries thirteen reviewed corrections, including changed answers.
+ const revisions=[];
+ for(const q of baseline.terms['6b'].questions){
+  const current=content.terms['6b'].questions.find(item=>item.id===q.id);
+  if(!isDeepStrictEqual(current,q)){
+   assert.equal(current.contentRevision,'adaptations-sixth-20261201-r2');
+   assert.equal(current.reviewEvidenceRef,'reviews.json#'+q.id);
+   assert.ok(current.sourceReviewLedger.length);revisions.push(current);
+  }
+ }
+ assert.equal(revisions.length,13);
+ assert.equal(sha256(stableJSON(revisions)),'801f4bd90b7328073f17f6abb5f4edec1a3c0ff74886c67b6e8eba3349e54168');
  const oldIds=new Set(baseline.terms['6b'].questions.map(q=>q.id));
  const additions=content.terms['6b'].questions.filter(q=>!oldIds.has(q.id));
  assert.equal(additions.length,25);
- for(const q of additions){assert.equal(q.source.kind,'adapted');assert.equal(q.source.pdf,null);assert.equal(q.checkStage,'delayed');assert.equal(q.verification.publisherAnswerChecked,false);assert.equal(q.verification.inheritedSourcesRechecked,false);}
- for(const m of baseline.terms['6b'].methods)if(![8,9].includes(m.chapter))assert.deepEqual(content.terms['6b'].methods.find(item=>item.id===m.id),m);
- assert.deepEqual(content.teachingRoute.map(x=>x.chapter),[8,9,10,11,12,13,15]);
- assert.deepEqual(content.terms['7a'].chapterOrder,[10,11,12,13]);
- assert.deepEqual(content.terms['7b'].chapterOrder,[15]);
- for(const term of ['7a','7b'])for(const m of content.terms[term].methods){
-  assert.equal(m.fullBookReviewed,false);assert.equal(m.taught,null);assert.equal(m.mastered,null);
-  assert.equal(missingPrerequisites(content.terms,term,m,state(),'2026').length,0);
-  if(m.enabled!==false){
-   const primary=content.terms[term].questions.filter(q=>Object.values(m.primaryPairing).includes(q.id));
-   assert.equal(primary.length,3,m.id);assert.equal(new Set(primary.map(q=>q.exposureGroup)).size,3,m.id);
-   assert.equal(new Set(primary.map(q=>q.sourceKey)).size,3,m.id);
-  }
+ for(const q of additions){assert.equal(q.source.kind,'adapted');assert.equal(q.source.pdf,null);assert.equal(q.checkStage,'delayed');assert.equal(q.verification.publisherAnswerChecked,false);assert.equal(q.verification.inheritedSourcesRechecked,undefined);assert.equal(q.verification.sourceVisual,false);assert.equal(q.verification.mathIndependent,true);assert.equal(q.reviewEvidenceRef,'reviews.json#'+q.id);}
+ for(const term of ['6a','6b'])for(const old of baseline.terms[term].methods)if(![8,9].includes(old.chapter)){
+  const current=content.terms[term].methods.find(m=>m.id===old.id);
+  const {prerequisiteRefs,foundationRequirements,contractVersion,counts,lectureExclusionIds,lessonQuestionIds,...rest}=current;
+  const {prerequisites,counts:oldCounts,...legacy}=old;
+  assert.deepEqual(rest,legacy);assert.equal(contractVersion,2);
+  assert.ok(prerequisiteRefs.every(r=>r.term===term));
+  assert.deepEqual([...foundationRequirements,...prerequisiteRefs.map(r=>r.id)].sort(),[...prerequisites].sort());
+  assert.deepEqual(lectureExclusionIds,old.teach);assert.deepEqual(lessonQuestionIds,old.teach);
+  for(const [key,val] of Object.entries(oldCounts))assert.equal(counts[key],val);
  }
- for(const term of ['7a','7b'])for(const q of content.terms[term].questions){
-  assert.equal(q.verification.mathIndependent,true);
-  if(q.source.kind==='original')assert.equal(q.verification.sourceVisual,true);
-  else assert.equal(q.source.referenceOnly,true);
-  assert.ok(q.difficultyReason);assert.equal(q.inventoryOnly,undefined);
+ assert.deepEqual(content.teachingRoute.map(x=>x.chapter),[8,9,10,11,12,13,15]);
+ assert.deepEqual(content.terms['7a'].chapterOrder,[10,11,12,13,14]);
+ assert.deepEqual(content.terms['7b'].chapterOrder,[15,16,17,18]);
+ const gaps=JSON.parse(fs.readFileSync(new URL('./fixtures/content-gaps-226cd5681a34.json',import.meta.url)));
+ const families=independentQuestionKeys(Object.values(content.terms).flatMap(b=>b.questions));
+ const confirmed=state();
+ for(const term of ['7a','7b']){
+  const book=content.terms[term],missingReasons={};
+  for(const m of book.methods){
+   assert.ok(m.fullBookReviewed===false||m.fullBookReviewed===undefined);
+   assert.equal(m.taught??null,null);assert.equal(m.mastered??null,null);
+   assert.deepEqual(missingPrerequisites(content.terms,term,m,confirmed,'2026'),[]);
+   assert.equal(m.enabled,true);
+   const primary=book.questions.filter(q=>Object.values(m.primaryPairing).includes(q.id));
+   if(m.id==='17-angle-sum-difference-construction'){
+    assert.deepEqual(m.primaryPairing,{teach:'7b-normal-pdf90-q8'});assert.equal(primary.length,1);
+   }else{
+    assert.equal(primary.length,3,m.id);assert.equal(new Set(primary.map(q=>q.exposureGroup)).size,3,m.id);
+    assert.equal(new Set(primary.map(q=>q.sourceKey)).size,3,m.id);
+    assert.equal(new Set(primary.map(q=>families.get(q.id))).size,3,m.id);
+   }
+   assert.ok(primary.every(q=>questionPublishable(q,term)),m.id);
+  }
+  for(const q of book.questions){
+   if(q.id==='7a-enhanced-pdf62-q16'||q.id==='7b-enhanced-pdf5-q19'){
+    assert.equal(q.enabled,false);assert.equal(questionPublishable(q,term),false);
+   }else{
+    assert.equal(q.verification.mathIndependent,true);assert.equal(q.inventoryOnly,undefined);
+   }
+   if(q.source.kind==='original')assert.equal(q.verification.sourceVisual,true);
+   else assert.equal(q.source.referenceOnly,true);
+   if(!q.difficultyReason)missingReasons[q.id]=questionPublishable(q,term)?'publishable':'blocked';
+  }
+  context.diagnostic(`${term} 有 ${Object.keys(missingReasons).length} 条缺难度说明，其中 ${Object.values(missingReasons).filter(v=>v==='publishable').length} 条通过发布字段校验。`);
+  assert.deepEqual(missingReasons,gaps[term].questions,`${term}: review each missing difficulty reason and its publication status`);
  }
 });
 
@@ -59,10 +100,10 @@ test('all generation contracts block untaught selected methods, transitive and c
   const p=state();p.taught['2026:'+term]=p.taught['2026:'+term].filter(id=>id!==mid);
   assert.throws(()=>buildPaper(options(term,[mid]),p),/尚未标记已讲/);
  }
- const p=state();p.taught['2026:7a']=p.taught['2026:7a'].filter(id=>id!=='10-08');
+ const p=state();p.taught['2026:6a']=p.taught['2026:6a'].filter(id=>id!=='3-04');
  const preview=quotaPreview(content.terms,options('7b',['15-05']),p);
  assert.equal(preview.canGenerate,false);
- assert.ok(preview.rows[0].prerequisiteGaps.flatMap(g=>g.missing).some(m=>m.term==='7a'&&m.id==='10-08'));
+ assert.ok(preview.rows[0].prerequisiteGaps.flatMap(g=>g.missing).some(m=>m.term==='6a'&&m.id==='3-04'));
  assert.throws(()=>buildPaper({term:'7a',year:'2026',purpose:'check',count:6,maxLevel:4,methodIds:['10-01'],taughtOnly:false},{...state(),taught:{}}),/尚未标记/);
 });
 
@@ -77,7 +118,7 @@ test('mixed six/seven quota honors exact stock and reserved delayed checks',()=>
  assert.ok(delayed.items.every(q=>q.checkStage==='delayed'));
  const tooMany=options('7a',['10-01'],100),before=JSON.stringify(p);
  assert.throws(()=>buildPaper(tooMany,p),/缺/);assert.equal(JSON.stringify(p),before);
- assert.throws(()=>buildPaper({term:'7a',year:'2026',purpose:'check',count:6,maxLevel:4,methodIds:['10-01']},p),/库存不足/);
+ assert.throws(()=>buildPaper({term:'7a',year:'2026',purpose:'check',count:8,maxLevel:4,methodIds:['10-01']},p),/库存不足/);
 });
 
 test('seen questions, parent groups, pages and prior years cannot become fresh inventory',()=>{
@@ -106,12 +147,12 @@ test('student projection recursively strips teacher source metadata and source-p
 });
 
 test('teacher-only source ambiguities and solved readings never fill assessment stock',()=>{
- for(const [mid,qid] of [['12-23','7a-enhanced-pdf53-q5'],['13-33','7a-normal-pdf87-q10'],['12-11','7a-enhanced-pdf55-q28']]){
+ for(const [mid,qid,stock] of [['12-23','7a-enhanced-pdf53-q5',4],['13-33','7a-normal-pdf87-q10',2],['12-11','7a-enhanced-pdf55-q28',4]]){
   const q=content.terms['7a'].questions.find(q=>q.id===qid);assert.equal(q.teacherOnly,true);
   for(const purpose of ['check','retest','review']){
-   const opts={...options('7a',[mid],3),purpose,checkStage:'any'};
+   const opts={...options('7a',[mid],stock+1),purpose,checkStage:'any'};
    const preview=quotaPreview(content.terms,opts,state());
-   assert.equal(preview.rows[0].available,2);assert.equal(preview.canGenerate,false);
+   assert.equal(preview.rows[0].available,stock);assert.equal(preview.canGenerate,false);
    assert.ok(!preview.rows[0].eligible.some(item=>item.id===qid));
    assert.throws(()=>buildPaper(opts,state()),/缺/);
    const legacy=selectionPreview(content.terms['7a'],{term:'7a',year:'2026',methodIds:[mid],purpose,count:6,maxLevel:4,checkStage:'any'},state(),content.terms);
@@ -147,22 +188,34 @@ test('question-specific prerequisites and duplicate-source pages restrict fresh 
 });
 
 test('later-chapter extensions require explicit selection and do not change the default chapter route',()=>{
- const p=state();p.taught['2026:7b']=[];
+ const p=state();p.taught['2026:7b']=p.taught['2026:7b'].filter(id=>id!=='15-05');
  const opts=options('7a',['13-18'],1);
  const explicit=quotaPreview(content.terms,opts,p);assert.equal(explicit.canGenerate,false);
  assert.ok(explicit.rows[0].prerequisiteGaps.flatMap(g=>g.missing).some(m=>m.term==='7b'&&m.id==='15-05'));
  opts.quotaRows[0].methodIds=[];
  const chapter=quotaPreview(content.terms,opts,p);assert.equal(chapter.canGenerate,true);
  assert.ok(!chapter.rows[0].methodIds.includes('13-18'));
+ p.taught['2026:7b']=[];const blocked=quotaPreview(content.terms,opts,p);
+ assert.equal(blocked.canGenerate,false);assert.ok(blocked.rows[0].prerequisiteGaps.length>0);
 });
 
 test('a paper cannot inflate independent stock with two subquestions of the same source parent',()=>{
  const opts={...options('7a',['13-03'],2),includeAdapted:false,checkStage:'any'};
  const view=quotaPreview(content.terms,opts,state());
  const siblings=view.rows[0].eligible.filter(q=>q.exposureGroup==='7a-enhanced-pdf63-q21');
- assert.equal(siblings.length,2);
- assert.equal(view.rows[0].available,1);assert.equal(view.canGenerate,false);
- assert.throws(()=>buildPaper(opts,state()),/缺/);
+ assert.equal(siblings.length,0,'the entire family of the lecture is excluded');
+ assert.equal(view.rows[0].available,5);
+ // Restrict the same real method to two eligible siblings of a non-lecture source.
+ const book=content.terms['7a'],practice={methodId:'13-03',prompt:'x+1, x=2',answer:'3',level:1,verified:true,
+  role:'practice',checkStage:'immediate',source:{term:'7a',book:'enhanced',kind:'original'},
+  verification:{status:'verified',mathIndependent:true,sourceVisual:true,publisherAnswerChecked:true,formulaTranscriptionChecked:true}};
+ const questions=['A','B'].map(part=>({...practice,id:'sibling-'+part,sourceKey:'source-'+part,exposureGroup:'parent'}));
+ const isolated={...content.terms,'7a':{...book,questions}};
+ const row=quotaPreview(isolated,opts,state());
+ assert.equal(row.rows[0].eligible.length,2);
+ assert.equal(row.rows[0].available,1);assert.equal(row.canGenerate,false);
+ questions[1].exposureGroup='other';assert.equal(quotaPreview(isolated,opts,state()).canGenerate,true);
+ assert.throws(()=>buildPaper({...opts,quotaRows:[{...opts.quotaRows[0],count:6}]},state()),/缺1题/);
 });
 
 test('transitive edition and parent links preserve exposure and do not inflate independent result evidence',()=>{
@@ -192,7 +245,7 @@ test('isolated grade-seven API records exposure/rubric and retains historical sn
  t.after(async()=>{await new Promise(r=>server.close(r));fs.rmSync(dir,{recursive:true,force:true});});
  const base=`http://127.0.0.1:${server.address().port}`;let key;
  const api=async(route,method='GET',data)=>{const r=await fetch(base+'/api/flow'+route,{method,headers:{'Content-Type':'application/json',...(key?{Authorization:'Bearer '+key}:{})},...(data?{body:JSON.stringify(data)}:{})});return {status:r.status,data:await r.json()};};
- assert.deepEqual((await api('/terms')).data.terms.map(t=>t.id),['6a','6b','7a','7b']);
+ assert.deepEqual((await api('/terms')).data.terms.map(t=>t.id),['6a','6b','7a','7b','8a','8b']);
  const made=(await api('/profiles','POST',{name:'isolated grade-seven verification'})).data;key=made.key;
  const route='/profiles/'+made.id,file=path.join(dir,made.id+'.json');
  const stored=JSON.parse(fs.readFileSync(file));Object.assign(stored,state());fs.writeFileSync(file,JSON.stringify(stored));

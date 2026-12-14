@@ -1,0 +1,5094 @@
+{
+  "6a": {
+    "methods": {},
+    "questions": {}
+  },
+  "6b": {
+    "methods": {},
+    "questions": {}
+  },
+  "7a": {
+    "methods": {
+      "10-01": [
+        "解答与检查目的"
+      ],
+      "10-02": [
+        "解答与检查目的"
+      ],
+      "10-04": [
+        "解答与检查目的"
+      ],
+      "10-05": [
+        "解答与检查目的"
+      ],
+      "10-06": [
+        "解答与检查目的"
+      ],
+      "10-03": [
+        "解答与检查目的"
+      ],
+      "10-07": [
+        "解答与检查目的"
+      ],
+      "10-08": [
+        "解答与检查目的"
+      ],
+      "10-09": [
+        "解答与检查目的"
+      ],
+      "10-10": [
+        "解答与检查目的"
+      ],
+      "10-11": [
+        "解答与检查目的"
+      ],
+      "10-12": [
+        "解答与检查目的"
+      ],
+      "11-01": [
+        "解答与检查目的"
+      ],
+      "11-02": [
+        "解答与检查目的"
+      ],
+      "11-03": [
+        "解答与检查目的"
+      ],
+      "11-04": [
+        "解答与检查目的"
+      ],
+      "11-05": [
+        "解答与检查目的"
+      ],
+      "11-06": [
+        "解答与检查目的"
+      ],
+      "11-07": [
+        "解答与检查目的"
+      ],
+      "11-08": [
+        "解答与检查目的"
+      ],
+      "11-09": [
+        "解答与检查目的"
+      ],
+      "11-10": [
+        "解答与检查目的"
+      ],
+      "11-11": [
+        "解答与检查目的"
+      ],
+      "11-12": [
+        "解答与检查目的"
+      ],
+      "11-13": [
+        "解答与检查目的"
+      ],
+      "11-16": [
+        "解答与检查目的"
+      ],
+      "11-17": [
+        "解答与检查目的"
+      ],
+      "11-18": [
+        "解答与检查目的"
+      ],
+      "11-19": [
+        "解答与检查目的"
+      ],
+      "11-20": [
+        "解答与检查目的"
+      ],
+      "12-02": [
+        "解答与检查目的"
+      ],
+      "12-04": [
+        "解答与检查目的"
+      ],
+      "12-05": [
+        "解答与检查目的"
+      ],
+      "12-06": [
+        "解答与检查目的"
+      ],
+      "12-08": [
+        "解答与检查目的"
+      ],
+      "13-01": [
+        "解答与检查目的"
+      ],
+      "13-02": [
+        "解答与检查目的"
+      ],
+      "13-03": [
+        "解答与检查目的"
+      ],
+      "13-05": [
+        "解答与检查目的"
+      ],
+      "13-06": [
+        "解答与检查目的"
+      ],
+      "13-07": [
+        "解答与检查目的"
+      ],
+      "13-10": [
+        "解答与检查目的"
+      ],
+      "13-08": [
+        "解答与检查目的"
+      ],
+      "13-12": [
+        "解答与检查目的"
+      ],
+      "13-13": [
+        "解答与检查目的"
+      ],
+      "13-16": [
+        "解答与检查目的"
+      ],
+      "13-25": [
+        "解答与检查目的"
+      ],
+      "13-36": [
+        "解答与检查目的"
+      ],
+      "13-38": [
+        "解答与检查目的"
+      ],
+      "12-integer-factor-pairs": [
+        "解答与检查目的"
+      ],
+      "10-integer-multiple-proof": [
+        "解答与检查目的"
+      ],
+      "11-positive-real-power-laws": [
+        "解答与检查目的"
+      ],
+      "11-equal-base-exponents": [
+        "解答与检查目的"
+      ],
+      "10-orthogonal-boundary-perimeter": [
+        "解答与检查目的"
+      ],
+      "11-rectangle-grid-tiling": [
+        "解答与检查目的"
+      ]
+    },
+    "questions": {
+      "7a-normal-pdf26-q1": "publishable",
+      "7a-normal-pdf26-q2": "publishable",
+      "7a-normal-pdf26-q3": "publishable",
+      "7a-normal-pdf26-q7": "publishable",
+      "7a-normal-pdf26-q8": "publishable",
+      "7a-normal-pdf26-q9": "publishable",
+      "7a-normal-pdf26-q10": "publishable",
+      "7a-normal-pdf26-q11": "publishable",
+      "7a-normal-pdf26-q12": "publishable",
+      "7a-normal-pdf27-q13": "publishable",
+      "7a-normal-pdf27-q14": "blocked",
+      "7a-normal-pdf28-q1": "publishable",
+      "7a-normal-pdf28-q2": "publishable",
+      "7a-normal-pdf28-q3": "publishable",
+      "7a-normal-pdf28-q7": "publishable",
+      "7a-normal-pdf28-q8": "publishable",
+      "7a-normal-pdf28-q9": "publishable",
+      "7a-normal-pdf28-q10": "blocked",
+      "7a-normal-pdf28-q11": "publishable",
+      "7a-normal-pdf28-q12": "publishable",
+      "7a-normal-pdf29-q13": "publishable",
+      "7a-normal-pdf29-q14-s1": "publishable",
+      "7a-normal-pdf29-q14-s2": "publishable",
+      "7a-normal-pdf29-q14-s3": "blocked",
+      "7a-normal-pdf44-q1": "publishable",
+      "7a-normal-pdf44-q2": "publishable",
+      "7a-normal-pdf44-q3": "publishable",
+      "7a-normal-pdf44-q4": "publishable",
+      "7a-normal-pdf44-q5": "publishable",
+      "7a-normal-pdf44-q6": "publishable",
+      "7a-normal-pdf44-q7": "publishable",
+      "7a-normal-pdf44-q8": "publishable",
+      "7a-normal-pdf44-q9": "publishable",
+      "7a-normal-pdf44-q10": "publishable",
+      "7a-normal-pdf44-q11-s1": "publishable",
+      "7a-normal-pdf44-q11-s2": "publishable",
+      "7a-normal-pdf45-q12-s1": "publishable",
+      "7a-normal-pdf45-q12-s2": "publishable",
+      "7a-normal-pdf45-q13": "publishable",
+      "7a-normal-pdf45-q14-s1-i": "publishable",
+      "7a-normal-pdf45-q14-s1-ii": "publishable",
+      "7a-normal-pdf45-q14-s1-iii": "publishable",
+      "7a-normal-pdf45-q14-s2": "publishable",
+      "7a-normal-pdf45-q14-s3": "publishable",
+      "7a-normal-pdf46-q1": "publishable",
+      "7a-normal-pdf46-q2": "publishable",
+      "7a-normal-pdf46-q3": "publishable",
+      "7a-normal-pdf46-q4": "publishable",
+      "7a-normal-pdf46-q5": "publishable",
+      "7a-normal-pdf46-q6": "publishable",
+      "7a-normal-pdf46-q7": "publishable",
+      "7a-normal-pdf46-q8": "publishable",
+      "7a-normal-pdf46-q9": "publishable",
+      "7a-normal-pdf46-q10": "publishable",
+      "7a-normal-pdf46-q11-s1": "publishable",
+      "7a-normal-pdf46-q11-s2": "publishable",
+      "7a-normal-pdf47-q12": "publishable",
+      "7a-normal-pdf47-q13-s1": "publishable",
+      "7a-normal-pdf47-q13-s2": "publishable",
+      "7a-normal-pdf47-q14-s1": "publishable",
+      "7a-normal-pdf47-q14-s2": "publishable",
+      "7a-normal-pdf47-q14-s3": "publishable",
+      "7a-normal-pdf48-q1": "publishable",
+      "7a-normal-pdf48-q2": "publishable",
+      "7a-normal-pdf48-q3": "publishable",
+      "7a-normal-pdf48-q5": "publishable",
+      "7a-normal-pdf48-q7": "publishable",
+      "7a-normal-pdf48-q8": "publishable",
+      "7a-normal-pdf48-q9": "publishable",
+      "7a-normal-pdf48-q10": "publishable",
+      "7a-normal-pdf48-q12-s1": "publishable",
+      "7a-normal-pdf48-q12-s2": "publishable",
+      "7a-normal-pdf48-q13": "publishable",
+      "7a-normal-pdf48-q14": "publishable",
+      "7a-normal-pdf49-q1": "publishable",
+      "7a-normal-pdf49-q2": "publishable",
+      "7a-normal-pdf49-q3": "publishable",
+      "7a-normal-pdf49-q6": "publishable",
+      "7a-normal-pdf49-q7": "publishable",
+      "7a-normal-pdf49-q8": "publishable",
+      "7a-normal-pdf49-q9": "publishable",
+      "7a-normal-pdf49-q10": "blocked",
+      "7a-normal-pdf49-q12": "publishable",
+      "7a-normal-pdf49-q13": "publishable",
+      "7a-normal-pdf49-q14": "publishable",
+      "7a-normal-pdf50-q1": "publishable",
+      "7a-normal-pdf50-q2": "publishable",
+      "7a-normal-pdf50-q3": "publishable",
+      "7a-normal-pdf50-q6": "publishable",
+      "7a-normal-pdf50-q8": "publishable",
+      "7a-normal-pdf50-q9": "publishable",
+      "7a-normal-pdf50-q10": "publishable",
+      "7a-normal-pdf50-q11": "publishable",
+      "7a-normal-pdf51-q12": "publishable",
+      "7a-normal-pdf51-q14-s1": "publishable",
+      "7a-normal-pdf52-q1": "publishable",
+      "7a-normal-pdf52-q2": "publishable",
+      "7a-normal-pdf52-q3": "publishable",
+      "7a-normal-pdf52-q4": "publishable",
+      "7a-normal-pdf52-q5": "publishable",
+      "7a-normal-pdf52-q6": "publishable",
+      "7a-normal-pdf52-q7": "publishable",
+      "7a-normal-pdf52-q8": "publishable",
+      "7a-normal-pdf52-q10": "publishable",
+      "7a-normal-pdf53-q13": "publishable",
+      "7a-normal-pdf53-q14": "blocked",
+      "7a-normal-pdf54-q1": "publishable",
+      "7a-normal-pdf54-q2": "publishable",
+      "7a-normal-pdf54-q3": "publishable",
+      "7a-normal-pdf54-q4": "publishable",
+      "7a-normal-pdf54-q5": "publishable",
+      "7a-normal-pdf54-q6": "publishable",
+      "7a-normal-pdf54-q7": "publishable",
+      "7a-normal-pdf54-q8": "publishable",
+      "7a-normal-pdf54-q9": "publishable",
+      "7a-normal-pdf54-q10": "publishable",
+      "7a-normal-pdf54-q11": "publishable",
+      "7a-normal-pdf54-q12": "publishable",
+      "7a-normal-pdf55-q13": "blocked",
+      "7a-normal-pdf55-q14": "publishable",
+      "7a-normal-pdf55-q15": "publishable",
+      "7a-normal-pdf55-q16": "publishable",
+      "7a-normal-pdf55-q17": "publishable",
+      "7a-normal-pdf55-q18": "publishable",
+      "7a-normal-pdf55-q19": "publishable",
+      "7a-normal-pdf55-q20": "publishable",
+      "7a-normal-pdf55-q21": "publishable",
+      "7a-normal-pdf55-q22": "publishable",
+      "7a-normal-pdf55-q23": "publishable",
+      "7a-normal-pdf56-q24": "publishable",
+      "7a-normal-pdf56-q25": "publishable",
+      "7a-normal-pdf56-q26": "publishable",
+      "7a-normal-pdf56-q27": "publishable",
+      "7a-normal-pdf56-q28-s1": "publishable",
+      "7a-normal-pdf56-q28-s2": "publishable",
+      "7a-normal-pdf57-q29-s1": "publishable",
+      "7a-normal-pdf57-q29-s2": "publishable",
+      "7a-normal-pdf57-q30-s2": "publishable",
+      "7a-normal-pdf107-q1": "blocked",
+      "7a-normal-pdf107-q2": "blocked",
+      "7a-normal-pdf107-q3": "blocked",
+      "7a-normal-pdf107-q4": "publishable",
+      "7a-normal-pdf107-q5": "blocked",
+      "7a-normal-pdf107-q6": "publishable",
+      "7a-normal-pdf108-q7": "publishable",
+      "7a-normal-pdf108-q8": "blocked",
+      "7a-normal-pdf108-q9": "blocked",
+      "7a-normal-pdf108-q10": "publishable",
+      "7a-normal-pdf108-q11-s1": "publishable",
+      "7a-normal-pdf108-q11-s2": "blocked",
+      "7a-normal-pdf109-q12-s1": "blocked",
+      "7a-normal-pdf109-q12-s2": "blocked",
+      "7a-normal-pdf109-q13-s1": "blocked",
+      "7a-normal-pdf109-q13-s2": "blocked",
+      "7a-normal-pdf110-q14": "blocked",
+      "7a-normal-pdf111-q1": "blocked",
+      "7a-normal-pdf111-q2": "blocked",
+      "7a-normal-pdf111-q3": "blocked",
+      "7a-normal-pdf111-q4": "publishable",
+      "7a-normal-pdf111-q5": "blocked",
+      "7a-normal-pdf112-q6": "publishable",
+      "7a-normal-pdf112-q7": "blocked",
+      "7a-normal-pdf112-q8": "publishable",
+      "7a-normal-pdf112-q9": "blocked",
+      "7a-normal-pdf112-q10": "blocked",
+      "7a-normal-pdf112-q11": "publishable",
+      "7a-normal-pdf113-q12-s1": "publishable",
+      "7a-normal-pdf113-q12-s2": "blocked",
+      "7a-normal-pdf113-q12-s3": "blocked",
+      "7a-normal-pdf113-q13-s1": "blocked",
+      "7a-normal-pdf113-q13-s2": "blocked",
+      "7a-normal-pdf114-q14": "blocked",
+      "7a-enhanced-pdf62-q19": "blocked",
+      "7a-enhanced-pdf77-q30-s3": "blocked",
+      "7a-enhanced-pdf79-q18": "blocked",
+      "7a-normal-pdf115-q1": "publishable",
+      "7a-normal-pdf115-q2": "publishable",
+      "7a-normal-pdf115-q3": "blocked",
+      "7a-normal-pdf115-q4": "publishable",
+      "7a-normal-pdf115-q5": "blocked",
+      "7a-normal-pdf115-q6": "blocked",
+      "7a-normal-pdf116-q7": "blocked",
+      "7a-normal-pdf116-q8": "blocked",
+      "7a-normal-pdf116-q9": "publishable",
+      "7a-normal-pdf116-q10": "blocked",
+      "7a-normal-pdf116-q11": "blocked",
+      "7a-normal-pdf117-q12": "publishable",
+      "7a-normal-pdf117-q13": "blocked",
+      "7a-normal-pdf118-q14-si": "blocked",
+      "7a-normal-pdf118-q14-sii": "blocked",
+      "7a-normal-pdf119-q1": "blocked",
+      "7a-normal-pdf119-q2": "publishable",
+      "7a-normal-pdf119-q3": "blocked",
+      "7a-normal-pdf119-q4": "blocked",
+      "7a-normal-pdf119-q5": "publishable",
+      "7a-normal-pdf120-q6": "blocked",
+      "7a-normal-pdf120-q7": "publishable",
+      "7a-normal-pdf120-q8": "blocked",
+      "7a-normal-pdf120-q9": "blocked",
+      "7a-normal-pdf120-q10": "publishable",
+      "7a-normal-pdf121-q11": "publishable",
+      "7a-normal-pdf121-q12-s1": "blocked",
+      "7a-normal-pdf121-q12-s2": "blocked",
+      "7a-normal-pdf121-q12-s3": "blocked",
+      "7a-normal-pdf121-q12-s4": "blocked",
+      "7a-normal-pdf121-q13": "blocked",
+      "7a-normal-pdf122-q14-s1": "blocked",
+      "7a-normal-pdf122-q14-s2": "publishable",
+      "7a-normal-pdf123-q1": "publishable",
+      "7a-normal-pdf123-q2": "blocked",
+      "7a-normal-pdf123-q3": "blocked",
+      "7a-normal-pdf123-q4": "publishable",
+      "7a-normal-pdf123-q5": "blocked",
+      "7a-normal-pdf124-q6": "publishable",
+      "7a-normal-pdf124-q7": "blocked",
+      "7a-normal-pdf124-q8": "blocked",
+      "7a-normal-pdf124-q9": "publishable",
+      "7a-normal-pdf124-q10": "publishable",
+      "7a-normal-pdf124-q11": "publishable",
+      "7a-normal-pdf125-q12-sfig1": "blocked",
+      "7a-normal-pdf125-q12-sfig2": "blocked",
+      "7a-normal-pdf125-q12-sfig3": "blocked",
+      "7a-normal-pdf125-q12-sfig4": "blocked",
+      "7a-normal-pdf125-q13": "blocked",
+      "7a-normal-pdf125-q14-s1": "blocked",
+      "7a-normal-pdf125-q14-s2": "blocked",
+      "7a-normal-pdf126-q1": "blocked",
+      "7a-normal-pdf126-q2": "publishable",
+      "7a-normal-pdf126-q3": "blocked",
+      "7a-normal-pdf126-q4": "publishable",
+      "7a-normal-pdf126-q5": "publishable",
+      "7a-normal-pdf126-q6": "blocked",
+      "7a-normal-pdf127-q7": "blocked",
+      "7a-normal-pdf127-q8": "publishable",
+      "7a-normal-pdf127-q9": "blocked",
+      "7a-normal-pdf127-q10": "blocked",
+      "7a-normal-pdf127-q11": "blocked",
+      "7a-normal-pdf127-q12-sfig1": "blocked",
+      "7a-normal-pdf127-q12-sfig2": "blocked",
+      "7a-normal-pdf128-q13": "blocked",
+      "7a-normal-pdf128-q14-stask1": "blocked",
+      "7a-normal-pdf128-q14-stask2": "blocked",
+      "7a-normal-pdf128-q14-stask3": "blocked",
+      "7a-normal-pdf128-q14-sreflection": "blocked",
+      "7a-normal-pdf130-q1": "publishable",
+      "7a-normal-pdf130-q2": "blocked",
+      "7a-normal-pdf130-q3": "blocked",
+      "7a-normal-pdf130-q4": "blocked",
+      "7a-normal-pdf130-q5": "blocked",
+      "7a-normal-pdf130-q6": "publishable",
+      "7a-normal-pdf131-q7": "publishable",
+      "7a-normal-pdf131-q8": "blocked",
+      "7a-normal-pdf131-q9": "blocked",
+      "7a-normal-pdf131-q10": "blocked",
+      "7a-normal-pdf131-q11-s1-fig1": "publishable",
+      "7a-normal-pdf131-q11-s1-fig2": "blocked",
+      "7a-normal-pdf131-q11-s2-fig3": "blocked",
+      "7a-normal-pdf131-q11-s2-fig4": "blocked",
+      "7a-normal-pdf132-q12": "publishable",
+      "7a-normal-pdf132-q13-s1": "blocked",
+      "7a-normal-pdf132-q13-s2": "publishable",
+      "7a-normal-pdf132-q13-s3": "blocked",
+      "7a-normal-pdf133-q1": "blocked",
+      "7a-normal-pdf133-q2": "blocked",
+      "7a-normal-pdf133-q3": "blocked",
+      "7a-normal-pdf133-q4": "blocked",
+      "7a-normal-pdf133-q5": "blocked",
+      "7a-normal-pdf133-q6": "blocked",
+      "7a-normal-pdf134-q7": "blocked",
+      "7a-normal-pdf134-q8": "blocked",
+      "7a-normal-pdf134-q9": "publishable",
+      "7a-normal-pdf134-q10": "blocked",
+      "7a-normal-pdf134-q11": "publishable",
+      "7a-normal-pdf134-q12-sfig1": "blocked",
+      "7a-normal-pdf134-q12-sfig2": "blocked",
+      "7a-normal-pdf135-q13-s1": "blocked",
+      "7a-normal-pdf135-q13-s2": "blocked",
+      "7a-normal-pdf135-q14-s1": "blocked",
+      "7a-normal-pdf135-q14-s2": "blocked",
+      "7a-normal-pdf135-q14-s3": "publishable",
+      "7a-normal-pdf136-q1": "blocked",
+      "7a-normal-pdf136-q2": "blocked",
+      "7a-normal-pdf136-q3": "blocked",
+      "7a-normal-pdf136-q4": "blocked",
+      "7a-normal-pdf136-q5": "blocked",
+      "7a-normal-pdf136-q6": "blocked",
+      "7a-normal-pdf137-q7": "blocked",
+      "7a-normal-pdf137-q8": "blocked",
+      "7a-normal-pdf137-q9": "blocked",
+      "7a-normal-pdf137-q10": "blocked",
+      "7a-normal-pdf137-q11": "blocked",
+      "7a-normal-pdf137-q12": "blocked",
+      "7a-normal-pdf137-q13": "blocked",
+      "7a-normal-pdf138-q14": "blocked",
+      "7a-normal-pdf138-q15": "blocked",
+      "7a-normal-pdf138-q16": "blocked",
+      "7a-normal-pdf138-q17": "blocked",
+      "7a-normal-pdf138-q18": "blocked",
+      "7a-normal-pdf138-q19": "blocked",
+      "7a-normal-pdf139-q20": "blocked",
+      "7a-normal-pdf139-q21": "blocked",
+      "7a-normal-pdf139-q22-s1": "blocked",
+      "7a-normal-pdf139-q22-s2": "blocked",
+      "7a-normal-pdf140-q23-s1": "blocked",
+      "7a-normal-pdf140-q23-s2": "blocked",
+      "7a-normal-pdf140-q23-s3": "blocked",
+      "7a-normal-pdf140-q23-s4": "blocked",
+      "7a-normal-pdf140-q24-s1": "blocked",
+      "7a-normal-pdf140-q24-s2": "blocked",
+      "7a-normal-pdf141-q25-s1": "publishable",
+      "7a-normal-pdf141-q25-s2": "blocked",
+      "7a-normal-pdf141-q25-s3-fig2": "blocked",
+      "7a-normal-pdf141-q25-s3-fig3": "blocked",
+      "7a-normal-pdf141-q26-s1": "blocked",
+      "7a-normal-pdf141-q26-s2": "publishable",
+      "7a-normal-pdf141-q26-s3": "blocked",
+      "G7-20261202-12-14-teach": "publishable",
+      "G7-20261202-12-18-delayed": "publishable",
+      "G7-20261202-12-22-delayed": "publishable",
+      "G7-20261202-13-14-practice": "publishable",
+      "G7-20261202-13-25-delayed": "publishable",
+      "G7-20261202-13-28-practice": "publishable",
+      "G7-20261202-13-36-delayed": "publishable",
+      "G7A-FULL-10-01-construct": "publishable",
+      "G7A-FULL-10-bounded-integer-coefficients-weight": "publishable",
+      "G7A-FULL-10-bounded-integer-coefficients-digit": "publishable",
+      "G7A-FULL-10-cube-net-opposites-net": "publishable",
+      "G7A-FULL-10-cube-net-opposites-missing": "publishable",
+      "G7A-FULL-10-program-state-iteration-stop": "publishable",
+      "G7A-FULL-10-row-grid-window-calendar": "publishable",
+      "G7A-FULL-10-row-grid-window-grid": "publishable",
+      "G7A-FULL-10-square-parameter-branches-counter": "publishable",
+      "G7A-FULL-11-17-gap": "publishable",
+      "G7A-FULL-11-17-inverse": "publishable",
+      "G7A-FULL-11-19-paramroot": "publishable",
+      "G7A-FULL-11-arithmetic-sum-pairing-row": "publishable",
+      "G7A-FULL-11-bivariate-linear-factor-substitution-line": "publishable",
+      "G7A-FULL-11-bivariate-linear-factor-substitution-point": "publishable",
+      "G7A-FULL-11-coefficient-sum-at-one-parameter": "publishable",
+      "G7A-FULL-11-cubic-product-identity-cubeproduct": "publishable",
+      "G7A-FULL-11-cubic-product-identity-volume": "publishable",
+      "G7A-FULL-11-equal-base-exponents-quantifier": "publishable",
+      "G7A-FULL-11-indexed-polynomial-sum-coefficients-coefficient": "publishable",
+      "G7A-FULL-11-pascal-coefficient-recurrence-pascal": "publishable",
+      "G7A-FULL-11-pascal-coefficient-recurrence-error": "publishable",
+      "G7A-FULL-11-polynomial-difference-telescoping-squarestep": "publishable",
+      "G7A-FULL-11-polynomial-difference-telescoping-consecutive": "publishable",
+      "G7A-FULL-11-polynomial-identity-cancellation-cancel": "publishable",
+      "G7A-FULL-11-polynomial-identity-cancellation-identity": "publishable",
+      "G7A-FULL-11-power-one-base-cases-domain": "publishable",
+      "7a-full-12-12-teach": "publishable",
+      "7a-full-12-12-delayed": "publishable",
+      "7a-full-12-13-practice": "publishable",
+      "7a-full-12-13-delayed": "publishable",
+      "7a-full-12-14-practice": "publishable",
+      "7a-full-12-14-delayed": "publishable",
+      "7a-full-12-15-practice": "publishable",
+      "7a-full-12-15-delayed": "publishable",
+      "7a-full-12-17-delayed": "publishable",
+      "7a-full-12-19-practice": "publishable",
+      "7a-full-12-19-delayed": "publishable",
+      "7a-full-12-20-practice": "publishable",
+      "7a-full-12-20-delayed": "publishable",
+      "7a-full-12-22-practice": "publishable",
+      "7a-full-12-23-practice": "publishable",
+      "7a-full-12-23-delayed": "publishable",
+      "7a-full-12-algebra-tile-grid-construction-delayed": "publishable",
+      "7a-full-12-equal-height-rectangle-ratio-practice": "publishable",
+      "7a-full-12-equal-height-rectangle-ratio-delayed": "publishable",
+      "7a-full-12-integer-power-remainders-delayed": "publishable",
+      "7a-full-12-quadratic-definition-symmetry-practice": "publishable",
+      "7a-full-12-quadratic-definition-symmetry-delayed": "publishable",
+      "7a-full-12-rational-square-obstruction-practice": "publishable",
+      "7a-full-12-rational-square-obstruction-delayed": "publishable",
+      "7a-full-12-rational-two-squares-mod3-teach": "publishable",
+      "7a-full-12-rational-two-squares-mod3-practice": "publishable",
+      "7a-full-12-rational-two-squares-mod3-delayed": "publishable",
+      "7a-full-12-real-sum-product-by-square-teach": "publishable",
+      "7a-full-12-real-sum-product-by-square-practice": "publishable",
+      "7a-full-12-real-sum-product-by-square-delayed": "publishable",
+      "7a-full-12-zero-product-linear-branches-delayed": "publishable",
+      "G7A-13full-04-practice": "publishable",
+      "G7A-13full-04-delayed": "publishable",
+      "G7A-13full-14-delayed": "publishable",
+      "G7A-13full-15-practice": "publishable",
+      "G7A-13full-15-delayed": "publishable",
+      "G7A-13full-19-delayed": "publishable",
+      "G7A-13full-20-practice": "publishable",
+      "G7A-13full-20-delayed": "publishable",
+      "G7A-13full-21-practice": "publishable",
+      "G7A-13full-21-delayed": "publishable",
+      "G7A-13full-24-practice": "publishable",
+      "G7A-13full-24-delayed": "publishable",
+      "G7A-13full-26-practice": "publishable",
+      "G7A-13full-26-delayed": "publishable",
+      "G7A-13full-27-practice": "publishable",
+      "G7A-13full-27-delayed": "publishable",
+      "G7A-13full-29-practice": "publishable",
+      "G7A-13full-29-delayed": "publishable",
+      "G7A-13full-30-practice": "publishable",
+      "G7A-13full-30-delayed": "publishable",
+      "G7A-13full-31-practice": "publishable",
+      "G7A-13full-31-delayed": "publishable",
+      "G7A-13full-32-practice": "publishable",
+      "G7A-13full-32-delayed": "publishable",
+      "G7A-13full-33-delayed": "publishable",
+      "G7A-13full-34-practice": "publishable",
+      "G7A-13full-34-delayed": "publishable",
+      "G7A-13full-35-delayed": "publishable",
+      "G7A-13full-37-practice": "publishable",
+      "G7A-13full-37-delayed": "publishable",
+      "G7A-13full-38-delayed": "publishable",
+      "G7A-13full-signed-solution-domain-delayed": "publishable",
+      "G7A-13full-cuboid-face-area-model-practice": "publishable",
+      "G7A-13full-cuboid-face-area-model-delayed": "publishable",
+      "G7A-13full-real-quadratic-feasibility-teach": "publishable",
+      "G7A-13full-real-quadratic-feasibility-practice": "publishable",
+      "G7A-13full-real-quadratic-feasibility-delayed": "publishable",
+      "G7A-13full-polynomial-root-existence-bridge-teach": "publishable",
+      "G7A-13full-polynomial-root-existence-bridge-practice": "publishable",
+      "G7A-13full-polynomial-root-existence-bridge-delayed": "publishable",
+      "ADP-7a-full-14-grid-translation-enumerate-delayed": "publishable",
+      "ADP-7a-full-14-grid-vector-route-practice": "publishable",
+      "ADP-7a-full-14-grid-vector-route-delayed": "publishable",
+      "ADP-7a-full-14-reflection-shortest-path-delayed": "publishable",
+      "ADP-7a-full-14-iterated-square-cut-practice": "publishable",
+      "ADP-7a-full-14-iterated-square-cut-delayed": "publishable",
+      "ADP-7a-full-14-set-distance-practice": "publishable",
+      "ADP-7a-full-14-set-distance-delayed": "publishable",
+      "ADP-7a-full-14-grid-translation-median-minimum-practice": "publishable",
+      "ADP-7a-full-14-grid-translation-median-minimum-delayed": "publishable",
+      "ADP-7a-full-14-regular-polygon-axes-delayed": "publishable",
+      "ADP-7a-full-14-drawn-triangle-pair-enumerate-delayed": "publishable",
+      "ADP-7a-full-14-grid-billiard-reflection-route-practice": "publishable",
+      "ADP-7a-full-14-grid-billiard-reflection-route-delayed": "publishable",
+      "ADP-7a-full-14-coordinate-metric-proof-teach": "publishable",
+      "ADP-7a-full-14-coordinate-metric-proof-practice": "publishable",
+      "ADP-7a-full-14-coordinate-metric-proof-delayed": "publishable",
+      "ADP-7a-full-14-coordinate-area-orientation-proof-teach": "publishable",
+      "ADP-7a-full-14-coordinate-area-orientation-proof-practice": "publishable",
+      "ADP-7a-full-14-coordinate-area-orientation-proof-delayed": "publishable",
+      "ADP-7a-full-14-trigonometric-feasibility-proof-teach": "publishable",
+      "ADP-7a-full-14-trigonometric-feasibility-proof-practice": "publishable",
+      "ADP-7a-full-14-trigonometric-feasibility-proof-delayed": "publishable",
+      "ADP-7a-full-14-reflection-prescribed-bounce-path-practice": "publishable",
+      "ADP-7a-full-14-reflection-prescribed-bounce-path-delayed": "publishable",
+      "ADP-7a-full-14-rotation-arc-length-practice": "publishable",
+      "ADP-7a-full-14-rotation-center-delayed": "publishable",
+      "7a-integrated-10-12-practice": "publishable",
+      "7a-integrated-10-12-delayed": "publishable",
+      "7a-integrated-11-16-delayed": "publishable",
+      "7a-integrated-11-positive-integer-power-order-delayed": "publishable",
+      "7a-integrated-12-16-practice": "publishable",
+      "7a-integrated-12-16-delayed": "publishable",
+      "7a-integrated-12-17-practice": "publishable",
+      "7a-integrated-12-22-delayed": "publishable"
+    }
+  },
+  "7b": {
+    "methods": {
+      "15-01": [
+        "解答与检查目的"
+      ],
+      "15-02": [
+        "解答与检查目的"
+      ],
+      "15-03": [
+        "解答与检查目的"
+      ],
+      "15-04": [
+        "解答与检查目的"
+      ],
+      "15-05": [
+        "解答与检查目的"
+      ],
+      "15-06": [
+        "解答与检查目的"
+      ],
+      "15-07": [
+        "解答与检查目的"
+      ],
+      "15-08": [
+        "解答与检查目的"
+      ],
+      "15-09": [
+        "解答与检查目的"
+      ],
+      "15-10": [
+        "解答与检查目的"
+      ],
+      "15-11": [
+        "解答与检查目的"
+      ],
+      "15-12": [
+        "解答与检查目的"
+      ],
+      "15-13": [
+        "解答与检查目的"
+      ],
+      "15-14": [
+        "解答与检查目的"
+      ],
+      "15-15": [
+        "解答与检查目的"
+      ],
+      "15-16": [
+        "解答与检查目的"
+      ],
+      "15-17": [
+        "解答与检查目的"
+      ],
+      "15-18": [
+        "解答与检查目的"
+      ],
+      "15-20": [
+        "解答与检查目的"
+      ],
+      "15-21": [
+        "解答与检查目的"
+      ],
+      "15-24": [
+        "解答与检查目的"
+      ],
+      "15-25": [
+        "解答与检查目的"
+      ],
+      "15-26": [
+        "解答与检查目的"
+      ],
+      "15-28": [
+        "解答与检查目的"
+      ],
+      "15-29": [
+        "解答与检查目的"
+      ],
+      "15-30": [
+        "解答与检查目的"
+      ],
+      "15-31": [
+        "解答与检查目的"
+      ],
+      "15-32": [
+        "解答与检查目的"
+      ],
+      "15-33": [
+        "解答与检查目的"
+      ],
+      "16-parallel-corresponding-angles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-isosceles-base-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-perpendicular-bisector-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-perpendicular-bisector-angle-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-perpendicular-bisector-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-triangle-angle-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-product-sign-intervals": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-equation-modeling-bridge": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-two-category-guarantee": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-digit-counting-bridge": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-side-inequality": [
+        "解答与检查目的"
+      ],
+      "15-cycle-position-constraints": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-pair-count-maximum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-two-variable-ratio-extreme": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-basic-line-segment-facts": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-vertical-angle-recognition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-straight-angle-equation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-vertical-angle-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-angle-bisector-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-concurrent-vertical-pair-count": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-perpendicular-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-point-line-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-perpendicular-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-perpendicular-angle-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-ray-position-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-axiom": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-transfer-contradiction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-grid-parallel-perpendicular": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-line-intersection-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-perpendicular-parallel-period": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-corresponding-angle-recognition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-corresponding-parallel-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-corresponding-angle-calculation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-reflection-fold-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-auxiliary-zigzag": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-judge-then-use": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-alternate-interior-recognition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-alternate-interior-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-rotation-parallel-direction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-moving-bisector-parallel-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-same-side-interior-recognition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-same-side-interior-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-defined-angle-relation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-bearing-reversal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-oscillating-ray-parallel": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-bisector-angle-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-two-bisector-angle-equation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-rotating-triangle-edge-parallel": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-bisector-constant-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-proposition-identification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-condition-conclusion-form": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-converse-condition-conclusion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-counterexample-conditions": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-condition-combination-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-rays-angle-relation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-segment-equality-cancellation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-two-rotating-rays-parallel": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-iterated-bisector-exponent": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-mirror-reflection-angle-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-side-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-altitude-reference-triangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-median-reference-triangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-bisector-reference-triangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-count-common-altitude": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-common-height-area-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-bound-absolute-value": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-median-perimeter-cancellation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-defined-uneven-triangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-classification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-parallel-moving-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-isosceles-side-role-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-shared-base-triangle-pairs": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-median-boundary-perimeter-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-two-base-height-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-metric-consistency-audit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-median-concurrency": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-ratio-equation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-inner-bisector-line-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-defined-double-angle-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-altitude-bisector-difference": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-opposite-bisectors-angle-difference": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-exterior-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-exterior-angle-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-interior-exterior-bisectors": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-two-exterior-bisectors": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-fold-angle-difference": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-unspecified-right-vertex-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-concave-configuration-angle-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-repeated-inner-outer-bisectors": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-trisection-intersections": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-set-square-angle-composition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-double-angle-pair-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-cut-triangle-angle-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-sum-parallel-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-fixed-segment-triangle-combinations": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-concave-quadrilateral-triangulation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-double-corner-fold-angle-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-crossed-triangles-angle-balance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-crossed-triangle-configuration-count": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-crossed-bisector-angle-balance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-crossed-trisector-angle-balance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-queue-switch-time": [
+        "解答与检查目的"
+      ],
+      "16-rotating-triangle-edge-perpendicular": [
+        "解答与检查目的"
+      ],
+      "17-congruence-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-correspondence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-union-frame-length": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-dissection-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-right-congruence-correspondence-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-overlap-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-overlap-segment": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-parallel-condition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-triangle-rigidity-sss": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-sss": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-sas": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-grid-congruent-third-vertex": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-kite-adjacent-pair-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-straightedge-compass-tools": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-copy-angle-sss": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-sum-difference-construction": [
+        "易错与边界",
+        "讲题与独立练习",
+        "解答与检查目的"
+      ],
+      "17-parallel-line-copy-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-construction-mirror-branches": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-translation-area-subtraction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-side-angle-order": [
+        "解答与检查目的"
+      ],
+      "17-boundary-half-perimeter-point": [
+        "解答与检查目的"
+      ],
+      "17-three-corner-fold-angle-sum": [
+        "解答与检查目的"
+      ],
+      "17-quadrilateral-angle-sum": [
+        "解答与检查目的"
+      ],
+      "17-simultaneous-defined-angle-cases": [
+        "解答与检查目的"
+      ],
+      "17-vertex-triple-enumeration": [
+        "解答与检查目的"
+      ],
+      "17-defined-threefold-angle-cases": [
+        "解答与检查目的"
+      ],
+      "16-compass-parallel-copy-angle": [
+        "解答与检查目的"
+      ],
+      "17-bisector-side-difference": [
+        "解答与检查目的"
+      ],
+      "17-midpoint-double-median": [
+        "解答与检查目的"
+      ],
+      "18-tangram-length-composition": [
+        "解答与检查目的"
+      ],
+      "17-moving-polyline-congruence": [
+        "解答与检查目的"
+      ],
+      "15-total-affine-count-model": [
+        "解答与检查目的"
+      ],
+      "17-equal-oblique-segment-review": [
+        "解答与检查目的"
+      ],
+      "17-congruence-asa": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-aas": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-ssa-validity-and-existence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-moving-congruence-correspondence-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-center-square-quadrant-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-median-side-bound-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-change-conservation": [
+        "解答与检查目的"
+      ],
+      "17-self-crossing-turning-sum": [
+        "解答与检查目的"
+      ],
+      "17-collinear-point-order-cases": [
+        "解答与检查目的"
+      ],
+      "17-angle-bisector-length-extension": [
+        "解答与检查目的"
+      ],
+      "17-perpendicular-congruent-pairs": [
+        "解答与检查目的"
+      ],
+      "17-moving-congruence-time": [
+        "解答与检查目的"
+      ],
+      "17-equal-angles-line-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-ssa-two-intersections": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-ssa-nonacute-uniqueness": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-fold-line-to-line-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-two-congruences-segment-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-congruence-rhs": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-bisector-equidistance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-grid-perpendicular-complement": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-right-isosceles-quadrilateral-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-rotation-correspondence-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-drawn-triangle-pair-enumeration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-angle-bisector-fixed-point-triangle-invariants": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-isosceles-angle-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-bisector-parallel-equal-side": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-isosceles-angle-role-equation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-iterated-isosceles-half-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-equal-radius-angle-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-isosceles-altitude-angle-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-three-isosceles-point-enumeration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-double-angle-side-decomposition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-median-extension-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-bisector-perpendicular-midpoint-difference": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-perfect-isosceles-split": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-arrow-area-budget": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-parallelogram-bisector-position": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-fixed-side-altitude-angle-branches": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-equilateral-rotation-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-perpendicular-coordinate-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-rotated-sector-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-right-isosceles-location-enumeration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-special-right-triangle-lengths": [
+        "易错与边界"
+      ],
+      "18-moving-congruence-and-chase": [
+        "易错与边界"
+      ],
+      "18-midpoint-congruence-isosceles-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-perpendicular-bisector-angle-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-circumcenter-angle-branches": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-reflection-shortest-broken-line": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-bridge-translation-bisector": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-area-bisect-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-equilateral-signed-area-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-fermat-rotation-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-compass-bearing-equal-speed": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-equilateral-completion-angle-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-equal-length-zigzag-rays": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-reflection-line-angle-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-moving-bisector-piecewise-distance": [
+        "易错与边界"
+      ],
+      "18-equilateral-angle-side": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-brocard-orientation-angle-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-nonnegative-compare-bridge": [
+        "解答与检查目的"
+      ],
+      "15-numeric-compare-bridge": [
+        "解答与检查目的"
+      ],
+      "15-product-quotient-sign-bridge": [
+        "解答与检查目的"
+      ],
+      "15-solution-set-inclusion": [
+        "解答与检查目的"
+      ],
+      "15-known-root-parameter-bridge": [
+        "解答与检查目的"
+      ],
+      "15-table-weighted-sum": [
+        "解答与检查目的"
+      ],
+      "15-bounded-integer-allocation": [
+        "解答与检查目的"
+      ],
+      "15-total-weighted-equation": [
+        "解答与检查目的"
+      ],
+      "15-system-additional-equality": [
+        "解答与检查目的"
+      ],
+      "15-rectangle-perimeter-units": [
+        "解答与检查目的"
+      ],
+      "16-bisector-equality-bridge": [
+        "解答与检查目的"
+      ],
+      "16-parallel-perpendicular-transfer": [
+        "解答与检查目的"
+      ],
+      "16-single-mirror-normal-angle": [
+        "解答与检查目的"
+      ],
+      "17-basic-area-composition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-rectangle-square-basic-facts": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-parallelogram-basic-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-circle-radius-construction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-fixed-side-congruence-circle-branches": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-speed-time-segment": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-incenter-bisector-concurrency": [
+        "易错与边界"
+      ],
+      "18-triangle-two-isosceles-split-enumeration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-circumcenter-equidistance-concurrency": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-grid-isosceles-enumeration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-thirty-degree-short-leg": [
+        "易错与边界"
+      ],
+      "18-reflection-triangle-difference-bound": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "18-cyclic-two-speed-piecewise-route": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-defined-single-formula-evaluation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-percent-part-from-total": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-parallel-line-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-integer-angle-ratio-recognition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-bouncing-segment-position": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "15-fraction-count-common-multiple": [
+        "解答与检查目的"
+      ],
+      "16-parallel-angle-contradiction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-two-reflection-parallel-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-coordinate-metric-audit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "17-motion-metric-audit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "16-perpendicular-rays-angle-relation": [
+        "解答与检查目的"
+      ],
+      "15-symmetric-open-interval": [
+        "解答与检查目的"
+      ],
+      "15-distribution-table-total": [
+        "解答与检查目的"
+      ],
+      "18-midpoint-parallel-side": [
+        "易错与边界"
+      ],
+      "18-equilateral-altitude-feasibility": [
+        "易错与边界"
+      ]
+    },
+    "questions": {
+      "7b-normal-pdf142-q12(1)": "publishable",
+      "7b-normal-pdf142-q12(2)": "publishable",
+      "7b-normal-pdf135-q9": "blocked",
+      "7b-normal-pdf9-q1": "publishable",
+      "7b-normal-pdf9-q2": "publishable",
+      "7b-normal-pdf9-q3": "publishable",
+      "7b-normal-pdf9-q5": "blocked",
+      "7b-normal-pdf9-q7": "blocked",
+      "7b-normal-pdf9-q8": "publishable",
+      "7b-normal-pdf9-q10": "publishable",
+      "7b-normal-pdf9-q11(1)": "publishable",
+      "7b-normal-pdf9-q11(2)": "publishable",
+      "7b-normal-pdf10-q11(3)": "publishable",
+      "7b-normal-pdf10-q11(4)": "publishable",
+      "7b-normal-pdf10-q12(1)": "publishable",
+      "7b-normal-pdf10-q12(2)": "publishable",
+      "7b-normal-pdf10-q14(1)": "publishable",
+      "7b-normal-pdf10-q14(2)": "blocked",
+      "7b-normal-pdf11-q1": "publishable",
+      "7b-normal-pdf11-q4": "blocked",
+      "7b-normal-pdf11-q6": "publishable",
+      "7b-normal-pdf11-q9": "publishable",
+      "7b-normal-pdf11-q10": "publishable",
+      "7b-normal-pdf12-q11(3)": "publishable",
+      "7b-normal-pdf12-q12": "publishable",
+      "7b-normal-pdf12-q13": "publishable",
+      "7b-normal-pdf12-q14(1)": "publishable",
+      "7b-normal-pdf12-q14(2)": "publishable",
+      "7b-normal-pdf13-q1": "publishable",
+      "7b-normal-pdf13-q3": "publishable",
+      "7b-normal-pdf13-q6": "publishable",
+      "7b-normal-pdf13-q8": "publishable",
+      "7b-normal-pdf13-q9": "blocked",
+      "7b-normal-pdf13-q10": "publishable",
+      "7b-normal-pdf14-q12(1)": "publishable",
+      "7b-normal-pdf14-q12(2)": "publishable",
+      "7b-normal-pdf14-q13(1)": "publishable",
+      "7b-normal-pdf14-q13(2)": "publishable",
+      "7b-normal-pdf14-q13(3)": "blocked",
+      "7b-enhanced-pdf8-q6": "publishable",
+      "7b-enhanced-pdf13-q19": "publishable",
+      "7b-normal-pdf15-q1": "publishable",
+      "7b-normal-pdf15-q2": "publishable",
+      "7b-normal-pdf15-q3": "publishable",
+      "7b-normal-pdf15-q4": "publishable",
+      "7b-normal-pdf15-q5": "blocked",
+      "7b-normal-pdf15-q6": "publishable",
+      "7b-normal-pdf15-q7": "publishable",
+      "7b-normal-pdf15-q8": "publishable",
+      "7b-normal-pdf15-q9": "publishable",
+      "7b-normal-pdf15-q10": "publishable",
+      "7b-normal-pdf16-q12": "publishable",
+      "7b-normal-pdf16-q13(1)": "publishable",
+      "7b-normal-pdf16-q13(2)": "publishable",
+      "7b-normal-pdf16-q14(1)": "publishable",
+      "7b-normal-pdf17-q1": "publishable",
+      "7b-normal-pdf17-q2": "publishable",
+      "7b-normal-pdf17-q3": "publishable",
+      "7b-normal-pdf17-q5": "publishable",
+      "7b-normal-pdf17-q6": "publishable",
+      "7b-normal-pdf17-q7": "publishable",
+      "7b-normal-pdf17-q9": "publishable",
+      "7b-normal-pdf17-q10": "publishable",
+      "7b-normal-pdf18-q11": "publishable",
+      "7b-normal-pdf18-q12(1)": "publishable",
+      "7b-normal-pdf18-q12(2)": "publishable",
+      "7b-normal-pdf18-q13(1)": "publishable",
+      "7b-normal-pdf18-q13(2)": "publishable",
+      "7b-normal-pdf18-q14(1)": "publishable",
+      "7b-normal-pdf19-q2": "publishable",
+      "7b-normal-pdf19-q3": "publishable",
+      "7b-normal-pdf19-q4": "publishable",
+      "7b-normal-pdf19-q6": "publishable",
+      "7b-normal-pdf19-q7": "publishable",
+      "7b-normal-pdf20-q11(1)": "publishable",
+      "7b-normal-pdf20-q12": "publishable",
+      "7b-normal-pdf20-q13(1)": "publishable",
+      "7b-normal-pdf21-q14(推广)": "blocked",
+      "7b-normal-pdf21-q14(应用1)": "publishable",
+      "7b-normal-pdf21-q14(应用2)": "publishable",
+      "7b-normal-pdf22-q1": "publishable",
+      "7b-normal-pdf22-q2": "publishable",
+      "7b-normal-pdf22-q3": "blocked",
+      "7b-normal-pdf22-q4": "publishable",
+      "7b-normal-pdf22-q5": "publishable",
+      "7b-normal-pdf22-q6": "publishable",
+      "7b-normal-pdf22-q7": "publishable",
+      "7b-normal-pdf22-q8": "publishable",
+      "7b-normal-pdf23-q9": "publishable",
+      "7b-normal-pdf23-q11(1)": "publishable",
+      "7b-normal-pdf23-q11(2)": "publishable",
+      "7b-normal-pdf23-q12(1)": "publishable",
+      "7b-normal-pdf23-q12(2)": "publishable",
+      "7b-normal-pdf23-q13(1)": "publishable",
+      "7b-normal-pdf23-q13(2)": "publishable",
+      "7b-normal-pdf24-q14(1)": "publishable",
+      "7b-normal-pdf24-q14(2)": "publishable",
+      "7b-normal-pdf25-q1": "publishable",
+      "7b-normal-pdf25-q2": "publishable",
+      "7b-normal-pdf25-q3": "publishable",
+      "7b-normal-pdf25-q4": "publishable",
+      "7b-normal-pdf25-q5": "publishable",
+      "7b-normal-pdf25-q6": "publishable",
+      "7b-normal-pdf25-q7": "publishable",
+      "7b-normal-pdf25-q8": "publishable",
+      "7b-normal-pdf25-q9": "publishable",
+      "7b-normal-pdf25-q11": "publishable",
+      "7b-normal-pdf25-q12": "publishable",
+      "7b-normal-pdf25-q13": "publishable",
+      "7b-normal-pdf26-q14": "publishable",
+      "7b-normal-pdf26-q15": "publishable",
+      "7b-normal-pdf26-q16": "publishable",
+      "7b-normal-pdf26-q17": "publishable",
+      "7b-normal-pdf26-q18": "publishable",
+      "7b-normal-pdf26-q20": "publishable",
+      "7b-normal-pdf26-q21(1)": "publishable",
+      "7b-normal-pdf26-q21(2)": "publishable",
+      "7b-normal-pdf26-q22": "publishable",
+      "7b-normal-pdf26-q23": "publishable",
+      "7b-normal-pdf27-q24": "publishable",
+      "7b-normal-pdf27-q25(1)": "publishable",
+      "7b-normal-pdf27-q26(1)": "publishable",
+      "7b-normal-pdf27-q26(2)": "publishable",
+      "7b-normal-pdf27-q26(3)": "blocked",
+      "7b-normal-pdf28-q27(1)": "publishable",
+      "7b-normal-pdf28-q27(2)": "publishable",
+      "7b-normal-pdf28-q28(1)": "blocked",
+      "7b-normal-pdf28-q28(3)": "blocked",
+      "7b-enhanced-pdf4-q1": "publishable",
+      "7b-enhanced-pdf4-q2": "publishable",
+      "7b-enhanced-pdf4-q3": "blocked",
+      "7b-enhanced-pdf4-q4": "blocked",
+      "7b-enhanced-pdf4-q5": "publishable",
+      "7b-enhanced-pdf4-q6": "publishable",
+      "7b-enhanced-pdf4-q7": "publishable",
+      "7b-enhanced-pdf4-q8": "publishable",
+      "7b-enhanced-pdf4-q10": "publishable",
+      "7b-enhanced-pdf4-q12": "publishable",
+      "7b-enhanced-pdf4-q13": "blocked",
+      "7b-enhanced-pdf5-q15": "blocked",
+      "7b-enhanced-pdf5-q17": "blocked",
+      "7b-enhanced-pdf5-q18": "publishable",
+      "7b-enhanced-pdf5-q20": "publishable",
+      "7b-enhanced-pdf5-q21(1)": "publishable",
+      "7b-enhanced-pdf5-q21(2)": "publishable",
+      "7b-enhanced-pdf6-q21(4)": "publishable",
+      "7b-enhanced-pdf6-q22(1)": "publishable",
+      "7b-enhanced-pdf6-q22(2)": "publishable",
+      "7b-enhanced-pdf6-q24": "publishable",
+      "7b-enhanced-pdf6-q25": "blocked",
+      "7b-enhanced-pdf7-q26": "publishable",
+      "7b-enhanced-pdf7-q27(1①)": "publishable",
+      "7b-enhanced-pdf7-q27(1②)": "publishable",
+      "7b-enhanced-pdf7-q28(2)": "blocked",
+      "7b-enhanced-pdf8-q1": "publishable",
+      "7b-enhanced-pdf8-q2": "publishable",
+      "7b-enhanced-pdf8-q3": "publishable",
+      "7b-enhanced-pdf8-q4": "publishable",
+      "7b-enhanced-pdf8-q5": "publishable",
+      "7b-enhanced-pdf8-q7": "publishable",
+      "7b-enhanced-pdf8-q8": "publishable",
+      "7b-enhanced-pdf8-q9": "blocked",
+      "7b-enhanced-pdf8-q11": "publishable",
+      "7b-enhanced-pdf8-q12": "publishable",
+      "7b-enhanced-pdf8-q14": "publishable",
+      "7b-enhanced-pdf9-q15": "publishable",
+      "7b-enhanced-pdf9-q17": "publishable",
+      "7b-enhanced-pdf9-q18": "publishable",
+      "7b-enhanced-pdf9-q19": "publishable",
+      "7b-enhanced-pdf9-q20": "blocked",
+      "7b-enhanced-pdf9-q21(2)": "publishable",
+      "7b-enhanced-pdf10-q22(1)": "publishable",
+      "7b-enhanced-pdf10-q24": "blocked",
+      "7b-enhanced-pdf10-q25(1)": "blocked",
+      "7b-enhanced-pdf10-q25(2)": "blocked",
+      "7b-enhanced-pdf11-q26(1)": "publishable",
+      "7b-enhanced-pdf11-q26(2)": "publishable",
+      "7b-enhanced-pdf11-q27": "blocked",
+      "7b-enhanced-pdf11-q28(1)": "publishable",
+      "7b-enhanced-pdf12-q1": "publishable",
+      "7b-enhanced-pdf12-q2": "publishable",
+      "7b-enhanced-pdf12-q3": "publishable",
+      "7b-enhanced-pdf12-q5": "publishable",
+      "7b-enhanced-pdf12-q7": "publishable",
+      "7b-enhanced-pdf13-q8": "publishable",
+      "7b-enhanced-pdf13-q9": "publishable",
+      "7b-enhanced-pdf13-q10": "publishable",
+      "7b-enhanced-pdf13-q11": "publishable",
+      "7b-enhanced-pdf13-q12": "publishable",
+      "7b-enhanced-pdf13-q13": "publishable",
+      "7b-enhanced-pdf13-q14": "blocked",
+      "7b-enhanced-pdf13-q15": "publishable",
+      "7b-enhanced-pdf13-q16": "blocked",
+      "7b-enhanced-pdf13-q17": "publishable",
+      "7b-enhanced-pdf13-q18": "publishable",
+      "7b-enhanced-pdf13-q20": "blocked",
+      "7b-enhanced-pdf14-q21": "publishable",
+      "7b-enhanced-pdf14-q22": "publishable",
+      "7b-enhanced-pdf14-q23": "publishable",
+      "7b-enhanced-pdf14-q24(1)": "publishable",
+      "7b-enhanced-pdf14-q24(2)": "blocked",
+      "7b-enhanced-pdf14-q24(3)": "blocked",
+      "7b-enhanced-pdf15-q25(1)": "publishable",
+      "7b-enhanced-pdf15-q25(2)": "publishable",
+      "7b-enhanced-pdf15-q26(1)": "blocked",
+      "7b-enhanced-pdf16-q27(1)": "publishable",
+      "7b-enhanced-pdf16-q27(2)": "publishable",
+      "7b-enhanced-pdf16-q28(1)": "publishable",
+      "7b-enhanced-pdf16-q28(2)": "publishable",
+      "7b-enhanced-pdf17-q1": "publishable",
+      "7b-enhanced-pdf17-q2": "publishable",
+      "7b-enhanced-pdf17-q3": "publishable",
+      "7b-enhanced-pdf17-q4": "publishable",
+      "7b-enhanced-pdf17-q5": "publishable",
+      "7b-enhanced-pdf17-q6": "publishable",
+      "7b-enhanced-pdf17-q7": "publishable",
+      "7b-enhanced-pdf17-q8": "publishable",
+      "7b-enhanced-pdf18-q9": "publishable",
+      "7b-enhanced-pdf18-q10": "blocked",
+      "7b-enhanced-pdf18-q11": "publishable",
+      "7b-enhanced-pdf18-q12": "publishable",
+      "7b-enhanced-pdf18-q13": "publishable",
+      "7b-enhanced-pdf18-q14": "publishable",
+      "7b-enhanced-pdf18-q15": "publishable",
+      "7b-enhanced-pdf18-q16": "publishable",
+      "7b-enhanced-pdf18-q17": "blocked",
+      "7b-enhanced-pdf18-q21(1)": "publishable",
+      "7b-enhanced-pdf18-q21(2)": "publishable",
+      "7b-enhanced-pdf19-q22": "publishable",
+      "7b-enhanced-pdf19-q24(1)": "blocked",
+      "7b-enhanced-pdf19-q24(2)": "blocked",
+      "7b-enhanced-pdf19-q25(1)": "blocked",
+      "7b-enhanced-pdf19-q25(2)": "blocked",
+      "7b-enhanced-pdf20-q26(1)": "blocked",
+      "7b-enhanced-pdf20-q26(2)": "blocked",
+      "7b-enhanced-pdf20-q27(1)": "publishable",
+      "7b-enhanced-pdf20-q27(2)": "blocked",
+      "7b-enhanced-pdf21-q28(1)": "publishable",
+      "7b-enhanced-pdf21-q28(3)": "blocked",
+      "7b-normal-pdf29-q1": "publishable",
+      "7b-normal-pdf29-q2": "blocked",
+      "7b-normal-pdf29-q3": "blocked",
+      "7b-normal-pdf29-q4": "publishable",
+      "7b-normal-pdf29-q5": "publishable",
+      "7b-normal-pdf30-q6": "publishable",
+      "7b-normal-pdf30-q7": "publishable",
+      "7b-normal-pdf30-q8": "blocked",
+      "7b-normal-pdf30-q9": "blocked",
+      "7b-normal-pdf30-q10": "blocked",
+      "7b-normal-pdf30-q11": "blocked",
+      "7b-normal-pdf30-q12": "blocked",
+      "7b-normal-pdf31-q13(1)": "publishable",
+      "7b-normal-pdf31-q13(2)": "blocked",
+      "7b-normal-pdf31-q14(1)": "blocked",
+      "7b-normal-pdf31-q14(2)": "blocked",
+      "7b-normal-pdf31-q14(3)": "blocked",
+      "7b-normal-pdf31-q14(4)": "blocked",
+      "7b-normal-pdf31-q14(5)": "blocked",
+      "7b-normal-pdf32-q1": "blocked",
+      "7b-normal-pdf32-q2": "publishable",
+      "7b-normal-pdf32-q3": "publishable",
+      "7b-normal-pdf32-q4": "blocked",
+      "7b-normal-pdf32-q5": "publishable",
+      "7b-normal-pdf32-q6": "blocked",
+      "7b-normal-pdf32-q7": "publishable",
+      "7b-normal-pdf32-q8": "blocked",
+      "7b-normal-pdf33-q9": "publishable",
+      "7b-normal-pdf33-q10": "publishable",
+      "7b-normal-pdf33-q11(1)": "publishable",
+      "7b-normal-pdf33-q11(2)": "blocked",
+      "7b-normal-pdf33-q11(3)": "blocked",
+      "7b-normal-pdf33-q12": "publishable",
+      "7b-normal-pdf33-q13": "blocked",
+      "7b-normal-pdf33-q14(1)": "blocked",
+      "7b-normal-pdf33-q14(2)": "blocked",
+      "7b-normal-pdf34-q1": "blocked",
+      "7b-normal-pdf34-q2": "blocked",
+      "7b-normal-pdf34-q3": "blocked",
+      "7b-normal-pdf34-q4": "blocked",
+      "7b-normal-pdf34-q5": "blocked",
+      "7b-normal-pdf34-q6": "publishable",
+      "7b-normal-pdf34-q7": "publishable",
+      "7b-normal-pdf34-q8": "blocked",
+      "7b-normal-pdf34-q9": "publishable",
+      "7b-normal-pdf34-q10": "publishable",
+      "7b-normal-pdf35-q11(1)": "publishable",
+      "7b-normal-pdf35-q11(2)": "blocked",
+      "7b-normal-pdf35-q11(3)": "blocked",
+      "7b-normal-pdf35-q12": "blocked",
+      "7b-normal-pdf35-q13": "publishable",
+      "7b-normal-pdf35-q14(1)": "publishable",
+      "7b-normal-pdf35-q14(2)": "blocked",
+      "7b-normal-pdf36-q1": "blocked",
+      "7b-normal-pdf36-q2": "blocked",
+      "7b-normal-pdf36-q3": "blocked",
+      "7b-normal-pdf36-q4": "blocked",
+      "7b-normal-pdf36-q5": "publishable",
+      "7b-normal-pdf36-q6": "blocked",
+      "7b-normal-pdf37-q7": "blocked",
+      "7b-normal-pdf37-q8": "publishable",
+      "7b-normal-pdf37-q9": "blocked",
+      "7b-normal-pdf37-q10": "blocked",
+      "7b-normal-pdf37-q11": "publishable",
+      "7b-normal-pdf37-q12": "blocked",
+      "7b-normal-pdf38-q13": "blocked",
+      "7b-normal-pdf38-q14": "publishable",
+      "7b-normal-pdf39-q1": "blocked",
+      "7b-normal-pdf39-q2": "blocked",
+      "7b-normal-pdf39-q3": "publishable",
+      "7b-normal-pdf39-q4": "blocked",
+      "7b-normal-pdf39-q5": "publishable",
+      "7b-normal-pdf39-q6": "blocked",
+      "7b-normal-pdf39-q7": "blocked",
+      "7b-normal-pdf40-q8": "blocked",
+      "7b-normal-pdf40-q9": "publishable",
+      "7b-normal-pdf40-q10": "blocked",
+      "7b-normal-pdf40-q11": "publishable",
+      "7b-normal-pdf41-q12": "publishable",
+      "7b-normal-pdf41-q13": "blocked",
+      "7b-normal-pdf41-q14(1)": "blocked",
+      "7b-normal-pdf41-q14(2)": "publishable",
+      "7b-normal-pdf41-q14(3)": "blocked",
+      "7b-normal-pdf42-q1": "publishable",
+      "7b-normal-pdf42-q2": "blocked",
+      "7b-normal-pdf42-q3": "blocked",
+      "7b-normal-pdf42-q4": "blocked",
+      "7b-normal-pdf43-q5": "publishable",
+      "7b-normal-pdf43-q6": "blocked",
+      "7b-normal-pdf43-q7": "publishable",
+      "7b-normal-pdf43-q8": "blocked",
+      "7b-normal-pdf43-q9": "publishable",
+      "7b-normal-pdf43-q10": "publishable",
+      "7b-normal-pdf44-q11": "blocked",
+      "7b-normal-pdf44-q12": "publishable",
+      "7b-normal-pdf44-q13": "blocked",
+      "7b-normal-pdf44-q14(1)": "blocked",
+      "7b-normal-pdf44-q14(2①)": "blocked",
+      "7b-normal-pdf44-q14(2②)": "publishable",
+      "7b-normal-pdf45-q1": "blocked",
+      "7b-normal-pdf45-q2": "blocked",
+      "7b-normal-pdf45-q3": "blocked",
+      "7b-normal-pdf45-q4": "blocked",
+      "7b-normal-pdf45-q5": "publishable",
+      "7b-normal-pdf45-q6": "blocked",
+      "7b-normal-pdf45-q7": "publishable",
+      "7b-normal-pdf46-q8": "blocked",
+      "7b-normal-pdf46-q9": "publishable",
+      "7b-normal-pdf46-q10": "blocked",
+      "7b-normal-pdf46-q11(方法一)": "blocked",
+      "7b-normal-pdf46-q11(方法二)": "blocked",
+      "7b-normal-pdf47-q12": "blocked",
+      "7b-normal-pdf47-q13": "publishable",
+      "7b-normal-pdf47-q14(1①)": "blocked",
+      "7b-normal-pdf47-q14(1②)": "blocked",
+      "7b-normal-pdf47-q14(2①)": "publishable",
+      "7b-normal-pdf47-q14(2②)": "blocked",
+      "7b-normal-pdf48-q1": "blocked",
+      "7b-normal-pdf48-q2": "publishable",
+      "7b-normal-pdf48-q3": "blocked",
+      "7b-normal-pdf48-q4": "blocked",
+      "7b-normal-pdf48-q5": "blocked",
+      "7b-normal-pdf48-q6": "blocked",
+      "7b-normal-pdf48-q7": "publishable",
+      "7b-normal-pdf49-q8": "publishable",
+      "7b-normal-pdf49-q9": "publishable",
+      "7b-normal-pdf49-q10": "publishable",
+      "7b-normal-pdf49-q11": "publishable",
+      "7b-normal-pdf49-q12": "blocked",
+      "7b-normal-pdf50-q13": "blocked",
+      "7b-normal-pdf50-q14(1)": "blocked",
+      "7b-normal-pdf50-q14(2)": "publishable",
+      "7b-normal-pdf51-q1": "blocked",
+      "7b-normal-pdf51-q2": "blocked",
+      "7b-normal-pdf51-q3": "blocked",
+      "7b-normal-pdf51-q4": "publishable",
+      "7b-normal-pdf52-q5": "blocked",
+      "7b-normal-pdf52-q6": "blocked",
+      "7b-normal-pdf52-q7(1)": "publishable",
+      "7b-normal-pdf52-q7(2)": "blocked",
+      "7b-normal-pdf52-q8": "blocked",
+      "7b-normal-pdf52-q9": "blocked",
+      "7b-normal-pdf52-q10": "publishable",
+      "7b-normal-pdf52-q11(1①)": "blocked",
+      "7b-normal-pdf53-q11(1②)": "blocked",
+      "7b-normal-pdf53-q11(2)": "blocked",
+      "7b-normal-pdf53-q12": "blocked",
+      "7b-normal-pdf53-q13": "blocked",
+      "7b-normal-pdf54-q14(1)": "blocked",
+      "7b-normal-pdf54-q14(2)": "blocked",
+      "7b-normal-pdf54-q14(3)": "publishable",
+      "7b-normal-pdf55-q1": "publishable",
+      "7b-normal-pdf55-q2": "blocked",
+      "7b-normal-pdf55-q3": "publishable",
+      "7b-normal-pdf55-q4": "publishable",
+      "7b-normal-pdf55-q5": "blocked",
+      "7b-normal-pdf55-q6": "publishable",
+      "7b-normal-pdf55-q7": "blocked",
+      "7b-normal-pdf55-q8": "blocked",
+      "7b-normal-pdf55-q9": "blocked",
+      "7b-normal-pdf55-q10": "blocked",
+      "7b-normal-pdf56-q11(1)": "publishable",
+      "7b-normal-pdf56-q11(2)": "publishable",
+      "7b-normal-pdf56-q11(3)": "blocked",
+      "7b-normal-pdf56-q12(1)": "blocked",
+      "7b-normal-pdf56-q12(2)": "blocked",
+      "7b-normal-pdf56-q13": "publishable",
+      "7b-normal-pdf57-q14(1)": "blocked",
+      "7b-normal-pdf57-q14(2)": "blocked",
+      "7b-normal-pdf57-q14(3)": "blocked",
+      "7b-normal-pdf58-q1": "blocked",
+      "7b-normal-pdf58-q2": "blocked",
+      "7b-normal-pdf58-q3": "publishable",
+      "7b-normal-pdf58-q4": "publishable",
+      "7b-normal-pdf58-q5": "blocked",
+      "7b-normal-pdf58-q6": "blocked",
+      "7b-normal-pdf58-q7": "blocked",
+      "7b-normal-pdf59-q8(1)": "blocked",
+      "7b-normal-pdf59-q8(2)": "blocked",
+      "7b-normal-pdf59-q8(3)": "blocked",
+      "7b-normal-pdf59-q8(4)": "blocked",
+      "7b-normal-pdf59-q8(5)": "blocked",
+      "7b-normal-pdf59-q9": "blocked",
+      "7b-normal-pdf59-q10": "publishable",
+      "7b-normal-pdf59-q11(1)": "publishable",
+      "7b-normal-pdf59-q11(2)": "blocked",
+      "7b-normal-pdf60-q12": "publishable",
+      "7b-normal-pdf60-q13": "blocked",
+      "7b-normal-pdf60-q14(1)": "blocked",
+      "7b-normal-pdf60-q14(2)": "blocked",
+      "7b-normal-pdf60-q14(3)": "blocked",
+      "7b-normal-pdf61-q1": "blocked",
+      "7b-normal-pdf61-q2": "blocked",
+      "7b-normal-pdf61-q3": "blocked",
+      "7b-normal-pdf61-q4": "blocked",
+      "7b-normal-pdf61-q5": "blocked",
+      "7b-normal-pdf61-q6": "blocked",
+      "7b-normal-pdf61-q7": "blocked",
+      "7b-normal-pdf61-q8": "blocked",
+      "7b-normal-pdf61-q9": "blocked",
+      "7b-normal-pdf62-q10": "blocked",
+      "7b-normal-pdf62-q11(小明命题)": "blocked",
+      "7b-normal-pdf62-q11(小丽命题)": "blocked",
+      "7b-normal-pdf62-q12": "publishable",
+      "7b-normal-pdf63-q13(1)": "blocked",
+      "7b-normal-pdf63-q13(2)": "blocked",
+      "7b-normal-pdf63-q14(1)": "publishable",
+      "7b-normal-pdf63-q14(2①)": "blocked",
+      "7b-normal-pdf63-q14(2②)": "blocked",
+      "7b-normal-pdf64-q1": "blocked",
+      "7b-normal-pdf64-q2": "blocked",
+      "7b-normal-pdf64-q3": "blocked",
+      "7b-normal-pdf64-q4": "blocked",
+      "7b-normal-pdf64-q5": "blocked",
+      "7b-normal-pdf64-q6": "blocked",
+      "7b-normal-pdf65-q7": "publishable",
+      "7b-normal-pdf65-q8": "blocked",
+      "7b-normal-pdf65-q9": "publishable",
+      "7b-normal-pdf65-q10": "blocked",
+      "7b-normal-pdf65-q11": "blocked",
+      "7b-normal-pdf65-q12": "blocked",
+      "7b-normal-pdf65-q13": "blocked",
+      "7b-normal-pdf65-q14": "publishable",
+      "7b-normal-pdf65-q15": "blocked",
+      "7b-normal-pdf65-q16": "publishable",
+      "7b-normal-pdf65-q17": "blocked",
+      "7b-normal-pdf66-q18": "publishable",
+      "7b-normal-pdf66-q19": "publishable",
+      "7b-normal-pdf66-q20": "publishable",
+      "7b-normal-pdf66-q21": "blocked",
+      "7b-normal-pdf66-q22(1)": "blocked",
+      "7b-normal-pdf66-q22(2)": "publishable",
+      "7b-normal-pdf67-q23": "blocked",
+      "7b-normal-pdf67-q24": "blocked",
+      "7b-normal-pdf67-q25(1)": "blocked",
+      "7b-normal-pdf67-q25(2)": "blocked",
+      "7b-normal-pdf68-q26(1①)": "publishable",
+      "7b-normal-pdf68-q26(1②)": "blocked",
+      "7b-normal-pdf68-q26(2)": "blocked",
+      "7b-normal-pdf69-q1": "blocked",
+      "7b-normal-pdf69-q2": "publishable",
+      "7b-normal-pdf69-q3": "publishable",
+      "7b-normal-pdf69-q4": "blocked",
+      "7b-normal-pdf69-q5": "blocked",
+      "7b-normal-pdf69-q6": "blocked",
+      "7b-normal-pdf69-q7": "blocked",
+      "7b-normal-pdf69-q8(1)": "publishable",
+      "7b-normal-pdf69-q8(2)": "publishable",
+      "7b-normal-pdf69-q8(3)": "publishable",
+      "7b-normal-pdf70-q9": "publishable",
+      "7b-normal-pdf70-q10": "publishable",
+      "7b-normal-pdf70-q11": "publishable",
+      "7b-normal-pdf70-q12": "publishable",
+      "7b-normal-pdf70-q13": "blocked",
+      "7b-normal-pdf70-q14(1)": "publishable",
+      "7b-normal-pdf70-q14(2)": "blocked",
+      "7b-normal-pdf71-q1": "blocked",
+      "7b-normal-pdf71-q2": "blocked",
+      "7b-normal-pdf71-q3": "publishable",
+      "7b-normal-pdf71-q4": "publishable",
+      "7b-normal-pdf71-q5": "publishable",
+      "7b-normal-pdf71-q6": "blocked",
+      "7b-normal-pdf71-q7": "blocked",
+      "7b-normal-pdf71-q8": "blocked",
+      "7b-normal-pdf71-q9": "publishable",
+      "7b-normal-pdf71-q10": "blocked",
+      "7b-normal-pdf72-q11(1)": "blocked",
+      "7b-normal-pdf72-q11(2)": "publishable",
+      "7b-normal-pdf72-q12": "publishable",
+      "7b-normal-pdf72-q13(1)": "publishable",
+      "7b-normal-pdf72-q13(2)": "blocked",
+      "7b-normal-pdf72-q13(3)": "publishable",
+      "7b-normal-pdf73-q1": "blocked",
+      "7b-normal-pdf73-q2": "publishable",
+      "7b-normal-pdf73-q3": "blocked",
+      "7b-normal-pdf73-q4": "blocked",
+      "7b-normal-pdf73-q5": "publishable",
+      "7b-normal-pdf73-q6": "publishable",
+      "7b-normal-pdf73-q7": "blocked",
+      "7b-normal-pdf73-q8": "publishable",
+      "7b-normal-pdf73-q9": "publishable",
+      "7b-normal-pdf73-q10": "blocked",
+      "7b-normal-pdf74-q11": "publishable",
+      "7b-normal-pdf74-q12": "publishable",
+      "7b-normal-pdf74-q13(1)": "blocked",
+      "7b-normal-pdf74-q13(2)": "blocked",
+      "7b-normal-pdf74-q14(感知)": "blocked",
+      "7b-normal-pdf74-q14(探究)": "blocked",
+      "7b-normal-pdf74-q14(拓展)": "publishable",
+      "7b-normal-pdf75-q1": "blocked",
+      "7b-normal-pdf75-q2": "blocked",
+      "7b-normal-pdf75-q3": "publishable",
+      "7b-normal-pdf75-q4": "publishable",
+      "7b-normal-pdf75-q5": "publishable",
+      "7b-normal-pdf75-q6": "blocked",
+      "7b-normal-pdf75-q7": "blocked",
+      "7b-normal-pdf75-q8": "blocked",
+      "7b-normal-pdf75-q9": "publishable",
+      "7b-normal-pdf76-q10": "publishable",
+      "7b-normal-pdf76-q11": "blocked",
+      "7b-normal-pdf76-q12": "blocked",
+      "7b-normal-pdf76-q13(1)": "publishable",
+      "7b-normal-pdf76-q13(2)": "blocked",
+      "7b-normal-pdf77-q14(1)": "blocked",
+      "7b-normal-pdf77-q14(2)": "blocked",
+      "7b-normal-pdf77-q14(3)": "blocked",
+      "7b-normal-pdf78-q1": "publishable",
+      "7b-normal-pdf78-q2": "blocked",
+      "7b-normal-pdf78-q3": "blocked",
+      "7b-normal-pdf78-q4": "blocked",
+      "7b-normal-pdf78-q5": "blocked",
+      "7b-normal-pdf78-q6": "blocked",
+      "7b-normal-pdf78-q7": "publishable",
+      "7b-normal-pdf78-q8": "blocked",
+      "7b-normal-pdf79-q9": "publishable",
+      "7b-normal-pdf79-q10": "publishable",
+      "7b-normal-pdf79-q11": "blocked",
+      "7b-normal-pdf79-q12": "publishable",
+      "7b-normal-pdf80-q13(1)": "publishable",
+      "7b-normal-pdf80-q13(2)": "blocked",
+      "7b-normal-pdf80-q14(1)": "blocked",
+      "7b-normal-pdf80-q14(2)": "blocked",
+      "7b-normal-pdf80-q14(3)": "publishable",
+      "7b-enhanced-pdf116-q1": "blocked",
+      "7b-enhanced-pdf116-q2": "blocked",
+      "7b-enhanced-pdf116-q3": "blocked",
+      "7b-enhanced-pdf116-q4": "blocked",
+      "7b-enhanced-pdf116-q5": "blocked",
+      "7b-enhanced-pdf116-q6": "blocked",
+      "7b-enhanced-pdf116-q7": "blocked",
+      "7b-enhanced-pdf116-q8": "blocked",
+      "7b-enhanced-pdf117-q9": "blocked",
+      "7b-enhanced-pdf117-q10": "blocked",
+      "7b-enhanced-pdf117-q11": "publishable",
+      "7b-enhanced-pdf117-q12": "blocked",
+      "7b-enhanced-pdf117-q13": "blocked",
+      "7b-enhanced-pdf117-q14": "blocked",
+      "7b-enhanced-pdf117-q15": "blocked",
+      "7b-enhanced-pdf117-q16": "blocked",
+      "7b-enhanced-pdf117-q17": "blocked",
+      "7b-enhanced-pdf117-q18": "blocked",
+      "7b-enhanced-pdf118-q19": "blocked",
+      "7b-enhanced-pdf118-q20": "blocked",
+      "7b-enhanced-pdf118-q21(1)": "blocked",
+      "7b-enhanced-pdf118-q21(2)": "blocked",
+      "7b-enhanced-pdf118-q22(1)": "blocked",
+      "7b-enhanced-pdf118-q22(2)": "blocked",
+      "7b-enhanced-pdf118-q22(3)": "blocked",
+      "7b-enhanced-pdf119-q23": "blocked",
+      "7b-enhanced-pdf119-q24(1)": "blocked",
+      "7b-enhanced-pdf119-q24(2)": "blocked",
+      "7b-enhanced-pdf119-q25": "blocked",
+      "7b-enhanced-pdf120-q26(任务1)": "publishable",
+      "7b-enhanced-pdf120-q26(任务2)": "blocked",
+      "7b-enhanced-pdf120-q26(任务3)": "blocked",
+      "7b-enhanced-pdf120-q27(1)": "blocked",
+      "7b-enhanced-pdf120-q27(2)": "blocked",
+      "7b-enhanced-pdf120-q27(3)": "blocked",
+      "7b-normal-pdf81-q1": "blocked",
+      "7b-normal-pdf81-q2": "publishable",
+      "7b-normal-pdf81-q3": "blocked",
+      "7b-normal-pdf81-q4": "publishable",
+      "7b-normal-pdf81-q5": "blocked",
+      "7b-normal-pdf81-q6": "publishable",
+      "7b-normal-pdf81-q7": "blocked",
+      "7b-normal-pdf82-q8": "blocked",
+      "7b-normal-pdf82-q9": "publishable",
+      "7b-normal-pdf82-q10": "publishable",
+      "7b-normal-pdf82-q11": "publishable",
+      "7b-normal-pdf82-q12": "blocked",
+      "7b-normal-pdf82-q13(1)": "blocked",
+      "7b-normal-pdf82-q13(2)": "blocked",
+      "7b-normal-pdf83-q14(1)": "publishable",
+      "7b-normal-pdf83-q14(2①)": "publishable",
+      "7b-normal-pdf83-q14(2②)": "publishable",
+      "7b-normal-pdf83-q14(2③)": "publishable",
+      "7b-enhanced-pdf121-q1": "blocked",
+      "7b-enhanced-pdf121-q2": "blocked",
+      "7b-enhanced-pdf121-q3": "publishable",
+      "7b-enhanced-pdf121-q4": "blocked",
+      "7b-enhanced-pdf121-q5": "blocked",
+      "7b-enhanced-pdf121-q6": "publishable",
+      "7b-enhanced-pdf122-q7": "blocked",
+      "7b-enhanced-pdf122-q8": "blocked",
+      "7b-enhanced-pdf122-q9": "publishable",
+      "7b-enhanced-pdf122-q10": "blocked",
+      "7b-enhanced-pdf122-q11": "publishable",
+      "7b-enhanced-pdf122-q12": "blocked",
+      "7b-enhanced-pdf122-q13": "blocked",
+      "7b-enhanced-pdf122-q14": "blocked",
+      "7b-enhanced-pdf123-q15": "blocked",
+      "7b-enhanced-pdf123-q16": "blocked",
+      "7b-enhanced-pdf123-q17": "blocked",
+      "7b-enhanced-pdf123-q18": "publishable",
+      "7b-enhanced-pdf123-q19": "blocked",
+      "7b-enhanced-pdf123-q20": "publishable",
+      "7b-enhanced-pdf124-q21(1)": "blocked",
+      "7b-enhanced-pdf124-q21(2)": "blocked",
+      "7b-enhanced-pdf124-q22(1)": "blocked",
+      "7b-enhanced-pdf124-q22(2)": "blocked",
+      "7b-enhanced-pdf124-q22(3)": "blocked",
+      "7b-enhanced-pdf124-q23": "blocked",
+      "7b-enhanced-pdf125-q24(1)": "blocked",
+      "7b-enhanced-pdf125-q24(2)": "blocked",
+      "7b-enhanced-pdf125-q25(1)": "publishable",
+      "7b-enhanced-pdf125-q25(2)": "blocked",
+      "7b-enhanced-pdf125-q26(1)": "blocked",
+      "7b-enhanced-pdf125-q26(2)": "blocked",
+      "7b-enhanced-pdf125-q26(3)": "publishable",
+      "7b-enhanced-pdf126-q27(操作发现)": "blocked",
+      "7b-enhanced-pdf126-q27(问题解决)": "blocked",
+      "7b-enhanced-pdf126-q27(延伸探究)": "blocked",
+      "7b-normal-pdf84-q1": "publishable",
+      "7b-normal-pdf84-q2": "publishable",
+      "7b-normal-pdf84-q3": "blocked",
+      "7b-normal-pdf84-q4": "blocked",
+      "7b-normal-pdf84-q5": "blocked",
+      "7b-normal-pdf84-q6": "blocked",
+      "7b-normal-pdf84-q7": "publishable",
+      "7b-normal-pdf84-q8": "blocked",
+      "7b-normal-pdf85-q9": "publishable",
+      "7b-normal-pdf85-q10": "publishable",
+      "7b-normal-pdf85-q11(1)": "blocked",
+      "7b-normal-pdf85-q11(2)": "publishable",
+      "7b-normal-pdf85-q12": "publishable",
+      "7b-normal-pdf85-q13(1)": "blocked",
+      "7b-normal-pdf85-q13(2)": "publishable",
+      "7b-normal-pdf85-q14": "blocked",
+      "7b-normal-pdf86-q1": "publishable",
+      "7b-normal-pdf86-q2": "blocked",
+      "7b-normal-pdf86-q3": "blocked",
+      "7b-normal-pdf86-q4": "blocked",
+      "7b-normal-pdf86-q5": "blocked",
+      "7b-normal-pdf86-q6": "publishable",
+      "7b-normal-pdf86-q7": "blocked",
+      "7b-normal-pdf87-q8": "publishable",
+      "7b-normal-pdf87-q9": "blocked",
+      "7b-normal-pdf87-q10": "publishable",
+      "7b-normal-pdf87-q11(1)": "blocked",
+      "7b-normal-pdf87-q11(2)": "blocked",
+      "7b-normal-pdf87-q12(1)": "blocked",
+      "7b-normal-pdf87-q12(2)": "blocked",
+      "7b-normal-pdf88-q13(1)": "blocked",
+      "7b-normal-pdf88-q13(2)": "blocked",
+      "7b-normal-pdf88-q13(3)": "publishable",
+      "7b-normal-pdf89-q1": "publishable",
+      "7b-normal-pdf89-q2": "publishable",
+      "7b-normal-pdf89-q3": "publishable",
+      "7b-normal-pdf89-q4": "blocked",
+      "7b-normal-pdf89-q5": "blocked",
+      "7b-normal-pdf89-q6": "blocked",
+      "7b-normal-pdf90-q7": "publishable",
+      "7b-normal-pdf90-q8": "publishable",
+      "7b-normal-pdf90-q9": "blocked",
+      "7b-normal-pdf90-q10": "publishable",
+      "7b-normal-pdf91-q11(1)": "blocked",
+      "7b-normal-pdf91-q11(2)": "publishable",
+      "7b-normal-pdf91-q12(1)": "publishable",
+      "7b-normal-pdf91-q12(2)": "blocked",
+      "7b-enhanced-pdf50-q1": "blocked",
+      "7b-enhanced-pdf50-q2": "blocked",
+      "7b-enhanced-pdf50-q3": "publishable",
+      "7b-enhanced-pdf50-q4": "publishable",
+      "7b-enhanced-pdf50-q5": "publishable",
+      "7b-enhanced-pdf51-q6": "publishable",
+      "7b-enhanced-pdf51-q7": "blocked",
+      "7b-enhanced-pdf51-q8": "blocked",
+      "7b-enhanced-pdf51-q9": "blocked",
+      "7b-enhanced-pdf51-q10": "blocked",
+      "7b-enhanced-pdf51-q11": "blocked",
+      "7b-enhanced-pdf51-q12": "blocked",
+      "7b-enhanced-pdf51-q13": "publishable",
+      "7b-enhanced-pdf51-q14": "publishable",
+      "7b-enhanced-pdf51-q15": "blocked",
+      "7b-enhanced-pdf51-q16": "publishable",
+      "7b-enhanced-pdf51-q17": "blocked",
+      "7b-enhanced-pdf51-q18": "publishable",
+      "7b-enhanced-pdf51-q19": "publishable",
+      "7b-enhanced-pdf52-q20": "publishable",
+      "7b-enhanced-pdf52-q21(1)": "publishable",
+      "7b-enhanced-pdf52-q21(2)": "blocked",
+      "7b-enhanced-pdf52-q21(3)": "publishable",
+      "7b-enhanced-pdf52-q22(1)": "publishable",
+      "7b-enhanced-pdf52-q22(2)": "blocked",
+      "7b-enhanced-pdf52-q23": "publishable",
+      "7b-enhanced-pdf53-q24": "publishable",
+      "7b-enhanced-pdf53-q25": "publishable",
+      "7b-enhanced-pdf53-q26(1)": "publishable",
+      "7b-enhanced-pdf53-q26(2)": "publishable",
+      "7b-enhanced-pdf54-q27(1)": "publishable",
+      "7b-enhanced-pdf54-q27(2)": "publishable",
+      "7b-enhanced-pdf54-q28": "blocked",
+      "7b-enhanced-pdf54-q29(1)": "blocked",
+      "7b-enhanced-pdf54-q29(2)": "blocked",
+      "7b-enhanced-pdf54-q29(3)": "publishable",
+      "7b-enhanced-pdf127-q1": "blocked",
+      "7b-enhanced-pdf127-q2": "blocked",
+      "7b-enhanced-pdf127-q3": "blocked",
+      "7b-enhanced-pdf127-q4": "blocked",
+      "7b-enhanced-pdf127-q5": "publishable",
+      "7b-enhanced-pdf127-q6": "blocked",
+      "7b-enhanced-pdf128-q7": "blocked",
+      "7b-enhanced-pdf128-q8": "blocked",
+      "7b-enhanced-pdf128-q9": "publishable",
+      "7b-enhanced-pdf128-q10": "blocked",
+      "7b-enhanced-pdf128-q11": "publishable",
+      "7b-enhanced-pdf128-q12": "blocked",
+      "7b-enhanced-pdf128-q13": "blocked",
+      "7b-enhanced-pdf128-q14": "blocked",
+      "7b-enhanced-pdf129-q15": "publishable",
+      "7b-enhanced-pdf129-q16": "blocked",
+      "7b-enhanced-pdf129-q18": "publishable",
+      "7b-enhanced-pdf129-q19": "publishable",
+      "7b-enhanced-pdf129-q20": "publishable",
+      "7b-enhanced-pdf129-q21(1)": "blocked",
+      "7b-enhanced-pdf129-q21(2)": "blocked",
+      "7b-enhanced-pdf130-q22(1)": "publishable",
+      "7b-enhanced-pdf130-q22(2)": "blocked",
+      "7b-enhanced-pdf130-q23": "publishable",
+      "7b-enhanced-pdf130-q24(1)": "blocked",
+      "7b-enhanced-pdf130-q24(2)": "blocked",
+      "7b-enhanced-pdf131-q25(1)": "blocked",
+      "7b-enhanced-pdf131-q25(2)": "blocked",
+      "7b-enhanced-pdf131-q25(3)": "blocked",
+      "7b-enhanced-pdf131-q26(1)": "publishable",
+      "7b-enhanced-pdf131-q26(2)": "blocked",
+      "7b-enhanced-pdf132-q27(1)": "blocked",
+      "7b-enhanced-pdf132-q27(2)": "publishable",
+      "7b-enhanced-pdf132-q27(3)": "blocked",
+      "7b-enhanced-pdf133-q1": "publishable",
+      "7b-enhanced-pdf133-q2": "blocked",
+      "7b-enhanced-pdf133-q4": "blocked",
+      "7b-enhanced-pdf133-q5": "publishable",
+      "7b-enhanced-pdf133-q6": "blocked",
+      "7b-enhanced-pdf134-q7": "blocked",
+      "7b-enhanced-pdf134-q8": "blocked",
+      "7b-enhanced-pdf134-q9": "publishable",
+      "7b-enhanced-pdf134-q10": "blocked",
+      "7b-enhanced-pdf134-q11": "blocked",
+      "7b-enhanced-pdf134-q12": "blocked",
+      "7b-enhanced-pdf134-q13": "blocked",
+      "7b-enhanced-pdf134-q14": "blocked",
+      "7b-enhanced-pdf134-q15": "blocked",
+      "7b-enhanced-pdf135-q16": "publishable",
+      "7b-enhanced-pdf135-q17": "blocked",
+      "7b-enhanced-pdf135-q18": "publishable",
+      "7b-enhanced-pdf135-q19": "blocked",
+      "7b-enhanced-pdf135-q20": "blocked",
+      "7b-enhanced-pdf135-q21(1)": "blocked",
+      "7b-enhanced-pdf135-q21(2)": "blocked",
+      "7b-enhanced-pdf136-q22(1)": "publishable",
+      "7b-enhanced-pdf136-q22(2)": "blocked",
+      "7b-enhanced-pdf136-q23(1)": "blocked",
+      "7b-enhanced-pdf136-q23(2)": "blocked",
+      "7b-enhanced-pdf136-q24(1)": "blocked",
+      "7b-enhanced-pdf136-q24(2)": "blocked",
+      "7b-enhanced-pdf137-q25(任务1)": "publishable",
+      "7b-enhanced-pdf137-q25(任务2)": "blocked",
+      "7b-enhanced-pdf137-q25(任务3)": "publishable",
+      "7b-enhanced-pdf137-q26(1)": "blocked",
+      "7b-enhanced-pdf137-q26(2)": "blocked",
+      "7b-enhanced-pdf137-q26(3)": "blocked",
+      "7b-enhanced-pdf138-q27(1①)": "blocked",
+      "7b-enhanced-pdf138-q27(1②)": "blocked",
+      "7b-enhanced-pdf138-q27(2)": "blocked",
+      "7b-normal-pdf92-q1": "blocked",
+      "7b-normal-pdf92-q2": "blocked",
+      "7b-normal-pdf92-q3": "blocked",
+      "7b-normal-pdf92-q4": "blocked",
+      "7b-normal-pdf92-q5": "publishable",
+      "7b-normal-pdf92-q6": "blocked",
+      "7b-normal-pdf92-q7": "blocked",
+      "7b-normal-pdf92-q8": "blocked",
+      "7b-normal-pdf93-q9": "blocked",
+      "7b-normal-pdf93-q10(1)": "publishable",
+      "7b-normal-pdf93-q10(2)": "blocked",
+      "7b-normal-pdf93-q11": "blocked",
+      "7b-normal-pdf93-q12": "blocked",
+      "7b-normal-pdf94-q13(1)": "blocked",
+      "7b-normal-pdf94-q13(2)": "blocked",
+      "7b-normal-pdf94-q14": "blocked",
+      "7b-normal-pdf94-q15(基础巩固)": "publishable",
+      "7b-normal-pdf94-q15(尝试应用)": "blocked",
+      "7b-normal-pdf94-q15(拓展提高)": "publishable",
+      "7b-normal-pdf95-q1": "blocked",
+      "7b-normal-pdf95-q2": "blocked",
+      "7b-normal-pdf95-q3": "blocked",
+      "7b-normal-pdf95-q4(1)": "blocked",
+      "7b-normal-pdf95-q4(2)": "publishable",
+      "7b-normal-pdf95-q5": "publishable",
+      "7b-normal-pdf95-q6": "blocked",
+      "7b-normal-pdf95-q7": "publishable",
+      "7b-normal-pdf96-q8": "blocked",
+      "7b-normal-pdf96-q9": "blocked",
+      "7b-normal-pdf96-q10": "publishable",
+      "7b-normal-pdf96-q11": "publishable",
+      "7b-normal-pdf96-q12(1)": "blocked",
+      "7b-normal-pdf96-q12(2)": "blocked",
+      "7b-normal-pdf97-q13": "blocked",
+      "7b-normal-pdf97-q14(1)": "blocked",
+      "7b-normal-pdf97-q14(2)": "publishable",
+      "7b-enhanced-pdf55-q1": "blocked",
+      "7b-enhanced-pdf55-q2": "blocked",
+      "7b-enhanced-pdf55-q3": "blocked",
+      "7b-enhanced-pdf55-q4": "blocked",
+      "7b-enhanced-pdf55-q5": "blocked",
+      "7b-enhanced-pdf55-q6": "blocked",
+      "7b-enhanced-pdf56-q7": "blocked",
+      "7b-enhanced-pdf56-q8": "blocked",
+      "7b-enhanced-pdf56-q9": "blocked",
+      "7b-enhanced-pdf56-q10": "blocked",
+      "7b-enhanced-pdf56-q11": "blocked",
+      "7b-enhanced-pdf56-q12": "blocked",
+      "7b-enhanced-pdf56-q13": "blocked",
+      "7b-enhanced-pdf56-q14": "blocked",
+      "7b-enhanced-pdf56-q15": "blocked",
+      "7b-enhanced-pdf57-q16": "publishable",
+      "7b-enhanced-pdf57-q17": "blocked",
+      "7b-enhanced-pdf57-q18": "blocked",
+      "7b-enhanced-pdf57-q19": "blocked",
+      "7b-enhanced-pdf57-q20": "blocked",
+      "7b-enhanced-pdf57-q21": "blocked",
+      "7b-enhanced-pdf58-q22": "blocked",
+      "7b-enhanced-pdf58-q23": "publishable",
+      "7b-enhanced-pdf58-q24(1)": "blocked",
+      "7b-enhanced-pdf58-q24(2)": "blocked",
+      "7b-enhanced-pdf59-q25(1)": "blocked",
+      "7b-enhanced-pdf59-q25(2)": "blocked",
+      "7b-enhanced-pdf59-q26(1)": "publishable",
+      "7b-enhanced-pdf59-q26(2)": "blocked",
+      "7b-enhanced-pdf59-q27(1)": "blocked",
+      "7b-enhanced-pdf59-q27(2)": "blocked",
+      "7b-enhanced-pdf60-q28(1)": "blocked",
+      "7b-enhanced-pdf60-q28(2)": "blocked",
+      "7b-enhanced-pdf60-q28(3)": "publishable",
+      "7b-enhanced-pdf60-q29(1)": "blocked",
+      "7b-enhanced-pdf60-q29(2)": "blocked",
+      "7b-enhanced-pdf60-q29(3)": "blocked",
+      "7b-enhanced-pdf61-q1": "publishable",
+      "7b-enhanced-pdf61-q2": "blocked",
+      "7b-enhanced-pdf61-q3": "blocked",
+      "7b-enhanced-pdf61-q4": "publishable",
+      "7b-enhanced-pdf61-q5": "blocked",
+      "7b-enhanced-pdf62-q6": "publishable",
+      "7b-enhanced-pdf62-q7": "blocked",
+      "7b-enhanced-pdf62-q8": "blocked",
+      "7b-enhanced-pdf62-q9": "blocked",
+      "7b-enhanced-pdf62-q10": "blocked",
+      "7b-enhanced-pdf62-q11": "blocked",
+      "7b-enhanced-pdf62-q12": "blocked",
+      "7b-enhanced-pdf63-q13": "blocked",
+      "7b-enhanced-pdf63-q14": "publishable",
+      "7b-enhanced-pdf63-q15": "blocked",
+      "7b-enhanced-pdf63-q16": "blocked",
+      "7b-enhanced-pdf63-q17": "blocked",
+      "7b-enhanced-pdf63-q18": "publishable",
+      "7b-enhanced-pdf63-q19": "blocked",
+      "7b-enhanced-pdf63-q20": "publishable",
+      "7b-enhanced-pdf64-q21(1)": "blocked",
+      "7b-enhanced-pdf64-q21(2)": "blocked",
+      "7b-enhanced-pdf64-q22": "publishable",
+      "7b-enhanced-pdf64-q23(1)": "blocked",
+      "7b-enhanced-pdf64-q23(2)": "blocked",
+      "7b-enhanced-pdf65-q24(1)": "blocked",
+      "7b-enhanced-pdf65-q24(2)": "publishable",
+      "7b-enhanced-pdf65-q25(1①)": "publishable",
+      "7b-enhanced-pdf65-q25(1②)": "blocked",
+      "7b-enhanced-pdf65-q25(2)": "blocked",
+      "7b-normal-pdf98-q1": "blocked",
+      "7b-normal-pdf98-q2": "blocked",
+      "7b-normal-pdf98-q3": "blocked",
+      "7b-normal-pdf98-q4": "blocked",
+      "7b-normal-pdf98-q5": "blocked",
+      "7b-normal-pdf98-q6": "blocked",
+      "7b-normal-pdf98-q7": "blocked",
+      "7b-normal-pdf98-q8": "blocked",
+      "7b-normal-pdf98-q9": "blocked",
+      "7b-normal-pdf99-q10": "publishable",
+      "7b-normal-pdf99-q11(1)": "blocked",
+      "7b-normal-pdf99-q11(2)": "blocked",
+      "7b-normal-pdf99-q12": "blocked",
+      "7b-normal-pdf99-q13(1)": "publishable",
+      "7b-normal-pdf99-q13(2)": "blocked",
+      "7b-normal-pdf100-q14(1)": "publishable",
+      "7b-normal-pdf100-q14(2)": "blocked",
+      "7b-normal-pdf100-q14(3)": "blocked",
+      "7b-normal-pdf101-q1": "blocked",
+      "7b-normal-pdf101-q2": "blocked",
+      "7b-normal-pdf101-q3": "blocked",
+      "7b-normal-pdf101-q4": "blocked",
+      "7b-normal-pdf101-q5": "blocked",
+      "7b-normal-pdf101-q6": "blocked",
+      "7b-normal-pdf101-q7": "blocked",
+      "7b-normal-pdf101-q8": "blocked",
+      "7b-normal-pdf102-q9": "blocked",
+      "7b-normal-pdf102-q10": "blocked",
+      "7b-normal-pdf102-q11(1)": "blocked",
+      "7b-normal-pdf102-q11(2)": "blocked",
+      "7b-normal-pdf102-q12": "publishable",
+      "7b-normal-pdf102-q13(1)": "blocked",
+      "7b-normal-pdf102-q13(2)": "blocked",
+      "7b-normal-pdf102-q14": "blocked",
+      "7b-normal-pdf103-q1": "publishable",
+      "7b-normal-pdf103-q2": "blocked",
+      "7b-normal-pdf103-q3": "blocked",
+      "7b-normal-pdf103-q4(1)": "blocked",
+      "7b-normal-pdf103-q4(2)": "publishable",
+      "7b-normal-pdf103-q4(3)": "blocked",
+      "7b-normal-pdf103-q5": "blocked",
+      "7b-normal-pdf103-q6": "blocked",
+      "7b-normal-pdf103-q7": "blocked",
+      "7b-normal-pdf104-q8": "publishable",
+      "7b-normal-pdf104-q9": "blocked",
+      "7b-normal-pdf104-q10": "blocked",
+      "7b-normal-pdf104-q11(1)": "blocked",
+      "7b-normal-pdf104-q11(2)": "blocked",
+      "7b-normal-pdf104-q12": "blocked",
+      "7b-normal-pdf105-q13(1)": "blocked",
+      "7b-normal-pdf105-q13(2)": "blocked",
+      "7b-normal-pdf105-q14(问题背景)": "publishable",
+      "7b-normal-pdf105-q14(实际应用)": "blocked",
+      "7b-normal-pdf106-q1": "publishable",
+      "7b-normal-pdf106-q2": "blocked",
+      "7b-normal-pdf106-q3": "blocked",
+      "7b-normal-pdf106-q4": "blocked",
+      "7b-normal-pdf106-q5": "blocked",
+      "7b-normal-pdf106-q6": "blocked",
+      "7b-normal-pdf106-q7": "blocked",
+      "7b-normal-pdf106-q8": "blocked",
+      "7b-normal-pdf107-q9": "blocked",
+      "7b-normal-pdf107-q10": "blocked",
+      "7b-normal-pdf107-q11": "blocked",
+      "7b-normal-pdf107-q12": "blocked",
+      "7b-normal-pdf108-q13": "blocked",
+      "7b-normal-pdf108-q14(1)": "blocked",
+      "7b-normal-pdf108-q14(2)": "blocked",
+      "7b-normal-pdf108-q14(3)": "blocked",
+      "7b-normal-pdf109-q1": "blocked",
+      "7b-normal-pdf109-q2": "publishable",
+      "7b-normal-pdf109-q3": "blocked",
+      "7b-normal-pdf109-q4": "blocked",
+      "7b-normal-pdf109-q5": "blocked",
+      "7b-normal-pdf109-q6": "blocked",
+      "7b-normal-pdf109-q7": "blocked",
+      "7b-normal-pdf109-q8": "publishable",
+      "7b-normal-pdf110-q9(1)": "blocked",
+      "7b-normal-pdf110-q9(2)": "blocked",
+      "7b-normal-pdf110-q10": "blocked",
+      "7b-normal-pdf110-q11(1)": "blocked",
+      "7b-normal-pdf110-q11(2)": "blocked",
+      "7b-normal-pdf110-q12": "blocked",
+      "7b-normal-pdf111-q13": "blocked",
+      "7b-normal-pdf111-q14(初步探索)": "blocked",
+      "7b-normal-pdf111-q14(探索延伸)": "blocked",
+      "7b-normal-pdf111-q14(结论运用)": "blocked",
+      "7b-normal-pdf112-q1": "publishable",
+      "7b-normal-pdf112-q2": "publishable",
+      "7b-normal-pdf112-q3": "blocked",
+      "7b-normal-pdf112-q4": "blocked",
+      "7b-normal-pdf112-q5": "blocked",
+      "7b-normal-pdf112-q6": "blocked",
+      "7b-normal-pdf112-q7": "publishable",
+      "7b-normal-pdf112-q8": "blocked",
+      "7b-normal-pdf113-q9": "publishable",
+      "7b-normal-pdf113-q10": "blocked",
+      "7b-normal-pdf113-q11": "publishable",
+      "7b-normal-pdf113-q12": "blocked",
+      "7b-normal-pdf113-q13": "blocked",
+      "7b-normal-pdf113-q14": "blocked",
+      "7b-normal-pdf113-q15": "blocked",
+      "7b-normal-pdf113-q16": "blocked",
+      "7b-normal-pdf113-q17": "blocked",
+      "7b-normal-pdf114-q18": "publishable",
+      "7b-normal-pdf114-q19": "blocked",
+      "7b-normal-pdf114-q20": "blocked",
+      "7b-normal-pdf114-q21": "blocked",
+      "7b-normal-pdf114-q22(1)": "blocked",
+      "7b-normal-pdf114-q22(2)": "blocked",
+      "7b-normal-pdf115-q23": "blocked",
+      "7b-normal-pdf115-q24(1)": "blocked",
+      "7b-normal-pdf115-q24(2)": "blocked",
+      "7b-normal-pdf115-q25(1①)": "blocked",
+      "7b-normal-pdf115-q25(1②)": "blocked",
+      "7b-normal-pdf115-q25(2)": "blocked",
+      "7b-normal-pdf115-q25(3)": "blocked",
+      "7b-normal-pdf116-q1": "blocked",
+      "7b-normal-pdf116-q2": "blocked",
+      "7b-normal-pdf116-q3": "blocked",
+      "7b-normal-pdf116-q4": "blocked",
+      "7b-normal-pdf116-q5": "blocked",
+      "7b-normal-pdf116-q6": "blocked",
+      "7b-normal-pdf116-q7": "blocked",
+      "7b-normal-pdf116-q8": "blocked",
+      "7b-normal-pdf116-q9": "blocked",
+      "7b-normal-pdf116-q10": "publishable",
+      "7b-normal-pdf117-q11": "blocked",
+      "7b-normal-pdf117-q12": "blocked",
+      "7b-normal-pdf118-q13(1)": "blocked",
+      "7b-normal-pdf118-q13(2)": "blocked",
+      "7b-normal-pdf118-q13(3)": "blocked",
+      "7b-normal-pdf118-q14": "blocked",
+      "7b-normal-pdf119-q1": "blocked",
+      "7b-normal-pdf119-q2": "publishable",
+      "7b-normal-pdf119-q3": "publishable",
+      "7b-normal-pdf119-q4": "blocked",
+      "7b-normal-pdf119-q5": "publishable",
+      "7b-normal-pdf119-q6": "publishable",
+      "7b-normal-pdf119-q7": "blocked",
+      "7b-normal-pdf119-q8": "blocked",
+      "7b-normal-pdf119-q9": "blocked",
+      "7b-normal-pdf120-q10": "blocked",
+      "7b-normal-pdf120-q11": "blocked",
+      "7b-normal-pdf120-q12": "blocked",
+      "7b-normal-pdf120-q13(1)": "blocked",
+      "7b-normal-pdf120-q13(2)": "blocked",
+      "7b-normal-pdf120-q13(3)": "blocked",
+      "7b-normal-pdf135-q8": "blocked",
+      "7b-normal-pdf135-q10": "blocked",
+      "7b-normal-pdf135-q11": "blocked",
+      "7b-normal-pdf135-q12": "blocked",
+      "7b-normal-pdf136-q13": "blocked",
+      "7b-normal-pdf136-q14(1)": "blocked",
+      "7b-normal-pdf136-q14(2)": "blocked",
+      "7b-normal-pdf136-q14(3)": "blocked",
+      "7b-normal-pdf137-q1": "publishable",
+      "7b-normal-pdf137-q2": "blocked",
+      "7b-normal-pdf137-q3": "blocked",
+      "7b-normal-pdf137-q4": "blocked",
+      "7b-normal-pdf137-q5": "blocked",
+      "7b-normal-pdf137-q6": "blocked",
+      "7b-normal-pdf137-q7": "publishable",
+      "7b-normal-pdf137-q8": "blocked",
+      "7b-normal-pdf138-q9": "blocked",
+      "7b-normal-pdf138-q10": "blocked",
+      "7b-normal-pdf138-q11": "blocked",
+      "7b-normal-pdf138-q12(1)": "blocked",
+      "7b-normal-pdf138-q12(2)": "publishable",
+      "7b-normal-pdf138-q13(1)": "blocked",
+      "7b-normal-pdf138-q13(2)": "blocked",
+      "7b-normal-pdf139-q14(任务一)": "blocked",
+      "7b-normal-pdf139-q14(任务二)": "blocked",
+      "7b-normal-pdf139-q14(任务三)": "publishable",
+      "7b-normal-pdf151-q21(1)": "blocked",
+      "7b-normal-pdf151-q21(2)": "blocked",
+      "7b-normal-pdf151-q22": "blocked",
+      "7b-normal-pdf151-q23(1)": "blocked",
+      "7b-normal-pdf151-q23(2)": "blocked",
+      "7b-normal-pdf151-q23(3)": "publishable",
+      "7b-normal-pdf152-q24": "blocked",
+      "7b-normal-pdf152-q25": "blocked",
+      "7b-normal-pdf152-q26(1)": "publishable",
+      "7b-normal-pdf152-q26(2)": "publishable",
+      "7b-normal-pdf152-q26(3)": "blocked",
+      "7b-normal-pdf153-q27(1)": "publishable",
+      "7b-normal-pdf153-q27(2)": "blocked",
+      "7b-normal-pdf153-q27(3)": "blocked",
+      "7b-normal-pdf140-q1": "blocked",
+      "7b-normal-pdf140-q2": "blocked",
+      "7b-normal-pdf140-q3": "blocked",
+      "7b-normal-pdf141-q4": "blocked",
+      "7b-normal-pdf141-q5": "blocked",
+      "7b-normal-pdf141-q6": "blocked",
+      "7b-normal-pdf141-q7": "blocked",
+      "7b-normal-pdf141-q8": "blocked",
+      "7b-normal-pdf141-q9": "blocked",
+      "7b-normal-pdf141-q10": "blocked",
+      "7b-normal-pdf142-q11": "blocked",
+      "7b-normal-pdf143-q13(1)": "publishable",
+      "7b-normal-pdf143-q13(2)": "blocked",
+      "7b-normal-pdf143-q13(3)": "blocked",
+      "7b-normal-pdf154-q1": "blocked",
+      "7b-normal-pdf154-q2": "blocked",
+      "7b-normal-pdf154-q3": "blocked",
+      "7b-normal-pdf154-q4": "blocked",
+      "7b-normal-pdf154-q5": "blocked",
+      "7b-normal-pdf154-q6": "blocked",
+      "7b-normal-pdf154-q7": "blocked",
+      "7b-normal-pdf154-q8": "blocked",
+      "7b-normal-pdf154-q9": "blocked",
+      "7b-normal-pdf154-q10": "blocked",
+      "7b-normal-pdf154-q11": "blocked",
+      "7b-normal-pdf154-q12": "blocked",
+      "7b-normal-pdf155-q13": "blocked",
+      "7b-normal-pdf155-q14": "blocked",
+      "7b-normal-pdf155-q15": "blocked",
+      "7b-normal-pdf155-q16": "blocked",
+      "7b-normal-pdf155-q17": "blocked",
+      "7b-normal-pdf155-q18": "blocked",
+      "7b-normal-pdf155-q19": "blocked",
+      "7b-normal-pdf155-q20": "publishable",
+      "7b-normal-pdf155-q21": "blocked",
+      "7b-normal-pdf156-q22": "blocked",
+      "7b-normal-pdf156-q24(1)": "blocked",
+      "7b-normal-pdf157-q25(1)": "publishable",
+      "7b-normal-pdf157-q25(2)": "blocked",
+      "7b-normal-pdf157-q25(3)": "blocked",
+      "7b-normal-pdf157-q26(1)": "blocked",
+      "7b-normal-pdf157-q26(2)": "blocked",
+      "7b-normal-pdf158-q27(1)": "blocked",
+      "7b-normal-pdf158-q27(2)": "blocked",
+      "7b-normal-pdf158-q28(1)": "publishable",
+      "7b-normal-pdf158-q28(2)": "blocked",
+      "7b-normal-pdf158-q28(3)": "publishable",
+      "7b-normal-pdf121-q1": "blocked",
+      "7b-normal-pdf121-q2": "blocked",
+      "7b-normal-pdf121-q3": "blocked",
+      "7b-normal-pdf121-q4": "publishable",
+      "7b-normal-pdf121-q5": "blocked",
+      "7b-normal-pdf121-q6": "publishable",
+      "7b-normal-pdf121-q7": "blocked",
+      "7b-normal-pdf121-q8": "blocked",
+      "7b-normal-pdf122-q9": "blocked",
+      "7b-normal-pdf122-q10": "blocked",
+      "7b-normal-pdf122-q11(1)": "blocked",
+      "7b-normal-pdf122-q11(2)": "blocked",
+      "7b-normal-pdf122-q12": "blocked",
+      "7b-normal-pdf123-q13(1)": "blocked",
+      "7b-normal-pdf123-q13(2①)": "blocked",
+      "7b-normal-pdf123-q13(2②)": "blocked",
+      "7b-normal-pdf124-q1": "blocked",
+      "7b-normal-pdf124-q2": "blocked",
+      "7b-normal-pdf124-q3": "blocked",
+      "7b-normal-pdf124-q4": "publishable",
+      "7b-normal-pdf124-q5": "blocked",
+      "7b-normal-pdf124-q6": "blocked",
+      "7b-normal-pdf124-q7": "blocked",
+      "7b-normal-pdf125-q8": "blocked",
+      "7b-normal-pdf125-q9": "blocked",
+      "7b-normal-pdf125-q10": "blocked",
+      "7b-normal-pdf125-q11": "blocked",
+      "7b-normal-pdf126-q12": "blocked",
+      "7b-normal-pdf126-q13(1)": "blocked",
+      "7b-normal-pdf126-q13(2①)": "blocked",
+      "7b-normal-pdf127-q13(2②)": "publishable",
+      "7b-normal-pdf127-q13(3)": "blocked",
+      "7b-normal-pdf127-q13(4表(1))": "blocked",
+      "7b-normal-pdf127-q13(4表(2))": "blocked",
+      "7b-normal-pdf127-q13(4表(3))": "blocked",
+      "7b-normal-pdf127-q13(4表(4))": "blocked",
+      "7b-normal-pdf128-q1": "blocked",
+      "7b-normal-pdf128-q2": "blocked",
+      "7b-normal-pdf128-q3": "blocked",
+      "7b-normal-pdf128-q4": "blocked",
+      "7b-normal-pdf128-q5": "publishable",
+      "7b-normal-pdf128-q6": "blocked",
+      "7b-normal-pdf129-q7": "blocked",
+      "7b-normal-pdf129-q8": "blocked",
+      "7b-normal-pdf129-q9": "blocked",
+      "7b-normal-pdf129-q10": "blocked",
+      "7b-normal-pdf129-q11": "blocked",
+      "7b-normal-pdf129-q12": "blocked",
+      "7b-normal-pdf130-q13(1)": "blocked",
+      "7b-normal-pdf130-q13(2(i))": "blocked",
+      "7b-normal-pdf130-q13(2(ii))": "blocked",
+      "7b-normal-pdf131-q1": "publishable",
+      "7b-normal-pdf131-q2": "blocked",
+      "7b-normal-pdf131-q3": "blocked",
+      "7b-normal-pdf131-q4": "blocked",
+      "7b-normal-pdf131-q5": "blocked",
+      "7b-normal-pdf131-q6": "publishable",
+      "7b-normal-pdf131-q7": "blocked",
+      "7b-normal-pdf131-q8": "blocked",
+      "7b-normal-pdf132-q9": "publishable",
+      "7b-normal-pdf132-q10": "blocked",
+      "7b-normal-pdf132-q11": "blocked",
+      "7b-normal-pdf132-q12(1)": "blocked",
+      "7b-normal-pdf132-q12(2)": "blocked",
+      "7b-normal-pdf133-q13(1)": "blocked",
+      "7b-normal-pdf133-q13(2)": "blocked",
+      "7b-normal-pdf133-q13(3)": "blocked",
+      "7b-normal-pdf134-q1": "blocked",
+      "7b-normal-pdf134-q2": "blocked",
+      "7b-normal-pdf134-q3": "blocked",
+      "7b-normal-pdf134-q4": "blocked",
+      "7b-normal-pdf134-q5": "blocked",
+      "7b-normal-pdf134-q6": "blocked",
+      "7b-normal-pdf134-q7": "blocked",
+      "7b-normal-pdf149-q1": "blocked",
+      "7b-normal-pdf149-q2": "blocked",
+      "7b-normal-pdf149-q3": "blocked",
+      "7b-normal-pdf149-q4": "blocked",
+      "7b-normal-pdf149-q5": "publishable",
+      "7b-normal-pdf149-q6": "blocked",
+      "7b-normal-pdf149-q7": "blocked",
+      "7b-normal-pdf149-q8": "blocked",
+      "7b-normal-pdf149-q9": "blocked",
+      "7b-normal-pdf149-q10": "blocked",
+      "7b-normal-pdf150-q11": "blocked",
+      "7b-normal-pdf150-q12": "blocked",
+      "7b-normal-pdf150-q13": "blocked",
+      "7b-normal-pdf150-q14": "blocked",
+      "7b-normal-pdf150-q15": "publishable",
+      "7b-normal-pdf150-q16": "blocked",
+      "7b-normal-pdf150-q17": "blocked",
+      "7b-normal-pdf150-q18": "publishable",
+      "7b-normal-pdf150-q19": "publishable",
+      "7b-normal-pdf150-q20": "blocked",
+      "7b-normal-pdf159-q1": "blocked",
+      "7b-normal-pdf159-q2": "blocked",
+      "7b-normal-pdf159-q3": "blocked",
+      "7b-normal-pdf159-q4": "blocked",
+      "7b-normal-pdf159-q5": "blocked",
+      "7b-normal-pdf159-q6": "blocked",
+      "7b-normal-pdf159-q7": "blocked",
+      "7b-normal-pdf160-q8": "blocked",
+      "7b-normal-pdf160-q9": "blocked",
+      "7b-normal-pdf160-q10": "blocked",
+      "7b-normal-pdf160-q11": "publishable",
+      "7b-normal-pdf160-q12": "blocked",
+      "7b-normal-pdf160-q13": "blocked",
+      "7b-normal-pdf160-q14": "publishable",
+      "7b-normal-pdf160-q15": "blocked",
+      "7b-normal-pdf160-q16": "blocked",
+      "7b-normal-pdf160-q17": "blocked",
+      "7b-normal-pdf160-q18": "publishable",
+      "7b-normal-pdf160-q19": "blocked",
+      "7b-normal-pdf161-q20": "blocked",
+      "7b-normal-pdf161-q21(1)": "blocked",
+      "7b-normal-pdf161-q21(2)": "blocked",
+      "7b-normal-pdf161-q22(1)": "blocked",
+      "7b-normal-pdf161-q22(2)": "blocked",
+      "7b-normal-pdf162-q23(1)": "publishable",
+      "7b-normal-pdf162-q23(2)": "blocked",
+      "7b-normal-pdf162-q24": "blocked",
+      "7b-normal-pdf162-q25": "blocked",
+      "7b-normal-pdf163-q26(1)": "blocked",
+      "7b-normal-pdf163-q26(2)": "blocked",
+      "7b-normal-pdf163-q27(1)": "publishable",
+      "7b-normal-pdf163-q27(2)": "publishable",
+      "7b-normal-pdf164-q28(1)": "blocked",
+      "7b-normal-pdf164-q28(2)": "blocked",
+      "7b-normal-pdf164-q28(3)": "blocked",
+      "7b-normal-pdf165-q1": "blocked",
+      "7b-normal-pdf165-q2": "blocked",
+      "7b-normal-pdf165-q3": "blocked",
+      "7b-normal-pdf165-q4": "publishable",
+      "7b-normal-pdf165-q5": "blocked",
+      "7b-normal-pdf165-q6": "blocked",
+      "7b-normal-pdf165-q7": "blocked",
+      "7b-normal-pdf165-q8": "blocked",
+      "7b-normal-pdf165-q9": "blocked",
+      "7b-normal-pdf166-q10": "blocked",
+      "7b-normal-pdf166-q11": "blocked",
+      "7b-normal-pdf166-q12": "blocked",
+      "7b-normal-pdf166-q13": "blocked",
+      "7b-normal-pdf166-q14": "blocked",
+      "7b-normal-pdf166-q15": "blocked",
+      "7b-normal-pdf167-q16": "blocked",
+      "7b-normal-pdf167-q17": "blocked",
+      "7b-normal-pdf167-q18": "blocked",
+      "7b-normal-pdf167-q19": "blocked",
+      "7b-normal-pdf167-q20": "publishable",
+      "7b-normal-pdf167-q21": "blocked",
+      "7b-normal-pdf167-q22": "blocked",
+      "7b-normal-pdf168-q23": "blocked",
+      "7b-normal-pdf168-q24(1)": "blocked",
+      "7b-normal-pdf168-q24(2)": "blocked",
+      "7b-normal-pdf168-q25": "blocked",
+      "7b-normal-pdf169-q26(1)": "blocked",
+      "7b-normal-pdf169-q26(2)": "blocked",
+      "7b-normal-pdf169-q27(1)": "blocked",
+      "7b-normal-pdf169-q27(2)": "blocked",
+      "7b-normal-pdf170-q28(1)": "blocked",
+      "7b-normal-pdf170-q28(2)": "blocked",
+      "7b-normal-pdf170-q28(3)": "blocked",
+      "7b-normal-pdf144-q1": "blocked",
+      "7b-normal-pdf144-q2": "blocked",
+      "7b-normal-pdf144-q3": "blocked",
+      "7b-normal-pdf144-q4": "blocked",
+      "7b-normal-pdf144-q5": "blocked",
+      "7b-normal-pdf145-q6": "publishable",
+      "7b-normal-pdf145-q7": "blocked",
+      "7b-normal-pdf145-q8": "blocked",
+      "7b-normal-pdf145-q9": "blocked",
+      "7b-normal-pdf145-q10": "blocked",
+      "7b-normal-pdf145-q11": "blocked",
+      "7b-normal-pdf145-q12": "blocked",
+      "7b-normal-pdf145-q13": "blocked",
+      "7b-normal-pdf145-q14": "blocked",
+      "7b-normal-pdf146-q15": "blocked",
+      "7b-normal-pdf146-q16": "blocked",
+      "7b-normal-pdf146-q17": "blocked",
+      "7b-normal-pdf146-q18": "blocked",
+      "7b-normal-pdf146-q19": "blocked",
+      "7b-normal-pdf146-q20": "blocked",
+      "7b-normal-pdf147-q21(1)": "blocked",
+      "7b-normal-pdf147-q21(2)": "blocked",
+      "7b-normal-pdf147-q22": "blocked",
+      "7b-normal-pdf147-q23": "blocked",
+      "7b-normal-pdf148-q24(1)": "blocked",
+      "7b-normal-pdf148-q24(2)": "blocked",
+      "7b-normal-pdf148-q25(问题1)": "publishable",
+      "7b-normal-pdf148-q25(问题2(1))": "blocked",
+      "7b-normal-pdf148-q25(问题2(2))": "blocked",
+      "G7-20261202-15-24-practice": "publishable",
+      "G7-20261202-15-24-delayed": "publishable",
+      "G7-20261202-15-product-sign-intervals-delayed": "publishable",
+      "G7-20261202-15-32-delayed": "publishable",
+      "7b-full-15-12-teach": "publishable",
+      "7b-full-15-12-practice": "publishable",
+      "7b-full-15-12-delayed": "publishable",
+      "7b-full-15-16-teach": "publishable",
+      "7b-full-15-16-practice": "publishable",
+      "7b-full-15-16-delayed": "publishable",
+      "7b-full-15-25-practice": "publishable",
+      "7b-full-15-25-delayed": "publishable",
+      "7b-full-15-28-delayed": "publishable",
+      "7b-full-15-29-practice": "publishable",
+      "7b-full-15-29-delayed": "publishable",
+      "7b-full-15-30-practice": "publishable",
+      "7b-full-15-30-delayed": "publishable",
+      "7b-full-15-31-practice": "publishable",
+      "7b-full-15-31-delayed": "publishable",
+      "7b-full-15-33-practice": "publishable",
+      "7b-full-15-33-delayed": "publishable",
+      "7b-full-15-equation-modeling-bridge-practice": "publishable",
+      "7b-full-15-equation-modeling-bridge-delayed": "publishable",
+      "7b-full-15-two-category-guarantee-practice": "publishable",
+      "7b-full-15-two-category-guarantee-delayed": "publishable",
+      "7b-full-15-digit-counting-bridge-delayed": "publishable",
+      "7b-full-15-cycle-position-constraints-practice": "publishable",
+      "7b-full-15-cycle-position-constraints-delayed": "publishable",
+      "7b-full-15-pair-count-maximum-practice": "publishable",
+      "7b-full-15-pair-count-maximum-delayed": "publishable",
+      "7b-full-15-two-variable-ratio-extreme-practice": "publishable",
+      "7b-full-15-two-variable-ratio-extreme-delayed": "publishable",
+      "7b-full-15-queue-switch-time-teach": "publishable",
+      "7b-full-15-queue-switch-time-practice": "publishable",
+      "7b-full-15-queue-switch-time-delayed": "publishable",
+      "7b-full-15-total-affine-count-model-practice": "publishable",
+      "7b-full-15-total-affine-count-model-delayed": "publishable",
+      "7b-full-15-nonnegative-compare-bridge-delayed": "publishable",
+      "7b-full-15-numeric-compare-bridge-delayed": "publishable",
+      "7b-full-15-table-weighted-sum-practice": "publishable",
+      "7b-full-15-table-weighted-sum-delayed": "publishable",
+      "7b-full-15-bounded-integer-allocation-delayed": "publishable",
+      "7b-full-15-rectangle-perimeter-units-practice": "publishable",
+      "7b-full-15-rectangle-perimeter-units-delayed": "publishable",
+      "7b-full-15-defined-single-formula-evaluation-practice": "publishable",
+      "7b-full-15-defined-single-formula-evaluation-delayed": "publishable",
+      "7b-full-15-percent-part-from-total-practice": "publishable",
+      "7b-full-15-percent-part-from-total-delayed": "publishable",
+      "7b-full-15-fraction-count-common-multiple-practice": "publishable",
+      "7b-full-15-fraction-count-common-multiple-delayed": "publishable",
+      "7b-full-15-symmetric-open-interval-practice": "publishable",
+      "7b-full-15-symmetric-open-interval-delayed": "publishable",
+      "7b-full-15-distribution-table-total-practice": "publishable",
+      "7b-full-15-distribution-table-total-delayed": "publishable",
+      "7b-adapted-16-basic-line-segment-facts-full-p": "publishable",
+      "7b-adapted-16-compass-parallel-copy-angle-full-p": "publishable",
+      "7b-adapted-16-compass-parallel-copy-angle-full-d": "publishable",
+      "7b-adapted-16-concurrent-vertical-pair-count-full-t": "publishable",
+      "7b-adapted-16-concurrent-vertical-pair-count-full-p": "publishable",
+      "7b-adapted-16-concurrent-vertical-pair-count-full-d": "publishable",
+      "7b-adapted-16-defined-angle-relation-full-d": "publishable",
+      "7b-adapted-16-grid-parallel-perpendicular-full-p": "publishable",
+      "7b-adapted-16-grid-parallel-perpendicular-full-d": "publishable",
+      "7b-adapted-16-iterated-bisector-exponent-full-d": "publishable",
+      "7b-adapted-16-line-intersection-cases-full-p": "publishable",
+      "7b-adapted-16-line-intersection-cases-full-d": "publishable",
+      "7b-adapted-16-mirror-reflection-angle-chain-full-p": "publishable",
+      "7b-adapted-16-mirror-reflection-angle-chain-full-d": "publishable",
+      "7b-adapted-16-moving-bisector-parallel-cases-full-d": "publishable",
+      "7b-adapted-16-oscillating-ray-parallel-full-p": "publishable",
+      "7b-adapted-16-oscillating-ray-parallel-full-d": "publishable",
+      "7b-adapted-16-parallel-angle-contradiction-full-p": "publishable",
+      "7b-adapted-16-parallel-angle-contradiction-full-d": "publishable",
+      "7b-adapted-16-parallel-corresponding-angles-full-t": "publishable",
+      "7b-adapted-16-parallel-corresponding-angles-full-p": "publishable",
+      "7b-adapted-16-parallel-corresponding-angles-full-d": "publishable",
+      "7b-adapted-16-parallel-line-distance-full-t": "publishable",
+      "7b-adapted-16-parallel-line-distance-full-p": "publishable",
+      "7b-adapted-16-parallel-line-distance-full-d": "publishable",
+      "7b-adapted-16-perpendicular-parallel-period-full-p": "publishable",
+      "7b-adapted-16-perpendicular-parallel-period-full-d": "publishable",
+      "7b-adapted-16-perpendicular-rays-angle-relation-full-p": "publishable",
+      "7b-adapted-16-perpendicular-rays-angle-relation-full-d": "publishable",
+      "7b-adapted-16-proposition-identification-full-d": "publishable",
+      "7b-adapted-16-rotating-triangle-edge-perpendicular-full-t": "publishable",
+      "7b-adapted-16-rotating-triangle-edge-perpendicular-full-p": "publishable",
+      "7b-adapted-16-rotating-triangle-edge-perpendicular-full-d": "publishable",
+      "7b-adapted-16-segment-equality-cancellation-full-p": "publishable",
+      "7b-adapted-16-segment-equality-cancellation-full-d": "publishable",
+      "7b-adapted-16-two-reflection-parallel-proof-full-d": "publishable",
+      "7b-adapted-16-two-rotating-rays-parallel-full-p": "publishable",
+      "7b-adapted-16-two-rotating-rays-parallel-full-d": "publishable",
+      "7b-adapted-18-area-bisect-construction-C1": "publishable",
+      "7b-adapted-18-area-bisect-construction-C2": "publishable",
+      "7b-adapted-18-arrow-area-budget-C1": "publishable",
+      "7b-adapted-18-arrow-area-budget-C2": "publishable",
+      "7b-adapted-18-bisector-perpendicular-midpoint-difference-C1": "publishable",
+      "7b-adapted-18-bisector-perpendicular-midpoint-difference-C2": "publishable",
+      "7b-adapted-18-bridge-translation-bisector-C1": "publishable",
+      "7b-adapted-18-bridge-translation-bisector-C2": "publishable",
+      "7b-adapted-18-brocard-orientation-angle-chain-C1": "publishable",
+      "7b-adapted-18-brocard-orientation-angle-chain-C2": "publishable",
+      "7b-adapted-18-circumcenter-equidistance-concurrency-C1": "publishable",
+      "7b-adapted-18-circumcenter-equidistance-concurrency-C2": "publishable",
+      "7b-adapted-18-compass-bearing-equal-speed-C1": "publishable",
+      "7b-adapted-18-compass-bearing-equal-speed-C2": "publishable",
+      "7b-adapted-18-cyclic-two-speed-piecewise-route-C1": "publishable",
+      "7b-adapted-18-cyclic-two-speed-piecewise-route-C2": "publishable",
+      "7b-adapted-18-double-angle-side-decomposition-C1": "publishable",
+      "7b-adapted-18-double-angle-side-decomposition-C2": "publishable",
+      "7b-adapted-18-equal-length-zigzag-rays-C1": "publishable",
+      "7b-adapted-18-equal-length-zigzag-rays-C2": "publishable",
+      "7b-adapted-18-equilateral-altitude-feasibility-C1": "publishable",
+      "7b-adapted-18-equilateral-altitude-feasibility-C2": "publishable",
+      "7b-adapted-18-equilateral-altitude-feasibility-C3": "publishable",
+      "7b-adapted-18-equilateral-completion-angle-transfer-C1": "publishable",
+      "7b-adapted-18-equilateral-completion-angle-transfer-C2": "publishable",
+      "7b-adapted-18-equilateral-signed-area-distance-C1": "publishable",
+      "7b-adapted-18-equilateral-signed-area-distance-C2": "publishable",
+      "7b-adapted-18-fermat-rotation-distance-C1": "publishable",
+      "7b-adapted-18-fermat-rotation-distance-C2": "publishable",
+      "7b-adapted-18-grid-isosceles-enumeration-C1": "publishable",
+      "7b-adapted-18-grid-isosceles-enumeration-C2": "publishable",
+      "7b-adapted-18-incenter-bisector-concurrency-C1": "publishable",
+      "7b-adapted-18-incenter-bisector-concurrency-C2": "publishable",
+      "7b-adapted-18-incenter-bisector-concurrency-C3": "publishable",
+      "7b-adapted-18-isosceles-altitude-angle-cases-C1": "publishable",
+      "7b-adapted-18-iterated-isosceles-half-angle-C1": "publishable",
+      "7b-adapted-18-iterated-isosceles-half-angle-C2": "publishable",
+      "7b-adapted-18-median-extension-congruence-C1": "publishable",
+      "7b-adapted-18-midpoint-congruence-isosceles-cases-C1": "publishable",
+      "7b-adapted-18-midpoint-congruence-isosceles-cases-C2": "publishable",
+      "7b-adapted-18-midpoint-parallel-side-C1": "publishable",
+      "7b-adapted-18-midpoint-parallel-side-C2": "publishable",
+      "7b-adapted-18-midpoint-parallel-side-C3": "publishable",
+      "7b-adapted-18-moving-bisector-piecewise-distance-C1": "publishable",
+      "7b-adapted-18-moving-bisector-piecewise-distance-C2": "publishable",
+      "7b-adapted-18-moving-bisector-piecewise-distance-C3": "publishable",
+      "7b-adapted-18-moving-congruence-and-chase-C1": "publishable",
+      "7b-adapted-18-moving-congruence-and-chase-C2": "publishable",
+      "7b-adapted-18-moving-congruence-and-chase-C3": "publishable",
+      "7b-adapted-18-parallelogram-bisector-position-C1": "publishable",
+      "7b-adapted-18-parallelogram-bisector-position-C2": "publishable",
+      "7b-adapted-18-perfect-isosceles-split-C1": "publishable",
+      "7b-adapted-18-perfect-isosceles-split-C2": "publishable",
+      "7b-adapted-18-perpendicular-bisector-angle-cases-C1": "publishable",
+      "7b-adapted-18-perpendicular-bisector-angle-cases-C2": "publishable",
+      "7b-adapted-18-perpendicular-bisector-angle-proof-C1": "publishable",
+      "7b-adapted-18-perpendicular-bisector-angle-proof-C2": "publishable",
+      "7b-adapted-18-perpendicular-coordinate-area-C1": "publishable",
+      "7b-adapted-18-perpendicular-coordinate-area-C2": "publishable",
+      "7b-adapted-18-reflection-line-angle-construction-C1": "publishable",
+      "7b-adapted-18-reflection-line-angle-construction-C2": "publishable",
+      "7b-adapted-18-reflection-shortest-broken-line-C1": "publishable",
+      "7b-adapted-18-reflection-shortest-broken-line-C2": "publishable",
+      "7b-adapted-18-reflection-triangle-difference-bound-C1": "publishable",
+      "7b-adapted-18-reflection-triangle-difference-bound-C2": "publishable",
+      "7b-adapted-18-right-isosceles-location-enumeration-C1": "publishable",
+      "7b-adapted-18-right-isosceles-location-enumeration-C2": "publishable",
+      "7b-adapted-18-rotated-sector-area-C1": "publishable",
+      "7b-adapted-18-rotated-sector-area-C2": "publishable",
+      "7b-adapted-18-special-right-triangle-lengths-C1": "publishable",
+      "7b-adapted-18-special-right-triangle-lengths-C2": "publishable",
+      "7b-adapted-18-special-right-triangle-lengths-C3": "publishable",
+      "7b-adapted-18-tangram-length-composition-C1": "publishable",
+      "7b-adapted-18-tangram-length-composition-C2": "publishable",
+      "7b-adapted-18-thirty-degree-short-leg-C1": "publishable",
+      "7b-adapted-18-thirty-degree-short-leg-C2": "publishable",
+      "7b-adapted-18-thirty-degree-short-leg-C3": "publishable",
+      "7b-adapted-18-three-isosceles-point-enumeration-C1": "publishable",
+      "7b-adapted-18-three-isosceles-point-enumeration-C2": "publishable",
+      "7b-adapted-18-triangle-two-isosceles-split-enumeration-C1": "publishable"
+    }
+  },
+  "8a": {
+    "methods": {},
+    "questions": {}
+  },
+  "8b": {
+    "methods": {
+      "normal-polygon-interior-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-exterior-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-diagonal-count": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-sign-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-parameter-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-equal-axis-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-axis-parallel": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-distance-formula": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-distance-extremum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-isosceles-classification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-variables": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-substitution": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-model-linear": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rational-integer-values": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-direct-proportion-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-direct-proportion-coefficient": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-direct-proportion-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-direct-proportion-monotonicity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-function-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-function-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-function-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-coefficient": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-composition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-monotonicity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-properties": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-angle-bisector": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-bisector-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-overlap": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-diagonal-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-triangle-midsegment": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-piecewise-program": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-from-two-points": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-moving-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-equilateral-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-isosceles-height-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-chain-overlap": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-proportion-shifted-variable": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-composed-relations": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-model-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-model": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-equilateral-geometry": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-rhombus-model": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-grid-reading": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-defined-relation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-defined-operation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-parallelogram": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-triangle-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-direct-proportion-graph": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-vertical-line-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-distance-time": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-square-proportion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-quadratic-root-proportion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-segment-intersection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-reflection-shortest": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-sign": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-intercepts": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-intercept-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-coordinate-composite": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-fold-equal-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-drawing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-coordinate-area-points": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-absolute-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-parallelogram-all-orders": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-stair-separation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-shifted-proportion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-equal-angle-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-triangle-area-ratio-cut": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-data-outlier": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rounded-increment-fee": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-unit-conversion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-ladder-midpoint-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-function-composition-substitution": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-quadratic-profit-constraint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-applied-domain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-base-plus-increment": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-piecewise-travel-time": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-piecewise-travel-encounter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-piecewise-travel-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-light-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-piecewise-revenue-profit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-plan-cost-difference": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-system-unit-price": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-integer-purchase-plans": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-integer-profit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-plan-feasibility": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-fraction-unit-price": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-angle-bisector": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-square-intersection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-fraction-equation-integer-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-line-angle45": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-parallel-slope": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-collinearity-slope": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-monotonicity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-parameter-monotonicity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-quadrant-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-right-isosceles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-symmetric-ratio-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-fold-target-line": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-system-intersection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-interval-extremum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-square-vertices": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-diagonal-rotation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-equation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-comparison": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-graph-double-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inequality-solution-parameter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-parameter-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-threshold-universal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-physical-threshold": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-shifted-inverse-profit-model": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-piecewise-linear-inverse-threshold": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rational-iteration-cycle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-vertical-trapezoid-sequence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-garden-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-cyclic-heating-cost": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-sales-profit-target": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-fixed-area-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-square-quarter-turn": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-rhombus-coordinate-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-isosceles-right-chain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-rectangle-bound-domain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-wall-cost": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-line-inverse-sign-consistency": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-two-inverse-vertical-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-special-triangle-intersections": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-coordinate-parallelogram": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-two-inverse-rectangle-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-four-rectangle-products": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-parallelogram-all-orders": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-line-inverse-vertical-gap": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-line-inverse-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-absolute-denominator-domain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-absolute-inverse-drawing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-absolute-inverse-equal-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-absolute-inverse-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-fold-line-inverse-coefficient": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-parameter-quadratic": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-product-from-squares": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-line-inverse-joint-model": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-point-from-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-horizontal-translation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-equal-angle-axis-two-positions": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-coefficient-from-box": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-parallelogram-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-drawing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-area-constant": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-proportion-cross-branches": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-shifted-inverse-substitution": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-shifted-inverse-drawing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-shifted-inverse-properties": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-shifted-inverse-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-quarter-turn": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-rotation-scale-cycle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-congruent-classification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-nonnegative-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-right-triangle-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-right-angle-classification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-distance-difference": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-area-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-rotation-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-translation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-translation-overlap": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-grid-integer-region": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-segment-axis-intersection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-translation-sequence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-angle-position-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-axis-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-offset-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-piecewise-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-reflection-cycle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-rhombus-all-orders": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-distance-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-convex-quadrilateral-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-motion-piecewise": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-isosceles-all-branches": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-moving-isosceles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-line-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-angle-chase": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-vertex-tiling": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-crossed-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-bisector-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-fold-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-exterior-walk": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-cut-corner": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-bisector-iteration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-short-diagonal-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rotation-equilateral-pythagorean": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-quadrilateral-supplementary-opposites": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-quadrilateral-bisector-position-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-congruent-subtriangles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-fold-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-rotation-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-metric-equations": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-perpendicular-projections": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-center-transversal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-diagonal-right-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-diagonal-perimeter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-diagonal-area-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-angle-bisector-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-dissection-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-diagonal-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-orthogonal-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-congruent-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-central-pairing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-parallel-enumeration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-sum-of-squares": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-triangle-assembly": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-equilateral-congruence-parallelogram": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-condition-combinations": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-diagonal-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-unordered-sides": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-moving-opposite-sides": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-shuttle-motion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-midpoint-perpendicular": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-fold-position": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-linkage": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-rotation-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-length-sum-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-frame-invariants": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-moving-diagonal-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-moving-congruence-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-internal-right-angle-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-dissection-projection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-diagonal-midpoint-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-distance-bisector": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-median-bisector-isosceles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-perpendicular-foot-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-equilateral-subtriangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-right-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-inscribed-rhombus-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-fold-equal-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-right-triangle-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-rhombus": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-equilateral-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-double-fold-common-image": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-diagonal-extension": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-orthogonal-center-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-fold-to-diagonal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-perpendicular-diagonals-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-half-angle-length": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-fold-coordinate-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-incenter-distances": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-complementary-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-quarter-turn-moving-point": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-equal-perpendicular-diagonals": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-compass-bisector": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-angle-bisector-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-moving-opposite-points": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-frame-special-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-right-triangle-fold-right-angle-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-rotated-chord-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-complementary-bisectors": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-perpendicular-center": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-area-from-diagonal-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-orthogonal-equal-leg-projection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-quarter-turn-segment-relation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-area-partition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-grid": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-height-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-isosceles-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-right-median": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-perpendicular-medians": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-reflect-median": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-length-triangle-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-midpoint-quadrilateral": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-midpoint-square": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-reflected-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-centroid-scaled-isosceles-perimeter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-median-isosceles-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-isosceles-equal-medians": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-parallelogram": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midpoint-quadrilateral-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midpoint-square-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-external-squares-midpoint-square": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-external-right-isosceles-midpoints": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-internal-right-isosceles-midpoints": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midpoint-locus-right-triangles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-angle-bisector": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-bisector-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-bisector-perimeter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-fold-perimeter": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-isosceles-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-isosceles-diagonal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-perpendicular-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-proof-constructions": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-right-hypotenuse": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-midsegment-sixty-metric": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallel-section-special-quadrilaterals": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-polygon-damaged-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-half-diagonal-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-distance-sum-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-double-fold-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-parallel-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-right-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-rotation-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-moving-isosceles-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-right-midpoint-moving-circle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-perpendicular-transversal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-fold-perpendicular-length": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-exterior-equal-leg": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-exterior-midpoint-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-symmetry-shortest-centroid": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-triangle-midsegment-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-triangle-midsegment-extension": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-two-centroids-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-shared-diagonal-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-perpendicular-center-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-fold-statement-audit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rhombus-center-perpendicular-rectangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-square-external-equilateral-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-square-proof": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-linear-shared-parameter-graph": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-sixty-double-side-statements": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-coordinate-rectangle-diagonal-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-inverse-square-height": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-profit-from-sales-graph": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-linear-budget-comparison": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-angle-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-fold-segment-feasibility": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-area-altitude-angle45": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-rectangle-hypotenuse-angle-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "normal-parallelogram-bisector-height-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-polygon-angle-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-polygon-equal-angles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-polygon-diagonals": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-polygon-angle-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-angle-chasing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-angle-bisectors": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-fold-angle-invariance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-polygon-tiling": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-sector-area-sum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-diagonal": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-axes": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-quadrants": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-absolute-values": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-translation": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-quarter-turn": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-right-triangle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-nonnegative-zero": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-function-uniqueness": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-function-substitution": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-proportional-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-parameter-fit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-monotonicity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-inequalities": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-piecewise-function": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadratic-parameter-degeneration": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-definition": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-constant-product": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-monotonicity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-line-intersection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-fractional-equation-check": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-radical-domain-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-perpendicular-congruence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-geometry-equal-sides-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-function-parity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-nonnegative-product-minimum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-telescoping-area-differences": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-rectangle-boundary": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-translated-inverse-function": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadratic-factor-check": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadrilateral-coordinate-properties": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-special-right-triangle-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-equal-height-area-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-piecewise-threshold": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-linear-inequality": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-positive-graph": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-cycle-time-origin": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-sum-proportional-inverse": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-isosceles-right-coordinate-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadratic-complete-square-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-indexed-coordinate-pattern": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-section-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-complete-square-extremum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-profit-carryover": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-system-modeling": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadratic-formula-domain-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadratic-real-root-count-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-direct-square-root-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-sector-angle-proportion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-inverse-rectangle-region": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-triangle-inequality-range": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-centroid-median-identification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-central-parallel-cut": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-geometric-coordinate-recurrence": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-two-point-graph": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-ray-distance-motion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-ordered-congruence-constraints": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-unique-isosceles-point-count": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-grid-area-bisection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-fortyfive-direction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-function-graph-reading": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quantity-units-rate": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-bisector-parallel-isosceles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-combination-elimination": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-intersection-system": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-isosceles-right-hypotenuse-apex": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-linear-graph-comparison": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-thirty-degree-direction": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-point-versus-locus-quantifier": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-positive-intercept-identity": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-oblique-intercept-fixed-point": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-motion-relative-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-integer-allocation-optimization": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-ceiling-tariff-comparison": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-reflection-ray-linear": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-central-area-bisection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-parallelogram-coordinate-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rational-equation-check": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-reflection-path-minimum": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-triangle-distance-difference-bound": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-angle-position-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-offset-reflection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-transformation-drawing": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rolling-triangle-index": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-grid-frame": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-real-cube-root-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-defined-max-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadrilateral-property-classification": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-triangle-midsegment": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-triangle-centroid-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-right-hypotenuse-midpoint": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-rotation-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-quadratic-double-root-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-line-square-boundary-intersection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rhombus-coordinate-exhaustion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-geometric-area-function": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-parallelogram-properties": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-parallelogram-bisector-isosceles": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-synthetic-congruence-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-parallelogram-altitude-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-synthetic-pythagorean": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-fold-distance-invariance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-synthetic-isosceles-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-perpendicular-bisector-equidistance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-reflecting-motion-stages": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-synthetic-angle-position": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-parallelogram-central-bisection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-coordinate-distance-audit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-parallelogram-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-moving-parallelogram-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-right-triangle-thirty": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-translation-shortest-path": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rectangle-properties-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rhombus-properties-criteria": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-equilateral-angle-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rotation-distance-angle": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-piece-reassembly-area-ratio": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-fold-min-perpendicular-distance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-definition-isosceles-supplement": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-successive-halving-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-criterion": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-diagonal-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-congruence-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-pythagorean-domain": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-angle-position": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-folding-equidistance": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-isosceles-three-cases": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-area-dissection": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-rotation-isometry-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-quarter-turn-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-moving-points": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-orthodiagonal-side-squares": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-length-equations": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-grid-shear-area": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-projection-audit": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-triangle-midsegment-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-midpoint-quadrilateral": [
+        "易错与边界",
+        "解答与检查目的"
+      ],
+      "enhanced-square-polygon-angle-transfer": [
+        "易错与边界",
+        "解答与检查目的"
+      ]
+    },
+    "questions": {}
+  }
+}

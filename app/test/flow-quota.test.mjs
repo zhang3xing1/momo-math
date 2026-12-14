@@ -48,7 +48,8 @@ test('both terms block untaught selected chapters despite enough questions elsew
 });
 test('missing prerequisites block broad and explicit method scopes even when other stock is sufficient',()=>{
  const state=profile(),gate=content.terms['6a'].methods.find(m=>m.id==='4-18');
- state.taught['2026:6a']=state.taught['2026:6a'].filter(id=>!gate.prerequisites.includes(id));
+ assert.deepEqual(gate.prerequisiteRefs.map(r=>[r.term,r.id]),[['6a','4-16']]);
+ state.taught['2026:6a']=state.taught['2026:6a'].filter(id=>id!=='4-16');
  for(const methodIds of [[],[gate.id]]){
   const options={...input,quotaRows:[{...input.quotaRows[0],chapterIds:[4],methodIds,count:1}]};
   const preview=quotaPreview(content.terms,options,state);
@@ -58,7 +59,7 @@ test('missing prerequisites block broad and explicit method scopes even when oth
  }
 });
 test('overlapping rows cannot double-count stock or silently produce a short paper',()=>{
- const row={term:'6a',chapterIds:[1],methodIds:['1-01'],version:'enhanced',count:2,taughtOnly:true};
+ const row={term:'6a',chapterIds:[4],methodIds:['4-06'],version:'enhanced',count:2,taughtOnly:true};
  const opts={...input,quotaRows:[row,row]},state=profile(),preview=quotaPreview(content.terms,opts,state);
  assert.deepEqual(preview.rows.map(r=>r.available),[2,2]);assert.equal(preview.allocated,2);assert.equal(preview.canGenerate,false);
  assert.equal(preview.rows.reduce((n,r)=>n+r.shortfall,0),2);assert.throws(()=>buildPaper(opts,state),/缺1题/);
@@ -81,7 +82,7 @@ test('repeat rules use same profile/year across old and mixed papers plus import
  const state=profile(),first=buildPaper(input,state);state.papers.push(first);
  const fresh=buildPaper(input,state);assert.ok(fresh.items.every(q=>!first.items.some(p=>p.sourceKey===q.sourceKey)));
  for(const term of ['6a','6b'])assert.equal(questionHistory(state,term,'2026').size,term==='6a'?7:3);
- const only={...input,quotaRows:[{...input.quotaRows[0],chapterIds:[1],methodIds:['1-01'],count:2}]};
+ const only={...input,quotaRows:[{...input.quotaRows[0],chapterIds:[4],methodIds:['4-06'],count:2}]};
  const old=buildPaper({...only,repeatPolicy:'allow'},state);state.papers.push(old);
  assert.throws(()=>buildPaper(only,state),/缺/);
  for(const repeatPolicy of ['prefer-new','allow'])assert.equal(buildPaper({...only,repeatPolicy},state).items.length,2);

@@ -4,14 +4,21 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {buildPaper, normalizeOptions, strategy, content, studentView} from '../flow.mjs';
+import {taughtProfile} from './teaching-fixture.mjs';
+import {parseMethodReference} from '../public/flow-contract.js';
 import {createApp} from '../server.mjs';
-const input={term:'6a',year:'2026',purpose:'check',count:6,methodIds:['1-01','1-02','1-03'],maxLevel:4};
-const profile={taught:{'2026:6a':['1-01','1-02','1-03']},papers:[],results:{},imports:[]};
+const input={term:'6a',year:'2026',purpose:'check',count:6,methodIds:['1-01','1-02','1-03','1-04','1-05','1-06'],maxLevel:4};
+const profile={taught:{'2026:6a':['1-01','1-02','1-03','1-04','1-05','1-06']},papers:[],results:{},imports:[]};
 const allTaught=Object.fromEntries(Object.entries(content.terms).map(([t,c])=>['2026:'+t,c.methods.map(m=>m.id)]));
 test('flow allocation balances concrete methods, prefers practice, check/retest identical and excludes diagnostics',()=>{
+ const three={...input,term:'7a',methodIds:['10-01','10-02','10-03']};
+ const confirmed=taughtProfile(content.terms),balanced=buildPaper(three,confirmed);
+ assert.deepEqual(balanced.items.map(q=>q.id),buildPaper({...three,purpose:'retest'},confirmed).items.map(q=>q.id));
+ for(const id of three.methodIds)assert.equal(balanced.items.filter(q=>q.methodId===id&&q.role==='practice').length,2);
+ assert.throws(()=>buildPaper({...input,methodIds:input.methodIds.slice(0,3)},profile),/可用3题，缺3题/);
  const p=buildPaper(input,profile),r=buildPaper({...input,purpose:'retest'},profile);
  assert.equal(p.items.length,6);assert.deepEqual(p.items.map(q=>q.id),r.items.map(q=>q.id));
- for(const m of input.methodIds){assert.equal(p.items.filter(q=>q.methodId===m).length,2);assert.ok(p.items.some(q=>q.methodId===m&&q.role==='practice'));}
+ for(const m of input.methodIds){assert.equal(p.items.filter(q=>q.methodId===m).length,1);assert.ok(p.items.some(q=>q.methodId===m&&q.role==='practice'));}
  assert.ok(p.items.every(q=>q.role!=='diagnostic'));assert.ok(p.items.every((q,i)=>!i||q.level>=p.items[i-1].level));
  assert.throws(()=>buildPaper(input,{...profile,papers:[p]}),/新题/);
  const review=buildPaper({...input,purpose:'review'}, {...profile,papers:[p]});assert.equal(review.items.length,6);
@@ -35,7 +42,7 @@ test('student payload excludes solutions and strategy does not treat missing as 
 test('content has distinct requested methods, paired measurement, valid references and all exercise-page inventory',()=>{
  for(const t of Object.values(content.terms)){
   assert.equal(new Set(t.methods.map(m=>m.id)).size,t.methods.length);assert.equal(new Set(t.questions.map(q=>q.id)).size,t.questions.length);
-  for(const q of t.questions){assert.ok(q.prompt&&q.answer&&q.steps.length);assert.ok(t.methods.some(m=>m.id===q.methodId));assert.ok(q.sourceKey);}
+  for(const q of t.questions){assert.ok(q.prompt&&q.answer&&q.steps.length);const ref=parseMethodReference(q.methodId,t.id);assert.ok(!ref.unresolved&&content.terms[ref.term]?.methods.some(m=>m.id===ref.id),q.id);assert.ok(q.sourceKey);}
  }
  for(const id of ['2-10','2-11','2-12','3-10','3-11','3-12','3-13','3-14','3-15','4-13','4-14','4-15','4-16']){const m=content.terms['6a'].methods.find(m=>m.id===id);assert.ok(m.teach.length&&m.test.length,id);}
  assert.ok(content.terms['6a'].methods.find(m=>m.id==='4-12').test.length);
@@ -74,10 +81,15 @@ test('flow API persists immutable papers, idempotence, conflicting revisions, au
 test('advanced geometry waits for prerequisites and repeated same question does not create independent deficit evidence',()=>{
  assert.throws(()=>buildPaper({...input,methodIds:['4-16']},profile),/先修/);
  const t={...profile,taught:allTaught};
- const p=buildPaper({year:'2026',purpose:'check',maxLevel:4,quotaRows:[{term:'6a',chapterIds:[4],methodIds:['4-16'],version:'enhanced',count:2}]},t);assert.equal(p.items.length,2);
+ const options={year:'2026',purpose:'check',maxLevel:4,quotaRows:[{term:'6a',chapterIds:[4],methodIds:['4-16'],version:'enhanced',count:2}]};
+ assert.throws(()=>buildPaper(options,t),/可用1题/);
+ const p=buildPaper({...options,quotaRows:[{...options.quotaRows[0],count:1}]},t);
+ assert.deepEqual(p.items.map(q=>q.id),['AX-4-16-2']);
  const one=copyPaper(p),two=copyPaper(p);two.id='repeated';
  const results={[one.id]:{entries:{[one.items[0].id]:{status:'wrong',evidence:'未正确表示点的位置'}}},[two.id]:{entries:{[two.items[0].id]:{status:'wrong',evidence:'仍未正确表示位置'}}}};
  assert.ok(strategy({...t,papers:[one,two],results},'6a','2026').methods.every(m=>!m.teachingDiscussion));
+ // A saved second source is independent even though it is no longer in the current bank.
+ two.items.push({...copyPaper(two.items[0]),id:'historical-independent',sourceKey:'historical-independent',exposureGroup:'historical-independent'});
  results[two.id].entries[two.items[1].id]={status:'partial',evidence:'另一题方向符号错误'};
  const report=strategy({...t,papers:[one,two],results},'6a','2026');
  assert.equal(report.methods.find(m=>m.id==='4-16').teachingDiscussion,true);

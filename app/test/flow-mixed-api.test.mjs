@@ -118,7 +118,7 @@ test('mixed API: template conditions reload against current history, revisions p
 });
 
 test('mixed API: shortage and overlapping rows fail atomically without a partial paper or request reservation',async t=>{
- const h=await harness(t),base=options(),one={term:'6a',chapterIds:[1],methodIds:['1-01'],version:'enhanced',count:2,taughtOnly:true};
+ const h=await harness(t),base=options(),one={term:'6a',chapterIds:[4],methodIds:['4-06'],version:'enhanced',count:2,taughtOnly:true};
  const opts={...base,quotaRows:[one,{...one}]};
  const before=(await h.api(h.route)).data;
  const preview=await h.api(h.route+'/preview','POST',opts);assert.equal(preview.status,200);assert.equal(preview.data.canGenerate,false);
@@ -154,7 +154,7 @@ test('mixed repeat rules include legacy imports across terms and isolate year an
  const future=buildPaper({...base,year:'2027',quotaRows:base.quotaRows.map(r=>({...r,taughtOnly:false}))},p);
  assert.ok(future.items.every(q=>!used.has(q.sourceKey)));
  assert.deepEqual(buildPaper(base,empty()).items.map(q=>q.sourceKey),seed.items.map(q=>q.sourceKey));
- const limited={...base,quotaRows:[{...base.quotaRows[0],chapterIds:[1],methodIds:['1-01'],count:2}]};
+ const limited={...base,quotaRows:[{...base.quotaRows[0],chapterIds:[4],methodIds:['4-06'],count:2}]};
  const original=buildPaper(limited,empty()),old=empty();old.papers=[original];
  assert.throws(()=>buildPaper(limited,old));
  for(const repeatPolicy of ['prefer-new','allow'])assert.equal(buildPaper({...limited,repeatPolicy},old).items.length,2);
