@@ -19,3 +19,9 @@ FLOW-*.json
 *.pem
 *.key
 /app/release-manifest.json
+
+Thumbs.db
+tmp/
+/test-results/
+/playwright-report/
+*.py[cod]
