@@ -1,4 +1,5 @@
-import {bankRows,mountBank} from './flow-six-bank.js';
+import {bankRows,mountBank,createBasket} from './flow-six-bank.js';
+let sixBasket=createBasket();
 let sixRows;
 import {inventoryAvailability} from './flow-inventory-status.js';
 import {methodReferences,questionDiagnostics,questionPublishable,isMethodTaught} from './flow-contract.js';
@@ -39,7 +40,7 @@ function welcome(){
  const entries=loadEntries();app.innerHTML=`<main class="entry"><div class="eyebrow">MOMO · THINK TOGETHER</div><h1>一起讲明白，<br>再用纸卷看理解。</h1><p class="muted">教学展示 → 出卷打印 → 结果整理</p><div class="card"><h2>打开学习档案</h2>${entries.map(e=>`<div class="saved-paper"><span>${esc(e.name)}</span><button data-action="open" data-id="${esc(e.id)}">继续使用</button></div>`).join('')}<form id="create"><label for="name">新档案称呼</label><div class="row"><input id="name" name="name" required maxlength="40" placeholder="例如：我们的数学"><button class="primary" type="submit">创建档案</button></div><p class="muted">同一学习者持续使用同一档案，学期出题记录才能连贯。</p></form></div><p><a href="/legacy.html">查看原六下课堂</a>　<a href="/legacy-upper6.html">查看原六上课堂</a></p></main>`;
 }
 async function loadCatalog(){if(!Object.keys(catalogs).length){const index=await api('/terms');teachingRoute=index.route;const rows=await Promise.all(index.terms.map(t=>api('/catalog?assets=linked&term='+t.id)));catalogs=Object.fromEntries(rows.map(t=>[t.id,t]));}if(!catalogs[term])term=Object.hasOwn(catalogs,'6b')?'6b':Object.keys(catalogs)[0];catalog=catalogs[term];const first=term==='6b'?catalog.methods.find(m=>m.chapter===8):catalog.methods[0];methodId=first?.id||null;search='';chapter=term==='6b'?'8':'all';if(!quotaRows.length)resetSelection();}
-function resetView(){teacherPrep=false;revealedSolutions.clear();step='teach';currentPaper=null;report=null;pageData=null;resultTerm='all';practiceMethods.clear();dirty=false;}
+function resetView(){sixBasket=createBasket();teacherPrep=false;revealedSolutions.clear();step='teach';currentPaper=null;report=null;pageData=null;resultTerm='all';practiceMethods.clear();dirty=false;}
 async function enter(e){resetView();quotaRows=[];auth=e;profile=await api(endpoint());remember({...e,name:profile.name});await loadCatalog();render();}
 function shell(){return `<header class="top"><div class="brand"><b>m.</b>Momo 数学</div><div class="controls"><span>${esc(profile.name)}</span><label>查看册别 <select id="term" aria-label="教材">${Object.keys(catalogs).map(t=>`<option value="${t}" ${term===t?'selected':''}>${termLabel(t)}</option>`).join('')}</select></label><label>学年 <input id="year" aria-label="学年" value="${esc(year)}" pattern="20[0-9]{2}" maxlength="4"></label><button data-action="settings">档案与导出</button><button data-action="home">切换档案</button></div></header><div class="wrap"><div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button>${['6a','6b'].includes(term)?'<button data-action="six-bank">题库视图</button>':''}<button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div><nav class="steps" aria-label="教学流程">${[['teach','1','教学展示','概念与例题，一起讲清楚'],['papers','2','出卷打印','在纸上独立练习'],['results','3','结果整理','录入结果，讨论下一轮策略']].map(([id,n,title,desc])=>`<button data-action="step" data-step="${id}" class="${step===id?'active':''}"><b>${n}　${title}</b><small>${desc}</small></button>`).join('')}</nav><div id="content"></div></div>`;}
 function sidebar(){
@@ -159,7 +160,7 @@ function render(){
   target.before(notice);
  }
  if(step==='teach')target.innerHTML=`<div class="layout">${sidebar()}${teachPanel()}</div>`;
- if(step==='six-bank')mountBank(target,sixRows,term);
+ if(step==='six-bank')mountBank(target,sixRows,term,sixBasket);
  if(step==='papers')target.innerHTML=paperPanel();
  if(step==='history')target.innerHTML=historyPanel();
  if(step==='results'){target.innerHTML=resultPanel();$('#results')?.insertAdjacentHTML('beforeend',' <button type="button" data-action="reload-results">重新载入已保存结果</button>');}if(step==='overview')target.innerHTML=overview();if(step==='inventory')target.innerHTML=inventoryPanel();if(step==='strategy')target.innerHTML=strategyPanel();if(step==='settings')target.innerHTML=settings();

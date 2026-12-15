@@ -2,13 +2,28 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {content} from '../flow.mjs';
-import {bankRows} from '../public/flow-six-bank.js';
+import {bankRows,basketBody,createBasket} from '../public/flow-six-bank.js';
+import {questionBody} from '../public/flow-common.js';
 import {independentQuestionKeys,quotaPreview} from '../public/flow-selection.js';
 import {taughtProfile} from './teaching-fixture.mjs';
 
 const inventory=JSON.parse(readFileSync(new URL('../flow-inventory.json',import.meta.url)));
 const terms=['6a','6b'];
 const questions=terms.flatMap(term=>content.terms[term].questions);
+
+test('手选讲解题可重复用于练习，练习只呈现相同题面',()=>{
+ const basket=createBasket();
+ assert.deepEqual(Object.keys(basket),['teach','practice']);
+ const question=questions.find(q=>q.role==='teach');
+ basket.teach.add(question.id);
+ basket.practice.add(question.id).add(question.id);
+ assert.equal(basket.practice.size,1);
+ assert.match(basketBody({question},'teach'),/答案与解法/);
+ assert.equal(basketBody({question},'practice'),questionBody(question));
+ basket.teach.delete(question.id);
+ assert.ok(basket.practice.has(question.id));
+ assert.equal(createBasket().practice.size,0);
+});
 
 test('题库视图按原书大题合并所有已有题，缺页与检索文字不进入自动出卷',()=>{
  const cards=inventory.pages.flatMap(page=>(page.sourceExercises||[])

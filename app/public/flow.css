@@ -26,4 +26,11 @@
 .bank-detail article,.bank-scan{padding-block:.8rem;border-top:1px solid var(--line)}
 .bank-detail summary{color:var(--green);cursor:pointer;font-weight:600}
 .bank-scan canvas{display:block;width:100%;height:auto;margin-top:.6rem}
+.bank-tools,.bank-detail article .row{margin-block:.8rem}
+.six-bank [data-pick][aria-pressed=true]{background:var(--green);color:white}
+.bank-dialog{width:min(840px,94vw);max-height:88vh;overflow:auto;border:1px solid var(--line);border-radius:18px;padding:1.5rem;color:var(--ink);background:var(--paper)}
+.bank-dialog::backdrop{background:#142e28aa}
+.bank-dialog>.row,.basket-content article>.row{justify-content:space-between}
+.basket-content article{border-top:1px solid var(--line);padding:1rem 0}
+.basket-content canvas{display:block;width:100%;height:auto;margin-top:1rem}
 @media(max-width:759px){.six-bank .bank-body{grid-template-columns:minmax(0,1fr)}.bank-list{max-height:32vh}}
