@@ -17,7 +17,7 @@ export function sourcePageImages(q){
   const pages=q.source.pageImages.filter(p=>Number.isInteger(p?.pdf)&&p.pdf>0&&frozenImage(p.image));
   if(pages.length)return pages.map(({pdf,image})=>({pdf,image}));
  }
- if(/^\/book-pages\/7[ab]-(?:normal|enhanced)-\d+\.webp$/.test(q.source.image)&&Array.isArray(q.sourcePages)){
+ if(/^\/book-pages\/(?:6a|7[ab])-(?:normal|enhanced)-\d+\.webp$/.test(q.source.image)&&Array.isArray(q.sourcePages)){
   return [...new Set(q.sourcePages.filter(Number.isInteger))].map(pdf=>({pdf,image:q.source.image.replace(/-\d+\.webp$/,`-${pdf}.webp`)}));
  }
  return [{pdf:q.source.pdf,image:q.source.image}];

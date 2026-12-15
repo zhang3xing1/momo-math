@@ -21,7 +21,7 @@ test('flow allocation balances concrete methods, prefers practice, check/retest 
  for(const m of input.methodIds){assert.equal(p.items.filter(q=>q.methodId===m).length,1);assert.ok(p.items.some(q=>q.methodId===m&&q.role==='practice'));}
  assert.ok(p.items.every(q=>q.role!=='diagnostic'));assert.ok(p.items.every((q,i)=>!i||q.level>=p.items[i-1].level));
  assert.throws(()=>buildPaper(input,{...profile,papers:[p]}),/新题/);
- const review=buildPaper({...input,purpose:'review'}, {...profile,papers:[p]});assert.equal(review.items.length,6);
+ const review=buildPaper({...input,purpose:'review',checkStage:'immediate'}, {...profile,papers:[p]});assert.equal(review.items.length,6);
  assert.ok(review.items.some(q=>q.role==='diagnostic'));
  assert.throws(()=>buildPaper({...input,year:'2027'}, {...profile,taught:{'2027:6a':profile.taught['2026:6a']},papers:[p]}),/库存不足/);
 });

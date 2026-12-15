@@ -16,7 +16,11 @@ const options=(term='7a',methodIds=['10-01'],count=1)=>({year:'2026',purpose:'ch
 
 test('grade-seven release preserves inherited question objects and fixed route, with no source-review inflation',context=>{
  const baseline=JSON.parse(fs.readFileSync(new URL('./fixtures/pre-grade7-content.json',import.meta.url)));
- assert.deepEqual(content.terms['6a'].questions,baseline.terms['6a'].questions);
+ const inherited=baseline.terms['6a'].questions, upper=content.terms['6a'].questions;
+ assert.deepEqual(upper.slice(0,inherited.length),inherited);
+ const chapter3=upper.slice(inherited.length,inherited.length+142);
+ assert.equal(chapter3.length,142);
+ assert.ok(chapter3.every(q=>q.id.startsWith('C3-')&&q.chapter===3&&questionPublishable(q,'6a')));
  // The full edition carries thirteen reviewed corrections, including changed answers.
  const revisions=[];
  for(const q of baseline.terms['6b'].questions){
@@ -30,18 +34,25 @@ test('grade-seven release preserves inherited question objects and fixed route, 
  assert.equal(revisions.length,13);
  assert.equal(sha256(stableJSON(revisions)),'801f4bd90b7328073f17f6abb5f4edec1a3c0ff74886c67b6e8eba3349e54168');
  const oldIds=new Set(baseline.terms['6b'].questions.map(q=>q.id));
- const additions=content.terms['6b'].questions.filter(q=>!oldIds.has(q.id));
+ const additions=content.terms['6b'].questions.filter(q=>!oldIds.has(q.id)&&!q.id.startsWith('S6-'));
  assert.equal(additions.length,25);
  for(const q of additions){assert.equal(q.source.kind,'adapted');assert.equal(q.source.pdf,null);assert.equal(q.checkStage,'delayed');assert.equal(q.verification.publisherAnswerChecked,false);assert.equal(q.verification.inheritedSourcesRechecked,undefined);assert.equal(q.verification.sourceVisual,false);assert.equal(q.verification.mathIndependent,true);assert.equal(q.reviewEvidenceRef,'reviews.json#'+q.id);}
  for(const term of ['6a','6b'])for(const old of baseline.terms[term].methods)if(![8,9].includes(old.chapter)){
   const current=content.terms[term].methods.find(m=>m.id===old.id);
   const {prerequisiteRefs,foundationRequirements,contractVersion,counts,lectureExclusionIds,lessonQuestionIds,...rest}=current;
   const {prerequisites,counts:oldCounts,...legacy}=old;
+  const added=content.terms[term].questions.filter(q=>q.methodId===old.id&&(q.id.startsWith('S6-')||chapter3.includes(q)));
+  if(added.length){
+   legacy.test=[...old.test,...added.map(q=>q.id)];
+   assert.deepEqual(counts,{...oldCounts,practice:oldCounts.practice+added.length,
+    immediatePractice:(oldCounts.immediatePractice??oldCounts.practice)+added.filter(q=>q.checkStage==='immediate').length,
+    delayedCheck:(oldCounts.delayedCheck??0)+added.filter(q=>q.checkStage==='delayed').length});
+  }
   assert.deepEqual(rest,legacy);assert.equal(contractVersion,2);
   assert.ok(prerequisiteRefs.every(r=>r.term===term));
   assert.deepEqual([...foundationRequirements,...prerequisiteRefs.map(r=>r.id)].sort(),[...prerequisites].sort());
   assert.deepEqual(lectureExclusionIds,old.teach);assert.deepEqual(lessonQuestionIds,old.teach);
-  for(const [key,val] of Object.entries(oldCounts))assert.equal(counts[key],val);
+  if(!added.length)for(const [key,val] of Object.entries(oldCounts))assert.equal(counts[key],val);
  }
  assert.deepEqual(content.teachingRoute.map(x=>x.chapter),[8,9,10,11,12,13,15]);
  assert.deepEqual(content.terms['7a'].chapterOrder,[10,11,12,13,14]);

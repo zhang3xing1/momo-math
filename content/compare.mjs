@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 import { resolve, join } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { content } from '../app/flow.mjs';
+import { content as current } from '../app/flow.mjs';
 import { questionDiagnostics } from '../app/public/flow-contract.js';
 import { quotaPreview, independentQuestionKeys } from '../app/public/flow-selection.js';
 import { studentView } from '../app/flow-student.mjs';
@@ -16,7 +16,52 @@ const { content: old } = await import(pathToFileURL(join(root, 'flow.mjs')));
 const read = (name) => JSON.parse(readFileSync(new URL(name, import.meta.url)));
 const lock = read('bank.lock.json');
 assert.equal(old.version, read('baseline.lock.json').version);
-assert.equal(content.version, lock.version);
+assert.equal(current.version, lock.version);
+const upper = structuredClone(current.terms['6a']);
+assert.equal(upper.questions.length, lock.counts['6a'][1]);
+const lower = structuredClone(current.terms['6b']);
+for (const [name, digest] of Object.entries(lock.six)) {
+  const bytes = readFileSync(new URL('patches/' + name, import.meta.url));
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), digest, name);
+}
+for (const book of [upper,lower]) {
+  const inherited = read('chapter3.lock.json').counts[book.id][1];
+  assert.equal(book.questions.length, lock.counts[book.id][1]);
+  const extra = book.questions.splice(inherited);
+  for (const q of extra) {
+    assert.ok(q.id.startsWith('S6-'));
+    assert.equal(q.checkStage,'delayed');
+    assert.deepEqual(questionDiagnostics(q,book.id),[],q.id);
+  }
+  for (const method of book.methods) {
+    const ids = extra.filter(q=>q.methodId===method.id).map(q=>q.id);
+    assert.deepEqual(method.test.splice(method.test.length-ids.length),ids);
+    method.counts.practice -= ids.length;
+    method.counts.delayedCheck -= ids.length;
+    if(book.id==='6a' && method.chapter===1) method.counts.delayedCheck += method.counts.diagnostic;
+  }
+}
+const added = upper.questions.splice(old.terms['6a'].questions.length);
+assert.equal(added.length, 142);
+for (const [name, digest] of Object.entries(lock.chapter3)) {
+  const bytes = readFileSync(new URL('patches/' + name, import.meta.url));
+  assert.equal(createHash('sha256').update(bytes).digest('hex'), digest, name);
+}
+for (const question of added) {
+  assert.deepEqual(questionDiagnostics(question, '6a'), [], question.id);
+  assert.equal(question.id, `C3-${question.source.pdf}-${question.source.number}`);
+  assert.equal(question.source.kind, 'original');
+  assert.ok(upper.methods.some(m => m.chapter === 3 && m.id === question.methodId));
+}
+for (const method of upper.methods.filter(m => m.chapter === 3)) {
+  const extra = added.filter(q => q.methodId === method.id);
+  assert.deepEqual(method.test.splice(method.test.length - extra.length), extra.map(q => q.id));
+  method.counts.practice -= extra.length;
+  method.counts.immediatePractice -= extra.filter(q => q.checkStage === 'immediate').length;
+  method.counts.delayedCheck -= extra.filter(q => q.checkStage === 'delayed').length;
+}
+console.log(JSON.stringify({ term: '6a', added: added.length, comparison: 'inherited only' }));
+const content = { ...current, terms: { ...current.terms, '6a': upper, '6b': lower } };
 const expected = structuredClone(old);
 expected.version = lock.version;
 const fields = {};

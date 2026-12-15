@@ -1,3 +1,5 @@
+import {bankRows,mountBank} from './flow-six-bank.js';
+let sixRows;
 import {inventoryAvailability} from './flow-inventory-status.js';
 import {methodReferences,questionDiagnostics,questionPublishable,isMethodTaught} from './flow-contract.js';
 import {esc,questionBody,source,isAdapted,sourcePageImages,teacherMaterials,loadEntries,remember,requestId} from './flow-common.js';
@@ -39,7 +41,7 @@ function welcome(){
 async function loadCatalog(){if(!Object.keys(catalogs).length){const index=await api('/terms');teachingRoute=index.route;const rows=await Promise.all(index.terms.map(t=>api('/catalog?assets=linked&term='+t.id)));catalogs=Object.fromEntries(rows.map(t=>[t.id,t]));}if(!catalogs[term])term=Object.hasOwn(catalogs,'6b')?'6b':Object.keys(catalogs)[0];catalog=catalogs[term];const first=term==='6b'?catalog.methods.find(m=>m.chapter===8):catalog.methods[0];methodId=first?.id||null;search='';chapter=term==='6b'?'8':'all';if(!quotaRows.length)resetSelection();}
 function resetView(){teacherPrep=false;revealedSolutions.clear();step='teach';currentPaper=null;report=null;pageData=null;resultTerm='all';practiceMethods.clear();dirty=false;}
 async function enter(e){resetView();quotaRows=[];auth=e;profile=await api(endpoint());remember({...e,name:profile.name});await loadCatalog();render();}
-function shell(){return `<header class="top"><div class="brand"><b>m.</b>Momo 数学</div><div class="controls"><span>${esc(profile.name)}</span><label>查看册别 <select id="term" aria-label="教材">${Object.keys(catalogs).map(t=>`<option value="${t}" ${term===t?'selected':''}>${termLabel(t)}</option>`).join('')}</select></label><label>学年 <input id="year" aria-label="学年" value="${esc(year)}" pattern="20[0-9]{2}" maxlength="4"></label><button data-action="settings">档案与导出</button><button data-action="home">切换档案</button></div></header><div class="wrap"><div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button><button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div><nav class="steps" aria-label="教学流程">${[['teach','1','教学展示','概念与例题，一起讲清楚'],['papers','2','出卷打印','在纸上独立练习'],['results','3','结果整理','录入结果，讨论下一轮策略']].map(([id,n,title,desc])=>`<button data-action="step" data-step="${id}" class="${step===id?'active':''}"><b>${n}　${title}</b><small>${desc}</small></button>`).join('')}</nav><div id="content"></div></div>`;}
+function shell(){return `<header class="top"><div class="brand"><b>m.</b>Momo 数学</div><div class="controls"><span>${esc(profile.name)}</span><label>查看册别 <select id="term" aria-label="教材">${Object.keys(catalogs).map(t=>`<option value="${t}" ${term===t?'selected':''}>${termLabel(t)}</option>`).join('')}</select></label><label>学年 <input id="year" aria-label="学年" value="${esc(year)}" pattern="20[0-9]{2}" maxlength="4"></label><button data-action="settings">档案与导出</button><button data-action="home">切换档案</button></div></header><div class="wrap"><div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button>${['6a','6b'].includes(term)?'<button data-action="six-bank">题库视图</button>':''}<button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div><nav class="steps" aria-label="教学流程">${[['teach','1','教学展示','概念与例题，一起讲清楚'],['papers','2','出卷打印','在纸上独立练习'],['results','3','结果整理','录入结果，讨论下一轮策略']].map(([id,n,title,desc])=>`<button data-action="step" data-step="${id}" class="${step===id?'active':''}"><b>${n}　${title}</b><small>${desc}</small></button>`).join('')}</nav><div id="content"></div></div>`;}
 function sidebar(){
  const list=catalog.methods.filter(m=>(chapter==='all'||m.chapter===Number(chapter))&&(!search||`${m.id}${m.title}${m.concept}`.includes(search)));
  return `<aside class="sidebar"><h2>按方法讲解</h2><select id="chapter" aria-label="章节"><option value="all">全部章节</option>${catalog.chapters.map(c=>`<option value="${c.id}" ${String(c.id)===chapter?'selected':''}>第${c.id}章 ${esc(c.title)}</option>`).join('')}</select><input class="search" id="search" aria-label="搜索方法" placeholder="搜索方法或编号（只筛选显示）" value="${esc(search)}">${list.map(m=>`<div class="method"><button data-action="method" data-id="${esc(m.id)}" class="${methodId===m.id?'active':''}">${esc(m.id)} · ${esc(m.title)}<small class="${taught().includes(m.id)?'done':''}">第${m.chapter}章 · ${taught().includes(m.id)?'已讲完':'尚未教学'} · ${m.counts.teach}讲 / ${m.counts.practice}练${m.enabled===false?' · 概要':m.defaultInRoute===false?' · 显选拓展':teachingRoute.some(r=>r.term===term&&r.chapter===m.chapter)?' · 本阶段':' · 其他目录'}</small></button></div>`).join('')||'<p class="muted">当前范围或搜索下没有方法。</p>'}</aside>`;
@@ -122,10 +124,25 @@ function inventoryDetails(q){
   '<p>出版社答案：'+(q.publisherAnswerChecked?'已对照，结论及冲突以逐题记录为准':'尚未对照')+'</p></details>';
 }
 function inventoryCurrentStatus(q){const a=inventoryAvailability(q,term,catalogs);return `<p class="${a.state==='quarantined'?'notice':'muted'}" data-inventory-question="${esc(q.id)}" data-admission-state="${esc(a.state)}">${esc(a.label)}</p>${a.diagnostics.length?`<details><summary>当前内容未准入原因</summary>${a.diagnostics.map(d=>`<p>${esc(d.path)}：${esc(d.message)}</p>`).join('')}</details>`:''}`;}
+function sourceRegister(book,page){
+ if(!page?.sourceExercises)return '';
+ const options=book.sections.map(s=>`<option value="${s.pdf}" ${s.title===page.sectionTitle?'selected':''}>${esc(s.title)} · ${s.count} 题</option>`);
+ const rows=page.sourceExercises.map(row=>{
+  const links=row.answers.map(a=>`<a target="_blank" rel="noopener" href="${esc(a.image)}">答案 PDF ${a.pdf}</a>`);
+  const ids=row.relatedIds.map(id=>catalog.questions.find(q=>q.id===id)).filter(Boolean);
+  const exercises=ids.map(q=>`<details><summary>${esc(q.id)} · ${esc(methodBy(q.methodId)?.title)}</summary>${questionBody(q)}<p>${esc(q.answer)}</p>${q.steps.map(s=>`<p>${esc(s)}</p>`).join('')}</details>`);
+  const pages=row.pdfPages.map((pdf,index)=>`<button type="button" data-action="locate-exercise" data-pdf="${pdf}" data-number="${row.number}">${index?'续页':'定位原题'} ${pdf}</button>`);
+  return `<div class="book-candidate"><b>第 ${row.number} 题</b> · ${row.missingSource?'原页缺失':pages.join(' / ')} · ${links.join(' / ')}${exercises.length?exercises.join(''):'<small>　无关联题库记录</small>'}</div>`;
+ });
+ const issue=page.sourceExercises.find(r=>r.missingSource)?.missingSource;
+ return `<section class="source-register"><label>按节查原题 <select id="source-section">${options.join('')}</select></label>
+ <p>${book.sourceCount} 个大题编号，含单元练习与综合卷。${book.missingSourceCount?`其中 ${book.missingSourceCount} 题缺原页。`:''}同号关联可能只涵盖部分小问，展开可查题文和解法。原页与参考答案供备课查阅。</p>
+ ${issue?`<p class="notice">${esc(issue)}</p>`:''}<h3>${esc(page.sectionTitle)} · 印刷第 ${page.sourceExercises[0].printedPages[page.sourceExercises[0].pdfPages.indexOf(page.pdf)]} 页</h3>${rows.join('')}</section>`;
+}
 function inventoryPanel(){
  const books=inventory.books.filter(b=>b.term===term),book=books.find(b=>b.id===pageData?.book)||books[0];
  if(!book)return `<section class="card"><h2>${esc(catalog.title)} · 全书题目盘点</h2><p>本册尚未提供逐页盘点。可从方法总览进入教师备课查看已有材料。</p></section>`;
- return `<div class="card"><h2>从全书题目出发查方法覆盖</h2><p class="notice">${esc(inventory.status)} OCR 切分可能遗漏题号、小问或跨页内容。候选数量不能作为全书总题数；原页是核对依据。</p><div class="row"><label>来源版本<select id="book" aria-label="来源版本">${books.map(b=>`<option value="${b.id}" ${b.id===book.id?'selected':''}>${b.title}</option>`).join('')}</select></label><label>PDF页码<select id="book-page" aria-label="PDF页码">${Array.from({length:book.pagesIndexed},(_,i)=>i+book.exercisePdfStart).map(n=>`<option ${n===pageData?.pdf?'selected':''}>${n}</option>`).join('')}</select></label><button data-action="page-prev">上一页</button><button data-action="page-next">下一页</button></div><p class="muted">本书 ${book.pagesIndexed} 个习题扫描页已纳入索引，${book.candidateCount} 个题号候选待复核。封面、前言与答案不计为练习。${book.visualLocatedUnits!==undefined?` 人工定位 ${book.visualLocatedUnits} 个题或末级小问${book.completeLocatorIndex?"，已覆盖本书习题区":"，仍有页待定位"}；完整题文与数学核验另计。`:""}</p>${pageData?`<div class="layout"><div><h3>人工定位条目 ${(pageData.reviewedLocations||[]).length}</h3><p class="muted">已核对题号或小问位置；题文、数学与出版社状态分开记录；冲突或待核条目不能出题。</p>${(pageData.reviewedLocations||[]).map(q=>`<div class="book-candidate"><b>第${esc(q.number)}题${q.subquestion?' · 小问'+esc(q.subquestion):''}</b><p>PDF ${q.pdfPages.join('、')} · ${q.sourceIssue?'原账本已记录来源疑义，见说明':'原账本审核与接入标记保留在下方详情'}</p>${inventoryCurrentStatus(q)}<small>已归类方法：${[...(q.methodIds||[]).map(id=>methodBy(id)?.title||id),...(q.methodTags||[])].map(esc).join('、')||'待逐题归类'}</small>${inventoryDetails(q)}</div>`).join('')}<h3>本页OCR候选 ${pageData.candidates.length}</h3>${pageData.candidates.map(c=>`<div class="book-candidate"><b>题号候选 ${esc(c.numberCandidate)}</b><p>${esc(c.text.slice(0,300))}</p>${c.verifiedMethodIds.length?`<p class="muted">已整理题关联：${c.verifiedMethodIds.map(id=>esc(methodBy(id)?.title||id)).join('、')}</p>`:''}<small>待核对归类：${c.suggestedMethodIds.map(id=>esc(methodBy(id)?.title||id)).join('、')||'尚未匹配'}</small></div>`).join('')}<details><summary>本页完整识别文本</summary><div class="ocr">${esc(pageData.text)}</div></details></div><div><a href="${pageData.image}" target="_blank" rel="noopener">打开原页大图</a><img class="source-page" src="${pageData.image}" alt="${book.title} PDF第${pageData.pdf}页原图"></div></div>`:''}</div>`;
+ return `<div class="card"><h2>从全书题目出发查方法覆盖</h2><p class="notice">${esc(inventory.status)} OCR 切分可能遗漏题号、小问或跨页内容。候选数量不能作为全书总题数；原页是核对依据。</p><div class="row"><label>来源版本<select id="book" aria-label="来源版本">${books.map(b=>`<option value="${b.id}" ${b.id===book.id?'selected':''}>${b.title}</option>`).join('')}</select></label><label>PDF页码<select id="book-page" aria-label="PDF页码">${Array.from({length:book.pagesIndexed},(_,i)=>i+book.exercisePdfStart).map(n=>`<option ${n===pageData?.pdf?'selected':''}>${n}</option>`).join('')}</select></label><button data-action="page-prev">上一页</button><button data-action="page-next">下一页</button></div><p class="muted">本书 ${book.pagesIndexed} 个习题扫描页已纳入索引，${book.candidateCount} 个题号候选待复核。封面、前言与答案不计为练习。${book.visualLocatedUnits!==undefined?` 人工定位 ${book.visualLocatedUnits} 个题或末级小问${book.completeLocatorIndex?"，已覆盖本书习题区":"，仍有页待定位"}；完整题文与数学核验另计。`:""}</p>${pageData?.sourceExercises?.some(row=>row.missingSource)?sourceRegister(book,pageData):pageData?`<div class="layout"><div>${sourceRegister(book,pageData)}<h3>人工定位条目 ${(pageData.reviewedLocations||[]).length}</h3><p class="muted">已核对题号或小问位置；题文、数学与出版社状态分开记录；冲突或待核条目不能出题。</p>${(pageData.reviewedLocations||[]).map(q=>`<div class="book-candidate"><b>第${esc(q.number)}题${q.subquestion?' · 小问'+esc(q.subquestion):''}</b><p>PDF ${q.pdfPages.join('、')} · ${q.sourceIssue?'原账本已记录来源疑义，见说明':'原账本审核与接入标记保留在下方详情'}</p>${inventoryCurrentStatus(q)}<small>已归类方法：${[...(q.methodIds||[]).map(id=>methodBy(id)?.title||id),...(q.methodTags||[])].map(esc).join('、')||'待逐题归类'}</small>${inventoryDetails(q)}</div>`).join('')}<h3>本页OCR候选 ${pageData.candidates.length}</h3>${pageData.candidates.map(c=>`<div class="book-candidate"><b>题号候选 ${esc(c.numberCandidate)}</b><p>${esc(c.text.slice(0,300))}</p>${c.verifiedMethodIds.length?`<p class="muted">已整理题关联：${c.verifiedMethodIds.map(id=>esc(methodBy(id)?.title||id)).join('、')}</p>`:''}<small>待核对归类：${c.suggestedMethodIds.map(id=>esc(methodBy(id)?.title||id)).join('、')||'尚未匹配'}</small></div>`).join('')}<details><summary>本页完整识别文本</summary><div class="ocr">${esc(pageData.text)}</div></details></div><div><a href="${pageData.image}" target="_blank" rel="noopener">打开原页大图</a><span class="source-image"><img class="source-page" src="${pageData.image}" alt="${book.title} PDF第${pageData.pdf}页原图"></span></div></div>`:''}</div>`;
 }
 function strategyPanel(){return `<section class="card"><div class="toolbar"><h2>${report.term==='all'?'各册整体':termLabel(report.term)} · 先看结果，再讨论出题</h2><button data-action="step" data-step="results">返回结果录入</button></div><div class="metrics">${[['相关试卷',report.papers],['已录入',report.recorded],['未录入',report.unrecorded],['不同题（已录）',report.distinctQuestions],['对',report.correct],['部分对',report.partial],['错',report.wrong]].map(([s,n])=>`<div><b>${n}</b><small>${s}</small></div>`).join('')}</div><p class="notice">${esc(report.note)}</p><h3>按章节整理</h3><div class="grid">${(report.chapters||[]).map(c=>`<article class="overview-item"><b>${termLabel(c.term||report.term)} · 第${c.id??c.chapter}章 ${esc(c.title||'')}</b><p>${c.recorded}/${c.total}次已录 · 对${c.correct} / 部分对${c.partial} / 错${c.wrong}</p></article>`).join('')}</div><div class="divider"></div><h3>按具体方法整理</h3><p class="muted">勾选需要继续练习的方法，再带入新配卷。重点与题数由教师决定，结果不自动判断掌握。</p><button data-action="practice-selected">将勾选方法带入新配卷</button>${report.methods.map(m=>`<div class="overview-item strategy-method"><label class="checkline"><input type="checkbox" data-practice-method="${esc(m.id)}" data-term="${m.term||report.term}" ${(practiceMethods.has((m.term||report.term)+':'+m.id))?'checked':''}>${termLabel(m.term||report.term)} · 第${m.chapter}章 · ${esc(m.title)}</label><p class="muted">${m.recorded}/${m.total}次已录 · ${m.distinctQuestions}道不同题 · 同题复做${m.recorded-m.distinctQuestions}次 · 对${m.correct} / 部分对${m.partial} / 错${m.wrong}</p><p>${esc(m.suggestion)}</p><button type="button" data-action="method-teach" data-term="${esc(m.term||report.term)}" data-id="${esc(m.id)}">查看对应讲解</button>${m.evidence.map(e=>`<p class="muted">${esc(e.questionId)}：${esc(e.text)}</p>`).join('')}</div>`).join('')}<p class="muted">${esc(report.delivery)}</p><button data-action="export-report">导出结果与策略整理</button></section>`;}
 function settings(){
@@ -142,6 +159,7 @@ function render(){
   target.before(notice);
  }
  if(step==='teach')target.innerHTML=`<div class="layout">${sidebar()}${teachPanel()}</div>`;
+ if(step==='six-bank')mountBank(target,sixRows,term);
  if(step==='papers')target.innerHTML=paperPanel();
  if(step==='history')target.innerHTML=historyPanel();
  if(step==='results'){target.innerHTML=resultPanel();$('#results')?.insertAdjacentHTML('beforeend',' <button type="button" data-action="reload-results">重新载入已保存结果</button>');}if(step==='overview')target.innerHTML=overview();if(step==='inventory')target.innerHTML=inventoryPanel();if(step==='strategy')target.innerHTML=strategyPanel();if(step==='settings')target.innerHTML=settings();
@@ -198,10 +216,30 @@ app.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b
  }
  if(a==='history'){profile=await api(endpoint());step='history';render();}
  if(a==='record'){resultTerm='all';currentPaper=profile.papers.find(p=>p.id===b.dataset.id);step='results';render();}
+ if(a==='six-bank'){
+  sixRows??=bankRows(await api('/six-bank'),catalogs);
+  step='six-bank';render();
+ }
  if(a==='inventory'){
   inventory=await api('/inventory');step='inventory';pageData=null;
   const book=inventory.books.find(b=>b.term===term);
   if(book)await loadPage(book.id,book.exercisePdfStart);else render();
+ }
+ if(a==='locate-exercise'){
+  const pdf=Number(b.dataset.pdf),number=Number(b.dataset.number);
+  if(pdf!==pageData.pdf)await loadPage(pageData.book,pdf);
+  const row=pageData.sourceExercises.find(row=>row.number===number);
+  const image=$('.source-page');
+  await image.decode();
+  if(!image.isConnected)return;
+  $('.source-marker')?.remove();
+  if(row.pdfPages[0]!==pdf){image.scrollIntoView({block:'start'});return;}
+  const marker=document.createElement('span');
+  marker.className='source-marker';
+  marker.style.left=100*row.marker[0]/image.naturalWidth+'%';
+  marker.style.top=100*row.marker[1]/image.naturalHeight+'%';
+  image.parentElement.append(marker);
+  marker.scrollIntoView({block:'center'});
  }
  if(a==='page-prev'||a==='page-next'){const book=inventory.books.find(b=>b.id===pageData.book),n=pageData.pdf+(a==='page-prev'?-1:1);if(n>=book.exercisePdfStart&&n<=book.exercisePdfEnd)await loadPage(book.id,n);}
  if(a==='strategy'){report=await api(endpoint()+`/strategy?term=${resultTerm}&year=${year}`);practiceMethods.clear();step='strategy';render();}
@@ -244,6 +282,7 @@ app.addEventListener('change',e=>run(async()=>{
  if(x.id==='result-paper'){currentPaper=profile.papers.find(p=>p.id===x.value);render();}
  if(x.id==='book'){const b=inventory.books.find(b=>b.id===x.value);await loadPage(b.id,b.exercisePdfStart);}
  if(x.id==='book-page')await loadPage(pageData.book,Number(x.value));
+ if(x.id==='source-section')await loadPage(pageData.book,Number(x.value));
 }));
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
 const hash=new URLSearchParams(location.hash.slice(1));

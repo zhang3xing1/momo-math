@@ -92,6 +92,18 @@ export function createFlow({ dataDir, body, json }) {
       } else json(res, 200, catalogPayload(term, bank, linked));
       return true;
     }
+    if (pathname === '/api/flow/six-bank' && req.method === 'GET') {
+      const cards = [];
+      for (const {book, pdf, sectionTitle, sourceExercises} of inventory.pages) {
+        if (!sourceExercises || !book.startsWith('6')) continue;
+        const section = inventory.books.find(b => b.id === book).sections.find(s => s.title === sectionTitle);
+        for (const row of sourceExercises) {
+          if (row.pdfPages[0] === pdf) cards.push({book, sectionTitle, chapter: section.chapter, ...row});
+        }
+      }
+      json(res, 200, cards);
+      return true;
+    }
     if (pathname === '/api/flow/inventory' && req.method === 'GET') {
       const book = url.searchParams.get('book'),
         page = Number(url.searchParams.get('page'));
@@ -104,7 +116,7 @@ export function createFlow({ dataDir, body, json }) {
           version: inventory.version,
           status: inventory.status,
           books: inventory.books,
-          pages: inventory.pages.map(({ text, candidates, ...p }) => ({
+          pages: inventory.pages.map(({ text, candidates, sourceExercises, ...p }) => ({
             ...p,
             candidateCount: candidates.length,
           })),

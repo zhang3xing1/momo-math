@@ -1,0 +1,60 @@
+{
+  "version": "grade7-local-reviewed-2026-11-30+four-books-85cb742a277816a1-4a85173b69da-skip-7b17-r1-notes-r1-6a-ch3-r1",
+  "counts": {
+    "6a": [
+      62,
+      275
+    ],
+    "6b": [
+      91,
+      211
+    ],
+    "7a": [
+      167,
+      2243
+    ],
+    "7b": [
+      270,
+      2213
+    ],
+    "8a": [
+      295,
+      2320
+    ],
+    "8b": [
+      487,
+      2558
+    ]
+  },
+  "runtime": {
+    "count": 4575,
+    "sha256": "7ee6f552c6083b312d6390528d5ba9b766f183e7936800742197cb621f95bc4a"
+  },
+  "source": {
+    "count": 1099,
+    "sha256": "8ccb458a12278b17d22482622108980c728cb5ba5d2cb5bfec60e7b1b90739fd"
+  },
+  "receiptSha256": "3622c6ea2d4b70b1a47a93cb260719b31542f39454f7105be318786bd7b3274e",
+  "jointAppSha256": "95e33710efb552cdb33705969a426b01040592dc66012bb6192ae0b0fb816113",
+  "jointPreviewSha256": "24aa0f85f08e4a28dcf6c7573a2bfa6d7f9a217a0a888867afb33a9d33d71261",
+  "patches": {
+    "7a.json": "0bd941ad76e62ad111ebb7b9416e4dfca43b610f6b1e1476757e9d35fa7e1d8e",
+    "7b.hold.json": "0618650d1430e25a6e416b794061efdcebe4659d9a88c4b156598532b7557e67",
+    "7b.json": "6018699d293ca023e3fc093fc522f08c56464b0ed90bcfbca099cb5c24a1cae3",
+    "7b.purpose.json": "8243d9d9bb4835f0e2e08bfce48783b1f7eabec9b4eb3fbb75c19e15c472acce",
+    "8b.json": "722cca3def069b0d4745e722f1cf4da4ff82ec7dd134d91e113c436c4c9784bf"
+  },
+  "chapter3": {
+    "6a-ch3.txt": "e78b2b76e6de1fefd2487915570caacbef72c644a28b60888713a8e431385c6e",
+    "6a-figures/60-20.webp": "f2e2952b3663d264499d17480c6b2167f773dde6d970bd300a4a7ce71b68ca4c",
+    "6a-figures/68-6.webp": "d7a6892eda985d16797edda830f2affa77624da514f4ceb65add108233a67cba",
+    "6a-figures/72-6.webp": "cdb779c49d00e29e4ee064edc2b2303915953fa2f4509cca44baa9a35056fbdb",
+    "6a-figures/73-18.webp": "0f1e7e92c9f72fb73eb07073e6d30fa267adb0d7cada34c2a3867d8ad0481972",
+    "6a-figures/73-20.webp": "8b97cddc67b5030807b5e950e877f7680b362079745e4ef013dfa6904e3c7510",
+    "6a-figures/75-25.webp": "8d817e34daba5320ea882781cfd0225a8e5909ea46c7557c82311407176aa7dc",
+    "6a-figures/77-6.webp": "d79edbc1a9fa8766f6ee05bd5a93da69695958537930aed989b6a4ca2b7d94c6",
+    "6a-figures/78-18.webp": "28a10f5bcc2448fc6b4ab2a0b064228a9fc601b1b4840307dedbd391a707a50a",
+    "6a-figures/80-26.webp": "19617f14f880a40d73c81f74d0127f02ff8d1eb69dbe478e4c254155d21cd400",
+    "6a-figures/81-28.webp": "7bcbcc41786cab366c35fea506a50e6a8545df1fee8dfdca076bd0fa8f4abf3c"
+  }
+}

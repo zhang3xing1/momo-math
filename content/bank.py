@@ -10,6 +10,8 @@ import sys
 import tempfile
 
 from editorial import amend
+from chapter3 import append_chapter, index_chapter
+from six import append_six
 
 ROOT = Path(__file__).resolve().parents[1]
 JOINT = Path('七八年级全册可用/联合')
@@ -157,7 +159,21 @@ def build(source, base, packages, lock, destination):
         checked(candidate, 'preview/content.json', lock['jointPreviewSha256'])
         split(app, read(Path(__file__).with_name('baseline.lock.json')))
         if 'patches' in lock:
-            amend(app, lock, read, write, checked)
+            previous = read(Path(__file__).with_name('notes-r1.lock.json')) if 'chapter3' in lock else lock
+            amend(app, previous, read, write, checked)
+            if 'chapter3' in lock:
+                verify(app, previous)
+                data = read(app / 'flow-content.json')
+                chapter_lock = read(Path(__file__).with_name('chapter3.lock.json')) if 'six' in lock else lock
+                require(chapter_lock['chapter3'] == lock['chapter3'], 'Chapter 3 inputs changed')
+                append_chapter(data, chapter_lock, checked)
+                write(app / 'flow-content.json', data)
+                inventory = read(app / 'flow-inventory.json')
+                index_chapter(inventory, data['terms']['6a'])
+                write(app / 'flow-inventory.json', inventory)
+                if 'six' in lock:
+                    verify(app, chapter_lock)
+                    append_six(app, lock, checked, read, write)
             verify(app, lock)
         if destination:
             destination.mkdir(exist_ok=False)
