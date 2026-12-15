@@ -50,6 +50,23 @@ function assertStudentOnly(p){
  assert.ok(p.items.every(q=>q.prompt&&q.source));
 }
 
+test('配卷刷新只在档案变化时回传历史卷，版本检查仍需教师授权',async t=>{
+ const {api,route,file}=await harness(t,legacyFixture());
+ const initial=(await api(route)).data;
+ const refresh=route+'?sinceRevision='+initial.revision;
+ const before=fs.readFileSync(file,'utf8');
+ assert.equal((await api(refresh,'GET',undefined,{key:'invalid'})).status,401);
+ assert.deepEqual(await api(refresh),{status:200,data:{unchanged:true}});
+ assert.equal(fs.readFileSync(file,'utf8'),before);
+ const saved=await api(route+'/papers','POST',{...options(),requestId:'refresh'});
+ assert.equal(saved.status,201);
+ const updated=(await api(refresh)).data;
+ assert.deepEqual(updated,(await api(route)).data);
+ assert.equal(updated.papers.at(-1).id,saved.data.id);
+ assert.equal(Object.hasOwn(updated,'key'),false);
+ assert.deepEqual((await api(route+'?sinceRevision='+updated.revision)).data,{unchanged:true});
+});
+
 test('mixed API: exact 7+3, read-only preview, archived five synthetic legacy papers and results remain intact',async t=>{
  const fixture=legacyFixture(),h=await harness(t,fixture),before=fs.readFileSync(h.file,'utf8');
  for(const p of fixture.papers){

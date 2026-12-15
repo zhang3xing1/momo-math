@@ -28,6 +28,7 @@ export function exposureHistory(profile,questions=[]){
  for(const paper of profile.papers||[])for(const q of paper.items||[])if(q.sourceKey){records.set(q.sourceKey,{kind:'paper',year:paper.options.year});for(const key of array(q.sourceAliases))records.set(key,{kind:'paper'});if(q.exposureGroup)records.set('group:'+q.exposureGroup,{kind:'paper'});}
  for(const row of profile.imports||[])for(const key of row.sourceKeys||[])records.set(key,{kind:'import',year:row.year});
  for(const row of profile.exposures||[])records.set(row.sourceKey,row);
+ if(!records.size)return records;
  // Expand only known source/parent relationships, including bridges retained in
  // saved snapshots. A source-page exposure remains explicit, never inferred.
  const linked=[...saved,...questions].filter(q=>q.sourceKey),identities=independentQuestionKeys(linked);
@@ -281,9 +282,10 @@ function questionTeachingGaps(row, pending, rows, selected, options, profile, hi
  return {expand,questionCount:candidates.size,methods:[...methods.values()].map(method=>({...method,questions:[...method.questions.values()]}))};
 }
 
-export function quotaPreview(catalogs,input,profile){
- const options=normalizeQuotaOptions(catalogs,input),history=exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions)),blockers=[];
- const identities=profileQuestionKeys(catalogs,profile);
+export function quotaPreview(catalogs,input,profile,indexes){
+ const options=normalizeQuotaOptions(catalogs,input),blockers=[];
+ const history=indexes?.history??exposureHistory(profile,Object.values(catalogs).flatMap(t=>t.questions));
+ const identities=indexes?.identities??profileQuestionKeys(catalogs,profile);
  const scopes=options.quotaRows.map(row=>resolveScope(catalogs[row.term],{...row,selectionMode:'chapters'},[]));
  const excluded=lectureOrigins(scopes.flatMap(scope=>scope.targets),identities);
  const pendingByRow=options.quotaRows.map(()=>[]);

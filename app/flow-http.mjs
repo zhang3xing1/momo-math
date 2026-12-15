@@ -162,7 +162,8 @@ export function createFlow({ dataDir, body, json }) {
     )
       throw fail('没有找到此接口。', 404);
     if (!action && req.method === 'GET') {
-      json(res, 200, view(p));
+      const unchanged = Number.isSafeInteger(p.revision) && url.searchParams.get('sinceRevision') === String(p.revision);
+      json(res, 200, unchanged ? { unchanged: true } : view(p));
       return true;
     }
     if (!action && req.method === 'DELETE') {
