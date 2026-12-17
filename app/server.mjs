@@ -10,6 +10,10 @@ import { upperAssessmentCatalog, upperFingerprint, buildUpperAssessment } from '
 import { buildAssessment, assessmentCatalog, requestFingerprint, paperSummary, renderStudentPaper } from './assessment.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
+const bankAssets = new Map([
+  ['/bank/', 'index.html'], ['/bank/index.html', 'index.html'],
+  ['/bank/app.js', 'app.js'], ['/bank/style.css', 'style.css'],
+]);
 const token = () => crypto.randomBytes(24).toString('hex');
 const validCode = /^[A-Z2-9]{6}$/;
 const clean = (s, max) => typeof s === 'string' ? s.trim().slice(0, max) : '';
@@ -246,9 +250,15 @@ export function createApp({ dataDir = process.env.DATA_DIR || path.join(root, 'd
       }
       if (pathname.startsWith('/api/')) throw fail(404, '没有找到此接口。');
       if (!['GET', 'HEAD'].includes(req.method)) throw fail(405, '不支持此操作。');
-      const relative = pathname === '/' ? 'index.html' : pathname.slice(1);
+      if (pathname === '/bank') {
+        res.writeHead(308, { Location: '/bank/' + url.search });
+        return res.end();
+      }
+      const bankAsset = bankAssets.get(pathname);
+      if (pathname.startsWith('/bank/') && !bankAsset) throw fail(404, '文件不存在。');
+      const relative = bankAsset || (pathname === '/' ? 'index.html' : pathname.slice(1));
       if (relative.includes('..') || relative.includes('\\') || relative.includes('\0')) throw fail(404, '文件不存在。');
-      const file = path.join(root, 'public', relative);
+      const file = path.join(root, bankAsset ? 'bank-admin/public' : 'public', relative);
       let stat; try { stat = fs.statSync(file); } catch { throw fail(404, '文件不存在。'); }
       if (!stat.isFile()) throw fail(404, '文件不存在。');
       const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'application/javascript; charset=utf-8', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.jpeg': 'image/jpeg', '.jpg': 'image/jpeg', '.gif': 'image/gif' };

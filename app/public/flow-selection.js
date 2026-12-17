@@ -102,11 +102,16 @@ function lectureOrigins(methods,identities){
 }
 function paperInventory(catalogs,term,scopeIds,options,profile,identities,excluded,version='mixed',pending){
  const methods=new Set(scopeIds),questions=[],diagnostics=[];
+ const paperOff=new Set(profile.bankPolicy?.paperOff);
  for(const q of catalogs[term].questions){
   if(!methods.has(q.methodId)||!stageMatches(q,options)||q.level>options.maxLevel)continue;
   if(version!=='mixed'&&q.source?.book!==version)continue;
   if(options.includeAdapted===false&&(q.source?.book==='adapted'||['adapted','authored'].includes(q.source?.kind)))continue;
   if(options.purpose!=='review'&&q.role==='diagnostic')continue;
+  if(paperOff.has(q.id)){
+   diagnostics.push({term,questionId:q.id,path:q.id,kind:'paper-off',message:'当前档案已在题库管理中关闭此题的出卷用途。'});
+   continue;
+  }
   const publication=questionDiagnostics(q,term);
   if(publication.length){diagnostics.push(...publication);continue;}
   if(q.teacherOnly===true||q.notForUniqueChoiceScoring===true)continue;

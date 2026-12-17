@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
-    "test": "node --test --test-concurrency=1 test/*.test.mjs",
+    "test": "node --test --test-concurrency=1 test/*.test.mjs bank-admin/*.test.mjs",
     "check": "node scripts/check.mjs"
   },
   "engines": {

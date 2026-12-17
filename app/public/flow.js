@@ -1,4 +1,5 @@
 import {bankRows,mountBank,createBasket} from './flow-six-bank.js';
+import {entryPanel,learnerSession,profileNav,learningPanel} from './teacher-learning.js';
 let sixBasket=createBasket();
 let sixRows;
 import {inventoryAvailability} from './flow-inventory-status.js';
@@ -10,6 +11,7 @@ const $=s=>document.querySelector(s),app=$('#app');
 let auth=null,profile=null,catalog=null,term=location.pathname==='/upper6.html'?'6a':'6b',year=String(new Date().getFullYear()),step='teach',methodId=null,search='',chapter='all',currentPaper=null,inventory=null,pageData=null,report=null,dirty=false;
 let teachingRoute=[],catalogs={},quotaRows=[],purpose='check',checkStage='immediate',maxLevel=3,repeatPolicy='new-only',paperOrder='easy',includeAdapted=true,templateId='',templateName='',resultTerm='all',generationRequest=null,practiceMethods=new Set();
 let teacherPrep=false,revealedSolutions=new Set();
+let learningMap=null;
 let renderedHistory,catalogIdentities;
 const qualitiesByMethod=new WeakMap();
 const profileIndexes=new WeakMap();
@@ -37,21 +39,32 @@ const paperInTerm=(p,t)=>t==='all'||p.items.some(q=>actualTerm(q,p)===t);
 const methodFor=(q,p)=>q.methodSnapshot||catalogs[actualTerm(q,p)]?.methods.find(m=>m.id===q.methodId);
 function applyOptions(o){quotaRows=structuredClone(o.quotaRows);purpose=o.purpose;checkStage=o.checkStage||'immediate';maxLevel=o.maxLevel;repeatPolicy=o.repeatPolicy;paperOrder=o.order;includeAdapted=o.includeAdapted;currentPaper=null;generationRequest=null;}
 const notices=s=>{$('#notice').textContent=s;clearTimeout(notices.timer);notices.timer=setTimeout(()=>$('#notice').textContent='',6500);};
-async function api(route,method='GET',data,signal){
+async function api(route,method='GET',data,signal,credentials=auth){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),20000);
  const cancel=()=>controller.abort();
  signal?.addEventListener('abort',cancel,{once:true});
- try{const r=await fetch('/api/flow'+route,{method,signal:controller.signal,headers:{'Content-Type':'application/json',...(auth?{Authorization:`Bearer ${auth.key}`}:{})},...(data?{body:JSON.stringify(data)}:{})});const v=await r.json();if(!r.ok)throw Error(v.error||'读取失败');return v;}
+ try{const r=await fetch('/api/flow'+route,{method,signal:controller.signal,headers:{'Content-Type':'application/json',...(credentials?{Authorization:`Bearer ${credentials.key}`}:{})},...(data?{body:JSON.stringify(data)}:{})});const v=await r.json();if(!r.ok)throw Error(v.error||'读取失败');return v;}
  catch(e){if(e.name==='AbortError'||e instanceof TypeError)throw Error('连接中断，内容仍保留，请重试。');throw e;}finally{clearTimeout(timer);signal?.removeEventListener('abort',cancel);}
 }
-const endpoint=()=>'/profiles/'+auth.id;
+const endpoint=(entry=auth)=>'/profiles/'+encodeURIComponent(entry.id);
 const taught=()=> (profile?.taught[`${year}:${term}`]||[]).filter(id=>{const m=catalogs[term]?.methods.find(m=>m.id===id);return m&&isMethodTaught(catalogs,term,m,profile,year);});
 const methodBy=id=>catalog.methods.find(m=>m.id===id);
 const missingPrerequisites=m=>prerequisitesFor(catalogs,term,m,profile,year);
 const level=n=>['','基础关系','转换与多步','迁移与分类','综合拓展'][n];
 const paperLink=p=>`/paper.html?profile=${encodeURIComponent(auth.id)}&paper=${encodeURIComponent(p.id)}`;
 function welcome(){
- const entries=loadEntries();app.innerHTML=`<main class="entry"><div class="eyebrow">MOMO · THINK TOGETHER</div><h1>一起讲明白，<br>再用纸卷看理解。</h1><p class="muted">教学展示 → 出卷打印 → 结果整理</p><div class="card"><h2>打开学习档案</h2>${entries.map(e=>`<div class="saved-paper"><span>${esc(e.name)}</span><button data-action="open" data-id="${esc(e.id)}">继续使用</button></div>`).join('')}<form id="create"><label for="name">新档案称呼</label><div class="row"><input id="name" name="name" required maxlength="40" placeholder="例如：我们的数学"><button class="primary" type="submit">创建档案</button></div><p class="muted">同一学习者持续使用同一档案，学期出题记录才能连贯。</p></form></div><p><a href="/legacy.html">查看原六下课堂</a>　<a href="/legacy-upper6.html">查看原六上课堂</a></p></main>`;
+ resetView();auth=null;profile=null;learningMap=null;
+ app.innerHTML=entryPanel(loadEntries());
+}
+async function startLearning(id){
+ const entry=id?loadEntries().find(item=>item.id===id):auth;
+ if(entry?.key){
+  const {learnerKey}=await api(endpoint(entry)+'/learner-key','POST',{},undefined,entry);
+  if(!learnerKey||learnerKey===entry.key)throw Error('无法打开学习地图，请重新进入档案。');
+  try{sessionStorage.setItem('momo-learning',JSON.stringify({id:entry.id,learnerKey}));}
+  catch{throw Error('无法保存学习入口，请允许浏览器使用会话存储。');}
+ }else if(!id||learnerSession()?.id!==id)throw Error('没有找到这个学习档案，请重新打开入口。');
+ location.assign('/learn.html');
 }
 async function loadCatalog(){
  if(!Object.keys(catalogs).length){
@@ -70,8 +83,17 @@ async function loadCatalog(){
  catalog=catalogs[term];const first=term==='6b'?catalog.methods.find(m=>m.chapter===8):catalog.methods[0];methodId=first?.id||null;search='';chapter=term==='6b'?'8':'all';if(!quotaRows.length)resetSelection();
 }
 function resetView(){sixBasket=createBasket();teacherPrep=false;revealedSolutions.clear();step='teach';currentPaper=null;report=null;pageData=null;resultTerm='all';practiceMethods.clear();dirty=false;}
-async function enter(e){resetView();quotaRows=[];auth=e;profile=await api(endpoint());remember({...e,name:profile.name});await loadCatalog();render();}
-function shell(){return `<header class="top"><div class="brand"><b>m.</b>Momo 数学</div><div class="controls"><span>${esc(profile.name)}</span><label>查看册别 <select id="term" aria-label="教材">${Object.keys(catalogs).map(t=>`<option value="${t}" ${term===t?'selected':''}>${termLabel(t)}</option>`).join('')}</select></label><label>学年 <input id="year" aria-label="学年" value="${esc(year)}" pattern="20[0-9]{2}" maxlength="4"></label><button data-action="settings">档案与导出</button><button data-action="home">切换档案</button></div></header><div class="wrap"><div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button>${['6a','6b'].includes(term)?'<button data-action="six-bank">题库视图</button>':''}<button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div><nav class="steps" aria-label="教学流程">${[['teach','1','教学展示','概念与例题，一起讲清楚'],['papers','2','出卷打印','在纸上独立练习'],['results','3','结果整理','录入结果，讨论下一轮策略']].map(([id,n,title,desc])=>`<button data-action="step" data-step="${id}" class="${step===id?'active':''}"><b>${n}　${title}</b><small>${desc}</small></button>`).join('')}</nav><div id="content"></div></div>`;}
+async function enter(entry,createdProfile){
+ if(!entry?.key)throw Error('这台设备没有该档案的教师授权，请打开已保存的教师入口链接。');
+ resetView();quotaRows=[];learningMap=null;
+ profile=createdProfile??await api(endpoint(entry),'GET',undefined,undefined,entry);
+ auth={...entry,name:profile.name};remember(auth);
+ history.replaceState(null,'',location.pathname+'#manage='+encodeURIComponent(auth.id));
+ await loadCatalog();render();
+}
+function shell(){return `<header class="top"><div class="brand"><b>m.</b>Momo 数学</div><span class="profile-name">${esc(profile.name)}</span>${profileNav(step==='learning-overview')}</header><main class="wrap"><div class="controls"><label>查看册别 <select id="term" aria-label="教材">${Object.keys(catalogs).map(t=>`<option value="${t}" ${term===t?'selected':''}>${termLabel(t)}</option>`).join('')}</select></label><label>学年 <input id="year" aria-label="学年" value="${esc(year)}" pattern="20[0-9]{2}" maxlength="4"></label><button data-action="settings">档案与导出</button><button data-action="home">切换档案</button></div>
+<div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button>${['6a','6b'].includes(term)?'<button data-action="six-bank">题库视图</button>':''}<button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div>
+<nav class="steps" aria-label="教学流程">${[['teach','1','教学展示','概念与例题，一起讲清楚'],['papers','2','出卷打印','在纸上独立练习'],['results','3','结果整理','录入结果，讨论下一轮策略']].map(([id,n,title,desc])=>`<button data-action="step" data-step="${id}" class="${step===id?'active':''}"><b>${n}　${title}</b><small>${desc}</small></button>`).join('')}</nav><div id="content"></div></main>`;}
 function sidebar(){
  const completed=new Set(taught());
  const list=catalog.methods.filter(m=>(chapter==='all'||m.chapter===Number(chapter))&&(!search||`${m.id}${m.title}${m.concept}`.includes(search)));
@@ -111,11 +133,13 @@ function teachPanel(){
  const all=catalog.questions.filter(q=>q.methodId===m.id);
  const lessonIds=m.lessonQuestionIds??all.filter(q=>q.role==='teach').map(q=>q.id);
  const byId=new Map(catalog.questions.map(q=>[q.id,q]));
- const lesson=lessonIds.map(id=>byId.get(id)).filter(q=>q&&(teacherPrep||(m.enabled!==false&&questionPublishable(q,term))));
+ const classroomOff=new Set(profile.bankPolicy?.classroomOff??[]);
+ const lesson=lessonIds.map(id=>byId.get(id)).filter(q=>q&&(teacherPrep||(m.enabled!==false&&!classroomOff.has(q.id)&&questionPublishable(q,term))));
  const remaining=all.filter(q=>!lessonIds.includes(q.id));
  const pre=methodReferences(m,term).map(r=>{const target=catalogs[r.term]?.methods.find(x=>x.id===r.id);return target?`${termLabel(r.term)} ${target.title}${isMethodTaught(catalogs,r.term,target,profile,year)?'（已讲）':'（未标记）'}`:`${r.term}:${r.id}（未解析或暂不开放）`;});
  const foundation=m.foundationRequirements||m.prerequisiteLabels||[];
- return `<section><article class="card"><div class="toolbar" aria-label="教学呈现模式"><button data-action="view-classroom" aria-pressed="${!teacherPrep}">课堂呈现</button><button data-action="view-preparation" aria-pressed="${teacherPrep}">教师备课</button></div><p class="muted">${teacherPrep?'教师备课含练习、隔次题与答案，请勿同屏给学生。':'课堂只展示已核讲题；练习、隔次题和未展开答案不载入课堂内容。'}</p><div class="toolbar"><span class="tag">第 ${m.chapter} 章 · 方法 ${esc(m.id)}</span><button data-action="taught" class="${taught().includes(m.id)?'':'primary'}">${taught().includes(m.id)?'已讲完 · 撤销标记':'标记本方法已讲完'}</button></div><h2>${esc(m.title)}</h2><div class="concept">${esc(m.concept)}</div>${guidePanel(m)}${m.routeExtension?'<p class="notice">先修后回看拓展：本方法依赖后续章节，完成所列先修后再回看，不调整当前章序。</p>':''}${pre.length?`<p class="muted">先修：${esc(pre.join('；'))}</p>`:''}${foundation.length?`<p class="muted">文字基础要求：${esc(foundation.join('；'))}</p>`:''}${m.gap?`<p class="notice">内容缺口：${esc(m.gap)}</p>`:''}<p class="muted">标记“已讲完”只用于授课进度和默认选题，不判断掌握程度。切换呈现或查看答案不自动登记接触史。</p></article>${lesson.map(q=>question(q)).join('')||'<p class="empty">原题与解法核验完成后，这里会提供讲解例题。</p>'}${teacherPrep?`<details class="card"><summary>教师预览：练习与诊断题（${remaining.length}）</summary><p class="muted">此处含参考答案。学生练习请进入“出卷打印”。</p>${remaining.map(q=>question(q,true)).join('')}</details>`:''}</section>`;
+ const hiddenLesson=!teacherPrep&&lessonIds.some(id=>classroomOff.has(id));
+ return `<section><article class="card"><div class="toolbar" aria-label="教学呈现模式"><button data-action="view-classroom" aria-pressed="${!teacherPrep}">课堂呈现</button><button data-action="view-preparation" aria-pressed="${teacherPrep}">教师备课</button></div><p class="muted">${teacherPrep?'教师备课含练习、隔次题与答案，请勿同屏给学生。':'课堂只展示已核讲题；练习、隔次题和未展开答案不载入课堂内容。'}</p><div class="toolbar"><span class="tag">第 ${m.chapter} 章 · 方法 ${esc(m.id)}</span><button data-action="taught" class="${taught().includes(m.id)?'':'primary'}">${taught().includes(m.id)?'已讲完 · 撤销标记':'标记本方法已讲完'}</button></div><h2>${esc(m.title)}</h2><div class="concept">${esc(m.concept)}</div>${guidePanel(m)}${m.routeExtension?'<p class="notice">先修后回看拓展：本方法依赖后续章节，完成所列先修后再回看，不调整当前章序。</p>':''}${pre.length?`<p class="muted">先修：${esc(pre.join('；'))}</p>`:''}${foundation.length?`<p class="muted">文字基础要求：${esc(foundation.join('；'))}</p>`:''}${m.gap?`<p class="notice">内容缺口：${esc(m.gap)}</p>`:''}<p class="muted">标记“已讲完”只用于授课进度和默认选题，不判断掌握程度。切换呈现或查看答案不自动登记接触史。</p></article>${lesson.map(q=>question(q)).join('')||(hiddenLesson?'<p class="empty">本档案的课堂例题已关闭，可切换至教师备课查阅。</p>':'<p class="empty">原题与解法核验完成后，这里会提供讲解例题。</p>')}${teacherPrep?`<details class="card"><summary>教师预览：练习与诊断题（${remaining.length}）</summary><p class="muted">此处含参考答案。学生练习请进入“出卷打印”。</p>${remaining.map(q=>question(q,true)).join('')}</details>`:''}</section>`;
 }
 async function showProfileView(view,task){
  step=view;
@@ -203,6 +227,7 @@ function render(){
   target.before(notice);
  }
  if(step==='teach')target.innerHTML=`<div class="layout">${sidebar()}${teachPanel()}</div>`;
+ if(step==='learning-overview')target.innerHTML=learningPanel(learningMap);
  if(step==='six-bank')mountBank(target,sixRows,term,sixBasket);
  if(step==='papers')target.innerHTML=paperPanel();
  if(step==='history')target.innerHTML=historyPanel();
@@ -233,10 +258,12 @@ function leaveGuard(){if(!dirty)return true;notices('纸卷结果尚未保存，
 const writeLabels={open:'打开学习档案',create:'创建学习档案',generate:'生成并保存纸卷',results:'保存纸卷结果',taught:'保存教学标记',exposure:'记录题目接触情况','template-save':'保存配卷方案','template-update':'更新配卷方案','template-delete':'删除配卷方案',import:'导入旧课堂记录'};
 const readLabels={step:'核对最新档案',history:'核对出题记录',overview:'检查方法与讲练配套','six-bank':'加载题库',inventory:'读取全书目录','locate-exercise':'定位原书题目',strategy:'整理出题策略','reload-results':'重新读取已保存结果',export:'导出完整档案'};
 const activity=document.createElement('div');
+writeLabels.learn='打开学习地图';
+readLabels['learning-overview']='读取学习概览';
 activity.className='flow-activity';activity.setAttribute('role','status');document.body.append(activity);
 let writing,reading,exporting;
 function lockWrites(){
- const selectors=['[data-action="home"]','[data-action="reload-results"]','button[type="submit"]',...Object.keys(writeLabels).map(action=>`[data-action="${action}"]`)];
+ const selectors=['[data-action="home"]','[data-action="bank"]','[data-action="learning-overview"]','[data-action="reload-results"]','button[type="submit"]',...Object.keys(writeLabels).map(action=>`[data-action="${action}"]`)];
  if(writing.action==='results')selectors.push('#results');
  if(writing.action==='generate'||writing.action.startsWith('template-'))selectors.push('#generate','.template-tools');
  if(writing.action==='create'||writing.action==='open')selectors.push('#create');
@@ -293,7 +320,7 @@ async function run(action,fn){
  }
 }
 app.addEventListener('submit',e=>{e.preventDefault();const f=e.target,form=new FormData(f);run(f.id,async task=>{
- if(f.id==='create'){resetView();quotaRows=[];const r=await api('/profiles','POST',{name:form.get('name')});auth={id:r.id,key:r.key,name:r.profile.name};profile=r.profile;remember(auth);await loadCatalog();render();}
+ if(f.id==='create'){const created=await api('/profiles','POST',{name:form.get('name')});await enter({id:created.id,key:created.key},created.profile);}
  if(f.id==='generate'){
   const signature=JSON.stringify(paperOptions());
   if(generationRequest?.signature!==signature)generationRequest={signature,id:requestId()};
@@ -319,14 +346,25 @@ app.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b
  if(a==='reload-results'){if(dirty&&!window.confirm('放弃此页尚未保存的修改，重新读取服务器上的结果？'))return;profile=await task.read(endpoint());dirty=false;render();return;}
  if(a==='view-classroom'||a==='view-preparation'){teacherPrep=a==='view-preparation';revealedSolutions.clear();render();return;}if(a==='show-solution'){revealedSolutions.add(b.dataset.id);render();return;}if(!['taught','copy-link','export','export-report'].includes(a)&&!leaveGuard())return;
  if(a==='open')return enter(loadEntries().find(x=>x.id===b.dataset.id));
- if(a==='home'){exporting?.controller.abort();resetView();auth=null;profile=null;history.replaceState(null,'',location.pathname);welcome();return;}
+ if(a==='learn')return startLearning(b.dataset.id);
+ if(a==='bank'){location.assign('/bank/?profile='+encodeURIComponent(auth.id));return;}
+ if(a==='learning-overview'){
+  const map=await task.read(endpoint()+'/learn');
+  if(profile.revision!==map.revision)profile=await task.read(endpoint());
+  learningMap=map;step=a;render();
+  $('.learning-panel h2').focus();return;
+ }
+ if(a==='home'){exporting?.controller.abort();history.replaceState(null,'',location.pathname);welcome();return;}
  if(a==='step')return showProfileView(b.dataset.step,task);
  if(a==='route'){term=b.dataset.term;await loadCatalog();chapter=b.dataset.chapter;methodId=catalog.methods.find(m=>m.chapter===Number(chapter)&&m.enabled!==false&&m.defaultInRoute!==false)?.id||null;step='teach';render();}
  if(a==='method'){methodId=b.dataset.id;step='teach';render();}
  if(a==='method-teach'){
   const targetTerm=b.dataset.term,targetMethod=b.dataset.id;
   if(!catalogs[targetTerm]?.methods.some(m=>m.id===targetMethod))throw Error('未找到对应的方法讲解。');
+  if(step==='learning-overview'){teacherPrep=false;revealedSolutions.clear();}
   term=targetTerm;await loadCatalog();methodId=targetMethod;chapter=String(methodBy(methodId).chapter);step='teach';render();
+  const heading=$('.layout section h2');
+  if(heading){heading.tabIndex=-1;heading.focus();}
  }
  if(a==='exposure'){profile=await api(endpoint()+'/exposures','POST',{term,year,questionId:b.dataset.id,kind:b.dataset.kind,...(b.dataset.page?{pdfPage:Number(b.dataset.page)}:{}),revision:profile.revision});refreshAfterWrite();notices('已记录接触情况；后续仅作为复练。');}
  if(a==='taught'){profile=await api(endpoint()+'/taught','PATCH',{term,year,methodId,taught:!taught().includes(methodId),revision:profile.revision});refreshAfterWrite();notices('教学标记已保存。');}
@@ -435,10 +473,29 @@ app.addEventListener('change',e=>run('change',async task=>{
  if(x.id==='source-section')await loadPage(task,pageData.book,Number(x.value));
 }));
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
-const hash=new URLSearchParams(location.hash.slice(1));
-if(hash.has('room')||hash.has('join'))location.replace((location.pathname==='/upper6.html'?'/legacy-upper6.html':'/legacy.html')+location.hash);
-else await run('open',async()=>{
+async function openRoute(){
+ const hash=new URLSearchParams(location.hash.slice(1));
+ const upper=location.pathname==='/upper6.html';
+ if(hash.has('room')||hash.has('join'))return location.replace((upper?'/legacy-upper6.html':'/legacy.html')+location.hash);
  const id=hash.get('profile'),key=hash.get('key');
- if(id&&key){history.replaceState(null,'',location.pathname);try{await enter({id,key});}catch(e){auth=null;profile=null;welcome();notices(e.message);}}
- else{const saved=loadEntries().find(e=>e.id===localStorage.getItem('momo-flow-active'));if(saved){try{await enter(saved);}catch(e){welcome();notices(e.message);}}else welcome();}
+ if(hash.has('key'))history.replaceState(null,'',location.pathname);
+ let entry;
+ if(hash.has('manage'))entry=loadEntries().find(item=>item.id===hash.get('manage'));
+ else if(id&&key)entry={id,key};
+ else if(upper)entry=loadEntries().find(item=>item.id===localStorage.getItem('momo-flow-active'));
+ if(!entry&&!hash.has('manage'))return welcome();
+ app.innerHTML='<p class="loading" role="status">正在打开学习档案…</p>';
+ await run('open',async()=>{
+  try{await enter(entry);}
+  catch(error){welcome();notices(error.message);}
+ });
+}
+window.addEventListener('hashchange',()=>{
+ if(writing||!leaveGuard()){
+  history.replaceState(null,'',location.pathname+(auth?'#manage='+encodeURIComponent(auth.id):''));
+  return;
+ }
+ cancelRead();exporting?.controller.abort();openRoute();
 });
+window.addEventListener('pageshow',event=>{if(event.persisted&&!dirty)location.reload();});
+await openRoute();

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Momo 数学题库管理中心</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar wrap">
+      <svg class="brand" viewBox="0 0 36 36" aria-hidden="true">
+        <rect width="36" height="36" rx="11" fill="currentColor"/>
+        <path d="M8 25V12l10 11 10-11v13" stroke="white" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="18" cy="11" r="2.5" fill="#ffd183"/>
+      </svg>
+      <h1>Momo 数学题库管理中心</h1>
+      <span class="notice"></span>
+      <button id="methods" disabled>方法明细</button>
+      <button id="history" disabled>操作历史</button>
+    </div>
+    <div id="management" class="wrap" hidden>
+      <a id="return" href="/">返回教学管理</a>
+      <span>家庭练习保存即生效，仍限已讲范围。课堂和出卷沿用原规则，仅排除手动关闭的题。</span>
+    </div>
+  </header>
+  <div id="loading" role="status">正在读取题库…</div>
+  <main class="wrap" hidden>
+    <section class="panel scope" aria-label="题库筛选">
+      <div class="scope-head">
+        <strong id="inventory"></strong>
+        <span class="muted">按主方法所属章统计，含跨章题</span>
+        <button id="expand" aria-expanded="false" aria-controls="options">筛选</button>
+        <button class="link" id="reset">重置筛选</button>
+      </div>
+      <div id="options">
+        <select id="term" aria-label="册别"></select>
+        <select id="chapter" aria-label="主方法所属章"></select>
+        <select id="route" aria-label="是否路线方法"></select>
+        <select id="method" aria-label="主方法"></select>
+        <select id="role" aria-label="题目角色"></select>
+        <select id="filter" aria-label="按状态筛选"></select>
+        <select id="diagram" aria-label="是否带图"></select>
+        <select id="cross" aria-label="是否跨章"></select>
+        <select id="channel" aria-label="渠道准入与草稿"></select>
+        <input id="search" type="search" aria-label="搜索题号、题干、来源、方法或备注" placeholder="搜题号、题干、来源、方法或备注">
+      </div>
+      <p id="applied" class="muted"></p>
+    </section>
+    <section id="stats" aria-label="筛选结果统计，点击切换筛选">
+      <div class="metrics panel" id="original"></div>
+      <div class="metrics panel" id="draft" aria-live="polite"></div>
+    </section>
+    <div id="workspace">
+      <section class="panel column" id="browse" aria-label="题目列表">
+        <div class="selection">
+          <label><input id="all" type="checkbox">全选本页</label>
+          <span id="count" aria-live="polite"></span>
+          <button id="batch" disabled>批量修改</button>
+        </div>
+        <div class="scroll" id="list"></div>
+        <nav class="pager" aria-label="题目分页">
+          <button id="pagePrev">上一页</button>
+          <select id="page" aria-label="跳至题目页"></select>
+          <button id="pageNext">下一页</button>
+        </nav>
+      </section>
+      <article id="detail" class="panel column" aria-label="题目详情">
+        <div class="detail-bar">
+          <button id="back" class="link">‹ 列表</button>
+          <strong id="position"></strong>
+          <button id="prev">上一题</button>
+          <button id="next">下一题</button>
+          <button class="primary" id="edit">修改草稿</button>
+        </div>
+        <div class="scroll" id="question" tabindex="-1"></div>
+      </article>
+    </div>
+  </main>
+  <dialog id="overview" aria-labelledby="overviewTitle">
+    <div class="dialog-bar"><h2 id="overviewTitle">方法明细</h2><button data-close>关闭</button></div>
+    <div class="dialog-body">
+      <p class="muted">保留除主方法外的筛选，点击方法查看题目。通过校验不代表学生已学到。</p>
+      <nav class="pager" aria-label="方法分页">
+        <button id="methodPrev">上一页</button>
+        <select id="methodPage" aria-label="跳至方法页"></select>
+        <button id="methodNext">下一页</button>
+      </nav>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>主方法</th><th>库存</th><th>候选</th><th>通过校验</th><th>当前阶段</th><th>家庭开</th><th>课堂开</th><th>出卷开</th><th>待复核</th></tr></thead>
+          <tbody id="breakdown"></tbody>
+        </table>
+      </div>
+      <p class="muted" id="version"></p>
+    </div>
+  </dialog>
+  <dialog id="journal" aria-labelledby="journalTitle">
+    <div class="dialog-bar"><h2 id="journalTitle">草稿操作历史</h2><button data-close>关闭</button></div>
+    <div class="dialog-body">
+      <p class="muted">全部方法的记录，最新在前。只能撤销最近一个可撤销批次。</p>
+      <div id="entries"></div>
+    </div>
+  </dialog>
+  <dialog id="editor" aria-labelledby="editTitle">
+    <form id="change">
+      <div class="dialog-bar"><h2 id="editTitle"></h2><span class="muted">仅写入本地草稿</span></div>
+      <div class="dialog-body">
+        <div id="targets"></div>
+        <p class="warning" id="restriction"></p>
+        <div id="fields"></div>
+        <section class="impact" aria-live="polite">
+          <h3>影响预览</h3>
+          <div id="preview"></div>
+        </section>
+        <label class="field">操作理由（必填）
+          <input id="reason" required autocomplete="off" placeholder="说明调整或撤销的原因">
+        </label>
+        <p class="warning" id="error" role="alert"></p>
+      </div>
+      <div class="actions">
+        <button type="button" id="cancel" data-close>取消</button>
+        <button class="primary" id="save" disabled>保存草稿</button>
+      </div>
+    </form>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>

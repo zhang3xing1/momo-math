@@ -39,3 +39,74 @@
 .flow-activity progress{width:min(19vw,88px);height:8px;accent-color:#a5dfa9}
 [inert][data-saving]{opacity:.68}
 @media print{.flow-activity{display:none}}
+
+.flow-home{width:min(760px,92%);margin:clamp(18px,5vh,60px) auto;overflow-wrap:anywhere}
+.flow-home .brand,.top .brand{color:var(--green);white-space:nowrap}
+.flow-home .muted,.learning-panel .empty{color:#53695f}
+.flow-home .card{padding:24px 30px;box-shadow:0 6px 14px #283c2d06}
+.entry-intro{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:20px 0 30px}
+.entry-intro h1{font-size:clamp(28px,5vw,44px);color:#184331}
+.entry-intro p,.entry-create p:last-child,.learning-method h3,.learning-method p{margin-bottom:0}
+.entry-trail{width:33%;flex:none}
+.entry-profile{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:12px;align-items:center;border-top:1px solid var(--line);padding:16px 0}
+.entry-profile:last-child{padding-bottom:0}
+.entry-profile strong{font-size:19px}
+.entry-create label{font-size:14px;margin-bottom:4px}
+.entry-create .row{margin-bottom:12px}
+.entry-create input{min-width:120px}
+.flow-home footer{font-size:14px;gap:20px}
+.flow-home footer a{padding:10px 0}
+.flow-learn{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.profile-name{font-size:18px;font-weight:600;overflow-wrap:anywhere}
+.profile-nav{display:flex;gap:10px;margin-left:auto;flex:none}
+.profile-nav button{font-weight:600;border-color:#a6bea9}
+.profile-nav [aria-current]{background:#e8efe4;border-color:var(--green)}
+.wrap>.controls{margin-bottom:20px;gap:14px}
+.wrap>.controls input{width:92px}
+.wrap>.controls label{display:flex;align-items:center;gap:6px}
+.wrap>.controls select{width:auto}
+.wrap>.controls button:first-of-type{margin-left:auto}
+.learning-panel{overflow-wrap:anywhere}
+.learning-counts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:16px 0;padding:12px 20px;background:#edf3e8;border-radius:10px}
+.learning-counts b{color:var(--green);font-size:22px;margin-left:6px}
+.learning-method{border-top:1px solid var(--line);padding-top:20px;margin-top:24px}
+.learning-method .toolbar{margin-bottom:12px}
+.learning-method p{font-size:14px;color:#53695f}
+.learning-method ul{margin:0;padding:0;list-style:none}
+.learning-method li{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;padding:8px 0}
+.self-rating,.breakthrough{font-size:14px;padding:2px 10px;border-radius:6px}
+.self-rating.learned{background:#e8efe4;color:#245e4a}
+.self-rating.retry{background:#fff0dc;color:#80380e}
+.breakthrough{border:1px solid #e7954a;color:#8c3f0f}
+@media(max-width:760px){
+ .wrap>.hero{gap:0}
+ .wrap>.hero .row,.route-links{gap:6px}
+ .wrap>.hero button,.route-links button{padding:9px 8px;font-size:14px}
+ .wrap>.hero .eyebrow{display:none}
+ .wrap>.hero h1{margin-bottom:6px}
+ .wrap>.steps{margin:12px 0 16px}
+ .route-links{flex-wrap:nowrap;overflow-x:auto;padding:4px;scroll-snap-type:x proximity}
+ .route-links button{flex:none;scroll-snap-align:start;scroll-margin-inline:6px}
+ .top{gap:12px;justify-content:space-between}
+ .profile-nav{width:100%;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:6px}
+ .profile-nav button,.wrap>.controls button{padding:9px 5px;font-size:14px}
+ .wrap>.controls{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;font-size:14px}
+ .wrap>.controls button:first-of-type{margin:0}
+ .wrap>.controls input,.wrap>.controls select{padding:8px 6px;min-width:0;flex:1;width:0}
+ .wrap>.controls label{min-width:0}
+ .entry-profile{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .entry-profile strong{grid-column:1/-1}
+ .entry-profile button{padding:10px 4px}
+ .flow-home .card{padding:20px}
+ .entry-intro p{font-size:14px}
+ .entry-trail{width:27%}
+ .learning-counts{font-size:14px;padding:10px;gap:8px 16px}
+ .learning-method li+li{border-top:1px dashed var(--line)}
+ .learning-method li>span:first-child{width:100%}
+}
+@media(max-width:370px){
+ .flow-learn svg{display:none}
+ .entry-trail{width:23%}
+ .steps button{padding-inline:2px}
+ .steps b{white-space:normal}
+}

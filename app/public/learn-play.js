@@ -1,0 +1,272 @@
+const terms = { '6a': '六上', '6b': '六下', '7a': '七上', '7b': '七下', '8a': '八上', '8b': '八下' };
+const paths = {
+  back: 'M20 12H4m7-7-7 7 7 7',
+  next: 'M4 12h16m-7-7 7 7-7 7',
+  hint: 'M9 17c0-4-4-4-4-9a7 7 0 0 1 14 0c0 5-4 5-4 9zM10 21h4m-2-5v-5l-2-2m2 2 2-2',
+  example: 'M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',
+  solution: 'M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2ZM8 8h8m-8 4h8m-8 4h4',
+  leave: 'M5 4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v17l-7-5-7 5Z',
+  learn: 'm4 12 5 5L20 6',
+  retry: 'M4 4v6h6M4 10a8 8 0 1 1 1.4 7',
+  star: 'M12 2q1 9 10 10-9 1-10 10-1-9-10-10 9-1 10-10Z',
+};
+
+function element(tag, className, ...children) {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.append(...children);
+  return node;
+}
+
+function icon(name) {
+  const node = element('span', 'lp-icon');
+  node.setAttribute('aria-hidden', 'true');
+  node.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`;
+  return node;
+}
+
+function button(label, onClick, symbol, variant = '') {
+  const node = element('button', `lp-button ${variant}`, label);
+  node.type = 'button';
+  if (symbol) node.prepend(icon(symbol));
+  node.addEventListener('click', onClick);
+  return node;
+}
+
+function companion(won, breakthrough = false) {
+  const bird = element('div', 'lp-bird');
+  bird.setAttribute('aria-hidden', 'true');
+  bird.innerHTML = `<svg viewBox="0 0 228 164" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="110" cy="148" rx="66" ry="7" fill="#164d40" opacity=".12"/>
+    ${won ? `<g class="lp-rays" stroke="#e98339" stroke-width="4">
+      <path d="m28 88-15-4m20-18-9-9m34-13-6-12m72-10 6-12m65 68 15-7m-10 31 14 4"/>
+      <path stroke="none" fill="#f9b538" d="M32 15q2 16 16 16-14 2-16 16-2-14-16-16 14 0 16-16Zm163 95q2 12 12 12-10 2-12 12-2-10-12-12 10 0 12-12Z"/>
+    </g>` : ''}
+    <g class="lp-body" stroke="#153f37" stroke-width="3.5">
+      <path d="M78 129l-2 14-12 3m50-15 2 12 12 2" stroke-width="6"/>
+      <path d="M64 109q-17 6-38-8 0 27 43 27" fill="#27786a"/>
+      <path d="M85 46Q69 26 86 27l13 13q3-27 15-20 7 4-3 22" fill="#75bb83"/>
+      <path d="M51 87c0-27 19-49 49-49 32 0 50 26 50 59q0 42-53 42-53 0-46-52Z" fill="#247563"/>
+      <path d="M69 86c-15-28 16-45 35-26 24-21 49 2 34 28 19 27 0 48-37 48-38 0-54-19-32-50Z" fill="#fff8df" stroke="none"/>
+      <path d="m67 88-29-8 5 12-13 11q27 3 42-6" fill="#ec7032"/>
+      <path d="M56 83q37 20 86 6l4 10q-46 17-94-5Z" fill="#ff9643"/>
+      <g class="lp-eyes" fill="#153f37">
+        ${won ? '<path d="M80 75q5-11 11 0m23 0q5-11 11 0" stroke-width="4" fill="none"/>' : '<ellipse cx="86" cy="73" rx="2.7" ry="4"/><ellipse cx="119" cy="73" rx="2.7" ry="4"/>'}
+      </g>
+      <path d="M101 75q3-3 10 3l-8 6-8-6Z" fill="#ffac39" stroke-width="2"/>
+      <path d="M75 82h7m41 0h7" stroke="#ffb080" stroke-width="5"/>
+      <path d="${won ? 'M62 101C32 65 15 69 36 100q8 12 22 14' : 'M57 95q-12 20 13 29c24 6 1-21 1-21'}" fill="#419781"/>
+      <g class="lp-flag">
+        ${won ? `<path d="m152 124 24-108" stroke-width="5"/><path d="M175 20q22-6 47 11l-17 8 9 17q-28-15-46-6Z" fill="#ff8536"/><path d="m181 34 5 6 12-10" stroke="white" stroke-width="4"/>`
+          : '<path d="m142 128 8-25 38-49q6-5 13 1t3 12l-39 48Z" fill="#ffbd47"/><path d="m142 128 8-25 15 12Z" fill="#ffe8b7"/><path d="m182 62 16 12m-43 32 29-37"/>'}
+        <path d="M139 112q23 7 25-15c1-11-12-11-22 2" fill="#419781"/>
+      </g>
+      ${breakthrough ? '<path d="M75 45 64 16l20 6L94 4l11 18 20-9-8 29Z" fill="#ffcd4f"/><path d="m91 30 4-6 5 6-5 6Z" fill="#f57635" stroke="none"/>' : ''}
+    </g>
+  </svg>`;
+  return bird;
+}
+
+function mathText(text) {
+  const body = element('div', 'lp-text');
+  const lines = text.split('\n');
+  let table;
+  for (const line of lines) {
+    if (!line.includes(' │ ')) {
+      table = null;
+      body.append(element('p', '', line));
+      continue;
+    }
+    if (!table) {
+      table = element('table');
+      const scroller = element('div', 'lp-table', table);
+      scroller.tabIndex = 0;
+      scroller.setAttribute('role', 'region');
+      scroller.setAttribute('aria-label', '数据表格，可横向滚动');
+      body.append(scroller);
+    }
+    const cellType = table.rows.length ? 'td' : 'th';
+    const row = table.insertRow();
+    for (const cell of line.split(' │ ')) row.append(element(cellType, '', cell));
+  }
+  return body;
+}
+
+function problem(question, isExample = false) {
+  const body = element('div', 'lp-problem', mathText(question.prompt));
+  if (question.diagram) {
+    const image = element('img', 'lp-image');
+    image.alt = isExample ? '类似例题配图' : '本题配图';
+    const failure = () => image.replaceWith(element('p', 'lp-error', '配图未能显示，可以返回地图重新打开这道题。'));
+    image.addEventListener('error', failure, { once: true });
+    body.append(image);
+    if (/^data:image\/(?:png|jpeg|gif|webp|svg\+xml);base64,/i.test(question.diagram)) image.src = question.diagram;
+    else failure();
+  }
+  return body;
+}
+
+function solution(question) {
+  const body = element('div', 'lp-solution');
+  if (question.steps.length) {
+    const steps = element('ol');
+    for (const step of question.steps) steps.append(element('li', '', mathText(step)));
+    body.append(steps);
+  }
+  if (question.answer) body.append(element('div', 'lp-answer', element('strong', '', '参考答案'), mathText(question.answer)));
+  return body;
+}
+
+function focusOn(node) {
+  node.tabIndex = -1;
+  node.focus({ preventScroll: true });
+  node.scrollIntoView({ block: 'nearest' });
+}
+
+function help(question, prompt) {
+  const tools = element('div', 'lp-tools');
+  const panel = element('section', 'lp-panel');
+  panel.hidden = true;
+  const close = () => {
+    panel.hidden = true;
+    panel.replaceChildren();
+    for (const tool of tools.children) tool.setAttribute('aria-expanded', 'false');
+  };
+  function add(label, symbol, title, content) {
+    const toggle = button(label, () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      close();
+      if (open) return;
+      toggle.setAttribute('aria-expanded', 'true');
+      const heading = element('h2', '', title);
+      panel.append(heading, ...content(), button('我再试试', () => {
+        close();
+        focusOn(prompt);
+      }, 'retry', 'lp-again'));
+      panel.hidden = false;
+      focusOn(heading);
+      if (panel.offsetHeight < window.innerHeight * .7) panel.scrollIntoView({ block: 'nearest' });
+    }, symbol);
+    toggle.setAttribute('aria-expanded', 'false');
+    tools.append(toggle);
+  }
+  if (question.hint) add('看提示', 'hint', '想想第一步', () => [mathText(question.hint)]);
+  if (question.example) add('类似例题', 'example', '类似例题', () => [problem(question.example, true), solution(question.example)]);
+  if (question.steps.length || question.answer) add('展开解法', 'solution', '本题完整解法', () => [solution(question)]);
+  const area = element('div', 'lp-help', tools, panel);
+  area.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || panel.hidden) return;
+    const opener = tools.querySelector('[aria-expanded="true"]');
+    close();
+    opener.focus();
+  });
+  return area;
+}
+
+function locate(map, id) {
+  return map.methods.find(method => method.taught && method.questions.some(item => item.id === id));
+}
+
+function resultView(root, action, method, breakthrough, id, previous, go) {
+  const learned = action === 'learn';
+  const count = method.questions.filter(item => item.status === 'learned').length;
+  const index = method.questions.findIndex(item => item.id === id);
+  const remaining = method.questions.slice(index + 1).concat(method.questions.slice(0, index));
+  const next = remaining.find(item => item.status === 'new');
+  const another = remaining.find(item => item.status === 'retry');
+  const review = previous === 'learned';
+  const headline = learned ? (review ? '这道题，复习好了！' : '这道题，你学会了！') : '这道题，先留着。';
+  const heading = element('h1', '', headline);
+  const card = element('section', `lp-sheet lp-result ${learned ? 'lp-won' : ''} ${breakthrough ? 'lp-breakthrough' : ''}`);
+  const scene = element('div', 'lp-scene', companion(learned, breakthrough));
+  if (learned) {
+    const confetti = element('div', 'lp-confetti');
+    for (let index = 0; index < 12; index++) confetti.append(element('i'));
+    scene.prepend(confetti);
+  }
+  card.append(scene);
+  if (breakthrough) card.append(element('strong', 'lp-badge', icon('star'), '再来挑战 · 突破了！'));
+  card.append(heading);
+  if (learned) {
+    if (breakthrough) card.append(element('p', 'lp-story', '上一次留下的这道题，已经从「再来挑战」移到「已学会」了。'));
+    const achievement = count === 1 && !review ? '方法点亮' : '已点亮的方法';
+    const summary = count === method.questions.length ? `这组 ${count} 道题都学会了！` : `这个方法，你已学会 ${count} 道题`;
+    card.append(element('div', 'lp-method', element('strong', '', icon('star'), achievement),
+      element('h2', '', method.title), element('p', '', summary)));
+  } else {
+    card.append(element('p', 'lp-story', '已经放进「再来挑战」，想接着做就能找到它。'));
+  }
+  const actions = element('div', 'lp-actions');
+  if (next || another) {
+    actions.append(button(next ? '继续下一题' : '再挑战另一题', () => go('play', (next || another).id), 'next', 'lp-primary'));
+  }
+  actions.append(button(learned ? '我的成长' : '再来挑战', () => go(learned ? 'growth' : 'retry'), null,
+    next || another ? '' : 'lp-primary'));
+  actions.append(button('返回学习地图', () => go('map')));
+  card.append(actions, button(learned ? '再练这道题' : '继续这道题', () => go('play', id), 'retry', 'lp-link'));
+  root.replaceChildren(card);
+  focusOn(heading);
+  root.scrollIntoView({ block: 'start' });
+}
+
+export function renderPlay(host, { map, question, act, go }) {
+  const id = question.id;
+  const method = locate(map, id);
+  const root = element('div', 'learn-play');
+  const back = button('返回学习地图', () => go('map'), 'back', 'lp-link');
+  if (!method) {
+    const title = element('h1', '', '这道题不在可练范围内');
+    root.append(title, back);
+    host.replaceChildren(root);
+    focusOn(title);
+    return;
+  }
+  const index = method.questions.findIndex(item => item.id === id);
+  const previous = method.questions[index].status;
+  const review = previous === 'learned';
+  const label = review ? '复习' : previous === 'retry' ? '再来挑战' : '纸笔挑战';
+  const meta = `${terms[method.term] || method.term} · 第 ${method.chapter} 章 · 第 ${index + 1} 题`;
+  const title = element('h1', '', method.title);
+  const intro = element('div', 'lp-intro', element('div', '', element('strong', 'lp-label', label), title,
+    element('p', '', '拿出纸和笔，写下你的思路。')), companion(false));
+  const prompt = problem(question);
+  const card = element('section', 'lp-sheet', intro, prompt, help(question, prompt));
+  const message = element('p', 'lp-error');
+  message.setAttribute('role', 'alert');
+  const status = element('p', 'lp-status');
+  status.setAttribute('role', 'status');
+  const leave = button(review ? '放回再来挑战' : '先留着', () => save('leave'), 'leave');
+  const learn = button(review ? '复习好了' : '我学会了', () => save('learn'), 'learn', 'lp-primary');
+  const actions = element('div', 'lp-actions', leave, learn);
+  card.append(element('div', 'lp-choice', element('p', '', '这道题，学会了吗？由你决定。'), actions, status, message));
+  root.append(element('div', 'lp-top', back, element('span', '', meta)), card);
+  host.replaceChildren(root);
+  focusOn(title);
+  root.scrollIntoView({ block: 'start' });
+
+  async function save(action) {
+    if (learn.disabled || root.parentNode !== host) return;
+    learn.disabled = leave.disabled = back.disabled = true;
+    actions.setAttribute('aria-busy', 'true');
+    status.textContent = '正在保存…';
+    message.textContent = '';
+    try {
+      const result = await act(action, id);
+      if (root.parentNode !== host) return;
+      const updated = locate(result.map, id);
+      const expected = action === 'learn' ? 'learned' : 'retry';
+      if (!updated?.questions.some(item => item.id === id && item.status === expected)) {
+        throw Error('未能确认保存，请重新读取学习地图。');
+      }
+      resultView(root, action, updated, result.breakthrough, id, previous, go);
+    } catch (error) {
+      if (root.parentNode !== host) return;
+      learn.disabled = leave.disabled = back.disabled = false;
+      actions.removeAttribute('aria-busy');
+      status.textContent = '';
+      message.textContent = error?.message || '未能确认保存，请再试一次，或返回地图查看。';
+      (action === 'learn' ? learn : leave).focus({ preventScroll: true });
+      message.scrollIntoView({ block: 'nearest' });
+    }
+  }
+}

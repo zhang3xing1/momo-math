@@ -42,16 +42,30 @@ function catalogPayload(term, bank, linked) {
   return payload;
 }
 const inventory = JSON.parse(fs.readFileSync(new URL('./flow-inventory.json', import.meta.url), 'utf8'));
+function learnerKey(profile) {
+  return crypto.createHmac('sha256', profile.key).update(`momo-flow:learn:v1:${profile.id}`).digest('hex');
+}
+function authorize(req, profile, action) {
+  const header = req.headers.authorization || '';
+  const token = Buffer.from(header.replace(/^Bearer /, ''));
+  const matches = (key) => {
+    if (typeof key !== 'string' || !key) return false;
+    const expected = Buffer.from(key);
+    return token.length === expected.length && crypto.timingSafeEqual(token, expected);
+  };
+  if (matches(profile.key)) return;
+  if (action === 'learn') {
+    if (header.startsWith('Bearer ') && profile.key && matches(learnerKey(profile))) return;
+    throw fail('需要该档案的学习入口。', 401);
+  }
+  throw fail('需要该学习档案的教师入口。', 401);
+}
+const defaultBankPolicy = () => ({ paperOff: [], classroomOff: [] });
 export function createFlow({ dataDir, body, json }) {
   const { read, save, remove, readRoom } = profileStore(dataDir);
-  const auth = (req, p) => {
-    const a = Buffer.from((req.headers.authorization || '').replace(/^Bearer /, '')),
-      b = Buffer.from(p.key);
-    if (a.length !== b.length || !crypto.timingSafeEqual(a, b)) throw fail('需要该学习档案的教师入口。', 401);
-  };
   const view = (p) => {
-    const { key, ...rest } = p;
-    return rest;
+    const { key, learnerKey, bankPolicy = defaultBankPolicy(), ...rest } = p;
+    return { ...rest, bankPolicy };
   };
   return async (req, res, url) => {
     const pathname = url.pathname;
@@ -134,6 +148,7 @@ export function createFlow({ dataDir, body, json }) {
         revision: 1,
         createdAt: new Date().toISOString(),
         taught: {},
+        bankPolicy: defaultBankPolicy(),
         papers: [],
         results: {},
         requests: {},
@@ -145,14 +160,17 @@ export function createFlow({ dataDir, body, json }) {
       return true;
     }
     const match = pathname.match(
-      /^\/api\/flow\/profiles\/(FLOW-[a-f0-9]{16})(?:\/(taught|exposures|papers|results|strategy|export|import|preview|templates)(?:\/([FT]-[a-f0-9]{16})(?:\/(student))?)?)?$/,
+      /^\/api\/flow\/profiles\/(FLOW-[a-f0-9]{16})(?:\/(taught|exposures|papers|results|strategy|export|import|preview|templates|learner-key|learn|bank\/(?:catalog|question|state))(?:\/([FT]-[a-f0-9]{16})(?:\/(student))?)?)?$/,
     );
     if (!match) throw fail('没有找到此接口。', 404);
     const [, id, action, paperId, output] = match;
+    const bankRoute = action?.startsWith('bank/');
+    const bank = bankRoute || action === 'learn' ? await import('./integrated-bank.mjs') : null;
+    const learning = action === 'learn' ? await import('./learning-domain.mjs') : null;
     // Read only after awaiting the body: the remaining transaction is synchronous and atomic in this process.
     const input = ['POST', 'PATCH'].includes(req.method) ? await body(req) : null,
       p = read(id);
-    auth(req, p);
+    authorize(req, p, action);
     if (
       (output && action !== 'papers') ||
       (paperId &&
@@ -161,6 +179,25 @@ export function createFlow({ dataDir, body, json }) {
           : ['papers', 'results'].includes(action) && paperId.startsWith('F-')))
     )
       throw fail('没有找到此接口。', 404);
+    if (action === 'learner-key' && req.method === 'POST') {
+      json(res, 200, { learnerKey: learnerKey(p) });
+      return true;
+    }
+    if (action === 'learn') {
+      if (!['GET', 'POST'].includes(req.method)) throw fail('不支持此学习操作。', 405);
+      const familyBank = bank.profileBank(dataDir, p);
+      if (req.method === 'GET') json(res, 200, learning.learningMap(p, familyBank));
+      else {
+        const result = learning.learningAction(p, familyBank, input);
+        save(p);
+        json(res, 200, result);
+      }
+      return true;
+    }
+    if (bankRoute) {
+      await bank.serveBank({ req, res, url, action: action.slice('bank/'.length), profile: p, dataDir, json, body: async () => input });
+      return true;
+    }
     if (!action && req.method === 'GET') {
       const unchanged = Number.isSafeInteger(p.revision) && url.searchParams.get('sinceRevision') === String(p.revision);
       json(res, 200, unchanged ? { unchanged: true } : view(p));
