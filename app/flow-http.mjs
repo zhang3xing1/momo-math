@@ -171,6 +171,7 @@ export function createFlow({ dataDir, body, json }) {
     const input = ['POST', 'PATCH'].includes(req.method) ? await body(req) : null,
       p = read(id);
     authorize(req, p, action);
+    p.bankPolicy ??= defaultBankPolicy();
     if (
       (output && action !== 'papers') ||
       (paperId &&
