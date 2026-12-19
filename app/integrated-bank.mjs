@@ -18,7 +18,7 @@ function prepareCatalog() {
 }
 
 function integratedStore(file) {
-  const store = createStore({ file, catalog });
+  const store = createStore({ file, catalog, profileBatches: initialBatches });
   const offset = initialBatches.length;
   function visible(state) {
     state.history = state.history.slice(0, state.revision - offset);
@@ -26,27 +26,11 @@ function integratedStore(file) {
     state.revision -= offset;
     return state;
   }
-  function read() {
-    const state = store.read();
-    if (state.revision >= offset) return visible(state);
-    for (const { ids, patch } of initialBatches.slice(state.revision)) {
-      for (const id of ids) Object.assign(state.items[id], patch);
-    }
-    return { revision: 0, items: state.items, history: [] };
-  }
   function apply(command) {
     if (!Number.isSafeInteger(command?.revision) || command.revision < 0) throw fail('请提供有效的设置版本。');
-    if (command.undo === true && !read().history.some(entry => entry.undoable)) {
-      throw fail('没有可撤销的批次。', 409);
-    }
-    if (!command.revision) {
-      for (let revision = store.read().revision; revision < offset; revision++) {
-        store.apply({ revision, ...initialBatches[revision] });
-      }
-    }
     return visible(store.apply({ ...command, revision: command.revision + offset }));
   }
-  return { catalog, read, apply };
+  return { catalog, read: () => visible(store.read()), apply };
 }
 
 export function profileBank(dataDir, profile) {

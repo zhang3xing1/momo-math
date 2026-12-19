@@ -8,6 +8,7 @@ import { isDeepStrictEqual } from 'node:util';
 
 const legacyFormat = 'momo-bank-admin-v1';
 const format = 'momo-bank-admin-v2';
+const profileFormat = 'momo-bank-profile-v3';
 const legacyHash = '04a3e61015b4236bffc52f02f06af0cc0f68d21ea5ea687bd9ec497be73adbb9';
 const channels = ['family', 'classroom', 'paper'];
 const fields = new Map([
@@ -145,15 +146,38 @@ function state({ revision, items, history }) {
   };
 }
 
-function snapshot({ revision, items, history }, { catalogVersion, scopeHash, legacy }) {
+function snapshot({ revision, items, history, familyDefaultsAt }, { catalogVersion, scopeHash, legacy }) {
   if (legacy) return { format: legacyFormat, catalogVersion, scopeHash, revision, items, history };
+  if (familyDefaultsAt !== undefined) {
+    return { format: profileFormat, catalogVersion, scopeHash, revision, familyDefaultsAt, history,
+      historyHash: digest({ familyDefaultsAt, history }) };
+  }
   return { format, catalogVersion, scopeHash, revision, history, historyHash: digest(history) };
 }
 
-function replay(scope, history) {
+// Apply the new default only up to each question's first non-undone family edit.
+// Earlier snapshots must also inherit it when an unrelated edit is undone.
+function enableFamilyDefaults(draft, scope) {
+  const inherited = new Set();
+  for (const [id, question] of scope.questions) {
+    if (question.eligible && question.role === 'practice' && question.allowed.family) inherited.add(id);
+  }
+  for (const { entry, before } of draft.stack) {
+    for (const [index, id] of entry.ids.entries()) {
+      if (!inherited.has(id)) continue;
+      before[index].family = true;
+      if (Object.hasOwn(entry.patch, 'family')) inherited.delete(id);
+    }
+  }
+  for (const id of inherited) draft.items[id].family = true;
+  draft.familyDefaultsAt = draft.revision;
+}
+
+function replay(scope, history, familyDefaultsAt) {
   const draft = initialDraft(scope);
   try {
     for (const entry of history) {
+      if (draft.revision === familyDefaultsAt) enableFamilyDefaults(draft, scope);
       const operation = Object.hasOwn(entry, 'undoOf') ? { undo: true } : { ids: entry.ids, patch: entry.patch };
       const command = { revision: draft.revision, reason: entry.reason, ...operation };
       change(draft, scope, command, new Date(entry.at).toISOString());
@@ -164,10 +188,14 @@ function replay(scope, history) {
   return draft;
 }
 
-function restore(scope, saved) {
-  if (saved?.format !== (scope.legacy ? legacyFormat : format) || !Array.isArray(saved.history)) fail(409, invalid);
+function restore(scope, saved, profileBatches) {
+  const upgraded = profileBatches && saved?.format === profileFormat;
+  if (!upgraded && saved?.format !== (scope.legacy ? legacyFormat : format)) fail(409, invalid);
+  if (!Array.isArray(saved.history)) fail(409, invalid);
+  if (upgraded && (!Number.isSafeInteger(saved.familyDefaultsAt) || saved.familyDefaultsAt < profileBatches.length ||
+      saved.familyDefaultsAt >= saved.history.length)) fail(409, invalid);
   if (saved.catalogVersion !== scope.catalogVersion || saved.scopeHash !== scope.scopeHash) fail(409, changedScope);
-  const draft = replay(scope, saved.history);
+  const draft = replay(scope, saved.history, upgraded ? saved.familyDefaultsAt : undefined);
   if (!isDeepStrictEqual(saved, snapshot(draft, scope))) fail(409, invalid);
   return draft;
 }
@@ -187,7 +215,7 @@ export function migrateLegacyDraft({ draft, catalog }) {
   return snapshot(upgrade(scope, routeMethods(catalog), draft), scope);
 }
 
-export function createStore({ file, catalog }) {
+export function createStore({ file, catalog, profileBatches }) {
   const path = resolve(file);
   const original = resolve(homedir(), '.momo-math', 'bank-admin', 'draft.json');
   if (path === original) fail(409, '请指定独立的草稿副本，保留旧版原件');
@@ -196,6 +224,7 @@ export function createStore({ file, catalog }) {
     question && !Object.hasOwn(question, 'allowed') && !Object.hasOwn(question, 'term') &&
     (question.role === undefined || question.role === 'practice'));
   const scope = catalogScope(catalog, legacy);
+  if (profileBatches && legacy) fail(409, changedScope);
   const methods = routeMethods(catalog);
   let lastRevision = 0;
   let cache;
@@ -219,7 +248,15 @@ export function createStore({ file, catalog }) {
         fail(409, invalid);
       }
       upgrading = !legacy && saved?.format === legacyFormat;
-      draft = upgrading ? upgrade(scope, methods, saved) : restore(scope, saved);
+      draft = upgrading ? upgrade(scope, methods, saved) : restore(scope, saved, profileBatches);
+    }
+    if (profileBatches && draft.familyDefaultsAt === undefined) {
+      // Stage missing initialization in memory. Only a real user edit writes the new format.
+      for (const batch of profileBatches.slice(draft.revision)) {
+        change(draft, scope, { ...batch, revision: draft.revision }, new Date().toISOString());
+      }
+      enableFamilyDefaults(draft, scope);
+      upgrading = false;
     }
     if (draft.revision < lastRevision) fail(409, '草稿已移除或回退，请核对文件并重启服务');
     lastRevision = draft.revision;
@@ -242,6 +279,9 @@ export function createStore({ file, catalog }) {
       try {
         const loaded = load();
         draft = loaded.draft;
+        if (profileBatches && command?.undo === true && draft.stack.length <= profileBatches.length) {
+          fail(409, '没有可撤销的批次。');
+        }
         change(draft, scope, command, new Date().toISOString());
         if (draft.revision === lastRevision && !loaded.upgrading) return state(draft);
         cache = undefined;

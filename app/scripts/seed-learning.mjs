@@ -3,7 +3,6 @@ import { tmpdir } from 'node:os';
 import { basename, dirname, isAbsolute, join, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { methodReferences } from '../public/flow-contract.js';
-import { questionReadinessDiagnostics } from '../public/flow-selection.js';
 
 const targetIds = ['7a-normal-pdf15-q1', '7a-normal-pdf17-q4'];
 const terms = ['6a', '6b', '7a', '7b', '8a', '8b'];
@@ -40,6 +39,9 @@ function teachingOrder(books) {
   }
   visit({ term: '7a', id: '10-07' });
   visit({ term: '6b', id: 'unit-ratio' });
+  for (const method of books['6b'].methods) {
+    if (method.chapter === 6) visit({ term: '6b', id: method.id });
+  }
   visit({ term: '7b', id: '15-02' });
   visit({ term: '8a', id: 'normal-two-square-roots' });
   visit({ term: '8a', id: 'normal-cube-root' });
@@ -66,31 +68,25 @@ async function createDemo(dataDir, createFlow, order, year) {
   return { id, key };
 }
 
-function openPractice(bank, books, order, profile, year) {
-  const originals = new Map(terms.flatMap(term => books[term].questions
-    .filter(question => question.source?.kind === 'original').map(question => [question.id, question])));
-  const state = bank.read();
-  const ids = [];
-  for (const question of bank.catalog.questions) {
-    const original = originals.get(question.id);
-    if (!original || state.items[question.id].family || !order.has(`${question.term}:${question.methodId}`)) continue;
-    if (questionReadinessDiagnostics(original, books, question.term, profile, year).length) continue;
-    if (question.hasDiagram && !question.diagram) continue;
-    if (question.eligible && question.allowed.family) ids.push(question.id);
-  }
-  if (ids.length) bank.apply({ revision: state.revision, ids, patch: { family: true }, reason: '小禾示范档案的已讲方法练习' });
-  return originals;
-}
-
-function verifyMap(map, bank, originals) {
-  const { items } = bank.read();
+function verifyMap(map, bank, books) {
+  const originals = new Set(terms.flatMap(term => books[term].questions
+    .filter(question => question.source?.kind === 'original').map(question => question.id)));
+  const { revision, items } = bank.read();
+  if (revision !== 0) throw new Error('示范档案应使用题库默认设置。');
   const catalog = new Map(bank.catalog.questions.map(question => [question.id, question]));
   const counts = Object.fromEntries(terms.map(term => [term, 0]));
   const target = new Set();
+  const circles = { methods: 0, questions: 0 };
   for (const method of map.methods) {
+    if (method.term === '6b' && method.chapter === 6) {
+      if (!method.taught || !method.questions.length) throw new Error(`圆与扇形「${method.title}」没有可练题。`);
+      circles.methods++;
+      circles.questions += method.questions.length;
+    }
     for (const { id, status } of method.questions) {
       const question = catalog.get(id);
-      if (!method.taught || status !== 'new' || !items[id]?.family || !question?.eligible || !question.allowed.family) {
+      if (!method.taught || status !== 'new' || !items[id]?.family || !question?.eligible || !question.allowed.family ||
+          (question.hasDiagram && !question.diagram)) {
         throw new Error(`学习地图中的 ${id} 未通过示范档案核验。`);
       }
       if (!originals.has(id)) continue;
@@ -102,7 +98,7 @@ function verifyMap(map, bank, originals) {
     if (!counts[term]) throw new Error(`${term} 尚无已讲且可练的原题。`);
   }
   if (target.size < 3 || !targetIds.every(id => target.has(id))) throw new Error('七上 10-07 可练原题不足或缺少指定题。');
-  return { name: map.name, originals: counts, '7a:10-07': target.size };
+  return { name: map.name, originals: counts, '7a:10-07': target.size, '6b:6': circles };
 }
 
 async function seed() {
@@ -118,8 +114,7 @@ async function seed() {
   const entry = await createDemo(dataDir, createFlow, order, year);
   const profile = profileStore(dataDir).read(entry.id);
   const bank = profileBank(dataDir, profile);
-  const originals = openPractice(bank, content.terms, order, profile, year);
-  const summary = verifyMap(learningMap(profile, bank), bank, originals);
+  const summary = verifyMap(learningMap(profile, bank), bank, content.terms);
   writeFileSync(join(dataDir, 'demo-entry.json'), JSON.stringify(entry), { flag: 'wx', mode: 0o600 });
   console.log(JSON.stringify(summary));
 }

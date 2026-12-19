@@ -7,6 +7,7 @@ import { createApp } from '../server.mjs';
 import { content } from '../flow-domain.mjs';
 import { createFlow } from '../flow-http.mjs';
 import { profileStore } from '../flow-store.mjs';
+import { gameLevels } from '../public/game/levels.js';
 import { taughtProfile } from './teaching-fixture.mjs';
 
 async function setup(context) {
@@ -89,6 +90,60 @@ test('学习入口只授权当前档案的学习操作，密钥不进入档案�
 });
 
 const questions = (map) => map.methods.flatMap((method) => method.questions);
+
+test('只讲圆与扇形，不手动开题也能从地图进入全部 25 个方法', async (context) => {
+  const { store, create } = await setup(context);
+  const { id, learnerKey, api } = await create('圆与扇形');
+  const book = content.terms['6b'];
+  const chapter = { ...book, methods: book.methods.filter(method => method.chapter === 6) };
+  store.save({ ...store.read(id), ...taughtProfile({ '6b': chapter }) });
+  const map = await api('/learn', learnerKey);
+  const { levels, chapters } = gameLevels(map);
+  const circle = chapters.find(item => item.key === '6b-6');
+  assert.deepEqual([circle.title, circle.methodCount, circle.openMethods], ['圆与扇形', 25, 25]);
+  assert.ok(levels.every(level => level.open === (level.chapterKey === circle.key)));
+  assert.equal(questions(map).length, 51);
+  const first = levels.filter(level => level.pos >= 315 && level.pos <= 321);
+  assert.deepEqual(first.map(level => level.total), [2, 2, 2, 2, 2, 2, 2]);
+  assert.deepEqual(first[0].questions.map(q => q.id), ['BX-circumference-2', 'S6-review-6b-circumference']);
+  const opened = await api('/learn', learnerKey, 'POST', {
+    id: first[0].questions[0].id, action: 'open', revision: map.revision,
+  });
+  assert.equal(opened.question.id, 'BX-circumference-2');
+  assert.ok(opened.question.prompt.trim());
+});
+
+test('六册都已讲时默认覆盖全部家庭练习，撤回先修后跨册题不能再打开', async (context) => {
+  const { store, create } = await setup(context);
+  const { id, key, learnerKey, api } = await create('六册练习');
+  store.save({ ...store.read(id), ...taughtProfile(content.terms) });
+  const map = await api('/learn', learnerKey);
+  const { questions: catalog } = await api('/bank/catalog');
+  const expected = catalog.filter(q => q.role === 'practice' && q.allowed.family);
+  const visible = new Set(questions(map).map(q => q.id));
+  assert.equal(visible.size, questions(map).length);
+  assert.equal(visible.size, expected.length);
+  for (const question of expected) assert.ok(visible.has(question.id), question.id);
+  let revision = map.revision;
+  for (const term of ['6a', '6b', '7a', '7b', '8a', '8b']) {
+    const method = map.methods.find(item => item.term === term && item.questions.length);
+    assert.ok(method, `${term} 应有可探索的方法`);
+    const questionId = method.questions[0].id;
+    const opened = await api('/learn', learnerKey, 'POST', { id: questionId, action: 'open', revision });
+    assert.equal(opened.question.id, questionId);
+    assert.ok(opened.question.prompt.trim());
+    revision = opened.map.revision;
+  }
+  const crossTerm = '7a-enhanced-pdf6-q4';
+  assert.ok(visible.has(crossTerm));
+  await api('/taught', key, 'PATCH', {
+    year: '2026', term: '6a', methodId: '2-01', taught: false, revision,
+  });
+  const narrowed = await api('/learn', learnerKey);
+  assert.ok(narrowed.methods.find(method => method.term === '6a' && method.id === '2-10').taught);
+  assert.ok(!questions(narrowed).some(q => q.id === crossTerm));
+  await api('/learn', learnerKey, 'POST', { id: crossTerm, action: 'open', revision: narrowed.revision }, 409);
+});
 
 test('学习进度和接触记录一起保存，过期写入不覆盖突破，不影响考试成绩', async (context) => {
   const { store, create } = await setup(context);

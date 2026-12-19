@@ -36,7 +36,8 @@ PORT=0 BANK_ADMIN_FILE="$trial/check.json" node app/bank-admin/server.mjs
 
 - 原始字段缺失（null）表示未填，与明确禁用（false）分开。phase 只表示 enabled 和 currentPhaseEnabled 均为 true，不能代替内容和渠道准入。
 - 查看判定原因及 `allowed.family`、`allowed.classroom`、`allowed.paper`。家庭限练习，课堂可含教学与练习，出卷可含练习、测试、延迟和复习用诊断题。角色只是条件之一，必须通过对应渠道准入。学生是否已学到相关内容仍需另行判断。
-- 新草稿仅对同时满足 practice、eligible、phase 和相应 allowed 的题默认开启家庭或课堂；出卷、待复核默认关闭，备注为空。草稿开关不改变上表数字。
+- 本独立工具的新草稿仅对同时满足 practice、eligible、phase 和相应 allowed 的题默认开启家庭或课堂。出卷、待复核默认关闭，备注为空。草稿开关不改变上表数字。
+- 在 Momo 原应用的教师档案里，符合 `role === 'practice' && eligible && allowed.family` 的题默认开启家庭练习，无需 `phase`。手动关闭的题保持关闭。学习地图还会逐题检查所需方法及先修是否都已讲。课堂和出卷的规则不变。参见[本机验收说明](../../docs/learning-local.md)。
 
 ## 接口与性能
 

@@ -61,6 +61,7 @@ async function harness(context) {
 }
 
 const term = '6a', year = '2026', methodId = '1-01', id = 'U007-19';
+const otherQuestions = ['S6-6a-enhanced-6-1', 'S6-6a-enhanced-7-16', 'S6-6a-enhanced-10-1', 'S6-6a-enhanced-10-4'];
 const strategy = `/strategy?term=${term}&year=${year}`;
 const quota = (chapter, method) => ({
   year, purpose: 'check', maxLevel: 4, repeatPolicy: 'new-only', order: 'easy',
@@ -92,7 +93,8 @@ function checkMap(map, taught, status, breakthrough = false) {
   assert.equal(method.chapter, 1);
   assert.ok(method.title && method.chapterTitle);
   const expected = status ? [{ id, status, breakthrough }] : [];
-  assert.deepEqual(method.questions, expected);
+  const others = taught ? otherQuestions.map(id => ({ id, status: 'new', breakthrough: false })) : [];
+  assert.deepEqual(method.questions, [...expected, ...others]);
   assert.deepEqual(map.methods.flatMap(row => row.questions).filter(question => question.id === id), expected);
   assert.ok(map.methods.every(row => row.taught || row.questions.length === 0));
   for (const field of ['key', 'learnerKey', 'results', 'papers', 'exposures']) assert.ok(!Object.hasOwn(map, field));
@@ -139,17 +141,18 @@ async function run(context) {
   assert.equal(detail.methodId, methodId);
   assert.ok(detail.allowed.family && detail.allowed.paper);
 
+  await checkUnavailable(learner, false);
   await teach(teacher, methodId);
-  await setFamily(second.teacher, true);
-  await checkUnavailable(learner, true);
+  checkMap(await learner('/learn'), true, 'new');
   await checkUnavailable(second.learner, false);
   await teach(second.teacher, methodId);
   const otherMap = await second.learner('/learn');
   checkMap(otherMap, true, 'new');
-  await setFamily(teacher, true);
-  checkMap(await learner('/learn'), true, 'new');
   await setFamily(teacher, false);
   await checkUnavailable(learner, true);
+  assert.deepEqual((await teacher()).bankPolicy, { paperOff: [], classroomOff: [] });
+  const whileHidden = await teacher('/preview', 'POST', options);
+  assert.deepEqual(whileHidden.selected.map(row => row.id), [id]);
   assert.deepEqual(await second.learner('/learn'), otherMap);
   await setFamily(teacher, true);
 
@@ -213,8 +216,8 @@ async function run(context) {
   await restart();
   const restored = await teacher('/learn');
   assert.deepEqual(restored, learned.map);
-  const completed = gameLevels(restored).levels.find(level => level.id === free.focusId);
-  assert.deepEqual([completed.learned, completed.retry, completed.phase], [1, 0, 'done']);
+  const level = gameLevels(restored).levels.find(level => level.id === free.focusId);
+  assert.deepEqual([level.learned, level.retry, level.total, level.phase], [1, 0, 5, 'progress']);
   const overview = learningPanel(restored);
   assert.match(overview, /再次探索后学会 <b>1<\/b>/);
   assert.match(overview, /再次探索 <b>0<\/b>/);
