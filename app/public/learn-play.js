@@ -1,4 +1,5 @@
-const terms = { '6a': '六上', '6b': '六下', '7a': '七上', '7b': '七下', '8a': '八上', '8b': '八下' };
+import { gameLevels, nextLevelId } from './game/levels.js';
+
 const paths = {
   back: 'M20 12H4m7-7-7 7 7 7',
   next: 'M4 12h16m-7-7 7 7-7 7',
@@ -167,7 +168,7 @@ function locate(map, id) {
   return map.methods.find(method => method.taught && method.questions.some(item => item.id === id));
 }
 
-function resultView(root, action, method, breakthrough, id, previous, go) {
+function resultView(root, action, method, { map, breakthrough }, id, previous, go) {
   const learned = action === 'learn';
   const count = method.questions.filter(item => item.status === 'learned').length;
   const index = method.questions.findIndex(item => item.id === id);
@@ -185,23 +186,25 @@ function resultView(root, action, method, breakthrough, id, previous, go) {
     scene.prepend(confetti);
   }
   card.append(scene);
-  if (breakthrough) card.append(element('strong', 'lp-badge', icon('star'), '再来挑战 · 突破了！'));
+  if (breakthrough) card.append(element('strong', 'lp-badge', icon('star'), '我学会的难题'));
   card.append(heading);
   if (learned) {
-    if (breakthrough) card.append(element('p', 'lp-story', '上一次留下的这道题，已经从「再来挑战」移到「已学会」了。'));
+    if (breakthrough) card.append(element('p', 'lp-story', '上一次留下的这道题，现在已经会了。'));
     const achievement = count === 1 && !review ? '方法点亮' : '已点亮的方法';
     const summary = count === method.questions.length ? `这组 ${count} 道题都学会了！` : `这个方法，你已学会 ${count} 道题`;
     card.append(element('div', 'lp-method', element('strong', '', icon('star'), achievement),
       element('h2', '', method.title), element('p', '', summary)));
   } else {
-    card.append(element('p', 'lp-story', '已经放进「再来挑战」，想接着做就能找到它。'));
+    card.append(element('p', 'lp-story', '已经插上橙旗，可以在「再次探索」里找到它。'));
   }
   const actions = element('div', 'lp-actions');
   if (next || another) {
-    actions.append(button(next ? '继续下一题' : '再挑战另一题', () => go('play', (next || another).id), 'next', 'lp-primary'));
+    actions.append(button(next ? '探索下一题' : '探索另一道橙旗题', () => go('play', (next || another).id), 'next', 'lp-primary'));
   }
-  actions.append(button(learned ? '我的成长' : '再来挑战', () => go(learned ? 'growth' : 'retry'), null,
-    next || another ? '' : 'lp-primary'));
+  const following = nextLevelId(gameLevels(map), `${method.term}:${method.id}`);
+  if (following) actions.append(button('看看下一关', () => go('map', following), null, next || another ? '' : 'lp-primary'));
+  actions.append(button(learned ? '我的成长' : '再次探索', () => go(learned ? 'growth' : 'retry'), null,
+    next || another || following ? '' : 'lp-primary'));
   actions.append(button('返回学习地图', () => go('map')));
   card.append(actions, button(learned ? '再练这道题' : '继续这道题', () => go('play', id), 'retry', 'lp-link'));
   root.replaceChildren(card);
@@ -224,8 +227,8 @@ export function renderPlay(host, { map, question, act, go }) {
   const index = method.questions.findIndex(item => item.id === id);
   const previous = method.questions[index].status;
   const review = previous === 'learned';
-  const label = review ? '复习' : previous === 'retry' ? '再来挑战' : '纸笔挑战';
-  const meta = `${terms[method.term] || method.term} · 第 ${method.chapter} 章 · 第 ${index + 1} 题`;
+  const label = review ? '复习' : previous === 'retry' ? '再次探索' : '纸笔探索';
+  const meta = `${method.chapterTitle} · 第 ${index + 1} 题`;
   const title = element('h1', '', method.title);
   const intro = element('div', 'lp-intro', element('div', '', element('strong', 'lp-label', label), title,
     element('p', '', '拿出纸和笔，写下你的思路。')), companion(false));
@@ -235,10 +238,11 @@ export function renderPlay(host, { map, question, act, go }) {
   message.setAttribute('role', 'alert');
   const status = element('p', 'lp-status');
   status.setAttribute('role', 'status');
-  const leave = button(review ? '放回再来挑战' : '先留着', () => save('leave'), 'leave');
-  const learn = button(review ? '复习好了' : '我学会了', () => save('learn'), 'learn', 'lp-primary');
-  const actions = element('div', 'lp-actions', leave, learn);
-  card.append(element('div', 'lp-choice', element('p', '', '这道题，学会了吗？由你决定。'), actions, status, message));
+  const learn = button(review ? '复习完成' : '我学会了', () => save('learn'), 'learn', 'lp-primary');
+  const actions = element('div', 'lp-actions', learn);
+  if (!review) actions.prepend(button('先留着', () => save('leave'), 'leave'));
+  const choice = review ? '这道题已经学会了，复习不会重复计数。' : '这道题，学会了吗？由你决定。';
+  card.append(element('div', 'lp-choice', element('p', '', choice), actions, status, message));
   root.append(element('div', 'lp-top', back, element('span', '', meta)), card);
   host.replaceChildren(root);
   focusOn(title);
@@ -246,7 +250,7 @@ export function renderPlay(host, { map, question, act, go }) {
 
   async function save(action) {
     if (learn.disabled || root.parentNode !== host) return;
-    learn.disabled = leave.disabled = back.disabled = true;
+    learn.disabled = back.disabled = actions.inert = true;
     actions.setAttribute('aria-busy', 'true');
     status.textContent = '正在保存…';
     message.textContent = '';
@@ -258,14 +262,14 @@ export function renderPlay(host, { map, question, act, go }) {
       if (!updated?.questions.some(item => item.id === id && item.status === expected)) {
         throw Error('未能确认保存，请重新读取学习地图。');
       }
-      resultView(root, action, updated, result.breakthrough, id, previous, go);
+      resultView(root, action, updated, result, id, previous, go);
     } catch (error) {
       if (root.parentNode !== host) return;
-      learn.disabled = leave.disabled = back.disabled = false;
+      learn.disabled = back.disabled = actions.inert = false;
       actions.removeAttribute('aria-busy');
       status.textContent = '';
       message.textContent = error?.message || '未能确认保存，请再试一次，或返回地图查看。';
-      (action === 'learn' ? learn : leave).focus({ preventScroll: true });
+      (action === 'learn' ? learn : actions.firstElementChild).focus({ preventScroll: true });
       message.scrollIntoView({ block: 'nearest' });
     }
   }

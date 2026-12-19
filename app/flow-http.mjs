@@ -2,7 +2,8 @@ import { linkedQuestion } from './flow-content.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import { inventoryPageView } from './public/flow-inventory-status.js';
-import { visibleTerm, CURRENT_ROUTE, isBaselineQuestion } from './public/flow-contract.js';
+import { visibleTerm, isBaselineQuestion } from './public/flow-contract.js';
+import { teachingChapters } from './public/flow-route.js';
 import { selectionPreview, quotaPreview, independentQuestionKeys } from './public/flow-selection.js';
 import { profileStore } from './flow-store.mjs';
 import { content, fail, scope, termFor, openTerm, yearFor } from './flow-domain.mjs';
@@ -75,10 +76,8 @@ export function createFlow({ dataDir, body, json }) {
         terms: Object.values(content.terms)
           .filter((t) => visibleTerm(t.id, t))
           .map(({ id, title }) => ({ id, title })),
-        route: (content.teachingRoute ?? CURRENT_ROUTE).map((r) => ({
-          ...r,
-          title: content.terms[r.term]?.chapters.find((c) => c.id === r.chapter)?.title || '',
-        })),
+        route: teachingChapters(content).filter(chapter => chapter.inTeachingRoute)
+          .map(({ inTeachingRoute, ...chapter }) => chapter),
         deferredTerms: ['9a', '9b'],
       });
       return true;

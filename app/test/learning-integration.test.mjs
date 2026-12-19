@@ -5,6 +5,8 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { parentPort, Worker, workerData } from 'node:worker_threads';
+import { gameLevels } from '../public/game/levels.js';
+import { learningPanel } from '../public/teacher-learning.js';
 
 if (workerData === 'learning-server') {
   const { createApp } = await import('../server.mjs');
@@ -195,6 +197,11 @@ async function run(context) {
   const resumed = await learner('/learn');
   assert.deepEqual(resumed, left.map);
   assert.equal(resumed.lastId, id);
+  const free = gameLevels(resumed);
+  assert.equal(free.focusId, `${term}:${methodId}`);
+  assert.equal(free.recommendedId, null);
+  assert.equal(free.levels.find(level => level.id === free.focusId).retry, 1);
+  assert.match(learningPanel(resumed), /再次探索 <b>1<\/b>/);
   const retry = await act(resumed, 'open');
   assert.equal(retry.breakthrough, false);
   assert.deepEqual(retry.question, question);
@@ -204,7 +211,13 @@ async function run(context) {
   checkMap(learned.map, true, 'learned', true);
 
   await restart();
-  assert.deepEqual(await teacher('/learn'), learned.map);
+  const restored = await teacher('/learn');
+  assert.deepEqual(restored, learned.map);
+  const completed = gameLevels(restored).levels.find(level => level.id === free.focusId);
+  assert.deepEqual([completed.learned, completed.retry, completed.phase], [1, 0, 'done']);
+  const overview = learningPanel(restored);
+  assert.match(overview, /再次探索后学会 <b>1<\/b>/);
+  assert.match(overview, /再次探索 <b>0<\/b>/);
   assert.deepEqual(await learner('/learn'), learned.map);
   const after = await teacher();
   assert.deepEqual(after.results, before.results);

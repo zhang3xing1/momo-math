@@ -1,0 +1,34 @@
+.gm-map .gm-growth { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 9px; }
+.gm-map .gm-growth-summary { padding-inline: 4px; color: #d6ebe0; font-weight: 600; }
+.gm-map .gm-growth-filters { display: flex; gap: 6px; }
+.gm-map .gm-growth-filters button { flex: 1 auto; font-size: 13px; padding: 5px; }
+.gm-map .gm-growth-filters [aria-pressed="true"] { border-color: #7ccab5; background: #284f45; }
+.gm-map .gm-growth :is(.gm-star, .gm-flag) { margin-right: 5px; }
+.gm-map .gm-growth .gm-star { color: var(--gm-gold); }
+.gm-map .gm-growth-list {
+  overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #69877c transparent;
+  padding-bottom: 12px; flex: 1; min-height: 0;
+}
+.gm-map .gm-growth-row { margin-bottom: 8px; background: #213b34; border-radius: 8px; }
+.gm-map .gm-growth-locate {
+  position: sticky; top: 0; z-index: 1;
+  display: flex; align-items: center; justify-content: space-between; gap: 5px; width: 100%;
+  text-align: left; padding: 6px 9px; overflow-wrap: anywhere; background: #28463b; border-color: transparent;
+}
+.gm-map .gm-growth-locate:hover:enabled { background: #34614e; }
+.gm-map .gm-growth-locate[aria-current="location"] { border-color: var(--gm-gold); color: var(--gm-gold); }
+.gm-map .gm-growth-locate small { display: block; }
+.gm-map .gm-growth-locate span:last-child { flex: none; color: #a4ebd4; font-size: 12px; }
+.gm-map .gm-growth-questions { display: flex; flex-wrap: wrap; gap: 6px; padding: 8px; }
+.gm-map .gm-growth-question { font-size: 13px; padding-inline: 8px; border-color: #527769; scroll-margin-top: 60px; }
+.gm-map .gm-growth-question small { color: #9fe4c7; margin-left: 6px; }
+.gm-map .gm-growth-empty { text-align: center; padding: 16px 0; }
+.gm-map .gm-growth-empty p { color: #c9dad3; margin: 5px 0 12px; font-size: 13px; }
+@media (max-width: 680px) {
+  .gm-map .gm-growth { gap: 5px; }
+  .gm-map .gm-growth-summary { font-size: 13px; }
+  .gm-map .gm-growth-locate { padding-block: 4px; font-size: 13px; }
+  .gm-map .gm-growth-locate small { display: inline; margin-right: 6px; }
+  .gm-map .gm-growth-questions { padding: 5px; }
+  .gm-map .gm-growth-empty { padding: 4px 0; }
+}

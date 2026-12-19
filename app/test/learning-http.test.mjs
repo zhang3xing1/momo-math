@@ -38,8 +38,25 @@ async function setup(context) {
     assert.ok(learnerKey && learnerKey !== key);
     return { id, key, learnerKey, api };
   }
-  return { store, create, dataDir };
+  return { store, create, dataDir, terms: async () => (await fetch(url.replace('/profiles', '/terms'))).json() };
 }
+
+test('教学入口与学习地图返回相同的跨册主线，路线外章节完整保留', async (context) => {
+  const { create, terms } = await setup(context);
+  const { api } = await create('同一条路线');
+  const index = await terms();
+  const map = await api('/learn');
+  const route = new Map();
+  for (const method of map.methods) {
+    if (!method.inTeachingRoute) continue;
+    route.set(`${method.term}:${method.chapter}`, {
+      term: method.term, chapter: method.chapter, title: method.chapterTitle,
+    });
+  }
+  assert.deepEqual([...route.values()], index.route);
+  assert.deepEqual(new Set(map.methods.map(method => method.term)), new Set(index.terms.map(term => term.id)));
+  assert.ok(map.methods.some(method => !method.inTeachingRoute));
+});
 
 test('学习入口只授权当前档案的学习操作，密钥不进入档案视图或导出', async (context) => {
   const { store, create } = await setup(context);

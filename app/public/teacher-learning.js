@@ -69,15 +69,16 @@ export function learningPanel(map){
       const {status,breakthrough}=question;
       if(status!=='learned' && status!=='retry')continue;
       counts[status]++;
-      if(breakthrough)counts.breakthrough++;
+      const mastered = status === 'learned' && breakthrough;
+      if(mastered)counts.breakthrough++;
       rows.push(`<li><span>${esc(question.id)}</span>
-        <span class="self-rating ${status}">${status==='learned'?'我学会了':'先留着 · 再来挑战'}</span>
-        ${breakthrough?'<strong class="breakthrough">突破</strong>':''}</li>`);
+        <span class="self-rating ${status}">${status==='learned'?'我学会了':'先留着 · 再次探索'}</span>
+        ${mastered?'<strong class="breakthrough">再次探索后学会</strong>':''}</li>`);
     }
     if(!rows.length)continue;
     groups.push(`<article class="learning-method">
       <div class="toolbar"><div>
-        <p>${esc(termLabel(method.term))} · 第${esc(method.chapter)}章 ${esc(method.chapterTitle)}</p>
+        <p>${esc(method.chapterTitle)} <small>教材来源 · ${esc(termLabel(method.term))} · 第${esc(method.chapter)}章</small></p>
         <h3>${esc(method.id)} · ${esc(method.title)}</h3>
       </div><button data-action="method-teach" data-term="${esc(method.term)}" data-id="${esc(method.id)}">查看对应讲解</button></div>
       <ul aria-label="题号与自评">${rows.join('')}</ul>
@@ -85,11 +86,11 @@ export function learningPanel(map){
   }
   return `<section class="card learning-panel">
     <h2 tabindex="-1">学习概览</h2>
-    <p>${esc(map.name)} · 各册当前可练题目的自评，单独记录，不计入纸卷成绩。</p>
+    <p>${esc(map.name)} · 按教学顺序查看可练题目的自评，单独记录，不计入纸卷成绩。</p>
     <div class="learning-counts">
-      <span>我学会了 <b>${counts.learned}</b></span><span>其中突破 <b>${counts.breakthrough}</b></span><span>再来挑战 <b>${counts.retry}</b></span>
+      <span>我学会了 <b>${counts.learned}</b></span><span>其中再次探索后学会 <b>${counts.breakthrough}</b></span><span>再次探索 <b>${counts.retry}</b></span>
     </div>
-    <p>选了「先留着」的题会进入「再来挑战」。再试后选「我学会了」，就会标记为突破。</p>
+    <p>选了「先留着」的题会进入「再次探索」。再次探索后选「我学会了」，就会单独标记。</p>
     ${groups.join('')||'<p class="empty">还没有自评记录。学习者在地图里选过「先留着」或「我学会了」后，这里会列出题号和方法。</p>'}
   </section>`;
 }

@@ -5,6 +5,9 @@ import { content } from '../flow-domain.mjs';
 import { learningAction, learningMap } from '../learning-domain.mjs';
 import { exposureHistory, questionSeen, quotaPreview } from '../public/flow-selection.js';
 import { taughtProfile } from './teaching-fixture.mjs';
+import { teachingChapters } from '../public/flow-route.js';
+import { gameLevels, nextLevelId } from '../public/game/levels.js';
+import { inWater, layoutWorld, standSpot } from '../public/game/scene-layout.js';
 
 const catalog = loadCatalog(content);
 const ratio = 'BX-ratio-value-2';
@@ -18,6 +21,169 @@ function bankFor(...ids) {
   const items = Object.fromEntries(ids.map(id => [id, { family: true }]));
   return { catalog, read: () => ({ items }) };
 }
+
+test('方块地图使用教学顺序和稳定方法标识，已讲范围不会改变关卡编号或位置', () => {
+  const bank = bankFor(...catalog.questions.map(q => q.id));
+  const profile = profileFor();
+  const { levels, chapters } = gameLevels(learningMap(profile, bank));
+  const empty = gameLevels(learningMap({ taught: {} }, bank));
+  const expected = teachingChapters(content).flatMap(({ term, chapter }) => content.terms[term].methods
+    .filter(m => m.chapter === chapter).map(m => `${term}:${m.id}`));
+  assert.equal(chapters.length, 26);
+  assert.equal(levels.length, 1372);
+  assert.deepEqual(levels.map(l => l.id), expected);
+  assert.deepEqual(empty.levels.map(l => l.id), expected);
+  assert.deepEqual(chapters.slice(0, content.teachingRoute.length).map(c => c.methodCount), [11, 14, 19, 36, 32, 42, 57]);
+  assert.ok(levels.every((level, i) => level.inTeachingRoute === (i < 211)));
+  assert.equal(levels.filter(l => l.inTeachingRoute && l.extension).length, 64);
+  assert.equal(levels[182].id, '7b:15-29');
+  assert.equal(levels[183].id, '7b:15-30');
+  assert.ok(empty.levels.every(l => !l.open && !l.total && l.phase === 'closed'));
+  assert.equal(empty.focusId, null);
+  assert.equal(empty.recommendedId, null);
+  const ids = levels.flatMap(l => l.questions.map(q => q.id));
+  assert.equal(new Set(ids).size, ids.length);
+  const questions = new Map(catalog.questions.map(q => [q.id, q]));
+  assert.ok(ids.every(id => questions.get(id).role === 'practice' && questions.get(id).allowed.family));
+  assert.ok(levels[31].total > 3);
+  assert.equal(levels[31].id, '7a:10-07');
+  assert.ok(!ids.includes('7a-normal-pdf15-q5'));
+  const world = layoutWorld(chapters, levels);
+  const positions = world => world.levels.map(({ id, gx, gz }) => [id, gx, gz]);
+  assert.deepEqual(positions(world), positions(layoutWorld(empty.chapters, empty.levels)));
+  for (const [index, level] of world.levels.entries()) {
+    assert.equal(level.pos, index + 1);
+    assert.ok(!inWater(level.gx, level.gz));
+    const spot = standSpot(level, world.levels);
+    assert.ok(spot && !inWater(spot.gx, spot.gz));
+    assert.ok(world.levels.slice(0, index).every(other => Math.hypot(other.gx - level.gx, other.gz - level.gz) > 5));
+  }
+});
+
+test('自由探索可从路线外的上一次题目继续，指南针只推荐已讲且开放的主线方法', () => {
+  const profile = profileFor();
+  const bank = bankFor(ratio, '7a-normal-pdf15-q1');
+  const map = learningAction(profile, bank, { id: ratio, action: 'open', revision: profile.revision }).map;
+  const original = structuredClone(map);
+  const data = gameLevels(map);
+  assert.deepEqual(map, original);
+  assert.equal(data.focusId, `6b:${record(ratio).methodId}`);
+  assert.equal(data.recommendedId, '7a:10-07');
+  assert.deepEqual(data.levels.filter(l => l.recommended).map(l => l.id), [data.recommendedId]);
+  assert.equal(nextLevelId(data, data.focusId), null);
+  bank.read().items[ratio].family = false;
+  assert.equal(gameLevels(learningMap(profile, bank)).focusId, data.recommendedId);
+  bank.read().items[ratio].family = true;
+  bank.read().items['7a-normal-pdf15-q1'].family = false;
+  const free = gameLevels(learningMap(profile, bank));
+  assert.equal(free.focusId, data.focusId);
+  assert.equal(free.recommendedId, null);
+});
+
+test('指南针先引导点亮方法，再回看未学完的题。下一关只沿教学顺序向前定位', () => {
+  const method = (id, statuses, extra = {}) => ({
+    term: '6b', chapter: 9, id, inTeachingRoute: true, taught: true, extension: false,
+    questions: statuses.map((status, i) => ({ id: `${id}-${i}`, status })), ...extra,
+  });
+  const first = method('first', ['retry', 'new']);
+  const second = method('second', ['new', 'new'], { term: '7a', chapter: 10 });
+  const map = { methods: [first, method('extra', ['new'], { extension: true }),
+    method('closed', ['new'], { taught: false }), method('empty', []), method('done', ['learned']),
+    second, method('other', ['new'], { term: '6a', chapter: 1, inTeachingRoute: false })] };
+  const initial = gameLevels(map);
+  assert.equal(initial.recommendedId, '6b:first');
+  assert.equal(nextLevelId(initial, '6b:first'), '7a:second');
+  assert.equal(nextLevelId(initial, '7a:second'), null);
+  assert.equal(nextLevelId(initial, 'unknown'), null);
+  first.questions[1].status = 'learned';
+  const advanced = gameLevels(map);
+  assert.equal(advanced.recommendedId, '7a:second');
+  assert.equal(advanced.focusId, '7a:second');
+  assert.equal(advanced.levels[0].retry, 1);
+  second.questions[0].status = 'learned';
+  const ahead = gameLevels({ methods: [first, second, method('third', ['new'])] });
+  assert.equal(ahead.recommendedId, '6b:third');
+  assert.equal(nextLevelId(ahead, '6b:first'), ahead.recommendedId);
+  const partial = gameLevels(map);
+  assert.equal(partial.recommendedId, '6b:first');
+  assert.equal(nextLevelId(partial, '7a:second'), null);
+  assert.equal(nextLevelId(partial, '6b:first'), '7a:second');
+  first.questions[0].status = second.questions[1].status = 'learned';
+  const done = gameLevels(map);
+  assert.equal(done.recommendedId, null);
+  assert.ok(done.levels.every(l => l.recommended === false));
+  assert.equal(done.focusId, '6b:first');
+  assert.equal(nextLevelId(done, '6b:first'), null);
+});
+
+test('只对主方法计数，留题、突破、复习和范围调整均与档案一致', () => {
+  const id = '7a-normal-pdf7-q9';
+  const bank = bankFor(id, '7a-normal-pdf9-q1', '7a-normal-pdf9-q5');
+  const profile = profileFor();
+  const read = () => gameLevels(learningMap(profile, bank));
+  const act = action => gameLevels(learningAction(profile, bank, { id, action, revision: profile.revision }).map);
+  const summary = data => data.levels.slice(27, 29).map(l => [l.phase, l.learned, l.retry, l.total]);
+  const idle = ['idle', 0, 0, 1];
+  const untouched = structuredClone(profile);
+  assert.deepEqual(summary(read()), [idle, ['idle', 0, 0, 2]]);
+  assert.deepEqual(profile, untouched);
+  assert.equal(act('open').focusId, '7a:10-05');
+  assert.deepEqual(summary(act('leave')), [idle, ['progress', 0, 1, 2]]);
+  assert.deepEqual(summary(act('learn')), [idle, ['progress', 1, 0, 2]]);
+  assert.deepEqual(summary(act('learn')), [idle, ['progress', 1, 0, 2]]);
+  assert.equal(read().levels[28].questions.filter(q => q.breakthrough).length, 1);
+  bank.read().items['7a-normal-pdf9-q5'].family = false;
+  assert.deepEqual(summary(read()), [idle, ['done', 1, 0, 1]]);
+  bank.read().items[id].family = false;
+  assert.deepEqual(summary(read()), [idle, ['closed', 0, 0, 0]]);
+  assert.equal(read().focusId, '7a:10-04');
+  bank.read().items[id].family = true;
+  assert.equal(read().levels[28].lastId, id);
+  assert.deepEqual(summary(read()), [idle, ['done', 1, 0, 1]]);
+});
+
+test('教学路线优先且无重复，其他章节沿教材顺序保留，显式空路线不回退', () => {
+  const fixture = {
+    teachingRoute: [{ term: '7a', chapter: 10 }, { term: '6b', chapter: 9 },
+      { term: '7a', chapter: 10 }, { term: '8a', chapter: 19 }, { term: '6b', chapter: 99 }],
+    terms: {
+      '6b': { chapterOrder: [8, 9, 5], chapters: [
+        { id: 5, title: '比与比例' }, { id: 9, title: '二元一次方程组' }, { id: 8, title: '圆柱和圆锥' },
+      ] },
+      '7a': { chapterOrder: [11, 10], chapters: [{ id: 10, title: '整式加减' }, { id: 11, title: '整式乘除' }] },
+      '8a': { hidden: true, chapters: [{ id: 19, title: '实数' }] },
+    },
+  };
+  const original = structuredClone(fixture);
+  assert.deepEqual(teachingChapters(fixture).map(({ term, chapter, inTeachingRoute }) =>
+    [term, chapter, inTeachingRoute]), [
+    ['7a', 10, true], ['6b', 9, true], ['6b', 8, false], ['6b', 5, false], ['7a', 11, false],
+  ]);
+  assert.deepEqual(fixture, original);
+  assert.ok(teachingChapters({ ...fixture, teachingRoute: [] }).every(chapter => !chapter.inTeachingRoute));
+});
+
+test('学习与成长共用教学章节和方法顺序，跨册来源与原有进度不变', () => {
+  const profile = profileFor();
+  profile.learning = { lastId: ratio, items: { [ratio]: { status: 'retry', breakthrough: false } } };
+  const original = structuredClone(profile);
+  const map = learningMap(profile, bankFor(ratio, '7a-normal-pdf15-q1'));
+  const keys = [...new Set(map.methods.map(method => `${method.term}:${method.chapter}`))];
+  const chapters = teachingChapters(content);
+  assert.deepEqual(keys, chapters.map(chapter => `${chapter.term}:${chapter.chapter}`));
+  assert.deepEqual(keys.slice(0, content.teachingRoute.length), content.teachingRoute.map(chapter =>
+    `${chapter.term}:${chapter.chapter}`));
+  assert.equal(map.methods.length, catalog.methods.length);
+  for (const chapter of chapters) {
+    const selected = map.methods.filter(method => method.term === chapter.term && method.chapter === chapter.chapter);
+    assert.deepEqual(selected.map(method => method.id), content.terms[chapter.term].methods
+      .filter(method => method.chapter === chapter.chapter).map(method => method.id));
+    assert.ok(selected.every(method => method.inTeachingRoute === chapter.inTeachingRoute));
+  }
+  assert.equal(map.lastId, ratio);
+  assert.equal(list(map).find(question => question.id === ratio).status, 'retry');
+  assert.deepEqual(profile, original);
+});
 
 test('六册仅按主方法归类，已讲内容跨学年合并，读取不改档案也不透露答案', () => {
   const profile = profileFor();

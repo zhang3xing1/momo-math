@@ -2,12 +2,15 @@ import { content, fail, scope } from './flow-domain.mjs';
 import { safeImage } from './public/flow-common.js';
 import { isMethodTaught, parseMethodReference, visibleTerm } from './public/flow-contract.js';
 import { independentQuestionKeys, questionReadinessDiagnostics } from './public/flow-selection.js';
+import { teachingChapters } from './public/flow-route.js';
 
 const { terms } = content;
 const questions = new Map(Object.values(terms).flatMap(book => book.questions.map(question => [question.id, question])));
 const methods = new Map(Object.entries(terms).flatMap(([term, book]) =>
   book.methods.map(method => [`${term}:${method.id}`, method])));
 const combined = 'learning';
+const chapterOrder = new Map(teachingChapters(content).map((chapter, index) =>
+  [`${chapter.term}:${chapter.chapter}`, { ...chapter, index }]));
 
 function teachingHistory(profile) {
   const taught = {}, taughtRevisions = {};
@@ -48,6 +51,8 @@ function learningScope(profile, bank) {
     if (!method || !visibleTerm(term, terms[term])) continue;
     groups.set(key, {
       term, id, title, chapter, chapterTitle: chapters.get(`${term}:${chapter}`) ?? `第${chapter}章`,
+      inTeachingRoute: chapterOrder.get(`${term}:${chapter}`)?.inTeachingRoute === true,
+      extension: method.defaultInRoute === false,
       taught: isMethodTaught(terms, term, method, history, combined), questions: [],
     });
   }
@@ -64,7 +69,10 @@ function learningScope(profile, bank) {
   }
   const { name, revision, learning } = profile;
   const lastId = available.has(learning?.lastId) ? learning.lastId : null;
-  return { map: { name, revision, lastId, methods: [...groups.values()] }, available, history };
+  const orderedMethods = [...groups.values()].sort((left, right) =>
+    (chapterOrder.get(`${left.term}:${left.chapter}`)?.index ?? Infinity) -
+    (chapterOrder.get(`${right.term}:${right.chapter}`)?.index ?? Infinity));
+  return { map: { name, revision, lastId, methods: orderedMethods }, available, history };
 }
 
 export function learningMap(profile, bank) {
