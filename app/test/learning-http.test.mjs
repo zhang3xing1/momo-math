@@ -155,7 +155,8 @@ test('学习进度和接触记录一起保存，过期写入不覆盖突破，�
   assert.equal(store.read(id).bankPolicy, undefined);
   const initial = await api('/learn', learnerKey);
   assert.deepEqual(initial, await api('/learn'));
-  assert.deepEqual(Object.keys(initial).sort(), ['lastId', 'methods', 'name', 'revision']);
+  assert.deepEqual(Object.keys(initial).sort(), ['lastId', 'medals', 'methods', 'name', 'revision']);
+  assert.deepEqual(initial.medals, []);
   const questionId = questions(initial)[0].id;
   const act = (action, revision, token = learnerKey, status = 200) =>
     api('/learn', token, 'POST', { id: questionId, action, revision }, status);

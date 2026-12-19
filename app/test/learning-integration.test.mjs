@@ -14,6 +14,7 @@ if (workerData === 'learning-server') {
   server.listen(0, '127.0.0.1', () => parentPort.postMessage(server.address().port));
 } else {
   test('原服务全流程：家庭范围、续玩与突破、重启后教师概览、成绩和出卷避重', run);
+  test('章节勋章随作答持久化，缩小范围和复习不发奖，重启或扩充练习后不重发', checkMedals);
 }
 
 async function harness(context) {
@@ -128,6 +129,63 @@ async function checkPermissions(first, second, paper, map) {
   ]) await first.learner(path, method, input, 401);
   assert.deepEqual(await first.teacher(), profile);
   assert.equal((await first.teacher('/bank/state')).revision, revision);
+}
+
+async function checkMedals(context) {
+  const { create, restart } = await harness(context);
+  const { teacher, learner, access } = await create('章节练习甲');
+  const other = await create('章节练习乙');
+  const start = await learner('/learn');
+  assert.deepEqual(start.medals, []);
+  await learner('/learn', 'POST', command(start, 'learn'), 409);
+  await teach(teacher, methodId);
+  await teach(teacher, '4-01');
+  const paper = await teacher('/papers', 'POST', { ...quota(4, '4-01'), requestId: 'before-medal' }, 201);
+  const entries = { [paper.items[0].id]: { status: 'wrong', evidence: '遗漏中点条件' } };
+  await teacher(`/results/${paper.id}`, 'PATCH', { revision: 0, entries });
+  const before = await teacher();
+  const partial = await learner('/learn', 'POST', command(await learner('/learn'), 'learn'));
+  assert.ok(!Object.hasOwn(partial, 'newMedal'));
+  assert.deepEqual(partial.map.medals, []);
+
+  const scope = async (ids, family) => {
+    const { revision } = await teacher('/bank/state');
+    await teacher('/bank/state', 'POST', { revision, ids, patch: { family }, reason: '章节勋章范围测试' });
+    return learner('/learn');
+  };
+  const narrowed = await scope(otherQuestions, false);
+  assert.deepEqual(narrowed.medals, []);
+  const review = await learner('/learn', 'POST', command(narrowed, 'learn'));
+  assert.ok(!Object.hasOwn(review, 'newMedal'));
+  assert.deepEqual(review.map.medals, []);
+  const [last, added] = otherQuestions;
+  const reopened = await scope([last], true);
+  const submit = { id: last, action: 'learn', revision: reopened.revision };
+  await access(other.learnerKey)('/learn', 'POST', submit, 401);
+  await learner('/learn', 'POST', { ...submit, newMedal: { term, chapter: 1 } }, 400);
+  const earned = await learner('/learn', 'POST', submit);
+  const medal = { term, chapter: 1, earnedAt: new Date(earned.newMedal.earnedAt).toISOString() };
+  assert.deepEqual(earned.newMedal, medal);
+  assert.deepEqual(earned.map.medals, [medal]);
+  assert.equal(earned.question.id, last);
+  assert.equal(earned.map.lastId, last);
+  await learner('/learn', 'POST', submit, 409);
+
+  await restart();
+  assert.deepEqual(await learner('/learn'), earned.map);
+  assert.deepEqual(await teacher('/learn'), earned.map);
+  const saved = await teacher();
+  assert.deepEqual(saved.learning.medals, [medal]);
+  assert.equal(saved.learning.items[last].status, 'learned');
+  assert.deepEqual(saved.papers, before.papers);
+  assert.deepEqual(saved.results, before.results);
+  assert.deepEqual((await other.learner('/learn')).medals, []);
+  const expanded = await scope([added], true);
+  assert.deepEqual(expanded.medals, [medal]);
+  const completed = await learner('/learn', 'POST', { id: added, action: 'learn', revision: expanded.revision });
+  assert.ok(!Object.hasOwn(completed, 'newMedal'));
+  assert.deepEqual(completed.map.medals, [medal]);
+  assert.deepEqual((await scope([id, last, added], false)).medals, [medal]);
 }
 
 async function run(context) {

@@ -69,10 +69,11 @@ function learningScope(profile, bank) {
   }
   const { name, revision, learning } = profile;
   const lastId = available.has(learning?.lastId) ? learning.lastId : null;
+  const medals = (learning?.medals ?? []).map(({ term, chapter, earnedAt }) => ({ term, chapter, earnedAt }));
   const orderedMethods = [...groups.values()].sort((left, right) =>
     (chapterOrder.get(`${left.term}:${left.chapter}`)?.index ?? Infinity) -
     (chapterOrder.get(`${right.term}:${right.chapter}`)?.index ?? Infinity));
-  return { map: { name, revision, lastId, methods: orderedMethods }, available, history };
+  return { map: { name, revision, lastId, medals, methods: orderedMethods }, available, history };
 }
 
 export function learningMap(profile, bank) {
@@ -133,6 +134,15 @@ function recordExposure(profile, raw) {
   }
 }
 
+function chapterMedal(map, { term, chapter }) {
+  const sameChapter = item => item.term === term && item.chapter === chapter;
+  if (map.medals.some(sameChapter)) return;
+  const practice = map.methods.filter(sameChapter).flatMap(method => method.questions);
+  if (practice.length && practice.every(question => question.status === 'learned')) {
+    return { term, chapter, earnedAt: new Date().toISOString() };
+  }
+}
+
 export function learningAction(profile, bank, command) {
   const { id, action, revision } = command ?? {};
   if (typeof id !== 'string' || !id.trim() || !['open', 'leave', 'learn'].includes(action) ||
@@ -149,17 +159,24 @@ export function learningAction(profile, bank, command) {
   const similar = similarExample(profile, bank.catalog, current, method, context);
   const question = { id, ...detail, hint: hintFor(raw, method), example: similar?.example ?? null };
 
-  const breakthrough = action === 'learn' && progress.status === 'retry' && !progress.breakthrough;
+  const newlyLearned = action === 'learn' && progress.status !== 'learned';
+  const breakthrough = newlyLearned && progress.status === 'retry' && !progress.breakthrough;
   if (action === 'leave') progress.status = 'retry';
   if (action === 'learn') progress.status = 'learned';
   if (breakthrough) progress.breakthrough = true;
-  const learning = profile.learning ??= { items: {} };
+  const learning = profile.learning ??= {};
   learning.lastId = id;
+  learning.items ??= {};
   learning.items[id] = { status: progress.status, breakthrough: progress.breakthrough };
+  const newMedal = newlyLearned && chapterMedal(context.map, group);
+  if (newMedal) {
+    (learning.medals ??= []).push(newMedal);
+    context.map.medals.push(newMedal);
+  }
   recordExposure(profile, raw);
   if (similar) recordExposure(profile, similar.raw);
   profile.revision++;
   context.map.revision = profile.revision;
   context.map.lastId = id;
-  return { map: context.map, question, breakthrough };
+  return { map: context.map, question, breakthrough, ...(newMedal && { newMedal }) };
 }

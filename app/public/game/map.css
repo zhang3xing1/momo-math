@@ -96,6 +96,9 @@
 .gm-map .gm-list summary::-webkit-details-marker { display: none; }
 .gm-map .gm-list summary::before { content: ''; border: solid currentColor; border-width: 0 2px 2px 0; width: 6px; height: 6px; transform: rotate(-45deg); }
 .gm-map .gm-list summary small { margin-left: auto; white-space: nowrap; }
+.gm-map .gm-chapter-title { display: flex; align-items: center; gap: 6px; }
+.gm-map .gm-chapter-medal { display: flex; flex: none; }
+.gm-map .gm-chapter-medal > * { width: 26px; height: 26px; }
 .gm-map .gm-list summary .gm-chapter-stats {
   grid-column: 2 / -1; display: flex; gap: 12px; align-items: center; margin-left: 0; color: #d4e8dd;
 }

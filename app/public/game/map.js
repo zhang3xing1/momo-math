@@ -1,4 +1,5 @@
 import { growthPanel } from './growth.js';
+import { getChapterMedal, medalIcon } from './medals.js';
 
 function element(tag, className, ...children) {
   const node = document.createElement(tag);
@@ -57,7 +58,16 @@ function levelRow(level, locate) {
 }
 
 function chapterHeading(chapter) {
-  const summary = element('summary', '', element('span', '', chapter.title),
+  const title = element('span', 'gm-chapter-title', chapter.title);
+  const medal = chapter.earnedAt && getChapterMedal(chapter.term, chapter.chapter);
+  if (medal) {
+    const mark = element('span', 'gm-chapter-medal', medalIcon(chapter.term, chapter.chapter, { small: true }));
+    mark.title = `已获得勋章 · ${medal.name}`;
+    mark.setAttribute('role', 'img');
+    mark.setAttribute('aria-label', mark.title);
+    title.append(mark);
+  }
+  const summary = element('summary', '', title,
     element('small', '', `${chapter.methodCount} 个方法`));
   if (chapter.openMethods) {
     const stats = element('small', 'gm-chapter-stats', `可练 ${chapter.openMethods} 个方法`);
@@ -100,7 +110,7 @@ function buildLocator(root, chapters, levels, locate) {
     // Retain native summary keyboard activation without moving the game character.
     heading.onkeydown = event => event.stopPropagation();
     scroller.append(group);
-    return { group, list, populate };
+    return { key: chapter.key, group, list, populate };
   });
 
   function reveal() {
@@ -121,8 +131,8 @@ function buildLocator(root, chapters, levels, locate) {
     for (const { group, list, populate } of groups) {
       const before = shown;
       for (const entry of list) {
-        const match = number === null ? entry.text.includes(query) : entry.level.pos === number;
-        entry.shown = match && (!available.checked || entry.level.open);
+        entry.matchesSearch = number === null ? entry.text.includes(query) : entry.level.pos === number;
+        entry.shown = entry.matchesSearch && (!available.checked || entry.level.open);
         if (entry.row) entry.row.hidden = !entry.shown;
         if (entry.shown) shown++;
       }
@@ -146,7 +156,7 @@ function buildLocator(root, chapters, levels, locate) {
     selected = entries.get(id);
     if (!selected) return;
     if (!selected.shown) {
-      search.value = '';
+      if (!selected.matchesSearch) search.value = '';
       if (!selected.level.open) available.checked = false;
       filter();
     }
@@ -156,7 +166,18 @@ function buildLocator(root, chapters, levels, locate) {
     selected.row.setAttribute('aria-current', 'location');
     reveal();
   }
-  return { highlight, reveal, disconnect: () => observer?.disconnect() };
+  function locateChapter(key) {
+    const { list } = groups.find(group => group.key === key);
+    // Keep matching filters, even when all practice in an earned chapter has since closed.
+    const target = list.find(entry => entry.shown && entry.level.open) ?? list.find(entry => entry.shown)
+      ?? list.find(entry => entry.level.open) ?? list.find(entry => entry.matchesSearch) ?? list[0];
+    locate(target.level.id);
+    // Start the catalogue at this chapter, keeping the selected chest in view if it is farther down.
+    scroller.scrollTop += target.group.getBoundingClientRect().top - scroller.getBoundingClientRect().top;
+    reveal();
+    target.row.focus({ preventScroll: true });
+  }
+  return { highlight, reveal, locateChapter, disconnect: () => observer?.disconnect() };
 }
 
 function methodPanel(level, play) {
@@ -239,7 +260,7 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
   function setView(next) {
     if (disposed || !Object.hasOwn(titles, next)) return;
     if (!panes.has(next)) {
-      const pane = growthPanel(levels, { locate, play: onPlay, currentId: current?.id,
+      const pane = growthPanel(levels, { chapters, showMedal, locate, play: onPlay, currentId: current?.id,
         retry: next === 'retry', onView: onView ?? setView });
       panes.set(next, pane);
       panel.append(pane);
@@ -289,13 +310,26 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
     else onFocus(byId.get(id));
   }
 
-  function showPanel(title, ...contents) {
+  function showPanel(title, contents, backLabel = '← 返回地图') {
     if (dialog.open) return;
     container.inert = true;
     dialog.setAttribute('aria-label', title);
-    dialog.replaceChildren(button('← 返回地图', 'gm-back', () => dialog.close()), ...contents);
+    dialog.replaceChildren(button(backLabel, 'gm-back', () => dialog.close()), ...contents);
     dialog.showModal();
     dialog.scrollTop = 0;
+  }
+
+  function showMedal(chapter, medal) {
+    const date = element('time', '', new Date(chapter.earnedAt).toLocaleDateString('zh-CN', { dateStyle: 'long' }));
+    date.dateTime = chapter.earnedAt;
+    const back = button('回到这一章', 'gm-primary', () => {
+      dialog.close();
+      (onView ?? setView)('map');
+      locator.locateChapter(chapter.key);
+    });
+    showPanel(medal.name, [element('div', 'gm-medal-detail', medalIcon(chapter.term, chapter.chapter),
+      element('h2', '', medal.name), element('p', 'gm-subtitle', chapter.title, ' · ', date, ' 获得'),
+      element('p', '', medal.text), back)], '← 返回勋章收藏');
   }
 
   dialog.onclose = () => { container.inert = dialog.open; };
@@ -315,19 +349,20 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
   const learnerName = document.getElementById('learner-name')?.textContent?.trim();
   if (learnerName) characterPanel.querySelector('.gm-character-hero strong').textContent = learnerName;
 
-  root.querySelector('.gm-help').onclick = () => showPanel('地图说明',
+  root.querySelector('.gm-help').onclick = () => showPanel('地图说明', [
     element('h2', '', '地图说明'),
     element('p', '', '指南针会按教学顺序推荐一个方法。点它可以定位，也可以在章节目录里自由选择。'),
     element('p', '', '点草地或用方向键、WASD 移动。点宝箱定位，再选「进入探索」挑题。'),
     element('p', '', '一个宝箱代表一个方法。合上表示未探索，半开表示探索中，全开表示可练的题都已学会。'),
     element('p', '', '学会一道题就能点亮这个方法。章节里的点亮数统计整章，搜索时也一样。'),
+    element('p', '', '完成一章当前开放的练习，就能在「我的成长」里收藏这一章的勋章。'),
     element('p', '', flag(), ' 橙旗标记先留着的题，可以从「再次探索」找到它们。'),
-    element('p', '', '还没讲过的方法显示「未开放」。已经讲过但没有开放题目的方法显示「暂无可练」。'));
+    element('p', '', '还没讲过的方法显示「未开放」。已经讲过但没有开放题目的方法显示「暂无可练」。')]);
 
   function onEnter(id) {
     const level = byId.get(id);
     if (host.inert || !level?.open || disposed || dialog.open) return;
-    showPanel(level.title, ...methodPanel(level, questionId => {
+    showPanel(level.title, methodPanel(level, questionId => {
       dialog.close();
       onPlay(questionId);
     }));

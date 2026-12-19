@@ -13,11 +13,12 @@ function recommend(levels, start = 0) {
 // The learning API orders the teaching chapters first, then the rest of the books.
 export function gameLevels(map) {
   const chapters = new Map();
+  const awards = new Map((map.medals ?? []).map(({ term, chapter, earnedAt }) => [`${term}-${chapter}`, earnedAt]));
   const levels = [];
   for (const method of map.methods) {
     const { term, chapter, chapterTitle, title, taught, extension } = method;
     const key = `${term}-${chapter}`;
-    if (!chapters.has(key)) chapters.set(key, { key, term, chapter, title: chapterTitle,
+    if (!chapters.has(key)) chapters.set(key, { key, term, chapter, title: chapterTitle, earnedAt: awards.get(key) ?? null,
       methodCount: 0, openMethods: 0, litMethods: 0, retryQuestions: 0 });
     const summary = chapters.get(key);
     summary.methodCount++;

@@ -1,3 +1,5 @@
+import { getChapterMedal, medalIcon } from './medals.js';
+
 // Keep the teaching order, chest numbers and original question positions from the map.
 export function growthCollection(levels) {
   const collection = { lit: 0, learned: 0, retry: 0, breakthroughs: 0, groups: [] };
@@ -39,20 +41,42 @@ function badge(retry) {
   return icon;
 }
 
+function medalCollection(chapters, showMedal) {
+  const grid = element('ul', 'gm-medals');
+  grid.setAttribute('aria-label', '章节勋章');
+  for (const chapter of chapters) {
+    const medal = getChapterMedal(chapter.term, chapter.chapter);
+    if (!medal) continue;
+    const item = button(chapter.title, 'gm-medal', () => showMedal(chapter, medal));
+    item.prepend(medalIcon(chapter.term, chapter.chapter, { small: true }));
+    item.disabled = !chapter.earnedAt;
+    item.title = `${chapter.title} · ${item.disabled ? '未获得' : `已获得 ${medal.name}`}`;
+    item.setAttribute('aria-label', item.title);
+    if (!item.disabled) item.setAttribute('aria-haspopup', 'dialog');
+    grid.append(element('li', '', item));
+  }
+  return grid;
+}
+
 // Opening a method here just locates its chest. Only question buttons open an exercise.
-export function growthPanel(levels, { locate, play, currentId, retry = false, onView }) {
+export function growthPanel(levels, { chapters, showMedal, locate, play, currentId, retry = false, onView }) {
   const data = growthCollection(levels);
   const panel = element('div', 'gm-growth');
+  const summary = element('p', 'gm-growth-summary');
   const list = element('div', 'gm-growth-list');
   const rows = new Map();
   const all = button('全部已学会', '', () => display('learned'));
   const hard = button(`我学会的难题 ${data.breakthroughs}`, '', () => display('breakthroughs'));
   hard.prepend(badge(false));
-  if (retry) {
-    panel.append(element('p', 'gm-growth-summary', badge(true), `${data.retry} 道橙旗题`));
-  } else {
-    panel.append(element('p', 'gm-growth-summary', `点亮 ${data.lit} 个方法 · 已学会 ${data.learned} 题`),
-      element('div', 'gm-growth-filters', all, hard));
+  panel.append(summary);
+  let medals;
+  if (retry) summary.append(badge(true), `${data.retry} 道橙旗题`);
+  else {
+    const earned = chapters.filter(chapter => chapter.earnedAt).length;
+    medals = button(`勋章 ${earned}/${chapters.length}`, '', () => display('medals'));
+    panel.append(element('div', 'gm-growth-filters', all, hard, medals));
+    // Let arrow keys scroll even a collection with no earned buttons yet.
+    list.onkeydown = event => { if (event.target === list) event.stopPropagation(); };
   }
   panel.append(list);
 
@@ -67,8 +91,22 @@ export function growthPanel(levels, { locate, play, currentId, retry = false, on
   function display(filter) {
     all.setAttribute('aria-pressed', String(filter === 'learned'));
     hard.setAttribute('aria-pressed', String(filter === 'breakthroughs'));
+    medals?.setAttribute('aria-pressed', String(filter === 'medals'));
     list.replaceChildren();
     rows.clear();
+    if (filter === 'medals') {
+      summary.textContent = '完成本章当前开放的练习，收藏一枚勋章。';
+      list.tabIndex = 0;
+      list.setAttribute('role', 'region');
+      list.setAttribute('aria-label', '勋章收藏，可滚动查看');
+      list.append(medalCollection(chapters, showMedal));
+      list.scrollTop = 0;
+      return;
+    }
+    list.removeAttribute('tabindex');
+    list.removeAttribute('role');
+    list.removeAttribute('aria-label');
+    if (!retry) summary.textContent = `点亮 ${data.lit} 个方法 · 已学会 ${data.learned} 题`;
     for (const group of data.groups) {
       const items = group[filter];
       if (!items.length) continue;

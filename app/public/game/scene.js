@@ -6,11 +6,22 @@ import { inWater, layoutWorld, spawn, standSpot } from './scene-layout.js';
 import { buildWorld, makeGirl, makeMarker } from './scene-art.js';
 import { makeCollie } from './pet-art.js';
 import { createPet } from './pet-trail.js';
+import { facingBetween } from './direction.js';
 
 const directions = new Map([
   ['arrowup', [0, -1]], ['w', [0, -1]], ['arrowdown', [0, 1]], ['s', [0, 1]],
   ['arrowleft', [-1, 0]], ['a', [-1, 0]], ['arrowright', [1, 0]], ['d', [1, 0]],
 ]);
+
+const clamp = (value, size) => Math.min(size, Math.max(2, value));
+
+// Resolve each axis in turn so a diagonal can slide along the shore or map edge.
+export function stepOnMap(from, dx, dz, size) {
+  let gx = clamp(from.gx + dx, size), gz = clamp(from.gz + dz, size);
+  if (inWater(gx, from.gz)) gx = from.gx;
+  if (inWater(gx, gz)) gz = from.gz;
+  return { gx, gz };
+}
 
 function disposeScene(scene) {
   const resources = new Set();
@@ -55,9 +66,9 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
   const world = layoutWorld(chapters, levels);
   const byId = new Map(world.levels.map(level => [level.id, level]));
   const player = { ...spawn, facing: 'nw', moving: false, frame: 0 };
-  const companion = createPet(player);
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 200);
+  const companion = createPet(player, camera);
   const events = new AbortController();
   const keys = new Set();
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -157,9 +168,9 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     focus = level;
     const { gx, gz } = level;
     Object.assign(player, standSpot(level, terrain.query(gx - 9, gz - 9, gx + 9, gz + 9)));
-    player.facing = player.gx >= level.gx ? 'nw' : 'ne';
-    companion.reset();
     aim();
+    player.facing = facingBetween(player, level, camera);
+    companion.reset();
     return true;
   }
 
@@ -174,6 +185,7 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
       onEnter(near.id);
     } else if (directions.has(key)) {
       event.preventDefault();
+      if (keys.has(key)) return;
       target = focus = null;
       keys.add(key);
       dirty = true;
@@ -201,12 +213,12 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     }
     if (closest) return locate(closest.id);
     if (!ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0, 1, 0)), hit) || inWater(hit.x, hit.z)) return;
+    keys.clear();
     focus = null;
-    target = { gx: clamp(hit.x), gz: clamp(hit.z) };
+    target = { gx: clamp(hit.x, world.size), gz: clamp(hit.z, world.size) };
     dirty = true;
   }
 
-  const clamp = value => Math.min(world.size, Math.max(2, value));
   function move(dt) {
     let dx = 0, dz = 0;
     for (const key of keys) {
@@ -215,20 +227,21 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     }
     if (target) { dx = target.gx - player.gx; dz = target.gz - player.gz; }
     const distance = Math.hypot(dx, dz);
-    if (distance < .03) {
-      if (player.moving || target) stop();
+    const step = distance < .03 ? 0 : Math.min(6.6 * dt / 1000, distance) / distance;
+    const next = step ? stepOnMap(player, dx * step, dz * step, world.size) : player;
+    if (next.gx === player.gx && next.gz === player.gz) {
+      // Keep held keys, even when two cancel each other or a bank blocks one.
+      target = null;
+      if (player.moving) dirty = true;
+      player.moving = false;
       return;
     }
-    const step = Math.min(6.6 * dt / 1000, distance) / distance;
-    const gx = clamp(player.gx + dx * step), gz = clamp(player.gz + dz * step);
-    const prevX = player.gx, prevZ = player.gz;
-    if (!inWater(gx, player.gz)) player.gx = gx;
-    if (!inWater(player.gx, gz)) player.gz = gz;
-    if (player.gx === prevX && player.gz === prevZ) return stop();
+    const previous = { gx: player.gx, gz: player.gz, facing: player.facing };
+    Object.assign(player, next);
     player.moving = true;
-    player.facing = (dz >= 0 ? 's' : 'n') + (dx >= 0 ? 'e' : 'w');
     player.frame += dt * .06;
     dirty = true;
+    return previous;
   }
 
   function tick(time) {
@@ -238,10 +251,11 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
       if (blocked()) {
         if (target || keys.size || player.moving) stop();
       } else {
-        move(dt);
+        const previous = move(dt);
         if (dirty) {
-          companion.follow(dt);
           aim();
+          if (previous) player.facing = facingBetween(previous, player, camera);
+          companion.follow(dt);
           paintGirl(player);
           collie.paint(companion.pet);
         }

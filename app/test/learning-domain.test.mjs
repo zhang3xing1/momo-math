@@ -142,6 +142,62 @@ test('只对主方法计数，留题、突破、复习和范围调整均与档�
   assert.deepEqual(summary(read()), [idle, ['done', 1, 0, 1]]);
 });
 
+test('默认和拓展宝箱一起计入章节，最后一道橙旗题学会时同时突破和获章', () => {
+  const profile = profileFor();
+  const first = '7a-normal-pdf7-q9', second = '7a-normal-pdf9-q5', extra = '7a-normal-pdf13-q2';
+  const next = '7a-normal-pdf32-q6';
+  const bank = bankFor(first, second, extra, next);
+  const act = (id, action) => learningAction(profile, bank, { id, action, revision: profile.revision });
+  const initial = learningMap(profile, bank);
+  const boxes = initial.methods.filter(method => method.chapter === 10 && method.questions.length);
+  assert.deepEqual(boxes.map(method => [method.extension, method.questions.length]), [[false, 2], [true, 1]]);
+  for (const result of [act(first, 'learn'), act(extra, 'leave'), act(second, 'learn'), act(extra, 'open')]) {
+    assert.deepEqual(result.map.medals, []);
+    assert.ok(!Object.hasOwn(result, 'newMedal'));
+  }
+  const earned = act(extra, 'learn');
+  assert.equal(earned.breakthrough, true);
+  const medal = { term: '7a', chapter: 10, earnedAt: new Date(earned.newMedal.earnedAt).toISOString() };
+  assert.deepEqual(earned.newMedal, medal);
+  assert.deepEqual(earned.map.medals, [medal]);
+  assert.deepEqual(learningMap(profile, bank), earned.map);
+
+  const another = act(next, 'learn');
+  assert.deepEqual(another.newMedal, { term: '7a', chapter: 11, earnedAt: another.newMedal.earnedAt });
+  assert.deepEqual(another.map.medals, [medal, another.newMedal]);
+  assert.deepEqual(earned.map.medals, [medal]);
+  for (const result of [act(extra, 'leave'), act(extra, 'learn'), act(first, 'learn')]) {
+    assert.ok(!Object.hasOwn(result, 'newMedal'));
+    assert.deepEqual(result.map.medals, another.map.medals);
+  }
+});
+
+test('旧档全学会不补发，跨册新学会的题只颁发主方法所在章节的勋章', () => {
+  const profile = profileFor();
+  const crossTerm = '7a-enhanced-pdf6-q4';
+  const bank = bankFor(ratio, crossTerm);
+  profile.learning = { lastId: ratio, items: { [ratio]: { status: 'learned', breakthrough: false } } };
+  const before = structuredClone(profile);
+  assert.deepEqual(learningMap(profile, bank).medals, []);
+  assert.deepEqual(profile, before);
+  for (const action of ['open', 'learn']) {
+    const review = learningAction(profile, bank, { id: ratio, action, revision: profile.revision });
+    assert.ok(!Object.hasOwn(review, 'newMedal'));
+    assert.deepEqual(review.map.medals, []);
+  }
+  const result = learningAction(profile, bank, { id: crossTerm, action: 'learn', revision: profile.revision });
+  assert.deepEqual(result.newMedal, { term: '6a', chapter: 2, earnedAt: result.newMedal.earnedAt });
+  assert.deepEqual(result.map.medals, [result.newMedal]);
+  assert.deepEqual(profile.learning.items[ratio], before.learning.items[ratio]);
+  assert.deepEqual(learningMap(profile, bankFor()).medals, [result.newMedal]);
+
+  const other = profileFor();
+  other.learning = { lastId: crossTerm };
+  const single = learningAction(other, bankFor(crossTerm), { id: crossTerm, action: 'learn', revision: other.revision });
+  assert.deepEqual(single.map.medals, [single.newMedal]);
+  assert.equal(other.learning.items[crossTerm].status, 'learned');
+});
+
 test('教学路线优先且无重复，其他章节沿教材顺序保留，显式空路线不回退', () => {
   const fixture = {
     teachingRoute: [{ term: '7a', chapter: 10 }, { term: '6b', chapter: 9 },

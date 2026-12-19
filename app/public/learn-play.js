@@ -1,4 +1,5 @@
 import { gameLevels, nextLevelId } from './game/levels.js';
+import { getChapterMedal, medalIcon } from './game/medals.js';
 
 const paths = {
   back: 'M20 12H4m7-7-7 7 7 7',
@@ -168,7 +169,17 @@ function locate(map, id) {
   return map.methods.find(method => method.taught && method.questions.some(item => item.id === id));
 }
 
-function resultView(root, action, method, { map, breakthrough }, id, previous, go) {
+function medalCard({ term, chapter, chapterTitle }, medal) {
+  const summary = element('summary', '', element('strong', '', `收到了${medal.name}`),
+    element('span', 'lp-fold', '收起'), element('span', 'lp-unfold', '展开'));
+  const card = element('details', 'lp-medal', summary,
+    element('div', 'lp-keepsake', medalIcon(term, chapter), element('div', '',
+      element('p', 'lp-chapter', `${chapterTitle} · 本章当前开放的练习已完成`), element('p', '', medal.text))));
+  card.open = true;
+  return card;
+}
+
+function resultView(root, action, method, { map, breakthrough, newMedal }, id, previous, go) {
   const learned = action === 'learn';
   const count = method.questions.filter(item => item.status === 'learned').length;
   const index = method.questions.findIndex(item => item.id === id);
@@ -194,6 +205,11 @@ function resultView(root, action, method, { map, breakthrough }, id, previous, g
     const summary = count === method.questions.length ? `这组 ${count} 道题都学会了！` : `这个方法，你已学会 ${count} 道题`;
     card.append(element('div', 'lp-method', element('strong', '', icon('star'), achievement),
       element('h2', '', method.title), element('p', '', summary)));
+    // Only this submission can announce an award. The saved collection also includes older medals.
+    if (newMedal && newMedal.term === method.term && newMedal.chapter === method.chapter) {
+      const medal = getChapterMedal(method.term, method.chapter);
+      if (medal) card.append(medalCard(method, medal));
+    }
   } else {
     card.append(element('p', 'lp-story', '已经插上橙旗，可以在「再次探索」里找到它。'));
   }

@@ -179,6 +179,27 @@
 }
 .learn-play .lp-method h2 { margin: 4px 0; }
 .learn-play .lp-method p { color: var(--lp-dim); font-size: .94rem; }
+.learn-play .lp-result:has(.lp-medal) { margin-top: 16px; padding-top: 14px; }
+.learn-play .lp-result:has(.lp-medal) .lp-bird { width: 118px; }
+.learn-play .lp-result:has(.lp-medal) .lp-method {
+  display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: center; align-items: center;
+  max-width: 560px; padding: 9px; margin-top: 14px;
+}
+.learn-play .lp-result:has(.lp-medal) .lp-method h2 { margin: 0; font-size: 1rem; }
+.learn-play .lp-medal {
+  max-width: 560px; margin: 12px auto 0; background: #fff5d9; border: 1px solid #e9c375;
+  border-radius: 16px; text-align: left;
+}
+.learn-play .lp-medal summary {
+  cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 6px;
+  padding: 10px 16px; border-radius: 16px; font-size: 1.1rem; color: #783c0f;
+}
+.learn-play .lp-medal summary::-webkit-details-marker { display: none; }
+.learn-play .lp-medal summary span { font-size: .91rem; flex: none; text-decoration: underline; text-underline-offset: 3px; }
+.learn-play .lp-medal[open] .lp-unfold, .learn-play .lp-medal:not([open]) .lp-fold { display: none; }
+.learn-play .lp-keepsake { display: flex; gap: 16px; align-items: center; padding: 0 16px 14px; }
+.learn-play .lp-keepsake > :is(svg, img) { width: 136px; height: 136px; flex: none; }
+.learn-play .lp-chapter { margin-bottom: 6px; font-size: .9rem; color: #815013; }
 .learn-play .lp-result .lp-actions { margin-block: 26px 10px; justify-content: center; }
 .learn-play .lp-confetti { position: absolute; inset: 0; pointer-events: none; }
 .learn-play .lp-confetti i {
@@ -239,6 +260,12 @@
   .learn-play .lp-sheet { border-radius: 20px; }
   .learn-play .lp-top { font-size: .8rem; gap: 0; }
   .learn-play .lp-top .lp-link { font-size: .88rem; padding-inline: 0; }
+}
+@media (max-width: 540px) {
+  .learn-play .lp-keepsake { flex-direction: column; gap: 8px; text-align: center; text-wrap: pretty; padding-inline: 10px; }
+  .learn-play .lp-keepsake > :is(svg, img) { width: 116px; height: 116px; }
+  .learn-play .lp-medal summary { padding-inline: 10px; font-size: 1rem; }
+  .learn-play .lp-chapter { font-size: .83rem; text-wrap: balance; }
 }
 @media (max-width: 375px) {
   .learn-play { --lp-pad: 14px; }

@@ -24,6 +24,29 @@
 .gm-map .gm-growth-question small { color: #9fe4c7; margin-left: 6px; }
 .gm-map .gm-growth-empty { text-align: center; padding: 16px 0; }
 .gm-map .gm-growth-empty p { color: #c9dad3; margin: 5px 0 12px; font-size: 13px; }
+.gm-map .gm-medals {
+  list-style: none; margin: 0; padding: 0; display: grid; gap: 6px;
+  grid-template-columns: repeat(auto-fit, minmax(89px, 1fr));
+}
+.gm-map .gm-medal {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; width: 100%; height: 100%;
+  padding: 8px 3px; font-size: 12px; text-wrap: balance; color: var(--gm-gold);
+  border-color: #aa955d; background: #33473a;
+}
+.gm-map .gm-medal > :is(svg, img) { width: 64px; height: 64px; }
+.gm-map .gm-medal:disabled { cursor: default; color: #c0d0c9; background: #203831; border-color: transparent; }
+.gm-map .gm-medal:disabled [fill]:not([fill="none"], text) { fill: #26413a; }
+.gm-map .gm-medal:disabled text { fill: #b3d0c5; }
+.gm-map .gm-medal:disabled [stroke]:not([stroke="none"]) { stroke: #87a79b; }
+.gm-map .gm-medal:disabled img { filter: grayscale(1); opacity: .45; }
+.gm-map .gm-medal-detail { text-align: center; }
+.gm-map .gm-medal-detail > :is(svg, img) { display: block; width: min(100%, 220px, 32dvh); height: auto; margin: 0 auto 16px; }
+.gm-map .gm-medal-detail .gm-subtitle { margin-top: 6px; }
+.gm-map .gm-medal-detail p { text-wrap: pretty; }
+.gm-map .gm-medal-detail button { margin-top: 20px; }
+@media (max-width: 360px), (min-width: 681px) and (max-width: 1300px) {
+  .gm-map .gm-growth-filters button { font-size: 12px; padding-inline: 2px; }
+}
 @media (max-width: 680px) {
   .gm-map .gm-growth { gap: 5px; }
   .gm-map .gm-growth-summary { font-size: 13px; }
@@ -31,4 +54,8 @@
   .gm-map .gm-growth-locate small { display: inline; margin-right: 6px; }
   .gm-map .gm-growth-questions { padding: 5px; }
   .gm-map .gm-growth-empty { padding: 4px 0; }
+}
+@media (max-width: 680px) and (max-height: 650px) {
+  .gm-map .gm-medal { padding-block: 4px; gap: 2px; }
+  .gm-map .gm-medal > :is(svg, img) { width: 48px; height: 48px; }
 }
