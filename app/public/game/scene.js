@@ -4,6 +4,8 @@ import { RenderPass } from './vendor/addons/postprocessing/RenderPass.js';
 import { UnrealBloomPass } from './vendor/addons/postprocessing/UnrealBloomPass.js';
 import { inWater, layoutWorld, spawn, standSpot } from './scene-layout.js';
 import { buildWorld, makeGirl, makeMarker } from './scene-art.js';
+import { makeCollie } from './pet-art.js';
+import { createPet } from './pet-trail.js';
 
 const directions = new Map([
   ['arrowup', [0, -1]], ['w', [0, -1]], ['arrowdown', [0, 1]], ['s', [0, 1]],
@@ -53,6 +55,7 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
   const world = layoutWorld(chapters, levels);
   const byId = new Map(world.levels.map(level => [level.id, level]));
   const player = { ...spawn, facing: 'nw', moving: false, frame: 0 };
+  const companion = createPet(player);
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(42, 1, 0.1, 200);
   const events = new AbortController();
@@ -60,7 +63,7 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const renderer = new THREE.WebGLRenderer({ antialias: false, powerPreference: 'high-performance' });
   const canvas = renderer.domElement;
-  let observer, composer, bloom, paintGirl, mark, terrain, view;
+  let observer, composer, bloom, paintGirl, collie, mark, terrain, view;
   let focus, near, target, lastAnchor, lastId, lastFrame = 0, raf, disposed = false;
   let width = 0, height = 0, dirty = true, compassVisible = false;
 
@@ -155,6 +158,7 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     const { gx, gz } = level;
     Object.assign(player, standSpot(level, terrain.query(gx - 9, gz - 9, gx + 9, gz + 9)));
     player.facing = player.gx >= level.gx ? 'nw' : 'ne';
+    companion.reset();
     aim();
     return true;
   }
@@ -235,7 +239,12 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
         if (target || keys.size || player.moving) stop();
       } else {
         move(dt);
-        if (dirty) { aim(); paintGirl(player); }
+        if (dirty) {
+          companion.follow(dt);
+          aim();
+          paintGirl(player);
+          collie.paint(companion.pet);
+        }
         if (dirty || ((focus || compassVisible) && !reducedMotion.matches)) {
           mark(focus, reducedMotion.matches ? 0 : time);
           if (terrain.compass) terrain.compass.scale.setScalar(.76 + (reducedMotion.matches ? 0 : .05 * Math.sin(time * .003)));
@@ -261,6 +270,8 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     container.append(canvas);
     terrain = buildWorld(scene, world);
     paintGirl = makeGirl(scene);
+    collie = makeCollie(scene);
+    collie.ready.then(() => { if (!disposed) dirty = true; });
     mark = makeMarker(scene);
     resize();
     if (renderer.capabilities.isWebGL2 && renderer.extensions.has('EXT_color_buffer_float')) {

@@ -197,6 +197,13 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
       <div class="gm-scene" tabindex="-1" role="group" aria-label="宝箱地图，可用方向键移动"></div>
       <button type="button" class="gm-help" aria-label="地图说明">?</button>
       <div class="gm-label" hidden></div>
+      <button type="button" class="gm-character" aria-expanded="false" aria-controls="gm-character-panel"><img src="/game/pet-collie.png" alt="" width="30" height="23"><span>人物</span></button>
+      <section class="gm-character-panel" id="gm-character-panel" aria-label="人物面板" hidden>
+        <header><h2>人物</h2><button type="button" class="gm-character-close" aria-label="关闭人物面板">×</button></header>
+        <div class="gm-character-hero"><span class="gm-character-avatar" aria-hidden="true"></span><div><strong>小禾</strong><small>地图上的主人公</small></div></div>
+        <h3>宠物 · 小边牧</h3>
+        <figure><img src="/game/pet-collie-ref.png" alt="小边牧：深灰的头和背，脸上有白色鼻梁纹，白色胸腹和腿，尾巴上翘、尾尖白色" width="240" height="180"><figcaption>一直跟在主人公身后</figcaption></figure>
+      </section>
       <div class="gm-enter" hidden><span aria-live="polite"></span><button type="button" class="gm-primary"></button></div>
     </div>
     <aside class="gm-list" aria-label="章节目录">
@@ -292,6 +299,22 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
   }
 
   dialog.onclose = () => { container.inert = dialog.open; };
+  const characterButton = root.querySelector('.gm-character');
+  const characterPanel = root.querySelector('.gm-character-panel');
+  const characterClose = root.querySelector('.gm-character-close');
+  function toggleCharacter(open) {
+    characterPanel.hidden = !open;
+    characterButton.setAttribute('aria-expanded', String(open));
+    (open ? characterClose : characterButton).focus({ preventScroll: true });
+  }
+  characterButton.onclick = () => toggleCharacter(characterPanel.hidden);
+  characterClose.onclick = () => toggleCharacter(false);
+  characterPanel.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.stopPropagation(); toggleCharacter(false); }
+  });
+  const learnerName = document.getElementById('learner-name')?.textContent?.trim();
+  if (learnerName) characterPanel.querySelector('.gm-character-hero strong').textContent = learnerName;
+
   root.querySelector('.gm-help').onclick = () => showPanel('地图说明',
     element('h2', '', '地图说明'),
     element('p', '', '指南针会按教学顺序推荐一个方法。点它可以定位，也可以在章节目录里自由选择。'),

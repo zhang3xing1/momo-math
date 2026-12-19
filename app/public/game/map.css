@@ -188,3 +188,38 @@
   .gm-map .gm-enter { bottom: 8px; padding: 4px 5px 4px 9px; }
   .gm-map .gm-help { bottom: 14px; }
 }
+
+/* Character button and panel */
+.gm-map .gm-character {
+  position: absolute; left: 14px; bottom: 68px; display: flex; align-items: center; gap: 6px;
+  min-height: 40px; padding: 4px 12px 4px 7px; background: #112521f0; border: 1px solid #ffffff45;
+  box-shadow: 0 3px 12px #0a1b1740; border-radius: 12px;
+}
+.gm-map .gm-character img { image-rendering: pixelated; display: block; }
+.gm-map .gm-character:hover:enabled { background: #30564b; }
+.gm-map .gm-character[aria-expanded="true"] { border-color: var(--gm-gold); }
+.gm-map .gm-character-panel {
+  position: absolute; left: 14px; bottom: 118px; width: 264px; max-width: calc(100% - 28px);
+  max-height: calc(100% - 190px); overflow: auto; padding: 10px 12px 12px;
+  background: #112521f5; border: 1px solid #ffffff45; border-radius: 14px;
+  box-shadow: 0 6px 20px #0a1b1766; z-index: 3;
+}
+.gm-map .gm-character-panel header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.gm-map .gm-character-panel h2 { font-size: 17px; }
+.gm-map .gm-character-close { min-width: 36px; min-height: 32px; padding: 0; font-size: 20px; line-height: 1; }
+.gm-map .gm-character-hero { display: flex; align-items: center; gap: 10px; padding: 6px 4px 10px; border-bottom: 1px solid #ffffff24; }
+.gm-map .gm-character-hero strong { display: block; }
+.gm-map .gm-character-hero small { color: #bfcec4; }
+.gm-map .gm-character-avatar {
+  width: 40px; height: 50px; border-radius: 8px; background: #2c4a40; position: relative; overflow: hidden; flex: none;
+}
+.gm-map .gm-character-avatar::before {
+  content: ''; position: absolute; left: 12px; top: 6px; width: 16px; height: 16px; background: #ecc09a;
+  box-shadow: 0 -4px 0 2px #3a2419, -3px 6px 0 1px #3a2419, 3px 6px 0 1px #3a2419, 0 14px 0 4px #c2557a, 0 24px 0 5px #3f4a78;
+}
+.gm-map .gm-character-panel h3 { margin: 10px 0 6px; font-size: 14px; color: var(--gm-gold); }
+.gm-map .gm-character-panel figure { margin: 0; }
+.gm-map .gm-character-panel figure img {
+  display: block; width: 100%; height: auto; background: #fff; border-radius: 10px; border: 2px solid #ffffff55;
+}
+.gm-map .gm-character-panel figcaption { margin-top: 6px; font-size: 12px; color: #cfe0d6; text-align: center; }
