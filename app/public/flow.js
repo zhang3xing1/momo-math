@@ -1,3 +1,4 @@
+import {teacherPanel,teacherSummary,printExercises} from './dungeon-teacher.js';
 import {bankRows,mountBank,createBasket} from './flow-six-bank.js';
 import {entryPanel,learnerSession,profileNav,learningPanel} from './teacher-learning.js';
 let sixBasket=createBasket();
@@ -11,7 +12,7 @@ const $=s=>document.querySelector(s),app=$('#app');
 let auth=null,profile=null,catalog=null,term=location.pathname==='/upper6.html'?'6a':'6b',year=String(new Date().getFullYear()),step='teach',methodId=null,search='',chapter='all',currentPaper=null,inventory=null,pageData=null,report=null,dirty=false;
 let teachingRoute=[],catalogs={},quotaRows=[],purpose='check',checkStage='immediate',maxLevel=3,repeatPolicy='new-only',paperOrder='easy',includeAdapted=true,templateId='',templateName='',resultTerm='all',generationRequest=null,practiceMethods=new Set();
 let teacherPrep=false,revealedSolutions=new Set();
-let learningMap=null;
+let learningMap=null,teacherDungeon=null;
 let renderedHistory,catalogIdentities;
 const qualitiesByMethod=new WeakMap();
 const profileIndexes=new WeakMap();
@@ -82,7 +83,7 @@ async function loadCatalog(){
  if(!catalogs[term])term=Object.hasOwn(catalogs,'6b')?'6b':Object.keys(catalogs)[0];
  catalog=catalogs[term];const first=term==='6b'?catalog.methods.find(m=>m.chapter===8):catalog.methods[0];methodId=first?.id||null;search='';chapter=term==='6b'?'8':'all';if(!quotaRows.length)resetSelection();
 }
-function resetView(){sixBasket=createBasket();teacherPrep=false;revealedSolutions.clear();step='teach';currentPaper=null;report=null;pageData=null;resultTerm='all';practiceMethods.clear();dirty=false;}
+function resetView(){teacherDungeon=null;sixBasket=createBasket();teacherPrep=false;revealedSolutions.clear();step='teach';currentPaper=null;report=null;pageData=null;resultTerm='all';practiceMethods.clear();dirty=false;}
 async function enter(entry,createdProfile){
  if(!entry?.key)throw Error('这台设备没有该档案的教师授权，请打开已保存的教师入口链接。');
  resetView();quotaRows=[];learningMap=null;
@@ -92,7 +93,7 @@ async function enter(entry,createdProfile){
  await loadCatalog();render();
 }
 function shell(){return `<header class="top"><div class="brand"><b>m.</b>Momo 数学</div><span class="profile-name">${esc(profile.name)}</span>${profileNav(step==='learning-overview')}</header><main class="wrap"><div class="controls"><label>查看册别 <select id="term" aria-label="教材">${Object.keys(catalogs).map(t=>`<option value="${t}" ${term===t?'selected':''}>${termLabel(t)}</option>`).join('')}</select></label><label>学年 <input id="year" aria-label="学年" value="${esc(year)}" pattern="20[0-9]{2}" maxlength="4"></label><button data-action="settings">档案与导出</button><button data-action="home">切换档案</button></div>
-<div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button>${['6a','6b'].includes(term)?'<button data-action="six-bank">题库视图</button>':''}<button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div>
+<div class="hero"><div><div class="eyebrow">LESSON → PAPER → REFLECTION</div><h1>${catalog.title} · 教学与练习</h1><p class="muted">${esc(catalog.subtitle)} · 教材目录 ${catalog.chapterOrder.join(' → ')}${teachingRoute.length?' · 本阶段：'+teachingRoute.map(r=>r.chapter).join(' → '):''}</p></div><div class="row"><button data-action="overview">方法总览</button><button data-action="dungeon" title="六上 · 一元一次方程">专题副本</button>${['6a','6b'].includes(term)?'<button data-action="six-bank">题库视图</button>':''}<button data-action="inventory">全书题目盘点</button><button data-action="history">出题记录</button></div></div><div class="row route-links" aria-label="当前教学路线">${teachingRoute.map(r=>`<button data-action="route" data-term="${r.term}" data-chapter="${r.chapter}">第${r.chapter}章 ${esc(r.title)}</button>`).join('')}</div>
 <nav class="steps" aria-label="教学流程">${[['teach','1','教学展示','概念与例题，一起讲清楚'],['papers','2','出卷打印','在纸上独立练习'],['results','3','结果整理','录入结果，讨论下一轮策略']].map(([id,n,title,desc])=>`<button data-action="step" data-step="${id}" class="${step===id?'active':''}"><b>${n}　${title}</b><small>${desc}</small></button>`).join('')}</nav><div id="content"></div></main>`;}
 function sidebar(){
  const completed=new Set(taught());
@@ -217,7 +218,57 @@ function settings(){
  let legacy=[];try{legacy=JSON.parse(localStorage.getItem('momo-classrooms-v1')||'[]').filter(e=>e.role==='teacher');}catch{}
  return `<section class="card"><h2>档案与历史记录</h2><p>此档案保存在当前服务器。换设备时使用教师入口继续同一档案。</p><button data-action="copy-link">显示本档案教师入口</button><p id="share-link"></p><button data-action="export">导出完整档案</button><div class="divider"></div><h3>导入旧课堂已出题记录</h3><p class="muted">只读取旧卷来源，用于本档案跨学年避重；不修改旧课堂，也不把旧课堂反馈当作本次纸卷结果。</p>${legacy.map(e=>`<div class="saved-paper"><span>${esc(e.title||e.code)}</span><button data-action="import" data-code="${esc(e.code)}">导入已出题记录</button></div>`).join('')||'<p class="muted">本浏览器没有旧课堂教师入口；可先打开旧课堂登录。</p>'}<p><a href="/legacy.html">原六下课堂</a> · <a href="/legacy-upper6.html">原六上课堂</a></p><p class="muted">已导入：${profile.imports.map(i=>`${esc(i.code)}（${i.paperCount}卷、${i.sourceKeys.length}道可匹配题）`).join('、')||'无'}</p></section>`;
 }
+// The teacher's chapter controls belong to the current profile, independent of the textbook filters.
+function dungeonRoute(){return endpoint()+'/dungeon';}
+async function previewTopic(task, selected, index=0, project=false){
+ const {revision,dungeon}=await task.read(dungeonRoute());
+ const level=selected??dungeon.assigned??1;
+ const id=dungeon.stages.find(stage=>stage.number===level).tasks[index].id;
+ const result=await api(dungeonRoute(),'POST',{action:project?'present':'prepare',id,revision},task.controller.signal);
+ task.controller.signal.throwIfAborted();
+ const entering=!teacherDungeon||teacherDungeon.project!==project;
+ teacherDungeon={...result,selected:level,index,project};
+ if(project)notices('');
+ render();
+ if(entering){window.scrollTo(0,0);$('.dt-view').focus({preventScroll:true});}
+ else if(project)$('#dt-level').focus({preventScroll:true});
+ else if(innerWidth<790)$('.dt-bar h2').scrollIntoView({block:'start'});
+}
+async function handleTeacherDungeon(action,control,task){
+ if(action==='dungeon')return previewTopic(task);
+ const {selected,index,project,revision,dungeon}=teacherDungeon;
+ if(action==='dungeon-back'){
+  const latest=await task.read(endpoint()+'?sinceRevision='+profile.revision);
+  if(!latest.unchanged)profile=latest;
+  if(step==='learning-overview')learningMap=await task.read(endpoint()+'/learn');
+  teacherDungeon=null;render();$('[data-action="dungeon"]').focus();return;
+ }
+ if(action==='dungeon-refresh')return previewTopic(task,selected,index);
+ if(action==='dungeon-topic')return previewTopic(task,Number(control.dataset.topic),0,project);
+ if(action==='dungeon-task')return previewTopic(task,selected,Number(control.dataset.index),project);
+ if(action==='dungeon-project')return previewTopic(task,selected,index,!project);
+ if(action==='dungeon-print'){
+  const stage=dungeon.stages.find(item=>item.number===selected);
+  return printExercises(stage,async id=>{
+   const result=await api(dungeonRoute(),'POST',{action:'present',id,revision},task.controller.signal);
+   return result.question;
+  },task.controller.signal);
+ }
+ if(action==='dungeon-enable'||action==='dungeon-assign'){
+  const command=action==='dungeon-enable'?{action:'enable',enabled:!dungeon.enabled}:
+   {action:'assign',number:dungeon.assigned===selected?null:selected};
+  const saved=await api(dungeonRoute(),'POST',{...command,revision});
+  teacherDungeon={...teacherDungeon,...saved};render();
+  notices(command.action==='enable'?(saved.dungeon.enabled?'已为这个档案开放 12 关。':'已关闭专题，保留原有进度。'):
+   !saved.dungeon.assigned?'已取消指定练习。':saved.dungeon.enabled?'已设为本次练习。':'已指定练习，开放专题后孩子可见。');
+ }
+}
 function render(){
+ if(teacherDungeon){
+  app.innerHTML=teacherPanel({...teacherDungeon,name:profile.name});
+  if(writing)lockWrites();
+  return;
+ }
  renderedHistory=null;
  app.innerHTML=shell();const target=$('#content');
  if(!catalog.methods.some(method=>method.enabled!==false)){
@@ -227,7 +278,7 @@ function render(){
   target.before(notice);
  }
  if(step==='teach')target.innerHTML=`<div class="layout">${sidebar()}${teachPanel()}</div>`;
- if(step==='learning-overview')target.innerHTML=learningPanel(learningMap);
+ if(step==='learning-overview')target.innerHTML=teacherSummary(learningMap.dungeon)+learningPanel(learningMap);
  if(step==='six-bank')mountBank(target,sixRows,term,sixBasket);
  if(step==='papers')target.innerHTML=paperPanel();
  if(step==='history')target.innerHTML=historyPanel();
@@ -259,11 +310,15 @@ const writeLabels={open:'打开学习档案',create:'创建学习档案',generat
 const readLabels={step:'核对最新档案',history:'核对出题记录',overview:'检查方法与讲练配套','six-bank':'加载题库',inventory:'读取全书目录','locate-exercise':'定位原书题目',strategy:'整理出题策略','reload-results':'重新读取已保存结果',export:'导出完整档案'};
 const activity=document.createElement('div');
 writeLabels.learn='打开学习地图';
+writeLabels['dungeon-enable']='保存专题开放状态';
+writeLabels['dungeon-assign']='保存本次练习';
+readLabels.dungeon='打开一元一次方程专题';
+readLabels['dungeon-print']='准备两道练习';
 readLabels['learning-overview']='读取学习概览';
 activity.className='flow-activity';activity.setAttribute('role','status');document.body.append(activity);
 let writing,reading,exporting;
 function lockWrites(){
- const selectors=['[data-action="home"]','[data-action="bank"]','[data-action="learning-overview"]','[data-action="reload-results"]','button[type="submit"]',...Object.keys(writeLabels).map(action=>`[data-action="${action}"]`)];
+ const selectors=['.dt-view','[data-action="dungeon"]','[data-action="home"]','[data-action="bank"]','[data-action="learning-overview"]','[data-action="reload-results"]','button[type="submit"]',...Object.keys(writeLabels).map(action=>`[data-action="${action}"]`)];
  if(writing.action==='results')selectors.push('#results');
  if(writing.action==='generate'||writing.action.startsWith('template-'))selectors.push('#generate','.template-tools');
  if(writing.action==='create'||writing.action==='open')selectors.push('#create');
@@ -341,10 +396,12 @@ app.addEventListener('submit',e=>{e.preventDefault();const f=e.target,form=new F
   notices('纸卷结果已保存。');
  }
 });});
-app.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;run(b.dataset.action,async task=>{
- const a=b.dataset.action;
+app.addEventListener('click',e=>{const b=e.target.closest('[data-action],.dt-view [data-topic]');if(!b)return;
+ const a=b.dataset.action||'dungeon-topic';
+ run(a,async task=>{
  if(a==='reload-results'){if(dirty&&!window.confirm('放弃此页尚未保存的修改，重新读取服务器上的结果？'))return;profile=await task.read(endpoint());dirty=false;render();return;}
  if(a==='view-classroom'||a==='view-preparation'){teacherPrep=a==='view-preparation';revealedSolutions.clear();render();return;}if(a==='show-solution'){revealedSolutions.add(b.dataset.id);render();return;}if(!['taught','copy-link','export','export-report'].includes(a)&&!leaveGuard())return;
+ if(a==='dungeon'||a.startsWith('dungeon-'))return handleTeacherDungeon(a,b,task);
  if(a==='open')return enter(loadEntries().find(x=>x.id===b.dataset.id));
  if(a==='learn')return startLearning(b.dataset.id);
  if(a==='bank'){location.assign('/bank/?profile='+encodeURIComponent(auth.id));return;}
@@ -442,8 +499,17 @@ app.addEventListener('input',e=>{
  if(e.target.id==='template-name')templateName=e.target.value;
  if(e.target.id==='search'){search=e.target.value;const pos=e.target.selectionStart;const side=$('.sidebar');side.outerHTML=sidebar(step==='papers');$('#search').focus();$('#search').setSelectionRange(pos,pos);}
 });
-app.addEventListener('change',e=>run('change',async task=>{
+app.addEventListener('change',e=>run(e.target.id==='dungeon-release'?'dungeon-enable':'change',async task=>{
  const x=e.target;
+ if(x.id==='dungeon-release'){
+  try{await handleTeacherDungeon('dungeon-enable',x,task);}
+  catch(error){x.checked=teacherDungeon.dungeon.enabled;throw error;}
+  return;
+ }
+ if(x.id==='dt-level'){
+  const selected=Number(x.value);x.value=teacherDungeon.selected;
+  return previewTopic(task,selected,0,true);
+ }
  if(x.dataset.practiceMethod){const id=x.dataset.term+':'+x.dataset.practiceMethod;if(x.checked)practiceMethods.add(id);else practiceMethods.delete(id);return;}
  if(x.dataset.row!==undefined){
   const row=quotaRows[Number(x.dataset.row)],field=x.dataset.field;

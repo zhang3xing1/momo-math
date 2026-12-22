@@ -6,6 +6,7 @@ import { visibleTerm, isBaselineQuestion } from './public/flow-contract.js';
 import { teachingChapters } from './public/flow-route.js';
 import { selectionPreview, quotaPreview, independentQuestionKeys } from './public/flow-selection.js';
 import { profileStore } from './flow-store.mjs';
+import { dungeonView, dungeonAction } from './dungeon-domain.mjs';
 import { content, fail, scope, termFor, openTerm, yearFor } from './flow-domain.mjs';
 import { normalizeOptions, issuePaper } from './flow-papers.mjs';
 import { strategy, reviseResult } from './flow-results.mjs';
@@ -54,9 +55,9 @@ function authorize(req, profile, action) {
     const expected = Buffer.from(key);
     return token.length === expected.length && crypto.timingSafeEqual(token, expected);
   };
-  if (matches(profile.key)) return;
-  if (action === 'learn') {
-    if (header.startsWith('Bearer ') && profile.key && matches(learnerKey(profile))) return;
+  if (matches(profile.key)) return 'teacher';
+  if (action === 'learn' || action === 'dungeon') {
+    if (header.startsWith('Bearer ') && profile.key && matches(learnerKey(profile))) return 'learner';
     throw fail('需要该档案的学习入口。', 401);
   }
   throw fail('需要该学习档案的教师入口。', 401);
@@ -159,7 +160,7 @@ export function createFlow({ dataDir, body, json }) {
       return true;
     }
     const match = pathname.match(
-      /^\/api\/flow\/profiles\/(FLOW-[a-f0-9]{16})(?:\/(taught|exposures|papers|results|strategy|export|import|preview|templates|learner-key|learn|bank\/(?:catalog|question|state))(?:\/([FT]-[a-f0-9]{16})(?:\/(student))?)?)?$/,
+      /^\/api\/flow\/profiles\/(FLOW-[a-f0-9]{16})(?:\/(taught|exposures|papers|results|strategy|export|import|preview|templates|learner-key|learn|dungeon|bank\/(?:catalog|question|state))(?:\/([FT]-[a-f0-9]{16})(?:\/(student))?)?)?$/,
     );
     if (!match) throw fail('没有找到此接口。', 404);
     const [, id, action, paperId, output] = match;
@@ -169,8 +170,8 @@ export function createFlow({ dataDir, body, json }) {
     // Read only after awaiting the body: the remaining transaction is synchronous and atomic in this process.
     const input = ['POST', 'PATCH'].includes(req.method) ? await body(req) : null,
       p = read(id);
-    authorize(req, p, action);
-    p.bankPolicy ??= defaultBankPolicy();
+    const role = authorize(req, p, action);
+    if (action !== 'dungeon') p.bankPolicy ??= defaultBankPolicy();
     if (
       (output && action !== 'papers') ||
       (paperId &&
@@ -183,15 +184,27 @@ export function createFlow({ dataDir, body, json }) {
       json(res, 200, { learnerKey: learnerKey(p) });
       return true;
     }
+    if (action === 'dungeon') {
+      if (req.method === 'GET') {
+        json(res, 200, { revision: p.revision, dungeon: dungeonView(p, role) });
+      } else if (req.method === 'POST') {
+        const revision = p.revision;
+        const result = dungeonAction(p, input, role);
+        if (revision !== p.revision) save(p);
+        json(res, 200, result);
+      } else throw fail('不支持此专题操作。', 405);
+      return true;
+    }
     if (action === 'learn') {
       if (!['GET', 'POST'].includes(req.method)) throw fail('不支持此学习操作。', 405);
       const familyBank = bank.profileBank(dataDir, p);
-      if (req.method === 'GET') json(res, 200, learning.learningMap(p, familyBank));
-      else {
-        const result = learning.learningAction(p, familyBank, input);
-        save(p);
-        json(res, 200, result);
-      }
+      const result = req.method === 'GET'
+        ? { map: learning.learningMap(p, familyBank) }
+        : learning.learningAction(p, familyBank, input);
+      const dungeon = dungeonView(p, 'learner');
+      if (dungeon) result.map.dungeon = dungeon;
+      if (req.method === 'POST') save(p);
+      json(res, 200, req.method === 'GET' ? result.map : result);
       return true;
     }
     if (bankRoute) {

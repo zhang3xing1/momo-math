@@ -1,0 +1,31 @@
+.dt-view{width:min(94%,1230px);margin:0 auto 3rem;outline:none}
+.dt-view button,.dt-view select{font-size:15px;line-height:1.4;font-weight:600}
+.dt-toolbar,.dt-bar,.dt-policy,.dt-summary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.dt-toolbar{margin:16px 0 22px;overflow-wrap:anywhere}
+.dt-toolbar strong{font-size:18px;color:var(--green)}
+.dt-policy{padding:14px 22px;background:#e4efe2;border:1px solid #d6e3d4;border-radius:13px;margin-bottom:16px}
+.dt-policy label{display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer}
+.dt-metric{display:inline-block;margin-right:6px;white-space:nowrap}.dt-policy input{margin:0}.dt-policy small{display:block;color:#486452;font-weight:400}
+.dt-lesson{background:white;border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2vw,28px)}
+.dt-bar{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.dt-bar h2,.dt-bar p,.dt-summary h2,.dt-summary p{margin:0}
+.dt-bar h2{scroll-margin-top:18px}.dt-bar p{font-size:15px;color:#4a675b}
+.dt-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,30%);align-items:start;gap:24px}
+.dt-buttons{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.dt-body article>.dt-buttons{margin-bottom:15px}
+.dt-buttons button[aria-pressed=true]{background:#e5f2e8;color:#164b3b;border-color:#327059}
+.dt-buttons [data-action=dungeon-print]{margin-left:auto}
+.dt-notes{padding:18px 22px;background:#f7f7ef;border-radius:12px;font-size:15px;overflow-wrap:anywhere}
+.dt-notes b{display:block;color:var(--green)}.dt-notes h3{margin-bottom:10px}
+.dt-notes h3:last-of-type{border-top:1px solid #dce3d5;padding-top:14px}
+.dt-notes ul{list-style:none;padding:0;margin:0}.dt-notes li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 8px}
+.dt-notes li+li{margin-top:10px}.dt-notes li small{width:100%;color:#496156}
+.dt-project{margin-top:16px}.dt-project .dt-body{display:block}.dt-project .dt-lesson{padding:18px}
+.dt-print{display:none}
+@media(max-width:930px){.dt-body{grid-template-columns:minmax(0,1fr)}.dt-lesson .dt-buttons button{font-size:14px;padding:10px}}
+@media(max-width:560px){.dt-view .dt-toolbar{gap:8px;margin:10px 0 15px}.dt-toolbar button{font-size:14px;padding:8px}.dt-toolbar strong{font-size:15px;max-width:40%}.dt-policy{padding:14px;font-size:14px}.dt-lesson h2{font-size:20px}.dt-lesson .dt-buttons{flex:1 0 100%}.dt-lesson .dt-buttons button{flex:1 0 auto;padding:9px 7px}.dt-project .dt-bar>div:first-child{width:100%}.dt-project select{width:100%}.dt-body{gap:10px}.dt-notes{padding:15px}}
+@media print{
+  body:has(.dt-print)>:not(.dt-print),body:has(.dt-view) #notice{display:none!important}
+  .dt-print{display:block;color:#111}.dt-print article{break-after:page}.dt-print article:last-child{break-after:auto}
+  .dt-print h2{font-size:16pt}.dt-print img{display:block;width:100%;max-height:233mm;object-fit:contain;object-position:top}
+}

@@ -25,7 +25,7 @@
     access = readAccess();
     location.reload();
   });
-  const views = { map: '学习地图', retry: '再次探索', growth: '我的成长' };
+  const views = { map: '学习地图', dungeon: '专题副本', retry: '再次探索', growth: '我的成长' };
   const escape = value => String(value).replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
@@ -38,10 +38,10 @@
     byId('learner-name').textContent = map.name;
   }
 
-  async function request(command) {
+  async function request(command, endpoint = 'learn') {
     let response;
     try {
-      response = await fetch(`/api/flow/profiles/${access.id}/learn`, {
+      response = await fetch(`/api/flow/profiles/${access.id}/${endpoint}`, {
         method: command ? 'POST' : 'GET', cache: 'no-store', credentials: 'omit', redirect: 'error',
         headers: { Authorization: `Bearer ${access.learnerKey}`, ...(command && { 'Content-Type': 'application/json' }) },
         body: command && JSON.stringify(command), signal: AbortSignal.timeout(20000)
@@ -54,7 +54,7 @@
         : response.status === 409 ? '存档已更新，请重新读取后再试。'
         : command && response.status < 500 ? '这道题可能已不在开放范围内，请重新读取地图。'
         : '暂时无法读取学习存档，请重试。';
-      throw Error(message);
+      throw Object.assign(Error(message), { status: response.status });
     }
     return response.json();
   }
@@ -64,7 +64,9 @@
     host.setAttribute('aria-busy', String(value));
     nav.inert = value;
     const game = host.querySelector('.lm-game-host');
-    if (game) game.inert = value;
+    if (game) game.inert = value || game.hidden;
+    const dungeon = host.querySelector('.ld-root');
+    if (dungeon) dungeon.inert = value;
     if (value || !feedback.childElementCount) feedback.textContent = text;
   }
 
@@ -87,8 +89,70 @@
     }
   }
 
+  async function dungeonAction(action, id) {
+    if (busy) return;
+    setBusy(true, action === 'open' ? '正在打开题目…' : '正在更新副本…');
+    try {
+      const result = await request({ id, action, revision: map.revision }, 'dungeon');
+      map.revision = result.revision;
+      map.dungeon = result.dungeon;
+      return result;
+    } catch (error) {
+      if (error.status === 403 || error.status === 409) {
+        setBusy(false);
+        await load();
+        if (error.status === 403) error.message = '这个专题已暂停开放，原来的记录会保留。';
+      }
+      showError(error);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  async function enterDungeon(questionId) {
+    if (!map.dungeon?.enabled) return;
+    if (view === 'dungeon') {
+      host.querySelector('.ld-root [data-dungeon=return]')?.click();
+      return;
+    }
+    setBusy(true, '正在打开专题副本…');
+    try {
+      const [{ mountDungeon }, fresh] = await Promise.all([import('/dungeon-learner.js'), request(null, 'dungeon')]);
+      if (!fresh.dungeon || fresh.revision !== map.revision) {
+        // Another device may have changed the main map, too. Never adopt a new revision alone.
+        setBusy(false);
+        await load();
+        if (nav.hidden || !map.dungeon?.enabled) return;
+      }
+      view = 'dungeon';
+      drawNav();
+      const game = host.querySelector('.lm-game-host');
+      if (game) game.hidden = game.inert = true;
+      document.body.classList.remove('lm-playing-map');
+      const root = document.createElement('div');
+      root.className = 'ld-root';
+      host.append(root);
+      document.title = '一元一次方程 · 专题副本 · Momo 数学';
+      setBusy(false);
+      mountDungeon(root, { dungeon: map.dungeon, act: dungeonAction, go, questionId });
+    } catch (error) {
+      setBusy(false);
+      if (view === 'dungeon') go('map');
+      showError(error);
+    }
+  }
+
   async function go(destination, id) {
     if (busy) return;
+    if (destination === 'dungeon') return enterDungeon(id);
+    const fromDungeon = view === 'dungeon';
+    if (fromDungeon) {
+      host.querySelector('.ld-root')?.remove();
+      const game = host.querySelector('.lm-game-host');
+      if (game) game.hidden = game.inert = false;
+      document.body.classList.add('lm-playing-map');
+      window.scrollTo(0, 0);
+    }
     if (destination === 'play') {
       setBusy(true, '正在准备练习…');
       try {
@@ -111,7 +175,7 @@
     }
     feedback.textContent = '';
     view = destination;
-    render(id);
+    render(id, fromDungeon);
   }
 
   async function load() {
@@ -134,6 +198,7 @@
   }
 
   const icons = {
+    dungeon: '<path d="M3 3v3h3V3h3v9h6V3h3v3h3V3v18h-7v-4a2 2 0 0 0-4 0v4H3Z"/>',
     map: '<path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/>',
     retry: '<path d="M5 21V4m0 1c5-5 10 4 16-1l-3 6 3 4c-6 5-11-4-16 1" fill="#fa923f" stroke="#af490e"/>',
     growth: '<path d="M12 21v-7C12 7 16 4 22 4c0 7-3 10-10 10Zm0 3C5 17 2 14 2 8c6 0 10 3 10 9Z"/>',
@@ -144,8 +209,9 @@
 
   function drawNav() {
     nav.hidden = view === 'play';
-    if (!nav.childElementCount) {
-      nav.innerHTML = Object.entries(views).map(([key, title]) =>
+    const enabled = !!map.dungeon?.enabled;
+    if (!nav.childElementCount || enabled !== !!nav.querySelector('[data-lm=dungeon]')) {
+      nav.innerHTML = Object.entries(views).filter(([key]) => key !== 'dungeon' || enabled).map(([key, title]) =>
         `<button data-lm="${key}">${icon(key)}${title}</button>`).join('');
     }
     for (const button of nav.children) {
@@ -181,9 +247,10 @@
       if (selectedLevel && data.levels.some(level => level.id === selectedLevel)) data.focusId = selectedLevel;
       const cleanup = mountGame(container, {
         ...data,
-        view,
+        view: view === 'dungeon' ? 'map' : view,
+        getDungeon: () => map.dungeon,
         onPlay: id => go('play', id),
-        onView: next => go(next),
+        onView: go,
         onFallback
       });
       if (container.isConnected) unmountGame = cleanup;
@@ -194,12 +261,12 @@
     }
   }
 
-  function render(selectedLevel) {
+  function render(selectedLevel, fromDungeon = false) {
     document.title = `${views[view]} · Momo 数学`;
     drawNav();
     if (unmountGame) {
       // Only change the side pane. Preserve the scene, camera and search.
-      unmountGame.setView(view);
+      unmountGame.setView(view, fromDungeon);
       if (document.activeElement?.closest('[hidden]')) nav.querySelector('[aria-current]')?.focus();
       return;
     }

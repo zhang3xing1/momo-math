@@ -210,7 +210,7 @@ function methodPanel(level, play) {
 }
 
 export function mountGame(host, { levels, chapters, focusId, recommendedId, onPlay, onSelect, onFallback,
-  view = 'map', onView }) {
+  view = 'map', onView, getDungeon }) {
   if (!levels.length) return onFallback();
   const root = element('div', 'gm-map');
   root.innerHTML = `
@@ -241,6 +241,17 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
     <dialog></dialog>`;
   host.replaceChildren(root);
   const stage = root.querySelector('.gm-stage');
+  if (getDungeon?.()?.enabled) {
+    const gate = button('专题副本', 'gm-dungeon-gate', () => onView('dungeon'));
+    gate.title = '一元一次方程 · 12 个专题';
+    gate.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 42 36" width="36" height="32" aria-hidden="true"
+      stroke="#51351f" stroke-width="1.5" stroke-linejoin="round">
+      <path fill="#f7d594" d="M3 33V13h9v6h5v-4h8v4h5v-6h9v20Z"/>
+      <path fill="#c96436" d="M1 14 7 2l7 12Zm27 0 7-12 6 12Z"/>
+      <path fill="#12483e" d="M16 33v-6a5 5 0 0 1 10 0v6ZM7 17v5m28-5v5"/>
+      <path fill="#ffe064" d="M19 15V2l10 4-10 4"/></svg>`);
+    stage.append(gate);
+  }
   const container = root.querySelector('.gm-scene');
   const dialog = root.querySelector('dialog');
   const label = root.querySelector('.gm-label');
@@ -257,11 +268,11 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
   const panes = new Map([['map', panel.querySelector('.gm-catalogue')]]);
 
   // Keep the same scene, selection, search and collection state while browsing the side panel.
-  function setView(next) {
+  function setView(next, fromDungeon = false) {
     if (disposed || !Object.hasOwn(titles, next)) return;
     if (!panes.has(next)) {
       const pane = growthPanel(levels, { chapters, showMedal, locate, play: onPlay, currentId: current?.id,
-        retry: next === 'retry', onView: onView ?? setView });
+        retry: next === 'retry', onView: onView ?? setView, getDungeon });
       panes.set(next, pane);
       panel.append(pane);
     }
@@ -274,7 +285,11 @@ export function mountGame(host, { levels, chapters, focusId, recommendedId, onPl
     panel.querySelector('h2').textContent = titles[view];
     panel.querySelector('header small').hidden = view !== 'map';
     if (view === 'map') locator.reveal();
-    else panes.get(view).highlight?.(current?.id);
+    else {
+      const pane = panes.get(view);
+      pane.highlight(current?.id);
+      pane.refreshDungeon(fromDungeon);
+    }
   }
   collapse.onclick = () => {
     panel.hidden = true;

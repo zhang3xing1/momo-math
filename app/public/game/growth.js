@@ -59,7 +59,7 @@ function medalCollection(chapters, showMedal) {
 }
 
 // Opening a method here just locates its chest. Only question buttons open an exercise.
-export function growthPanel(levels, { chapters, showMedal, locate, play, currentId, retry = false, onView }) {
+export function growthPanel(levels, { chapters, showMedal, locate, play, currentId, retry = false, onView, getDungeon }) {
   const data = growthCollection(levels);
   const panel = element('div', 'gm-growth');
   const summary = element('p', 'gm-growth-summary');
@@ -70,7 +70,8 @@ export function growthPanel(levels, { chapters, showMedal, locate, play, current
   hard.prepend(badge(false));
   panel.append(summary);
   let medals;
-  if (retry) summary.append(badge(true), `${data.retry} 道橙旗题`);
+  const prefix = getDungeon?.()?.enabled ? '主线 · ' : '';
+  if (retry) summary.append(badge(true), `${prefix}${data.retry} 道橙旗题`);
   else {
     const earned = chapters.filter(chapter => chapter.earnedAt).length;
     medals = button(`勋章 ${earned}/${chapters.length}`, '', () => display('medals'));
@@ -84,9 +85,40 @@ export function growthPanel(levels, { chapters, showMedal, locate, play, current
     const [title, text] = filter === 'retry' ? ['还没有橙旗题', '想再试试的题，可以选「先留着」。'] :
       filter === 'breakthroughs' ? ['这里收藏你学会的难题', '橙旗题学会后，会在这里点亮一颗星。'] :
         ['还没有学会的题目', '选过「我学会了」的题，可以在这里复习。'];
-    return element('div', 'gm-growth-empty', element('strong', '', title), element('p', '', text),
+    return element('div', 'gm-growth-empty', element('strong', '', prefix + title), element('p', '', text),
       button('回到学习地图', '', () => onView('map')));
   }
+
+  // The map remains mounted while the child visits the dungeon. Refresh this section on return.
+  const extra = element('section', 'gm-dungeon-progress');
+  panel.refreshDungeon = fromDungeon => {
+    const dungeon = getDungeon?.();
+    if (!dungeon?.enabled) return;
+    const practices = dungeon.stages.flatMap(stage => stage.tasks.slice(1));
+    const learned = practices.filter(q => q.status === 'learned').length;
+    const lit = dungeon.stages.filter(stage => stage.tasks.slice(1).every(q => q.status === 'learned')).length;
+    const waiting = practices.filter(q => q.status === 'retry').length;
+    extra.replaceChildren(button('一元一次方程 · 专题副本　›', 'gm-dungeon-link', () => onView('dungeon')));
+    if (retry) {
+      if (!waiting) extra.append(element('small', '', '暂无专题橙旗题'));
+      for (const stage of dungeon.stages) {
+        stage.tasks.slice(1).forEach((task, index) => {
+          if (task.status !== 'retry') return;
+          const label = `${stage.title} · ${index ? '关底挑战' : '跟练'}`;
+          const item = button(label, 'gm-growth-question', () => onView('dungeon', task.id));
+          item.prepend(badge(true));
+          extra.append(item);
+        });
+      }
+    } else {
+      extra.append(element('span', '', `已点亮 ${lit}/${dungeon.stages.length} 关 · 已学会 ${learned}/${practices.length} 题`));
+    }
+    if (fromDungeon) {
+      // A previous visit may have left a medal filter or a main-map row in view.
+      if (!retry && all.getAttribute('aria-pressed') !== 'true') display('learned');
+      list.scrollTop = 0;
+    }
+  };
 
   function display(filter) {
     all.setAttribute('aria-pressed', String(filter === 'learned'));
@@ -106,7 +138,8 @@ export function growthPanel(levels, { chapters, showMedal, locate, play, current
     list.removeAttribute('tabindex');
     list.removeAttribute('role');
     list.removeAttribute('aria-label');
-    if (!retry) summary.textContent = `点亮 ${data.lit} 个方法 · 已学会 ${data.learned} 题`;
+    if (!retry) summary.textContent = `${prefix}点亮 ${data.lit} 个方法 · 已学会 ${data.learned} 题`;
+    if (prefix && filter !== 'breakthroughs') list.append(extra);
     for (const group of data.groups) {
       const items = group[filter];
       if (!items.length) continue;
