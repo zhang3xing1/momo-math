@@ -200,29 +200,38 @@
 }
 .gm-map .gm-character img { image-rendering: pixelated; display: block; }
 .gm-map .gm-character:hover:enabled { background: #30564b; }
-.gm-map .gm-character[aria-expanded="true"] { border-color: var(--gm-gold); }
-.gm-map .gm-character-panel {
-  position: absolute; left: 14px; bottom: 118px; width: 264px; max-width: calc(100% - 28px);
-  max-height: calc(100% - 190px); overflow: auto; padding: 10px 12px 12px;
-  background: #112521f5; border: 1px solid #ffffff45; border-radius: 14px;
-  box-shadow: 0 6px 20px #0a1b1766; z-index: 3;
+.gm-map dialog:has(.gm-cottage) { width: 650px; padding-top: 18px; background: #fff7e5; }
+.gm-map .gm-cottage h2 { margin: 0 0 12px; }
+.gm-room { position: relative; border: 3px solid #673f2d; border-radius: 10px; overflow: hidden; background: #e6b87c; }
+.gm-map .gm-room canvas { width: 100%; height: auto; image-rendering: pixelated; }
+.gm-room .gm-shelf { position: absolute; left: 75%; top: 18.8%; width: 19.5%; display: flex; }
+.gm-room .gm-shelf svg { width: 33%; }
+.gm-map dialog .gm-pup {
+  position: absolute; bottom: 12%; left: 50%; width: 18.33%; min-height: 0; padding: 0;
+  border: 0; background: transparent; filter: drop-shadow(0 3px 0 #472d273d);
 }
-.gm-map .gm-character-panel header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
-.gm-map .gm-character-panel h2 { font-size: 17px; }
-.gm-map .gm-character-close { min-width: 36px; min-height: 32px; padding: 0; font-size: 20px; line-height: 1; }
-.gm-map .gm-character-hero { display: flex; align-items: center; gap: 10px; padding: 6px 4px 10px; border-bottom: 1px solid #ffffff24; }
-.gm-map .gm-character-hero strong { display: block; }
-.gm-map .gm-character-hero small { color: #bfcec4; }
-.gm-map .gm-character-avatar {
-  width: 40px; height: 50px; border-radius: 8px; background: #2c4a40; position: relative; overflow: hidden; flex: none;
+.gm-map dialog .gm-pup:hover:enabled { background: transparent; filter: drop-shadow(0 0 5px #fff1ac); }
+.gm-pup img { width: 100%; display: block; image-rendering: pixelated; }
+.gm-map .gm-cottage p { color: #6a513d; text-align: center; font-size: .94rem; margin: 10px 0 16px; }
+.gm-map .gm-furniture { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; }
+.gm-map .gm-furniture button { padding: 10px 3px; background: #fffdf5; border-color: #d6b68d; box-shadow: 0 3px #ebd1af; }
+.gm-map .gm-furniture strong { display: block; font-size: 16px; }
+.gm-map .gm-furniture small { font-weight: 500; font-size: 13px; color: #785539; }
+.gm-cottage details { margin-top: 18px; color: #76573a; }
+.gm-cottage summary { cursor: pointer; }
+.gm-cottage details img { display: block; margin: 8px auto; width: min(90%,300px); border-radius: 12px; }
+@media (max-width: 400px) {
+  .gm-map .gm-furniture { gap: 5px; }
+  .gm-map .gm-furniture strong { font-size: 14px; }
+  .gm-map .gm-furniture small { font-size: 12px; }
 }
-.gm-map .gm-character-avatar::before {
-  content: ''; position: absolute; left: 12px; top: 6px; width: 16px; height: 16px; background: #ecc09a;
-  box-shadow: 0 -4px 0 2px #3a2419, -3px 6px 0 1px #3a2419, 3px 6px 0 1px #3a2419, 0 14px 0 4px #c2557a, 0 24px 0 5px #3f4a78;
+.gm-room [class^=gm-touch-] { position: absolute; cursor: pointer; border-radius: 4px; }
+.gm-touch-desk { left: 2%; width: 27%; top: 37%; height: 35%; }
+.gm-touch-notes { left: 5%; width: 19%; top: 10%; height: 24%; }
+.gm-touch-shelf { left: 72%; width: 25%; top: 14%; height: 58%; }
+.gm-room [class^=gm-touch-]:hover,
+.gm-cottage:has(.gm-furniture :first-child:focus-visible) .gm-touch-desk,
+.gm-cottage:has(.gm-furniture :nth-child(2):focus-visible) .gm-touch-notes,
+.gm-cottage:has(.gm-furniture :nth-child(3):focus-visible) .gm-touch-shelf {
+  outline: 2px solid #ffed97; background: #ffda6522;
 }
-.gm-map .gm-character-panel h3 { margin: 10px 0 6px; font-size: 14px; color: var(--gm-gold); }
-.gm-map .gm-character-panel figure { margin: 0; }
-.gm-map .gm-character-panel figure img {
-  display: block; width: 100%; height: auto; background: #fff; border-radius: 10px; border: 2px solid #ffffff55;
-}
-.gm-map .gm-character-panel figcaption { margin-top: 6px; font-size: 12px; color: #cfe0d6; text-align: center; }

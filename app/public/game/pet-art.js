@@ -5,6 +5,41 @@ import * as THREE from './vendor/three.module.js';
 const ROW = { n: 0, nw: 1, w: 2, sw: 3, s: 4, se: 3, e: 2, ne: 1 };
 const WIDTH = 48, HEIGHT = 36, WALK_FRAMES = 8;
 
+// Head silhouettes in the five planted cels, as strips [left, right, bottom].
+// The tail, paws and body keep their original pixels throughout the gesture.
+const heads = [
+  [[12, 32, 11]],
+  [[4, 27, 12], [8, 21, 17]],
+  [[1, 22, 13], [1, 20, 16], [1, 18, 18], [1, 15, 19], [1, 11, 21]],
+  [[3, 27, 12], [3, 24, 16], [6, 20, 19], [8, 17, 22], [9, 15, 24]],
+  [[12, 32, 9], [12, 35, 15], [15, 32, 18], [19, 29, 22]],
+];
+
+function drawGesture(ctx, sheet, row, gesture) {
+  const strips = heads[row];
+  const offset = gesture === 'alert' ? -2 : (gesture === 'dip' ? 2 : 4);
+  const blit = (x, y, w, h, dy = 0) =>
+    ctx.drawImage(sheet, x, row * HEIGHT + y, w, h, x, 2 + y + dy, w, h);
+  // A little fur behind the jaw covers the revealed neck on the upward nod.
+  if (offset < 0) {
+    ctx.fillStyle = row > 1 ? '#e5e0da' : '#444046';
+    const [x, y, w] = [[17, 9, 14], [13, 10, 9], [12, 11, 8], [12, 10, 10], [17, 13, 14]][row];
+    ctx.fillRect(x, y + 2, w, strips.at(-1)[2] - y);
+  }
+  let y = 0;
+  for (const [left, right, bottom] of strips) {
+    blit(0, y, left, bottom - y);
+    blit(right, y, WIDTH - right, bottom - y);
+    y = bottom;
+  }
+  blit(0, y, WIDTH, HEIGHT - y);
+  y = 0;
+  for (const [left, right, bottom] of strips) {
+    blit(left, y, right - left, bottom - y, offset);
+    y = bottom;
+  }
+}
+
 export function makeCollie(scene) {
   const canvas = document.createElement('canvas');
   canvas.width = WIDTH; canvas.height = 38;
@@ -31,13 +66,14 @@ export function makeCollie(scene) {
     sheet.src = new URL('./pet-collie-stride.png', import.meta.url).href;
   });
 
-  function paint({ gx, gz, facing, moving, frame }) {
+  function paint({ gx, gz, facing, moving, frame }, gesture = 0) {
     sprite.position.set(gx, 0, gz);
     if (!loaded) return;
     const row = ROW[facing] ?? ROW.sw;
     // pet-trail advances at 60 units/s. Three units per cel gives 2.5 strides/s.
     const column = moving ? 1 + Math.floor(frame / 3) % WALK_FRAMES : 0;
-    const pose = facing + column;
+    if (moving) gesture = 0;
+    const pose = facing + column + ':' + gesture;
     if (pose === previous) return;
     previous = pose;
     ctx.clearRect(0, 0, canvas.width, canvas.height);
@@ -51,7 +87,8 @@ export function makeCollie(scene) {
       ctx.scale(-1, 1);
     }
     // Every frame has a supporting paw on row 33. The two-pixel inset puts it on the shadow.
-    ctx.drawImage(sheet, column * WIDTH, row * HEIGHT, WIDTH, HEIGHT, 0, 2, WIDTH, HEIGHT);
+    if (gesture) drawGesture(ctx, sheet, row, gesture);
+    else ctx.drawImage(sheet, column * WIDTH, row * HEIGHT, WIDTH, HEIGHT, 0, 2, WIDTH, HEIGHT);
     ctx.restore();
     texture.needsUpdate = true;
   }

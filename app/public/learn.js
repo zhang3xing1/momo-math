@@ -30,7 +30,7 @@
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[char]);
   const byId = id => document.getElementById(id);
-  let host, nav, feedback, map, unmountGame;
+  let host, nav, feedback, map, unmountGame, lastLearn;
   let view = 'map', busy = false;
 
   function indexMap(data) {
@@ -79,6 +79,13 @@
     setBusy(true, action === 'open' ? '正在打开题目…' : '正在保存…');
     try {
       const result = await request({ id, action, revision: map.revision });
+      // Only the trip straight back from this new self-rating gets a sparkle.
+      lastLearn = null;
+      if (action === 'learn') {
+        const before = map.methods.find(m => m.questions.some(q => q.id === id && q.status !== 'learned'));
+        if (before) lastLearn = { id: before.term + ':' + before.id, questionId: id,
+          kind: result.newMedal ? 'chapter' : result.breakthrough ? 'breakthrough' : 'learned' };
+      }
       indexMap(result.map);
       return result;
     } catch (error) {
@@ -183,6 +190,7 @@
     setBusy(true, '正在读取存档…');
     try {
       const fresh = await request();
+      lastLearn = null;
       // A fresh snapshot may remove questions from the mounted game.
       closeGame();
       indexMap(fresh);
@@ -245,8 +253,10 @@
       if (!container.isConnected) return;
       const data = gameLevels(map);
       if (selectedLevel && data.levels.some(level => level.id === selectedLevel)) data.focusId = selectedLevel;
+      const celebration = lastLearn?.id === data.focusId && lastLearn?.questionId === map.lastId ? lastLearn : null;
+      lastLearn = null;
       const cleanup = mountGame(container, {
-        ...data,
+        ...data, celebration,
         view: view === 'dungeon' ? 'map' : view,
         getDungeon: () => map.dungeon,
         onPlay: id => go('play', id),

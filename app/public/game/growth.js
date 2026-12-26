@@ -76,6 +76,10 @@ export function growthPanel(levels, { chapters, showMedal, locate, play, current
     const earned = chapters.filter(chapter => chapter.earnedAt).length;
     medals = button(`勋章 ${earned}/${chapters.length}`, '', () => display('medals'));
     panel.append(element('div', 'gm-growth-filters', all, hard, medals));
+    panel.openMedals = () => {
+      display('medals');
+      medals.focus({ preventScroll: true });
+    };
     // Let arrow keys scroll even a collection with no earned buttons yet.
     list.onkeydown = event => { if (event.target === list) event.stopPropagation(); };
   }

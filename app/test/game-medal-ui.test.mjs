@@ -87,3 +87,27 @@ test('题后只有本次同章颁发时展开纪念卡，突破和复习入口�
     assert.ok(button(host, '我的成长') && button(host, '再练这道题'));
   }
 });
+
+test('留题举旗，首次学会点亮星星，只有本次突破从旗变星，复习不再庆祝', async t => {
+  const host = controls(t);
+  const map = status => ({ methods: [{ ...method, questions: [{ id: 'q', status }] }] });
+  const question = { id: 'q', prompt: '求体积', steps: [] };
+  for (const [previous, label, breakthrough, flag, star] of [
+    ['new', '先留着', false, true, false],
+    ['new', '我学会了', false, false, true],
+    ['retry', '我学会了', true, true, true],
+    ['retry', '我学会了', false, false, true],
+    ['learned', '复习完成', false, false, false],
+  ]) {
+    renderPlay(host, { map: map(previous), question, act: async action => ({
+      map: map(action === 'learn' ? 'learned' : 'retry'), breakthrough,
+    }) });
+    await button(host, label).onclick();
+    const bird = tree(host).find(node => node.className === 'lp-bird');
+    assert.equal(bird.attrs['aria-hidden'], 'true');
+    assert.equal(bird.innerHTML.includes('lp-pennant'), flag);
+    assert.equal(bird.innerHTML.includes('lp-star'), star);
+    assert.equal(bird.innerHTML.includes('lp-rays'), star);
+    assert.ok(button(host, label === '先留着' ? '再次探索' : '我的成长'));
+  }
+});

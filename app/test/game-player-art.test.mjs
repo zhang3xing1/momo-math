@@ -1,9 +1,45 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { makeGirl } from '../public/game/scene-art.js';
+import { idlePose } from '../public/game/companion-idle.js';
 import { NearestFilter, Scene } from '../public/game/vendor/three.module.js';
 
 const directions = ['n', 'ne', 'e', 'se', 's', 'sw', 'w', 'nw'];
+
+test('等待时边牧先嗅闻，随后小禾回望，短暂整理书包后恢复站姿', () => {
+  const rest = { girl: 0, pet: 0 };
+  assert.deepEqual(idlePose(0), rest);
+  assert.equal(idlePose(2250).pet, 'sniff');
+  assert.deepEqual(idlePose(4000), { girl: 'glance', pet: 'alert' });
+  assert.equal(idlePose(10625).girl, 'tug');
+  assert.deepEqual(idlePose(12500), rest);
+  assert.deepEqual(idlePose(26000), rest);
+});
+
+test('八向驻足动作保持脚跟与阴影，走动不沿用驻足姿势', t => {
+  const { paint, pixels, context, texture } = player(t);
+  for (const facing of directions) {
+    const state = { gx: 1, gz: 3, facing, moving: false, frame: 0 };
+    paint(state);
+    const shadow = context.shadow;
+    const poses = new Set();
+    for (const gesture of [0, 'reach', 'tug', 'glance']) {
+      paint(state, gesture);
+      poses.add(pixels.flat().join(''));
+      assert.ok(pixels.flat().includes('#f4b453'));
+      assert.equal(pixels.findLastIndex(row => row.includes('#3a2a2e')), 76);
+      assert.deepEqual(context.shadow, shadow);
+      const version = texture.version;
+      paint(state, gesture);
+      assert.equal(texture.version, version);
+    }
+    assert.equal(poses.size, 4, facing);
+    paint({ ...state, moving: true }, 'tug');
+    const version = texture.version;
+    paint({ ...state, moving: true });
+    assert.equal(texture.version, version);
+  }
+});
 
 // Use the real sprite and texture, rasterizing the opaque pixel art separately
 // from the translucent shadow so it cannot hide a floating foot.

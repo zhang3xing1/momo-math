@@ -35,14 +35,38 @@ function button(label, onClick, symbol, variant = '') {
   return node;
 }
 
-function companion(won, breakthrough = false) {
+// The bird holds a pencil during practice and review, and the map's notched
+// pennant or a star for a new result. Only a breakthrough shows both in turn.
+function handProp(state) {
+  if (state === 'play' || state === 'review') {
+    return '<path d="m142 128 8-25 38-49q6-5 13 1t3 12l-39 48Z" fill="#ffbd47"/><path d="m142 128 8-25 15 12Z" fill="#ffe8b7"/><path d="m182 62 16 12m-43 32 29-37"/>';
+  }
+  const flag = `<g class="lp-pennant" transform="translate(173 21) rotate(13) scale(3)">
+    <path fill="#a7401c" d="M0 0h18v2h-2v2h-2v3h2v2h2v2H0z"/>
+    <path fill="#ff872e" d="M1 1h15v1h-2v2h-2v3h2v2h2v1H1z"/>
+    <path fill="#ffdf86" d="M1 1h13v1H1zM2 3h1v2H2zm0 4h1v2H2z"/>
+  </g>`;
+  const star = `<g class="lp-star">
+    <g transform="translate(152 6) scale(3)">
+      <path fill="#914820" d="M7 0h4v3h2v3h5v4h-2v2h-2v3h1v3h-4v-2H7v2H3v-3h1v-3H2v-2H0V6h5V3h2z"/>
+      <path fill="#ffca43" d="M8 1h2v3h2v3h5v2h-2v2h-2v4h1v2h-2v-2H6v2H4v-2h1v-4H3V9H1V7h5V4h2z"/>
+      <path fill="#fff5b4" d="M7 5h2v2h2v2H9v2H7V9H5V7h2z"/>
+    </g>
+  </g>`;
+  return `<path d="M151 124l24-106" stroke-width="6"/><path d="M151 124l24-106" stroke="#c28648" stroke-width="3"/>
+    <g stroke="none" shape-rendering="crispEdges">
+      ${state === 'learn' ? '' : flag}${state === 'leave' ? '' : star}
+    </g>`;
+}
+
+function companion(state) {
+  const won = state === 'learn' || state === 'breakthrough';
   const bird = element('div', 'lp-bird');
   bird.setAttribute('aria-hidden', 'true');
   bird.innerHTML = `<svg viewBox="0 0 228 164" fill="none" stroke-linejoin="round" stroke-linecap="round">
     <ellipse cx="110" cy="148" rx="66" ry="7" fill="#164d40" opacity=".12"/>
-    ${won ? `<g class="lp-rays" stroke="#e98339" stroke-width="4">
-      <path d="m28 88-15-4m20-18-9-9m34-13-6-12m72-10 6-12m65 68 15-7m-10 31 14 4"/>
-      <path stroke="none" fill="#f9b538" d="M32 15q2 16 16 16-14 2-16 16-2-14-16-16 14 0 16-16Zm163 95q2 12 12 12-10 2-12 12-2-10-12-12 10 0 12-12Z"/>
+    ${won ? `<g class="lp-rays" fill="#f7ab31" shape-rendering="crispEdges">
+      <path d="M36 30h5v8h8v5h-8v8h-5v-8h-8v-5h8zM16 69h6v6h-6zM199 89h4v6h6v4h-6v6h-4v-6h-6v-4h6z"/>
     </g>` : ''}
     <g class="lp-body" stroke="#153f37" stroke-width="3.5">
       <path d="M78 129l-2 14-12 3m50-15 2 12 12 2" stroke-width="6"/>
@@ -59,11 +83,10 @@ function companion(won, breakthrough = false) {
       <path d="M75 82h7m41 0h7" stroke="#ffb080" stroke-width="5"/>
       <path d="${won ? 'M62 101C32 65 15 69 36 100q8 12 22 14' : 'M57 95q-12 20 13 29c24 6 1-21 1-21'}" fill="#419781"/>
       <g class="lp-flag">
-        ${won ? `<path d="m152 124 24-108" stroke-width="5"/><path d="M175 20q22-6 47 11l-17 8 9 17q-28-15-46-6Z" fill="#ff8536"/><path d="m181 34 5 6 12-10" stroke="white" stroke-width="4"/>`
-          : '<path d="m142 128 8-25 38-49q6-5 13 1t3 12l-39 48Z" fill="#ffbd47"/><path d="m142 128 8-25 15 12Z" fill="#ffe8b7"/><path d="m182 62 16 12m-43 32 29-37"/>'}
+        ${handProp(state)}
         <path d="M139 112q23 7 25-15c1-11-12-11-22 2" fill="#419781"/>
       </g>
-      ${breakthrough ? '<path d="M75 45 64 16l20 6L94 4l11 18 20-9-8 29Z" fill="#ffcd4f"/><path d="m91 30 4-6 5 6-5 6Z" fill="#f57635" stroke="none"/>' : ''}
+      ${state === 'breakthrough' ? '<path d="M75 45 64 16l20 6L94 4l11 18 20-9-8 29Z" fill="#ffcd4f"/><path d="m91 30 4-6 5 6-5 6Z" fill="#f57635" stroke="none"/>' : ''}
     </g>
   </svg>`;
   return bird;
@@ -189,13 +212,9 @@ function resultView(root, action, method, { map, breakthrough, newMedal }, id, p
   const review = previous === 'learned';
   const headline = learned ? (review ? '这道题，复习好了！' : '这道题，你学会了！') : '这道题，先留着。';
   const heading = element('h1', '', headline);
-  const card = element('section', `lp-sheet lp-result ${learned ? 'lp-won' : ''} ${breakthrough ? 'lp-breakthrough' : ''}`);
-  const scene = element('div', 'lp-scene', companion(learned, breakthrough));
-  if (learned) {
-    const confetti = element('div', 'lp-confetti');
-    for (let index = 0; index < 12; index++) confetti.append(element('i'));
-    scene.prepend(confetti);
-  }
+  const state = review ? 'review' : !learned ? 'leave' : breakthrough ? 'breakthrough' : 'learn';
+  const card = element('section', `lp-sheet lp-result lp-${state}${learned && !review ? ' lp-won' : ''}`);
+  const scene = element('div', 'lp-scene', companion(state));
   card.append(scene);
   if (breakthrough) card.append(element('strong', 'lp-badge', icon('star'), '我学会的难题'));
   card.append(heading);
@@ -247,7 +266,7 @@ export function renderPlay(host, { map, question, act, go }) {
   const meta = `${method.chapterTitle} · 第 ${index + 1} 题`;
   const title = element('h1', '', method.title);
   const intro = element('div', 'lp-intro', element('div', '', element('strong', 'lp-label', label), title,
-    element('p', '', '拿出纸和笔，写下你的思路。')), companion(false));
+    element('p', '', '拿出纸和笔，写下你的思路。')), companion('play'));
   const prompt = problem(question);
   const card = element('section', 'lp-sheet', intro, prompt, help(question, prompt));
   const message = element('p', 'lp-error');

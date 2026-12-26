@@ -201,48 +201,36 @@
 .learn-play .lp-keepsake > :is(svg, img) { width: 136px; height: 136px; flex: none; }
 .learn-play .lp-chapter { margin-bottom: 6px; font-size: .9rem; color: #815013; }
 .learn-play .lp-result .lp-actions { margin-block: 26px 10px; justify-content: center; }
-.learn-play .lp-confetti { position: absolute; inset: 0; pointer-events: none; }
-.learn-play .lp-confetti i {
-  position: absolute;
-  width: 8px;
-  height: 13px;
-  left: 6%;
-  top: 48%;
-  border-radius: 2px;
-  background: #ff8a3b;
-  rotate: 32deg;
-}
-.learn-play .lp-confetti i:nth-child(even) { rotate: -42deg; background: #4caa86; }
-.learn-play .lp-confetti i:nth-child(3n) { border-radius: 50%; height: 8px; background: #ffbd35; }
-.learn-play .lp-confetti i:nth-child(2) { left: 15%; top: 20%; }
-.learn-play .lp-confetti i:nth-child(3) { left: 16%; top: 65%; }
-.learn-play .lp-confetti i:nth-child(4) { left: 24%; top: 86%; }
-.learn-play .lp-confetti i:nth-child(5) { left: 25%; top: 33%; }
-.learn-play .lp-confetti i:nth-child(6) { left: 32%; top: 4%; }
-.learn-play .lp-confetti i:nth-child(7) { left: 72%; top: 85%; }
-.learn-play .lp-confetti i:nth-child(8) { left: 74%; top: 37%; }
-.learn-play .lp-confetti i:nth-child(9) { left: 72%; top: 9%; }
-.learn-play .lp-confetti i:nth-child(10) { left: 85%; top: 68%; }
-.learn-play .lp-confetti i:nth-child(11) { left: 84%; top: 27%; }
-.learn-play .lp-confetti i:nth-child(12) { left: 94%; top: 49%; }
+.learn-play .lp-breakthrough .lp-pennant, .learn-play .lp-rays { opacity: 0; }
 
 @keyframes lp-blink { 45%, 55% { transform: scaleY(.08); } }
 @keyframes lp-cheer {
-  22% { transform: translateY(-16px) rotate(-7deg); }
-  46% { transform: translateY(3px) scaleY(.92); }
-  70% { transform: translateY(-8px) rotate(5deg); }
+  22% { transform: translateY(3px); }
+  52% { transform: translateY(-10px) rotate(-3deg); }
+  86% { transform: translateY(1px); }
 }
-@keyframes lp-wave { 40% { transform: rotate(14deg); } 72% { transform: rotate(-10deg); } }
-@keyframes lp-burst { from { opacity: 0; transform: scale(.18) rotate(-12deg); } 60% { transform: scale(1.12); } }
+@keyframes lp-wave { 40% { transform: rotate(9deg); } 72% { transform: rotate(-5deg); } }
+@keyframes lp-fold-flag { 0%, 72% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes lp-light-star {
+  from { opacity: 0; transform: scale(.25) rotate(-16deg); }
+  55% { opacity: 1; transform: scale(1.18); }
+}
+@keyframes lp-burst {
+  from { opacity: 0; transform: scale(.75); }
+  40% { opacity: 1; }
+  to { opacity: 0; transform: scale(1.13); }
+}
 @keyframes lp-rise { from { opacity: .35; transform: translateY(8px); } }
-@keyframes lp-light { 45% { box-shadow: 0 0 0 7px #fddf874d; background-color: #fff3c8; } }
 @media (prefers-reduced-motion: no-preference) {
   .learn-play .lp-panel, .learn-play .lp-method { animation: lp-rise .22s ease-out; }
   .learn-play .lp-eyes { transform-box: fill-box; transform-origin: center; animation: lp-blink .22s 1.2s; }
-  .learn-play .lp-won .lp-body { transform-origin: 100px 148px; animation: lp-cheer .9s ease-in-out; }
-  .learn-play .lp-won .lp-flag { transform-origin: 152px 105px; animation: lp-wave .85s .25s; }
-  .learn-play :is(.lp-confetti, .lp-rays) { transform-origin: center; animation: lp-burst .78s ease-out; }
-  .learn-play .lp-won .lp-method { animation: lp-rise .32s .25s backwards, lp-light 1s .58s; }
+  .learn-play .lp-leave .lp-flag { transform-origin: 152px 105px; animation: lp-wave .7s ease-in-out; }
+  .learn-play .lp-won { --lp-delay: 0s; }
+  .learn-play .lp-breakthrough { --lp-delay: .42s; }
+  .learn-play .lp-breakthrough .lp-pennant { animation: lp-fold-flag .52s backwards; }
+  .learn-play .lp-won .lp-star { transform-origin: 179px 33px; animation: lp-light-star .48s var(--lp-delay) backwards; }
+  .learn-play .lp-won .lp-body { transform-origin: 100px 148px; animation: lp-cheer .66s var(--lp-delay) ease-in-out; }
+  .learn-play .lp-rays { transform-origin: center; animation: lp-burst .64s calc(var(--lp-delay) + .15s) ease-out; }
 }
 @media (prefers-reduced-motion: reduce) {
   .learn-play .lp-button { transition: none; }

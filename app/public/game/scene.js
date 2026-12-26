@@ -7,6 +7,8 @@ import { buildWorld, makeGirl, makeMarker } from './scene-art.js';
 import { makeCollie } from './pet-art.js';
 import { createPet } from './pet-trail.js';
 import { facingBetween } from './direction.js';
+import { idlePose } from './companion-idle.js';
+import { makeSparkles } from './sparkles.js';
 
 const directions = new Map([
   ['arrowup', [0, -1]], ['w', [0, -1]], ['arrowdown', [0, 1]], ['s', [0, 1]],
@@ -62,7 +64,7 @@ function updateTrees(trees, camera, player, selected, levels) {
   return changed;
 }
 
-export function createScene(container, { levels, chapters, onFocus, onEnter, onError }) {
+export function createScene(container, { levels, chapters, onFocus, onEnter, onError, celebration }) {
   const world = layoutWorld(chapters, levels);
   const byId = new Map(world.levels.map(level => [level.id, level]));
   const player = { ...spawn, facing: 'nw', moving: false, frame: 0 };
@@ -77,6 +79,7 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
   let observer, composer, bloom, paintGirl, collie, mark, terrain, view;
   let focus, near, target, lastAnchor, lastId, lastFrame = 0, raf, disposed = false;
   let width = 0, height = 0, dirty = true, compassVisible = false;
+  let activeMs = 0, restingMs = 0, sampledAt = 0, lastPose = idlePose(0), sparkle;
 
   function destroy() {
     if (disposed) return;
@@ -158,6 +161,7 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     keys.clear();
     target = null;
     player.moving = false;
+    restingMs = 0;
     dirty = true;
   }
 
@@ -252,16 +256,34 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
         if (target || keys.size || player.moving) stop();
       } else {
         const previous = move(dt);
+        const reduce = reducedMotion.matches;
+        activeMs += dt;
+        restingMs = reduce || player.moving ? 0 : restingMs + dt;
         if (dirty) {
           aim();
           if (previous) player.facing = facingBetween(previous, player, camera);
           companion.follow(dt);
-          paintGirl(player);
-          collie.paint(companion.pet);
         }
-        if (dirty || ((focus || compassVisible) && !reducedMotion.matches)) {
-          mark(focus, reducedMotion.matches ? 0 : time);
-          if (terrain.compass) terrain.compass.scale.setScalar(.76 + (reducedMotion.matches ? 0 : .05 * Math.sin(time * .003)));
+        // Idle gestures never advance the trail, retarget the camera or rebuild terrain.
+        let redraw = dirty;
+        if (dirty || (!reduce && activeMs - sampledAt >= 125)) {
+          sampledAt = activeMs;
+          const pose = idlePose(restingMs);
+          if (dirty || pose !== lastPose) {
+            paintGirl(player, pose.girl);
+            collie.paint(companion.pet, pose.pet);
+            lastPose = pose;
+            redraw = true;
+          }
+          if (terrain.ambience(activeMs, player, reduce)) redraw = true;
+        }
+        if (sparkle) {
+          if (!sparkle(activeMs, !reduce && focus?.id === celebration.id)) sparkle = null;
+          redraw = true;
+        }
+        if (redraw || ((focus || compassVisible) && !reduce)) {
+          mark(focus, reduce ? 0 : activeMs);
+          if (terrain.compass) terrain.compass.scale.setScalar(.76 + (reduce ? 0 : .05 * Math.sin(activeMs * .003)));
           if (composer) composer.render();
           else renderer.render(scene, camera);
           dirty = false;
@@ -283,6 +305,9 @@ export function createScene(container, { levels, chapters, onFocus, onEnter, onE
     renderer.shadowMap.needsUpdate = true;
     container.append(canvas);
     terrain = buildWorld(scene, world);
+    if (celebration && !reducedMotion.matches && byId.has(celebration.id)) {
+      sparkle = makeSparkles(scene, byId.get(celebration.id), celebration.kind);
+    }
     paintGirl = makeGirl(scene);
     collie = makeCollie(scene);
     collie.ready.then(() => { if (!disposed) dirty = true; });
